@@ -1,0 +1,26 @@
+name: Independent qualification
+on:
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  qualification:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 5
+    steps:
+      - name: Checkout candidate
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Independent synthetic checks
+        run: |
+          uname -m
+          python3 --version
+          python3 -B - <<'PY'
+          from cloud_qualification import sum_of_squares
+          for values, expected in [([], 0), ([2,2,3],17), ([-4,0,3],25), (list(range(10)),285), ([10**20],10**40)]:
+              assert sum_of_squares(values) == expected, values
+          print('PASS 5 independent checks')
+          PY
