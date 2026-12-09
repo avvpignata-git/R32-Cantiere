@@ -1,0 +1,14 @@
+   Compiling zmij v1.0.23
+   Compiling serde_core v1.0.229
+   Compiling serde_json v1.0.154
+   Compiling memchr v2.8.3
+   Compiling itoa v1.0.18
+   Compiling craft-jsonc v0.1.0 (isolated workspace)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 2.45s
+     Running tests/r33_spans.rs (isolated workspace)
+
+running 1 test
+test replacing_existing_scalar_preserves_all_other_bytes ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

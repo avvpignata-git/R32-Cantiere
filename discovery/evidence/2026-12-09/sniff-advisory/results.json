@@ -1,0 +1,93 @@
+[
+  {
+    "fixture": "valid.pdf",
+    "hint": "Pdf",
+    "inspected_bytes": 414,
+    "oracle": "pdf",
+    "oracle_readable": true
+  },
+  {
+    "fixture": "prefix.pdf",
+    "hint": "Pdf",
+    "inspected_bytes": 5,
+    "oracle": "pdf",
+    "oracle_readable": false
+  },
+  {
+    "fixture": "valid.png",
+    "hint": "Png",
+    "inspected_bytes": 69,
+    "oracle": "png",
+    "oracle_readable": true
+  },
+  {
+    "fixture": "prefix.png",
+    "hint": "Png",
+    "inspected_bytes": 8,
+    "oracle": "png",
+    "oracle_readable": false
+  },
+  {
+    "fixture": "valid.sqlite",
+    "hint": "Sqlite",
+    "inspected_bytes": 1024,
+    "oracle": "sqlite",
+    "oracle_readable": true
+  },
+  {
+    "fixture": "prefix.sqlite",
+    "hint": "Sqlite",
+    "inspected_bytes": 16,
+    "oracle": "sqlite",
+    "oracle_readable": false
+  },
+  {
+    "fixture": "generic.zip",
+    "hint": "Zip",
+    "inspected_bytes": 129,
+    "oracle": "zip",
+    "oracle_readable": true
+  },
+  {
+    "fixture": "truncated.zip",
+    "hint": "Zip",
+    "inspected_bytes": 38,
+    "oracle": "zip",
+    "oracle_readable": false
+  },
+  {
+    "fixture": "late-marker.zip",
+    "hint": "Zip",
+    "inspected_bytes": 4096,
+    "oracle": "docx",
+    "oracle_readable": false
+  },
+  {
+    "fixture": "valid.docx",
+    "hint": "Zip",
+    "inspected_bytes": 4096,
+    "oracle": "docx",
+    "oracle_readable": true
+  },
+  {
+    "fixture": "truncated.docx",
+    "hint": "Zip",
+    "inspected_bytes": 4096,
+    "oracle": "docx",
+    "oracle_readable": false
+  },
+  {
+    "fixture": "noise.bin",
+    "hint": "None",
+    "inspected_bytes": 91,
+    "oracle": "none",
+    "oracle_readable": false
+  },
+  {
+    "fixture": "empty.bin",
+    "hint": "None",
+    "inspected_bytes": 0,
+    "oracle": "none",
+    "oracle_readable": false
+  }
+]
