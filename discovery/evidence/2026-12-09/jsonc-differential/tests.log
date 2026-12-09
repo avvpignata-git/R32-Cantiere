@@ -1,0 +1,37 @@
+   Compiling zmij v1.0.23
+   Compiling serde_core v1.0.230
+   Compiling serde_json v1.0.154
+   Compiling itoa v1.0.18
+   Compiling memchr v2.8.3
+   Compiling craft-jsonc v0.1.0 (isolated workspace)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 2.47s
+     Running tests/strict_edit.rs (isolated workspace)
+
+running 8 tests
+test duplicates_rejected_even_outside_target_or_in_escaped_keys ... ok
+test overhead_microbench ... ignored, release microbenchmark
+test guarded_scalar_edit_is_exact_and_strict_matches_serde ... ok
+test replacing_existing_scalar_preserves_all_other_bytes ... ok
+test input_output_depth_and_existing_paths_are_bounded ... ok
+test multiline_and_comment_sensitive_edits_leave_surroundings_untouched ... ok
+test strict_syntax_of_supported_objects_matches_serde_on_samples ... ok
+test strict_syntax_alone_does_not_enforce_unique_keys_or_root_presence ... ok
+
+test result: ok. 7 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Compiling zmij v1.0.23
+   Compiling serde_core v1.0.230
+   Compiling serde_json v1.0.154
+   Compiling itoa v1.0.18
+   Compiling memchr v2.8.3
+   Compiling craft-jsonc v0.1.0 (isolated workspace)
+    Finished `release` profile [optimized] target(s) in 3.09s
+     Running tests/strict_edit.rs (isolated workspace)
+
+running 1 test
+input_bytes=53 baseline_median_ns=568 guarded_median_ns=1326
+input_bytes=32789 baseline_median_ns=30658 guarded_median_ns=70493
+test overhead_microbench ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 7 filtered out; finished in 0.38s
+
