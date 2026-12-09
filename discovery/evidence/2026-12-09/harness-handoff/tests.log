@@ -1,0 +1,12 @@
+test_no_session_or_other_project_or_unapproved_reference (test_handoff.TestHandoff.test_no_session_or_other_project_or_unapproved_reference) ... ok
+test_numeric_approval_is_rejected (test_handoff.TestHandoff.test_numeric_approval_is_rejected) ... ok
+test_old_session_and_model_choice_are_not_identity (test_handoff.TestHandoff.test_old_session_and_model_choice_are_not_identity) ... ok
+test_procedure_revision_changes_context (test_handoff.TestHandoff.test_procedure_revision_changes_context) ... ok
+test_two_independent_processes (test_handoff.TestHandoff.test_two_independent_processes) ... ok
+test_unknown_fields_duplicate_keys_and_large_input (test_handoff.TestHandoff.test_unknown_fields_duplicate_keys_and_large_input) ... ok
+test_wrong_project_does_not_deliver_context (test_handoff.TestHandoff.test_wrong_project_does_not_deliver_context) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.398s
+
+OK

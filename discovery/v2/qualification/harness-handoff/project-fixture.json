@@ -1,0 +1,12 @@
+{
+  "project": "demo-a",
+  "procedure": {"id": "review-checklist", "revision": "v2"},
+  "decisions": [{"id": "d01", "text": "Confrontare prima i due campioni sintetici."}],
+  "memory": [
+    {"id": "accepted-reference", "project": "demo-a", "approved": true},
+    {"id": "unapproved-reference", "project": "demo-a", "approved": false},
+    {"id": "foreign-reference", "project": "demo-b", "approved": true}
+  ],
+  "next_action": "compare-samples",
+  "previous_adapter": {"id": "alpha", "private_session": "SYNTHETIC_OLD_PROVIDER_SESSION"}
+}

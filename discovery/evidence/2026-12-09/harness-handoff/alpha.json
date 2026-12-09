@@ -1,0 +1,23 @@
+{
+  "adapter": "alpha",
+  "received": {
+    "project": "demo-a",
+    "procedure": {
+      "id": "review-checklist",
+      "revision": "v2"
+    },
+    "decisions": [
+      {
+        "id": "d01",
+        "text": "Confrontare prima i due campioni sintetici."
+      }
+    ],
+    "memory_refs": [
+      "accepted-reference"
+    ],
+    "next_action": "compare-samples"
+  },
+  "context_sha256": "b1be6d88f875f1fe69281b00c608c48d8c3d27eed2181a43e519b910649ed47d",
+  "provider_called": false,
+  "tools_run": false
+}
