@@ -1,0 +1,1 @@
+Single-writer snapshot CLI accepts stale generation 1 after generation 2; atomic replace alone is not optimistic concurrency.

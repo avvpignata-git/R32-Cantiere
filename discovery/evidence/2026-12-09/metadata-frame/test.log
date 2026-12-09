@@ -1,0 +1,13 @@
+test_count_total_bytes_and_generation_limits (test_batch.TestBatch.test_count_total_bytes_and_generation_limits) ... ok
+test_differing_payload_is_another_local_reference (test_batch.TestBatch.test_differing_payload_is_another_local_reference) ... ok
+test_exact_repeats_fold_but_raw_representations_remain_distinct (test_batch.TestBatch.test_exact_repeats_fold_but_raw_representations_remain_distinct) ... ok
+test_publish_failure_does_not_replace_old_snapshot (test_batch.TestBatch.test_publish_failure_does_not_replace_old_snapshot) ... ok
+test_single_bad_item_rejects_whole_batch (test_batch.TestBatch.test_single_bad_item_rejects_whole_batch) ... ok
+test_successful_publish_replaces_prior_generation (test_batch.TestBatch.test_successful_publish_replaces_prior_generation) ... ok
+test_two_sources_with_same_claim_stay_distinct_without_source_text (test_batch.TestBatch.test_two_sources_with_same_claim_stay_distinct_without_source_text) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.020s
+
+OK
+Old projection retained the sent ID; the minimized projection preserves opaque distinct IDs and excludes all sent markers.

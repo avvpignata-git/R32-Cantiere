@@ -1,0 +1,32 @@
+name: R33 T16 metadata Frame (macOS arm64)
+on:
+  push:
+    branches: ['r33/t16-discovery']
+    paths:
+      - '.github/workflows/r33-t16-metadata-frame.yml'
+      - 'discovery/v2/qualification/metadata-frame/**'
+permissions: {}
+jobs:
+  mac-arm64:
+    runs-on: macos-15
+    timeout-minutes: 12
+    steps:
+      - name: Fetch immutable public source and qualification
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(uname -m)" = arm64
+          git init -q control
+          git -C control -c core.hooksPath=/dev/null fetch --no-tags --depth=1 https://github.com/avvpignata-git/R32-Cantiere.git "$GITHUB_SHA"
+          git -C control archive "$GITHUB_SHA" discovery/v2/qualification/snapshot discovery/v2/qualification/metadata-frame discovery/v2/evidence_import.py | tar xf -
+          git init -q upstream
+          git -C upstream -c core.hooksPath=/dev/null fetch --no-tags --depth=1 https://github.com/storytold/craft-libs.git 32764922248316a8888aa68721cda80c368d505b
+      - name: Build and verify with synthetic batches only
+        shell: bash
+        run: |
+          set -euo pipefail
+          rustup toolchain install 1.100.1 --profile minimal
+          export RUST_BIN="$(dirname "$(rustup which --toolchain 1.100.1 rustc)")"
+          export CACHE="$RUNNER_TEMP/r33-registry" FETCH=1 R33_CLI=1
+          bash discovery/v2/qualification/snapshot/run.sh upstream "$RUNNER_TEMP/r33-snapshot"
+          bash discovery/v2/qualification/metadata-frame/run_batch.sh "$RUNNER_TEMP/r33-snapshot/target/release/examples/t16_snapshot_cli"
