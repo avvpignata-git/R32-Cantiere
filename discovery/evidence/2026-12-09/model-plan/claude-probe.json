@@ -1,0 +1,13 @@
+{
+  "api_provider_label_only": "firstParty",
+  "auth_method": "none",
+  "exit_status": 1,
+  "inference_invoked": false,
+  "logged_in": false,
+  "login_attempted": false,
+  "network": "isolated",
+  "operation": "auth status --json",
+  "profile": "empty_tmpfs",
+  "subscription_billing_verified": false,
+  "version": "2.1.332"
+}

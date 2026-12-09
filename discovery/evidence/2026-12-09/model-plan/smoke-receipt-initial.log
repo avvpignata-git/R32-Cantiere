@@ -1,0 +1,7 @@
+test_offline_probes_and_unknown_costs_do_not_clear_gate (test_smoke_receipt.ReceiptTests.test_offline_probes_and_unknown_costs_do_not_clear_gate) ... ok
+test_scoped_fresh_hypothetical_receipt (test_smoke_receipt.ReceiptTests.test_scoped_fresh_hypothetical_receipt) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.000s
+
+OK
