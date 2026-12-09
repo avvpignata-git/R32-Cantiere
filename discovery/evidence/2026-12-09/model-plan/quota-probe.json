@@ -1,0 +1,27 @@
+{
+  "tests": {
+    "explicit_credit_fallback_off": {
+      "code": 1,
+      "stdout_empty": true,
+      "sign_in_required": true,
+      "fixture_open_event": true,
+      "fixture_read_event": true
+    },
+    "synthetic_adverse_control_fallback_on": {
+      "code": 1,
+      "stdout_empty": true,
+      "sign_in_required": true,
+      "fixture_open_event": true,
+      "fixture_read_event": true
+    },
+    "synthetic_malformed_config": {
+      "code": 1,
+      "stdout_empty": true,
+      "sign_in_required": true,
+      "fixture_open_event": true,
+      "fixture_read_event": true
+    }
+  },
+  "prompt_sent": false,
+  "settings_effect_certified": false
+}
