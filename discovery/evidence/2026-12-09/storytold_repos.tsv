@@ -1,0 +1,90 @@
+repo	stars	forks	license	pushed_at	description
+storytold/autocraft	399	103	Apache-2.0	2026-12-09T03:51:54Z	
+storytold/wordcraft	19122	5312	Apache-2.0	2026-12-09T03:51:30Z	WordCraft: an open-source, clean-room word processor in pure Rust
+storytold/figcraft	5870	2086	Apache-2.0	2026-12-09T03:48:03Z	FigCraft: interface design and prototyping; an open-source, clean-room reimplementation of collaborative design workflows in pure Rust
+storytold/texturecraft	876	360	Apache-2.0	2026-12-09T03:47:28Z	TextureCraft: An open-source, 3D texture painting workflow written from scratch in pure Rust
+storytold/filmcraft	19693	7818	Apache-2.0	2026-12-09T03:45:37Z	FilmCraft: An open-source, nonlinear video editor written from scratch in pure Rust
+storytold/artcraft-services	1537	1463	NOASSERTION	2026-12-09T03:45:31Z	backend, web frontend, etc.
+storytold/craft-common-actions	109	308	NONE	2026-12-09T03:45:17Z	
+storytold/photocraft	83757	14630	Apache-2.0	2026-12-09T03:43:59Z	PhotoCraft: An open-source photo editor written from scratch in pure Rust
+storytold/vectorcraft	12431	5834	Apache-2.0	2026-12-09T03:40:41Z	VectorCraft: An open-source vector art tool written from scratch in pure Rust
+storytold/craft-libs	633	1297	Apache-2.0	2026-12-09T03:39:48Z	Rust libraries for the Craft Apps
+storytold/pdfcraft	22788	8001	Apache-2.0	2026-12-09T03:39:32Z	PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust
+storytold/craft-launcher	5963	1628	Apache-2.0	2026-12-09T03:37:27Z	The Craft App Launcher
+storytold/effectcraft	9677	4814	Apache-2.0	2026-12-09T03:35:32Z	EffectCraft: An open-source motion graphics and compositing tool written from scratch in pure Rust
+storytold/cadcraft	8884	3662	Apache-2.0	2026-12-09T03:26:36Z	CADCraft: computer-aided design and drafting — an open-source, clean-room CAD application in pure Rust
+storytold/designcraft	5542	3717	Apache-2.0	2026-12-09T03:22:30Z	DesignCraft: An open-source page and layout design editor written from scratch in pure Rust
+storytold/stencilcraft	106	32	Apache-2.0	2026-12-09T03:14:27Z	Cutting prep tool. This is in very early development and is not yet ready for users yet.
+storytold/craft-i18n	59	339	Apache-2.0	2026-12-09T03:04:46Z	Shared translations for the storytold Crafting Apps: TSV catalogs and the CI that checks them
+storytold/deckcraft	5130	2919	Apache-2.0	2026-12-09T02:28:04Z	DeckCraft: presentations and slide shows; an open-source, clean-room presentation app in pure Rust. Part of the ArtCraft Crafting Apps.
+storytold/loopcraft	74	34	Apache-2.0	2026-12-09T01:59:39Z	LoopCraft: An open-source music production studio and beat maker written from scratch in pure Rust
+storytold/soundcraft	4735	2725	Apache-2.0	2026-12-09T01:44:34Z	SoundCraft: an open-source, clean-room digital audio workstation (DAW) in pure Rust
+storytold/anicraft	638	263	Apache-2.0	2026-12-09T01:12:15Z	AniCraft: An open-source 2D animation editor written from scratch in pure Rust.
+storytold/artcraft	43323	6618	Apache-2.0	2026-12-09T00:44:36Z	ArtCraft is an intentional crafting engine for artists, designers, and filmmakers
+storytold/cpal	0	0	Apache-2.0	2026-12-08T21:47:53Z	Low-level cross-platform audio I/O library in Rust
+storytold/lightcraft	16845	6311	Apache-2.0	2026-12-08T19:46:29Z	LightCraft: An open-source non-destructive photo editor written from scratch in pure Rust
+storytold/craft-contrib	49	132	NONE	2026-12-08T18:59:23Z	
+storytold/craft-anything	50642	10000	Apache-2.0	2026-12-08T17:44:44Z	Craft Anything: understand how any software works, and craft your own.
+storytold/winit	32	151	Apache-2.0	2026-12-08T17:37:48Z	Window handling library in pure Rust
+storytold/craft-ai-integrations	194	241	Apache-2.0	2026-12-08T17:27:46Z	AI layer for the Craft apps: connections, keys, providers, client, egui widgets (first draft)
+storytold/craft-wiki	39	60	NONE	2026-12-08T17:02:30Z	Documentation wiki for ArtCraft and the Craft Apps.
+storytold/tokencraft	28	25	AGPL-3.0	2026-12-08T16:01:36Z	
+storytold/materialcraft	535	274	Apache-2.0	2026-12-08T13:47:21Z	MaterialCraft: An open-source, node-based material designer written from scratch in pure Rust
+storytold/gridcraft	8094	3731	Apache-2.0	2026-12-08T11:11:45Z	GridCraft: an open-source, clean-room spreadsheet in pure Rust. By ArtCraft.
+storytold/craft-fonts	460	723	Apache-2.0	2026-12-08T11:05:52Z	Fonts for the Crafting Apps
+storytold/egui	49	148	Apache-2.0	2026-12-08T10:25:04Z	egui: an easy-to-use immediate mode GUI in Rust that runs on both web and native
+storytold/craft-extensions	23	43	Apache-2.0	2026-12-07T17:02:30Z	Shared themes, plug-ins and resources for the Craft App Suite: package contract and on-disk store (provisional)
+storytold/font-preview-service	15	35	NONE	2026-12-07T11:14:42Z	A service that renders previews for fonts.
+storytold/winprint.rs	55	150	BSD-3-Clause	2026-12-07T10:36:33Z	A crate for printing to a Windows printer device using Windows API.
+storytold/wgpu	12	19	Apache-2.0	2026-12-06T14:21:55Z	A cross-platform, safe, pure-Rust graphics API.
+storytold/craft-font-index	1	6	Apache-2.0	2026-12-06T03:19:50Z	Index of the Google Fonts collection (google/fonts at a pinned commit) for the Craft apps
+storytold/materialcraft-assets	0	0	NONE	2026-12-04T06:11:54Z	
+storytold/texturecraft-assets	0	0	NONE	2026-12-04T06:10:20Z	
+storytold/anicraft-corpus	1	6	Apache-2.0	2026-12-03T22:02:44Z	Test data for AniCraft: Animate documents made by our own script
+storytold/craft-launcher-assets	60	182	NONE	2026-12-03T02:29:34Z	Pictures ArtCraft Launcher downloads at run time (details-page screenshots)
+storytold/acadrust	6	7	MPL-2.0	2026-12-02T10:39:36Z	A pure Rust crate for reading, writing,inspecting and manipulating DXF/DWG files.
+storytold/storyteller-frontend	5	11	NONE	2026-11-30T07:40:29Z	Frontend monorepo for several sites: fakeyou.com, storyteller.ai, storyteller.stream, etc.
+storytold/photocraft-corpus	177	314	Apache-2.0	2026-11-26T12:45:44Z	Test data for photocraft
+storytold/indd-utils	69	142	Apache-2.0	2026-11-24T16:15:52Z	Read INDD files and convert to IDML
+storytold/effectcraft-corpus	10	33	Apache-2.0	2026-11-24T16:15:40Z	Test data for EffectCraft
+storytold/crafthub	16	64	NONE	2026-11-24T16:15:28Z	
+storytold/cadcraft-corpus	8	36	Apache-2.0	2026-11-24T16:15:16Z	Test drawings for CADCraft
+storytold/craft-arc-runner	3	15	NONE	2026-11-22T06:12:43Z	Minimal ARC runner image on DHI rust-dev for Craft CI
+storytold/craft-skills	34	50	NONE	2026-11-20T11:08:58Z	Corpus of shared skills used in agentic development and use of craft apps
+storytold/.github	0	12	NONE	2026-11-20T03:20:29Z	Default community files for storytold repositories
+storytold/harfbuzz	4	20	NOASSERTION	2026-11-17T20:59:13Z	HarfBuzz text shaping engine
+storytold/artcraftx	1144	945	NONE	2026-11-17T02:57:19Z	ArtCraft-X
+storytold/craft-repo-status-app	158	258	NONE	2026-11-15T21:44:10Z	See the status of PRs, builds, etc. 
+storytold/discord-github-ticket-relay	11	20	MIT	2026-11-14T21:34:09Z	Discord support tickets, filed as GitHub issues. Members submit tickets from a panel in Discord; a GitHub App routes them to the right repo.
+storytold/terraform-aws-observability-accelerator	30	102	Apache-2.0	2026-11-12T16:26:00Z	Open source project to help accelerate and ease observability setup on AWS environments
+storytold/storyteller-ml	54	136	NONE	2026-11-12T16:25:50Z	Tacotron core, eventually with more models
+storytold/storyteller-bevy	31	115	NONE	2026-11-12T16:25:35Z	Danny's Bevy exploration
+storytold/spark	152	163	MIT	2026-11-12T16:25:24Z	:sparkles:  An advanced 3D Gaussian Splatting renderer for THREE.js
+storytold/irsa-manager	32	102	MIT	2026-11-12T16:24:53Z	
+storytold/FineTrainers-Conditioning	41	128	Apache-2.0	2026-11-12T16:24:37Z	
+storytold/discord-vocodes	13	80	NONE	2026-11-12T16:24:07Z	
+storytold/bevy-mocap	28	112	NONE	2026-11-12T16:23:31Z	
+storytold/craft-pr-review-tool	10	34	NONE	2026-11-01T16:32:15Z	A PR review tool for the craft apps and libraries
+storytold/cloud-worker	76	174	NONE	2026-08-07T06:24:54Z	
+storytold/github-media	54	136	NONE	2026-07-16T15:29:10Z	Videos for Github READMEs, etc.
+storytold/vits-finetuning	17	101	MIT	2023-06-25T22:18:59Z	
+storytold/hanashi-graphics-demo	10	74	NONE	2023-04-07T06:24:45Z	demo of mrDIMAS fyrox wasm
+storytold/fakeyou-recast	16	75	NONE	2023-04-06T22:42:33Z	
+storytold/HyperJail	16	78	NONE	2023-01-26T14:16:19Z	HyperJail is a UE5-powered VTubing Experiment
+storytold/xsens-packet-send	21	101	NONE	2022-07-12T06:13:37Z	Send XSENS packets (from Wireshark) to Unreal without Xsens
+storytold/AnimationTest	14	80	NONE	2022-07-09T18:24:19Z	UE5 VTuber show HyperJail
+storytold/motion-capture-data	9	75	NONE	2022-06-27T21:48:08Z	Data from mocap sessions
+storytold/cloudcam	13	83	NONE	2022-03-31T23:14:19Z	Handles polling the cameras and generating the pointclouds
+storytold/CloudCamPlugin	9	78	NONE	2022-03-21T02:40:54Z	⚡ UE Plugin: Renders point clouds sent via the cloudcam program
+storytold/StreamTwo	13	75	NONE	2022-03-18T03:55:59Z	 🎮 Unreal Engine Project for the second stream
+storytold/redirect-vocodes	10	76	NONE	2022-02-19T03:14:33Z	Netlify redirect vo.codes -> fakeyou.com 
+storytold/EventCenterPlugin	16	101	NONE	2021-03-13T02:00:54Z	⚡ UE Plugin: Bind Redis PubSub-based events (WIP)
+storytold/ActorSpawningPlugin	16	102	NONE	2021-03-11T04:52:54Z	⚡ UE Plugin: Spawn actors and more in-engine.
+storytold/RuntimeAudioImporter	17	92	MIT	2021-03-07T00:03:28Z	Runtime Audio Importer plugin for Unreal Engine 4. Currently supports the following formats: mp3, wav, flac. Without any external dependencies. 
+storytold/LiveScan3D	63	117	MIT	2021-03-06T11:46:31Z	LiveScan3D is a system designed for real time 3D reconstruction using multiple Azure Kinect or Kinect v2 depth sensors simultaneously at real time speed.
+storytold/RuntimeFilesDownloader	24	93	MIT	2021-03-04T07:32:24Z	Runtime Files Downloader plugin for Unreal Engine. Allows you to download any files via the HTTP protocol to the device memory.
+storytold/UnrealZeroMQ	16	89	NONE	2021-02-28T07:09:09Z	ZeroMQ plugin for UE4
+storytold/k4a-sys-temp	15	100	MIT	2021-01-19T05:10:56Z	A patched version of k4a-sys that builds on linux
+storytold/point-generator	15	99	NONE	2021-01-15T01:41:49Z	⛔ [DEPRECATED] generate points to send to the unreal engine demo
+storytold/Azure-Kinect-Sample-for-Unity	17	98	MIT	2020-11-18T22:26:01Z	
+storytold/torchscript-models	9	79	NONE	2020-11-03T04:58:43Z	Create JIT libtorch models from pytorch models

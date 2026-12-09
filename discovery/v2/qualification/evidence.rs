@@ -14,6 +14,8 @@ fn canonical_fixture_and_identity_limit() {
     row.subject.name=Some("file".into());
     assert_eq!(row.compute_id().unwrap(),baseline);
     row.result=json!({"v":2});
+    row.id=row.compute_id().unwrap();
+    println!("CRAFT_T16_JSON={}", serde_json::to_string(&row).unwrap());
     assert_ne!(row.compute_id().unwrap(),baseline);
     let calls=30_000;
     for _ in 0..3 {

@@ -1,0 +1,17 @@
+From: fixture@example.invalid
+To: lab@example.invalid
+Subject: R33 synthetic
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="t16-fixture"
+
+--t16-fixture
+Content-Type: text/plain; charset=utf-8
+
+fixture
+--t16-fixture
+Content-Type: application/octet-stream
+Content-Disposition: attachment; filename="payload.bin"
+Content-Transfer-Encoding: base64
+
+AAEC/w==
+--t16-fixture--

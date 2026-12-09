@@ -1,0 +1,77 @@
+network_namespace=net:[4026532581]
+sysfs network interface view unavailable in runner
+warning: unused field `rust-version` in `workspace.package`
+ --> Cargo.toml:8:1
+  |
+8 | rust-version = "1.97"
+  | ^^^^^^^^^^^^
+  |
+  = note: `cargo::unused_workspace_package_fields` is set to `warn` by default
+help: consider removing the field `workspace.package.rust-version`
+warning: unused field `repository` in `workspace.package`
+ --> Cargo.toml:9:1
+  |
+9 | repository = "https://github.com/storytold/craft-anything"
+  | ^^^^^^^^^^
+  |
+help: consider removing the field `workspace.package.repository`
+warning: workspace (manifest) generated 2 warnings
+   Compiling proc-macro2 v1.0.107
+   Compiling quote v1.0.47
+   Compiling version_check v0.9.5
+   Compiling unicode-ident v1.0.27
+   Compiling typenum v1.20.1
+   Compiling serde_core v1.0.229
+   Compiling zmij v1.0.23
+   Compiling thiserror v2.0.21
+   Compiling serde_json v1.0.154
+   Compiling serde v1.0.229
+   Compiling memchr v2.8.3
+   Compiling cpufeatures v0.2.17
+   Compiling generic-array v0.14.7
+   Compiling cfg-if v1.0.5
+   Compiling itoa v1.0.18
+   Compiling hex v0.4.3
+   Compiling syn v3.0.9
+   Compiling block-buffer v0.10.4
+   Compiling crypto-common v0.1.7
+   Compiling digest v0.10.7
+   Compiling sha2 v0.10.9
+   Compiling serde_derive v1.0.229
+   Compiling thiserror-impl v2.0.21
+   Compiling craft-anything-evidence v0.7.0 (./t16/work/qualification-001/craft-anything/evidence)
+    Finished `release` profile [optimized] target(s) in 7.15s
+     Running unittests src/lib.rs (target/release/build/craft-anything-evidence/a06bd792439b6d89/out/craft_anything_evidence-a06bd792439b6d89)
+
+running 18 tests
+test canonical::tests::sorts_keys_and_strips_whitespace ... ok
+test error::tests::a_message_and_its_fix_read_as_sentences ... ok
+test canonical::tests::sha256_known_vector ... ok
+test canonical::tests::sorts_by_utf16_not_utf8 ... ok
+test error::tests::serialises_with_snake_case_code ... ok
+test tests::coverage_page_math ... ok
+test tests::content_change_is_detected ... ok
+test tests::display_fields_do_not_change_the_id ... ok
+test tests::human_bytes_moves_to_next_unit_after_rounding ... ok
+test tests::round_trips_through_json ... ok
+test tests::id_is_stable_and_well_formed ... ok
+test tests::shallower_lists_precede_deeper_sublists_at_cap ... ok
+test tests::target_content_flag_round_trips_and_leaves_id_unchanged ... ok
+test tests::summary_view_names_the_lists_a_name_reaches ... ok
+test tests::shadowed_arrays_do_not_exhaust_the_list_cap ... ok
+test unknown::tests::optimistic_concurrency ... ok
+test tests::root_arrays_fill_the_cap_before_nested_lists ... ok
+test canonical::tests::deep_nesting_is_bounded ... ok
+
+test result: ok. 18 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.10s
+
+     Running tests/t16_differential.rs (target/release/build/craft-anything-evidence/3a5ea1f1fba99302/out/t16_differential-3a5ea1f1fba99302)
+
+running 1 test
+evidence_n=30000 craft_wall_ns=104838564
+evidence_n=30000 craft_wall_ns=103559995
+evidence_n=30000 craft_wall_ns=102558183
+test canonical_fixture_and_identity_limit ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.31s
+

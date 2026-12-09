@@ -1,0 +1,104 @@
+network_namespace=net:[4026532309]
+sysfs network interface view unavailable in runner
+   Compiling zmij v1.0.23
+   Compiling serde_core v1.0.229
+   Compiling serde_json v1.0.154
+   Compiling itoa v1.0.18
+   Compiling memchr v2.8.3
+   Compiling craft-sniff v0.1.0 (./t16/work/qualification-001/craft-libs/sniff)
+   Compiling craft-atomic v0.1.0 (./t16/work/qualification-001/craft-libs/atomic)
+   Compiling craft-jsonc v0.1.0 (./t16/work/qualification-001/craft-libs/jsonc)
+    Finished `release` profile [optimized] target(s) in 4.88s
+     Running unittests src/lib.rs (target/release/build/craft-atomic/94bbc5f1d3eab53c/out/craft_atomic-94bbc5f1d3eab53c)
+
+running 19 tests
+test integration::permissions::directory_default_acl_takes_precedence_over_restrictive_umask ... ignored, requires setfacl/getfacl and a filesystem with POSIX ACL support
+test integration::permissions::permission_child ... ok
+test integration::atomic_tests::read_only_target_is_not_replaced ... ok
+test tests::group_bits_are_dropped_when_the_stage_cannot_join_the_replaced_group ... ok
+test tests::failed_flush_keeps_original ... ok
+test tests::sweep_of_a_missing_folder_is_an_error ... ok
+test tests::sweep_keeps_files_it_did_not_name_and_folders ... ok
+test tests::sweep_removes_only_old_staging_files ... ok
+test tests::temp_name_cuts_at_a_character_boundary ... ok
+test tests::temp_name_format_is_valid ... ok
+test tests::temp_name_keeps_long_non_latin_names_under_the_name_limit ... ok
+test integration::atomic_tests::dangling_relative_symlink_stays_a_link ... ok
+test tests::distinguishes_atomicity_and_durability_order ... ok
+test tests::saves_a_long_non_latin_name ... ok
+test tests::a_name_taken_at_the_stage_is_skipped_and_never_written_through ... ok
+test tests::locked_target_rename_is_retried ... ok
+test tests::a_long_name_stages_and_leaves_only_the_target ... ok
+test integration::atomic_tests::private_staging_preserves_existing_modes_after_callback ... ok
+test tests::unchanged_replacement_modes_need_no_chmod ... ok
+
+test result: ok. 18 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 0.04s
+
+     Running tests/t16_differential.rs (target/release/build/craft-atomic/24c2dc4eaecbb7cd/out/t16_differential-24c2dc4eaecbb7cd)
+
+running 1 test
+atomic_4k_n=50 wall_ns=84573913
+test replacement_and_failed_write_against_reference ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.09s
+
+     Running unittests src/lib.rs (target/release/build/craft-jsonc/ec62ea193513a7c5/out/craft_jsonc-ec62ea193513a7c5)
+
+running 8 tests
+test tests::a_carriage_return_ends_a_line_comment ... ok
+test tests::creates_missing_tables_and_handles_empty ... ok
+test admission_tests::byte_limit_is_explicit_and_precedes_syntax_work ... ok
+test tests::hostile_input_never_panics ... ok
+test tests::insert_keeps_comments_and_reparses ... ok
+test tests::parses_comments_and_trailing_commas ... ok
+test tests::remove_first_middle_last ... ok
+test tests::set_keeps_crlf_line_endings ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/t16_differential.rs (target/release/build/craft-jsonc/8307961cadcf535e/out/t16_differential-8307961cadcf535e)
+
+running 1 test
+jsonc_n=25000 craft_wall_ns=23518402 serde_wall_ns=9312173
+jsonc_n=25000 craft_wall_ns=23696562 serde_wall_ns=8806190
+jsonc_n=25000 craft_wall_ns=23556931 serde_wall_ns=8951960
+test strict_values_and_byte_preservation ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.10s
+
+     Running unittests src/lib.rs (target/release/build/craft-sniff/9138d3a3ca490b7a/out/craft_sniff-9138d3a3ca490b7a)
+
+running 20 tests
+test tests::bmp_needs_reserved_zeros_and_a_known_dib_header ... ok
+test tests::checks_fields_after_short_prefixes ... ok
+test tests::java_class_and_universal_mach_o_share_cafebabe ... ok
+test tests::every_kind_has_a_type_extension_and_family ... ok
+test tests::media_types_apps_send ... ok
+test tests::names_fixed_prefixes ... ok
+test tests::every_prefix_of_every_sample_is_safe ... ok
+test tests::names_ebml_by_doc_type ... ok
+test tests::names_iso_bmff_by_brand ... ok
+test tests::names_nothing_without_a_signature ... ok
+test tests::names_old_quicktime_atoms ... ok
+test tests::names_openraster_and_silhouette_studio ... ok
+test tests::names_riff_and_form_containers_by_form_type ... ok
+test tests::reads_only_the_head ... ok
+test tests::names_tar_by_its_ustar_magic ... ok
+test tests::names_ogg_streams_by_first_packet ... ok
+test tests::reads_mpeg_audio_frame_headers ... ok
+test tests::openraster_extra_fields_boundary_and_zip_fallback ... ok
+test tests::tells_pe_from_dos_programs ... ok
+test tests::transport_streams_need_three_packets ... ok
+
+test result: ok. 20 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/t16_differential.rs (target/release/build/craft-sniff/37788851c72be114/out/t16_differential-37788851c72be114)
+
+running 1 test
+sniff_n=500000 craft_wall_ns=29499739 simple_oracle_wall_ns=787989
+sniff_n=500000 craft_wall_ns=29453710 simple_oracle_wall_ns=692735
+sniff_n=500000 craft_wall_ns=28611549 simple_oracle_wall_ns=702891
+test compare_magic_signature_oracle_and_false_positive ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.09s
+

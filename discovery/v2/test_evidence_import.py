@@ -10,6 +10,9 @@ class EvidenceTests(unittest.TestCase):
         self.assertEqual(a["r33_sha256"],b["r33_sha256"])
         self.assertNotEqual(a["input_sha256"],b["input_sha256"])
         self.assertEqual(a["trust"],"untrusted")
+    def test_portable_rea_static_profile_can_be_null(self):
+        row=b'{"evidence_id":"ev_static","analysis_profile":null,"normalized_result":{"kind":"zip"}}'
+        self.assertIsNone(adapt(row,"rea")["payload"]["analysis_profile"])
     def test_craft_order_and_target_taint(self):
         item={"id":"upstream-fixture","subject":{"kind":"synthetic"},"operation":"fixture","result":{"ß":2,"a":1},"environment":{}}
         before=adapt(json.dumps(item).encode(),"craft-anything")

@@ -47,6 +47,8 @@ def adapt(data, source):
     if not isinstance(obj,dict):
         raise ValueError("Evidence must be an object")
     if source=="rea":
+        if obj.get("isError") is True:
+            raise ValueError("REA reported an error")
         obj=obj.get("structuredContent",obj)
         required=("evidence_id","analysis_profile","normalized_result")
         key="evidence_id"
@@ -57,7 +59,7 @@ def adapt(data, source):
         raise ValueError("Incomplete or failed evidence record")
     if not isinstance(obj[key],str) or not 1<=len(obj[key])<=128:
         raise ValueError("Invalid source identity")
-    if source=="rea" and not isinstance(obj["analysis_profile"],dict):
+    if source=="rea" and obj["analysis_profile"] is not None and not isinstance(obj["analysis_profile"],dict):
         raise ValueError("Invalid analysis profile")
     if source=="craft-anything" and (not isinstance(obj["subject"],dict) or not isinstance(obj["environment"],dict) or not isinstance(obj["operation"],str)):
         raise ValueError("Invalid craft evidence provenance")

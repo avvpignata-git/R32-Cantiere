@@ -1,0 +1,107 @@
+group	repo	archived	fork	branch	sha	ref_status	gh_license	forks_reported
+artcraft-candidates	artcraft-candidates/artcraft-toolbox	False	True	main	8ddcf667b9af017fc3163a22c8fb8b5edf0ef0e8	observed	Apache-2.0	0
+artcraft-candidates	artcraft-candidates/AztecCraft	False	True	main	51dba685af7d11b7e18a451b6403099daef0b73a	observed		0
+artcraft-candidates	artcraft-candidates/BeamCraft	False	True	master	4d88cd07a09b96621c529cd531cc25f4a99986d8	observed	MPL-2.0	0
+artcraft-candidates	artcraft-candidates/ClubCraft	False	True	main	ad48f7ae0528ff6426789f0bb985230f8b4b6713	observed	Apache-2.0	0
+artcraft-candidates	artcraft-candidates/craft-icons	False	True	main	4f3103c6a0d38938a2e5f093cf3a5ee05d5e0ac1	observed	NOASSERTION	0
+artcraft-candidates	artcraft-candidates/craft-vba	False	True	main	155b224fb9857d3254c36b74634986036bb66951	observed	Apache-2.0	0
+artcraft-candidates	artcraft-candidates/craftcrew	False	False	main	697c809921bca378c29e4262dd4babdea9fd4fbf	observed	MIT	0
+artcraft-candidates	artcraft-candidates/DiagramCraft	False	True	master	220bc912caed7443eef110f5b6e0f8f7176b7e4d	observed	Apache-2.0	0
+artcraft-candidates	artcraft-candidates/FireCraft	False	True	main	052ff1322aee58a5e1c531ac47c5dbeec7f7a18a	observed	NOASSERTION	0
+artcraft-candidates	artcraft-candidates/mailcraft	False	True	main	2737f31903cbe56f26ca376741f8849f05ef9684	observed	Apache-2.0	0
+artcraft-candidates	artcraft-candidates/MaterialCraft	False	True	main	87ccdb56cb341abf5e78df54e7e53e53cb5a1b98	observed		0
+artcraft-candidates	artcraft-candidates/ScreenCraft	False	True	main	20039c7e8d7637fc96cbb77508bdc169daeec96c	observed	MIT	0
+storytold	storytold/.github	False	False	main	1b4704f0a8f59cf0faba97ec140629a2d40b6f61	observed		12
+storytold	storytold/acadrust	False	True	main	249d4d01f82db17e2d9f24886eb4cdb770e63ad8	observed	MPL-2.0	7
+storytold	storytold/ActorSpawningPlugin	False	False	master	b920a363b0ab473f5ced3d4e772dc401831a87c9	observed		102
+storytold	storytold/anicraft	False	False	main	fcc642ffba374201a6da53afd755ed24a64a9ce1	observed	Apache-2.0	263
+storytold	storytold/anicraft-corpus	False	False	main	4537e80019bd33b41c0a24f82a6d406ff93768e5	observed	Apache-2.0	6
+storytold	storytold/AnimationTest	False	False	main	71e1c2111866fd65b4b9b215794de14459a8eeda	observed		80
+storytold	storytold/artcraft	False	False	main	435fd573582df9957177639816cb4e276538c134	observed	Apache-2.0	6618
+storytold	storytold/artcraft-services	False	False	main	8b007cb029c575bf1b1cc4500a57ec738d914633	observed	NOASSERTION	1463
+storytold	storytold/artcraftx	False	False	main	fba78de4782fe727739b4e34ed8b547cbd601632	observed		945
+storytold	storytold/autocraft	False	False	main	c0cd243a0c7c0c7ab96435e25659334029414643	observed	Apache-2.0	103
+storytold	storytold/Azure-Kinect-Sample-for-Unity	False	True	master	bdc6061b425e62b7e661004345303199c9a5fe60	observed	MIT	98
+storytold	storytold/bevy-mocap	False	False	main	e115330cd3f23543a1f145ba10ca5e9038a1d22f	observed		112
+storytold	storytold/cadcraft	False	False	main	4eade05f6618c43f663a00420cdf6dc7255dcc87	observed	Apache-2.0	3662
+storytold	storytold/cadcraft-corpus	False	False	main	d62336b8a369851e8a7c39465ae99afb9d23ca86	observed	Apache-2.0	36
+storytold	storytold/cloud-worker	False	False	main	e375345bf6109a23425f8a8c2d35fee79eb062c7	observed		174
+storytold	storytold/cloudcam	False	False	master	497d941746fdd168a579623bbb7a29c8ecd2ef0f	observed		83
+storytold	storytold/CloudCamPlugin	False	False	main	50cd9a3870bb699740d88db93fb3b17060ded183	observed		78
+storytold	storytold/cpal	False	True	master	8f6ea51f6cf18da41a49011f2c243b171a3ec97d	observed	Apache-2.0	0
+storytold	storytold/craft-ai-integrations	False	False	main	145a4f1c9c6bdee4dc08fea5b7f8396ca11940f3	observed	Apache-2.0	241
+storytold	storytold/craft-anything	False	False	main	214a5491f50eb2a5af3cb026bff88ed71fb0d979	observed	Apache-2.0	10000
+storytold	storytold/craft-arc-runner	False	False	main	0c60ab10604b9fa0c25720910c931ac519396484	observed		15
+storytold	storytold/craft-common-actions	False	False	main	18fba6c22626f6eab1745e9059375e57a446eb45	observed		308
+storytold	storytold/craft-contrib	False	False	main	1eaa25789941cc74af3b42bc5ed65f5ea338095d	observed		132
+storytold	storytold/craft-extensions	False	False	main	7c9c70be34e13d9c14508b7bc746feee00eecd9f	observed	Apache-2.0	43
+storytold	storytold/craft-font-index	False	False	main	3f2bc2447d657d80a050f3cdf9072e92f65c368d	observed	Apache-2.0	6
+storytold	storytold/craft-fonts	False	False	main	a47c57f4325656580517b601d8c5437812080725	observed	Apache-2.0	723
+storytold	storytold/craft-i18n	False	False	main	02f5956811881daad9ea25c87501671b1e140a97	observed	Apache-2.0	339
+storytold	storytold/craft-launcher	False	False	main	aabbc3cb7e97332cb491dabe5c0b4bad5bce57ca	observed	Apache-2.0	1628
+storytold	storytold/craft-launcher-assets	False	False	main	a73e15063f95ab46170a789dfc8d665514695771	observed		182
+storytold	storytold/craft-libs	False	False	main	7260c4765ca6d256837ea7c3f0c8ae907c84e93a	observed	Apache-2.0	1297
+storytold	storytold/craft-pr-review-tool	False	False	main	197a26dc9f03825bfb72b8e2cc376af87b54e4d8	observed		34
+storytold	storytold/craft-repo-status-app	False	False	main	b35f4913eb0015480660441e5e59fdfdc8d24ec8	observed		258
+storytold	storytold/craft-skills	False	False	main	1412c556d298f52069b4ae8e5e017a680b0c991d	observed		50
+storytold	storytold/craft-wiki	False	False	main	9f5b820aee64b2257ff639b0c66e805ad912893e	observed		60
+storytold	storytold/crafthub	False	False	main	72366b743bcab3bc83f7b3d062e2909f17850182	observed		64
+storytold	storytold/deckcraft	False	False	main	d7f914861e6f9ac2f4b2886033734f38bc6fa08c	observed	Apache-2.0	2919
+storytold	storytold/designcraft	False	False	main	3497cbabbf14274ee749067f1af3f680281e2d9c	observed	Apache-2.0	3717
+storytold	storytold/discord-github-ticket-relay	False	False	main	a646422b0e4ff1e8b710c759718d3852f9bf4a73	observed	MIT	20
+storytold	storytold/discord-vocodes	False	False	master	03b2e1e2fbf064f51287410b11d023c3997abb3e	observed		80
+storytold	storytold/effectcraft	False	False	main	431d3f0e8d1bca8eed86749ccc8e48f962675121	observed	Apache-2.0	4814
+storytold	storytold/effectcraft-corpus	False	False	main	b4ab63f64e1eb27ed3c1fe4b30972fc98227dddd	observed	Apache-2.0	33
+storytold	storytold/egui	False	True	main	9b9b66208b8c6bf2293ff7f0b0f8fe0352c7690d	observed	Apache-2.0	148
+storytold	storytold/EventCenterPlugin	False	False	master	c69a1a3ef5b87f491c82fe0a067fa773c79966f4	observed		101
+storytold	storytold/fakeyou-recast	False	False	master	8e65d3a2f18e3e8ec2742cd83de1945e5d4b64f4	observed		75
+storytold	storytold/figcraft	False	False	main	223d487e71feb2664ef42ead50c61cb736cbc668	observed	Apache-2.0	2086
+storytold	storytold/filmcraft	False	False	main	9e131cf131a3878d73ef3a853f2ff788e5f2a9c3	observed	Apache-2.0	7818
+storytold	storytold/FineTrainers-Conditioning	False	False	main	8c17c3a7333e75c718d17652c0088935c95db4af	observed	Apache-2.0	128
+storytold	storytold/font-preview-service	False	False	main	18b6fa2f4e4f0beba013763e4682eadecf791dfc	observed		35
+storytold	storytold/github-media	False	False	main	22a27373707b13f48fc56405f1f89ca143c43d5d	observed		136
+storytold	storytold/gridcraft	False	False	main	eef35f26a652164e19b9ced247fd9e4b6abd1b77	observed	Apache-2.0	3731
+storytold	storytold/hanashi-graphics-demo	False	False	main	86ffdb51a880023fe999c40b9519ee425c746cba	observed		74
+storytold	storytold/harfbuzz	False	True	main	f6b7a4cb7216b900229f0a11110784d5ff9cf796	observed	NOASSERTION	20
+storytold	storytold/html_test	True	False	master	078e8ac11b4ffb970849664f6935a802de2e3377	observed		93
+storytold	storytold/HyperJail	False	False	main	37ff28a2798fc0264d3b8254849da1d7e244652e	observed		78
+storytold	storytold/indd-utils	False	False	main	368a72e486749bf9689857d6fdc85292ebe017aa	observed	Apache-2.0	142
+storytold	storytold/irsa-manager	False	True	main	22b2a64dadf0846def74e24c438ff5abcaa1e62c	observed	MIT	102
+storytold	storytold/k4a-sys-temp	False	False	master	ffc38156faca14a44fb2c489049c8bf9d4959f5a	observed	MIT	100
+storytold	storytold/lightcraft	False	False	main	433c2bc38c3501c16358a931254bcd4ba8174c1d	observed	Apache-2.0	6311
+storytold	storytold/LiveScan3D	False	True	master	a65c5ab9b80efda7176e817930668086545c2072	observed	MIT	117
+storytold	storytold/loopcraft	False	False	main	4a3c27f5e44eba7bceb09022af1f77ab845a58a3	observed	Apache-2.0	34
+storytold	storytold/materialcraft	False	False	main	66d9cd293a48d1f2e02976df55de6033f8507298	observed	Apache-2.0	274
+storytold	storytold/materialcraft-assets	False	False	main		CalledProcessError		0
+storytold	storytold/motion-capture-data	False	False	master	a6e477b5b113eb478ad4c7e5044c5c7060c77148	observed		75
+storytold	storytold/pdfcraft	False	False	main	48e99a2f6ba1c27626429a0589dc7c504a3ab8a4	observed	Apache-2.0	8001
+storytold	storytold/photocraft	False	False	main	6f6ff9463878dc4b49075aa9b335e5a750a04531	observed	Apache-2.0	14630
+storytold	storytold/photocraft-corpus	False	False	main	c08e9b5af6d2d222d8c76582e9549b434fd5932c	observed	Apache-2.0	314
+storytold	storytold/placeholder-artcraft	True	False	main	0daf83dba9b36e2d9a870114cb12ec873913bd58	observed		133
+storytold	storytold/point-generator	False	False	master	29938fd712e474a9a968f8a735080ecca708c8bd	observed		99
+storytold	storytold/realtime-voice-conversion	True	False	master	4a222ad81553153e4f5aceb97fb9d046c16ef87a	observed		125
+storytold	storytold/redirect-vocodes	False	False	master	4fba73d4192b381feecca9921a151209ae4ee546	observed		76
+storytold	storytold/RuntimeAudioImporter	False	True	main	2ecfcee44daccc6dcffd7533f7455fa2f5498c33	observed	MIT	92
+storytold	storytold/RuntimeFilesDownloader	False	True	main	1a8e141d657f26d56208f2f503dd4b3e7a5aaaff	observed	MIT	93
+storytold	storytold/soundcraft	False	False	main	7e661a9df954d9a4657b5c72f4f4ab4b0b76def3	observed	Apache-2.0	2725
+storytold	storytold/spark	False	True	main	2697021c2ee567508a76f10f704ee329706060d3	observed	MIT	163
+storytold	storytold/stencilcraft	False	False	main	c72b91bb4522c1d403896065035b5fc66347f730	observed	Apache-2.0	32
+storytold	storytold/storyteller-bevy	False	False	main	9baf1fef3b099be0ef739ef342ebc3568a87ba8b	observed		115
+storytold	storytold/storyteller-frontend	False	False	master	140a564ec5c5982705ccf821bcb133f901676427	observed		11
+storytold	storytold/storyteller-ml	False	False	master	6486cace0d78a45243ab1c504046cbd491143c18	observed		136
+storytold	storytold/StreamTwo	False	False	master	d3a1270b417a0929ba2d533fa2b0c25ab8f36db2	observed		75
+storytold	storytold/terraform-aws-observability-accelerator	False	True	main	dd830eb5a3f26de9b068726665744681a55aa737	observed	Apache-2.0	102
+storytold	storytold/texturecraft	False	False	main	982aaeb5f127202ae0c6753eaac5f17e718a84f7	observed	Apache-2.0	360
+storytold	storytold/texturecraft-assets	False	False	main		CalledProcessError		0
+storytold	storytold/tokencraft	False	False	main	bed4d17036329ad8a0aa7c5c670a0084a70e7ce0	observed	AGPL-3.0	25
+storytold	storytold/torchscript-models	False	False	master	d012036a05c8d31ba6e09d9b45f8185b279f28cc	observed		79
+storytold	storytold/UE4-OSC	True	True	master	a17317cd5b2066b5d66aa4dcbbd561916345d49a	observed	MIT	87
+storytold	storytold/UnrealZeroMQ	False	True	master	b916bda40c72d3810bf345b257a864e9e06463ce	observed		89
+storytold	storytold/vectorcraft	False	False	main	687a27823b47908501ea871e1a7e57dd14785c38	observed	Apache-2.0	5834
+storytold	storytold/vits-finetuning	False	False	main	b1e03bee38e0d28c0cb420e5cb4e653e4643506c	observed	MIT	101
+storytold	storytold/voder-proxy	True	False	master	e4ee56e0dc3263005755604a3d871e83fb889147	observed		79
+storytold	storytold/wgpu	False	True	trunk	c963b26abd9db81ae44d108350f8841af4cb0d97	observed	Apache-2.0	19
+storytold	storytold/winit	False	True	master	7f66c996e6a565a8dfd47c452480bc40294c81b7	observed	Apache-2.0	151
+storytold	storytold/winprint.rs	False	True	main	96e4a323c54622a05e907c27cb90feb36fb380c7	observed	BSD-3-Clause	150
+storytold	storytold/wordcraft	False	False	main	018b87cce3f8766d0748db5adef2d6deefc1cbf7	observed	Apache-2.0	5312
+storytold	storytold/xsens-packet-send	False	False	master	a1c4b9fa2791bc04ce06b3a47d2049fa077465cb	observed		101
