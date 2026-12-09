@@ -19,7 +19,7 @@ def ref(row):
         return "", "invalid upstream metadata"
     try:
         p=subprocess.run(["git","ls-remote","--exit-code","--heads",f"https://github.com/{name}.git",f"refs/heads/{branch}"],
-            check=True,capture_output=True,text=True,timeout=18,env={**os.environ,"GIT_TERMINAL_PROMPT":"0"})
+            check=True,capture_output=True,text=True,timeout=18,env={**{k:v for k,v in os.environ.items() if k != "R33_GITHUB_TOKEN"},"GIT_TERMINAL_PROMPT":"0"})
         got=[line.split("\t")[0] for line in p.stdout.splitlines() if line.endswith("\trefs/heads/"+branch)]
         if len(got)==1 and SHA.fullmatch(got[0]):
             return got[0],"observed"

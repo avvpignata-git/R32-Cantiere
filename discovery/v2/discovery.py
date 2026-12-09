@@ -26,7 +26,12 @@ def _public_json(url):
         raise RuntimeError("Unexpected GitHub API URL")
     headers={"Accept":"application/vnd.github+json","User-Agent":"R33-T16-discovery","X-GitHub-Api-Version":"2022-11-28"}
     try:
-        with urlopen(Request(url,headers=headers),timeout=45) as r:
+        req=Request(url,headers=headers)
+        # Sent only to exact api.github.com, never forwarded by redirects.
+        token=os.environ.get("R33_GITHUB_TOKEN")
+        if token:
+            req.add_unredirected_header("Authorization","Bearer "+token)
+        with urlopen(req,timeout=45) as r:
             return json.load(r),r.headers.get("Link","")
     except HTTPError as e:
         body=e.read(1500).decode("utf-8","replace")
