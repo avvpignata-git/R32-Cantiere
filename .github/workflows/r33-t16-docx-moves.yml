@@ -42,3 +42,4 @@ jobs:
           cd "$RUNNER_TEMP/t16/evidence"
           shasum -a 256 oracle.json
           python3 -c 'import base64,gzip,pathlib; print("R33_DOCX_ORACLE="+base64.b64encode(gzip.compress(pathlib.Path("oracle.json").read_bytes(),mtime=0)).decode())'
+

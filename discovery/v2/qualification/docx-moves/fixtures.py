@@ -48,11 +48,17 @@ def generate(out):
             for n,t in [("[Content_Types].xml",TYPES),("_rels/.rels",RELS),("word/document.xml", data)]:
                 z.writestr(zipfile.ZipInfo(n),t)
 
-def inspect(path):
+def inspect(path, alternate="Choice"):
     with zipfile.ZipFile(path) as z:
         root=ET.fromstring(z.read("word/document.xml"))
     boxes=[]
+    mc="{http://schemas.openxmlformats.org/markup-compatibility/2006}"
     def visit(node, story, rev=None, author=None, date=None):
+        if node.tag==mc+"AlternateContent":
+            branch=node.find(mc+alternate)
+            if branch is None: branch=node.find(mc+"Choice")
+            if branch is not None: visit(branch,story,rev,author,date)
+            return
         tag=node.tag.removeprefix(W)
         if node.tag==W+"txbxContent":
             story={}
@@ -81,9 +87,10 @@ def check(out):
         tests={}
         for n in NAMES:
             source=originals[n]
-            v=[inspect(out/"evidence"/V/f"{n}-{i}.docx") for i in [1,2]]
+            paths=[out/"evidence"/V/f"{n}-{i}.docx" for i in [1,2]]
+            v=[inspect(path) for path in paths]
             facts=[]
-            for output in v:
+            for output, path in zip(v,paths):
                 def normalize(s):
                     return [(t, a, d) for _, t, a, d in s.get("text", [])]
                 def visible(s):
@@ -98,6 +105,7 @@ def check(out):
                     return Counter(x[1] for x in s.get("move"+k+"RangeStart",[]))
                 facts.append({
                     "xml":output, "counts":by_story,
+                    "choice_and_fallback_same_text_revisions": [s.get("text",[]) for s in output]==[s.get("text",[]) for s in inspect(path,"Fallback")],
                     "text_and_metadata_preserved":list(map(normalize,source))==list(map(normalize,output)),
                     "final_text_by_story_preserved":list(map(visible,source))==list(map(visible,output)),
                     "range_ids_close_in_each_story":all(ranges_closed(s,k) for s in output for k in ("From","To")),

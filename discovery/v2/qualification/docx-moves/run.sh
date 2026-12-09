@@ -2,7 +2,7 @@
 # Requires the exact public commits, and a Cargo registry cache prepared from audited manifests.
 set -euo pipefail
 H=$(cd "$(dirname "$0")" && pwd)
-BASE=$(realpath "$1"); FORK=$(realpath "$2"); OUT=$(realpath -m "$3")
+BASE=$(realpath "$1"); FORK=$(realpath "$2"); mkdir -p "$3"; OUT=$(cd "$3" && pwd)
 : "${RUST_BIN:?absolute trusted Rust toolchain bin}" "${CACHE:?absolute isolated Cargo registry cache}"
 mkdir -p "$OUT"/{fixtures,evidence,tmp}
 python3 "$H/fixtures.py" generate "$OUT/fixtures"
@@ -30,7 +30,7 @@ for i in 0 1 2; do
   C=("${I[@]}" "${E[@]}" "$RUST_BIN/cargo")
   cp Cargo.lock "$OUT/evidence/$label/upstream.lock"
   if [[ "${FETCH:-0}" == 1 ]]; then
-    PATH="$RUST_BIN:$PATH" HOME="$OUT/tmp" CARGO_HOME="$CACHE" "$RUST_BIN/cargo" fetch --target "$("$RUST_BIN/rustc" -vV | sed -n 's/^host: //p')" 2> "$OUT/evidence/$label/fetch.log"
+    PATH="$RUST_BIN:$PATH" HOME="$OUT/tmp" CARGO_HOME="$CACHE" "$RUST_BIN/cargo" fetch --target "$("$RUST_BIN/rustc" -vV | sed -n 's/^host: //p')" 2>&1 | tee "$OUT/evidence/$label/fetch.log"
   fi
   "${C[@]}" tree --offline --prefix none > "$OUT/evidence/$label/deps.txt"
   cp Cargo.lock "$OUT/evidence/$label/reduced.lock"
