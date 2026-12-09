@@ -1,0 +1,10 @@
+{
+  "launched": true,
+  "observation": {
+    "code": 1,
+    "stdout_empty": true,
+    "sign_in_required": true,
+    "fixture_open_event": true,
+    "fixture_read_event": true
+  }
+}
