@@ -1,0 +1,14 @@
+test_bad_reply (test_gate.Gate.test_bad_reply) ... ok
+test_consent_needed (test_gate.Gate.test_consent_needed) ... ok
+test_identity_is_not_billing (test_gate.Gate.test_identity_is_not_billing) ... ok
+test_manual_candidate_only (test_gate.Gate.test_manual_candidate_only) ... ok
+test_native_signed_out (test_gate.Gate.test_native_signed_out) ... ok
+test_no_automatic_provider_fallback (test_gate.Gate.test_no_automatic_provider_fallback) ... ok
+test_no_guessing_from_mock (test_gate.Gate.test_no_guessing_from_mock) ... ok
+test_no_paid_routes (test_gate.Gate.test_no_paid_routes) ... ok
+test_quota_exceeded (test_gate.Gate.test_quota_exceeded) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.000s
+
+OK
