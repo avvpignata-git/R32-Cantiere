@@ -15,3 +15,10 @@ Per ciascun canale, acquisire la quota prima e dopo un unico prompt sintetico (�
 Fonti: https://antigravity.google/docs/plans/ e https://learn.chatgpt.com/docs/app-server.
 
 Il 9 dicembre il download ufficiale 1.5.27 ha superato la verifica SHA-512 dal manifest T16. Eseguendo il probe T16 con rete isolata, stdio ha negoziato ACP 1; profilo vuoto e session/new hanno restituito -32000. Nessun login, prompt o verifica di fatturazione. Codex CLI espone il login ufficiale tramite codice dispositivo; nessun accesso avviato in questo ciclo.
+
+## Accessi ufficiali nell'ambiente cloud dedicato
+
+- Antigravity: avviare la CLI ufficiale agy in una sessione interattiva dedicata e scegliere Google OAuth personale. Completare il flusso ufficiale proposto dalla CLI. Verificare che l'account sia quello Google AI Pro e che l'uso di crediti oltre quota sia disattivato. https://antigravity.google/docs/install/
+- Codex: nel profilo Codex dedicato avviare codex login --device-auth. Se necessario, abilitare l'accesso con codice dispositivo nelle impostazioni di sicurezza ChatGPT. Il titolare completa l'accesso sulla pagina ufficiale; eseguire poi il probe in sola lettura. https://developers.openai.com/codex/auth/
+
+Avviare i flussi quando il titolare può completarli nella stessa sessione di prova. Nessun codice temporaneo o cache OAuth nel repository. Il runner usato per la prova offline è effimero: il binario Antigravity va ripristinato dal manifest T16 e verificato prima del collaudo.
