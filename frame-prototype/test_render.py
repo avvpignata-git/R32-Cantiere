@@ -84,3 +84,19 @@ class FrameFragmentTests(unittest.TestCase):
         for target in ("event-receipt", "issue-delivery", "source-register"):
             self.assertIn(target, document.targets)
             self.assertEqual(document.ids[target], 1)
+
+    def test_section_anchors_do_not_collide_with_entry_ids(self):
+        frame = json.loads(Path(__file__).with_name("frame.json").read_text())
+        frame["entries"].append({
+            "id": "section-event",
+            "kind": "event",
+            "label": "Voce sintetica",
+            "text": "",
+            "links": ["event-receipt"],
+        })
+        document = FragmentParser()
+        document.feed(render(frame))
+
+        self.assertIn("section-event", document.targets)
+        for target in document.targets:
+            self.assertEqual(document.ids[target], 1, target)
