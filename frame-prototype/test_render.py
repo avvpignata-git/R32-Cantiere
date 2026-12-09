@@ -2,6 +2,9 @@ from collections import Counter
 from html.parser import HTMLParser
 import json
 from pathlib import Path
+import subprocess
+import sys
+from tempfile import TemporaryDirectory
 import unittest
 
 from render import render
@@ -63,3 +66,21 @@ class FrameFragmentTests(unittest.TestCase):
         self.assertEqual(original.ids, reordered.ids)
         for target in reordered.targets:
             self.assertEqual(reordered.ids[target], 1, target)
+
+    def test_command_writes_navigable_html(self):
+        directory = Path(__file__).resolve().parent
+        with TemporaryDirectory() as temporary:
+            output = Path(temporary) / "frame.html"
+            subprocess.run(
+                [sys.executable, str(directory / "render.py"),
+                 str(directory / "frame.json"), str(output)],
+                cwd=temporary,
+                check=True,
+                timeout=10,
+            )
+            document = FragmentParser()
+            document.feed(output.read_text(encoding="utf-8"))
+
+        for target in ("event-receipt", "issue-delivery", "source-register"):
+            self.assertIn(target, document.targets)
+            self.assertEqual(document.ids[target], 1)
