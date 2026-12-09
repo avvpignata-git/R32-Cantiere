@@ -1,0 +1,38 @@
+fork	commit	subject
+huan1992929/gdd-ai-pdf	38a37f11920d708943a16a9ab658c07a12b868a4	Default Simplified Chinese, rename to 朝晖文档, and remove Discord and community links (#2)
+huan1992929/gdd-ai-pdf	b2e8fb57e8b9c8289fbcbedcbc2c2497bfb4eeaf	Rebrand the fork as gdd AI pdf (#1)
+jooray/artcraft	c7a66ffcdcb8ccb3dd2cccd28b7a40ce08de5c63	README: fork notice — standalone Venice edition
+jooray/artcraft	97c768091cc67421fb30d1a4950853f6945a4382	Empty the app dist on every frontend build
+jooray/artcraft	0d32908349c629804916358decb4dd325864a4f0	Venice music: lyrics input, more models, audio provider filtering
+jooray/artcraft	221a4acef32d82a5d338e88999595124eb957e14	Fix local-first gallery thumbnails and Venice model family grouping
+jooray/artcraft	7ae51716f456e1cf14205315c85215bfbe38930b	Estimate costs for runtime Venice catalog models
+jooray/artcraft	a37c1bad26df9ba50225cd01e19830d4b512ec12	Runtime Venice catalog: live model pickers without app updates
+jooray/artcraft	ede5019b444db727dddbb131999066ab29f35923	Model picker: show only configured providers
+jooray/artcraft	4970f09e3becd3d6d27648bc185f14aea575aa7b	Cost calculator button: show the BYOK USD estimate when available
+jooray/artcraft	de7969589df5894a2c459a3494bfe89cc76bedcb	Local-first library: show machine-local generations everywhere
+jooray/artcraft	e68460b2bf3964a5c32d2e672fce380c3f72631e	Venice: real USD cost estimates in the UI
+jooray/artcraft	696163aa4403a083e295067aa837e82cd6943493	Venice video: duration/resolution fallbacks for the new models
+jooray/artcraft	33c4e8c2dbcc4492bf9b173b6ee8e62260daa07b	Venice: add 13 Venice-only image models
+jooray/artcraft	45ee7cc618b62e7a4735b12b5a3925ff274a7ffa	Venice video: add Wan 3.0/Prime, Seedance 2.5, Vidu Q3, MiniMax H3, Flux 3 + reference video
+jooray/artcraft	5b192f8aa369093dc80ca47d60a471a708400960	Login modal: no forced login, always dismissible
+jooray/artcraft	0731c4ec3b85be86379b2f7d3ae7261b7910e7d9	README: Venice now covers images, edits, video, and music/sound
+jooray/artcraft	c76d392111ef0f968b40f0c5ddf916b1227c58b1	Venice: BYOK music & sound generation
+jooray/artcraft	465a8757c11d5bb7764d5d0f011334911a580cc8	Venice: BYOK video generation
+jooray/artcraft	9112b937a7ff4aca9a3a7fa9b5eb277e5f627082	Venice: account-free local mode
+jooray/artcraft	c61db5546558ed65928fbd2400c86a75d8348a2f	README: list Venice.ai as a BYOK image provider
+jooray/artcraft	c5dddaf323019fb7d4230430078d319240c8eaa9	Add Venice.ai as a BYOK image provider
+neilcawse/craft-libs	333e7fe24620ef2d08772f94771afb67a5d825e7	fix(pages): let ruler indent and table handles win over overlapping margin edges (GEOAPP-2025)
+neilcawse/craft-libs	3efb748811c160135097dd17bc3344400ae3c461	fix(font-catalog): finish scan_in_background synchronously when threads are unsupported (GEOAPP-2021)
+neilcawse/craft-libs	a3c452f373b4ae135de04a4370ef73b68820e9c3	"fix(docx): omit default w:num=""1"" on single-column w:cols (GEOAPP-1993)"
+neilcawse/craft-libs	5ce40e623949260bb4ba5003983b3808d0e3d6fc	fix(docx): keep Word 2010 custom number formats (w:format) through read/write (GEOAPP-1988)
+neilcawse/craft-libs	ddcbd7bbed5162b0023666c29d06c2b5d0d82a82	fix(docx): isolate tracked move state in text box stories (w:txbxContent)
+neilcawse/craft-libs	e92bc8cbafedc037a54824acfa495bf5a3075a08	fix(docx): pair markerless tracked moves in headers, footers, notes, and comments
+neilcawse/craft-libs	323a16bd3cd23bfba0b8a6b07a88a6d8b7ad3852	fix(docx): keep theme colors in sync with explicit RGB
+neilcawse/craft-libs	338c9b0bfbd88d4b9a611328b8841ff413fdacde	fix(docx): preserve conditional table-style w:tblStylePr/w:trPr
+neilcawse/craft-libs	85ffb4ecfbc924e83f595af6e6f8d9f94ae03644	fix(docx): preserve omitted style w:name and explicit w:cantSplit/w:tblHeader off markers
+neilcawse/craft-libs	e216a112d9224ba7e0b9d7ea618566ed64d0347a	fix(docx): preserve style visibility flags, theme color attrs, and TOC hyperlink rStyle on round-trip
+neilcawse/craft-libs	493ba730b8cc73e1699340e709c8e13bf61fccb6	fix(docx): require identifiable text to pair markerless moves
+neilcawse/craft-libs	6525cbedc1010d52621c681c29eced7260558f06	craft-docx, craft-wordmodel: keep row alignment, hidden rows, cell spacing and a table style's row properties
+neilcawse/craft-libs	a32ce64e29e5f5f3748ceef7644f4c0c9b28ad7c	craft-docx: a tracked move without move ranges reads as a move
+neilcawse/craft-libs	ad10c35ae545f0fb816364381a1a8154012b2359	ui-contract: a maximized or full-screen document window is not sent its normal place (wordcraft#8838)
+oturcot/mailcraft	2db4200a9cf4225a99fbf22caa758196cfb21dd3	RFC-5322: support quoted and internationalized mailboxes

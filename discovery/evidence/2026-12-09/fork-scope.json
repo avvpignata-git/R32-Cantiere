@@ -1,0 +1,236 @@
+[
+  {
+    "active": 200,
+    "base": "7260c4765ca6d256837ea7c3f0c8ae907c84e93a",
+    "listed": 200,
+    "more": true,
+    "picks": [
+      [
+        "denisg0mes/craft-libs",
+        "main"
+      ],
+      [
+        "neilcawse/craft-libs",
+        "main"
+      ]
+    ],
+    "repo": "storytold/craft-libs",
+    "reported": 1297
+  },
+  {
+    "active": 200,
+    "base": "214a5491f50eb2a5af3cb026bff88ed71fb0d979",
+    "listed": 200,
+    "more": true,
+    "picks": [
+      [
+        "SoheilNikzad/Arjhang-Anything",
+        "main"
+      ],
+      [
+        "Bluesuitcase/craft-anything",
+        "main"
+      ]
+    ],
+    "repo": "storytold/craft-anything",
+    "reported": 10000
+  },
+  {
+    "active": 200,
+    "base": "435fd573582df9957177639816cb4e276538c134",
+    "listed": 200,
+    "more": true,
+    "picks": [
+      [
+        "SoheilNikzad/Arjhang",
+        "main"
+      ],
+      [
+        "zuujis-craft/artcraft",
+        "main"
+      ]
+    ],
+    "repo": "storytold/artcraft",
+    "reported": 6618
+  },
+  {
+    "active": 200,
+    "base": "018b87cce3f8766d0748db5adef2d6deefc1cbf7",
+    "listed": 200,
+    "more": true,
+    "picks": [
+      [
+        "zuujis-craft/wordcraft",
+        "main"
+      ],
+      [
+        "yoriswind/wordcraft",
+        "main"
+      ]
+    ],
+    "repo": "storytold/wordcraft",
+    "reported": 5312
+  },
+  {
+    "active": 200,
+    "base": "48e99a2f6ba1c27626429a0589dc7c504a3ab8a4",
+    "listed": 200,
+    "more": true,
+    "picks": [
+      [
+        "huan1992929/gdd-ai-pdf",
+        "main"
+      ],
+      [
+        "JayPalm/pdfcraft",
+        "main"
+      ]
+    ],
+    "repo": "storytold/pdfcraft",
+    "reported": 8001
+  },
+  {
+    "active": 199,
+    "base": "eef35f26a652164e19b9ced247fd9e4b6abd1b77",
+    "listed": 200,
+    "more": true,
+    "picks": [
+      [
+        "tdw46/gridcraft",
+        "main"
+      ],
+      [
+        "yoriswind/gridcraft",
+        "main"
+      ]
+    ],
+    "repo": "storytold/gridcraft",
+    "reported": 3731
+  },
+  {
+    "active": 200,
+    "base": "223d487e71feb2664ef42ead50c61cb736cbc668",
+    "listed": 200,
+    "more": true,
+    "picks": [
+      [
+        "zuujis-craft/figcraft",
+        "main"
+      ],
+      [
+        "JayPalm/figcraft",
+        "main"
+      ]
+    ],
+    "repo": "storytold/figcraft",
+    "reported": 2086
+  },
+  {
+    "active": 198,
+    "base": "d7f914861e6f9ac2f4b2886033734f38bc6fa08c",
+    "listed": 200,
+    "more": true,
+    "picks": [
+      [
+        "JeongEEE/deckcraft",
+        "main"
+      ],
+      [
+        "zuujis-craft/deckcraft",
+        "main"
+      ]
+    ],
+    "repo": "storytold/deckcraft",
+    "reported": 2919
+  },
+  {
+    "active": 198,
+    "base": "3497cbabbf14274ee749067f1af3f680281e2d9c",
+    "listed": 200,
+    "more": true,
+    "picks": [
+      [
+        "zuujis-craft/designcraft",
+        "main"
+      ],
+      [
+        "AlPaka1234/designcraft",
+        "main"
+      ]
+    ],
+    "repo": "storytold/designcraft",
+    "reported": 3717
+  },
+  {
+    "active": 200,
+    "base": "aabbc3cb7e97332cb491dabe5c0b4bad5bce57ca",
+    "listed": 200,
+    "more": true,
+    "picks": [
+      [
+        "EAinfinito/craft-launcher",
+        "main"
+      ],
+      [
+        "mggarofalo/craft-launcher",
+        "main"
+      ]
+    ],
+    "repo": "storytold/craft-launcher",
+    "reported": 1628
+  },
+  {
+    "active": 199,
+    "base": "8b007cb029c575bf1b1cc4500a57ec738d914633",
+    "listed": 200,
+    "more": true,
+    "picks": [
+      [
+        "zuujis-craft/artcraft-services",
+        "main"
+      ],
+      [
+        "adikshan11/artcraft-services",
+        "main"
+      ]
+    ],
+    "repo": "storytold/artcraft-services",
+    "reported": 1463
+  },
+  {
+    "active": 200,
+    "base": "86756ab9fb00808ca3d9b73dc3b1b53b110ba277",
+    "listed": 200,
+    "more": true,
+    "picks": [
+      [
+        "oturcot/mailcraft",
+        "main"
+      ],
+      [
+        "PhillThomas/mailcraft",
+        "main"
+      ]
+    ],
+    "repo": "UCSLabs/mailcraft",
+    "reported": 286
+  },
+  {
+    "active": 200,
+    "base": "aa440a5f2cb5c501c3ca46cb0eb1752bba7ac628",
+    "listed": 200,
+    "more": true,
+    "picks": [
+      [
+        "AlexLaforge/rea",
+        "main"
+      ],
+      [
+        "d3dx10/rea",
+        "main"
+      ]
+    ],
+    "repo": "morluto/rea",
+    "reported": 118990
+  }
+]
