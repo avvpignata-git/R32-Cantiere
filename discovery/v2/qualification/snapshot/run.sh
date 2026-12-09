@@ -1,0 +1,48 @@
+#!/usr/bin/env bash
+# Requires the public pinned commit already present in a local checkout or bare repository.
+set -euo pipefail
+H=$(cd "$(dirname "$0")" && pwd)
+SRC=$(realpath "$1"); mkdir -p "$2"; OUT=$(cd "$2" && pwd)
+: "${RUST_BIN:?absolute trusted Rust toolchain bin}" "${CACHE:?absolute isolated Cargo registry cache}"
+PIN=32764922248316a8888aa68721cda80c368d505b
+test "$(git -C "$SRC" rev-parse "$PIN^{commit}")" = "$PIN"
+cd "$OUT"
+test ! -e Cargo.toml
+git -C "$SRC" archive "$PIN" crates/atomic/Cargo.toml crates/atomic/src LICENSE-MIT LICENSE-APACHE NOTICE | tar xf -
+git -C "$SRC" show "$PIN:Cargo.lock" > Cargo.lock
+cat > Cargo.toml <<'TOML'
+[workspace]
+resolver = "3"
+members = ["crates/atomic"]
+[workspace.package]
+edition = "2024"
+version = "0.1.0"
+license = "MIT OR Apache-2.0"
+rust-version = "1.95"
+repository = "https://github.com/storytold/craft-libs"
+[workspace.lints.rust]
+TOML
+mkdir -p crates/atomic/tests "$OUT/tmp"
+cp "$H/snapshot.rs" crates/atomic/tests/t16_snapshot.rs
+cat >> crates/atomic/Cargo.toml <<'TOML'
+
+[[test]]
+name = "t16_snapshot"
+path = "tests/t16_snapshot.rs"
+TOML
+case "$(uname -s)" in
+  Darwin)
+    [[ "$(uname -m)" == arm64 ]] || exit 2
+    I=(sandbox-exec -p '(version 1)(allow default)(deny network*)') ;;
+  Linux) I=(unshare -Urn) ;;
+  *) exit 2 ;;
+esac
+uname -sm
+"$RUST_BIN/rustc" -vV
+if [[ "${FETCH:-0}" == 1 ]]; then
+  PATH="$RUST_BIN:$PATH" HOME="$OUT/tmp" CARGO_HOME="$CACHE" "$RUST_BIN/cargo" fetch --target "$("$RUST_BIN/rustc" -vV | sed -n 's/^host: //p')"
+fi
+C=("${I[@]}" env -i PATH="$RUST_BIN:/usr/bin:/bin" HOME="$OUT/tmp" TMPDIR="$OUT/tmp" CARGO_HOME="$CACHE" CARGO_TARGET_DIR="$OUT/target" "$RUST_BIN/cargo")
+"${C[@]}" tree --offline
+shasum -a 256 Cargo.lock LICENSE-MIT LICENSE-APACHE NOTICE
+"${C[@]}" test -p craft-atomic --release --locked --offline --test t16_snapshot -- --nocapture

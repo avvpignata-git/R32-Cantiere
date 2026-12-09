@@ -1,0 +1,25 @@
+Linux x86_64
+rustc 1.100.1 (20ddd0171 2026-11-25)
+binary: rustc
+commit-hash: 20ddd01716a87c0fcf06ae4752d85a4abc15bcdf
+commit-date: 2026-11-25
+host: x86_64-unknown-linux-gnu
+release: 1.100.1
+LLVM version: 23.1.5
+craft-atomic v0.1.0 (<workspace>/work/snapshot-t16/exact/crates/atomic)
+319a7a7ad84fadbfe09571adc39646f0b4b074bde82a5b232159821cfb39fe2b  Cargo.lock
+2f42c0cafc8ad394d91373fe1f342aee5453850b151a51405c68cae9ada86d26  LICENSE-MIT
+0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594  LICENSE-APACHE
+f901fff94e8db7ffe2a80534643a72e1f51904a00ced2f809d68fac197f915d2  NOTICE
+   Compiling craft-atomic v0.1.0 (<workspace>/work/snapshot-t16/exact/crates/atomic)
+    Finished `release` profile [optimized] target(s) in 1.04s
+     Running tests/t16_snapshot.rs (target/release/build/craft-atomic/4b67864235c0e95f/out/t16_snapshot-4b67864235c0e95f)
+
+running 3 tests
+test child_staged_snapshot ... ok
+test readers_only_see_complete_snapshot_and_open_reader_keeps_old_generation ... ok
+stale_staging_files_removed=1
+test forced_process_exit_before_rename_keeps_previous_generation ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+

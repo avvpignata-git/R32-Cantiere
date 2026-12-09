@@ -1,0 +1,234 @@
+{
+  "median_ms": {
+    "baseline": 2.059977564,
+    "parent": 1.9504310460000003,
+    "fork": 2.1525150379999998,
+    "port": 2.108260745
+  },
+  "raw": [
+    {
+      "round": 0,
+      "position": 0,
+      "variant": "baseline",
+      "operations": 500,
+      "ns": 954085079
+    },
+    {
+      "round": 0,
+      "position": 1,
+      "variant": "parent",
+      "operations": 500,
+      "ns": 1024059678
+    },
+    {
+      "round": 0,
+      "position": 2,
+      "variant": "fork",
+      "operations": 500,
+      "ns": 955243731
+    },
+    {
+      "round": 0,
+      "position": 3,
+      "variant": "port",
+      "operations": 500,
+      "ns": 1203482682
+    },
+    {
+      "round": 1,
+      "position": 0,
+      "variant": "parent",
+      "operations": 500,
+      "ns": 928145585
+    },
+    {
+      "round": 1,
+      "position": 1,
+      "variant": "fork",
+      "operations": 500,
+      "ns": 1165598102
+    },
+    {
+      "round": 1,
+      "position": 2,
+      "variant": "port",
+      "operations": 500,
+      "ns": 987269090
+    },
+    {
+      "round": 1,
+      "position": 3,
+      "variant": "baseline",
+      "operations": 500,
+      "ns": 1147690263
+    },
+    {
+      "round": 2,
+      "position": 0,
+      "variant": "fork",
+      "operations": 500,
+      "ns": 1005154422
+    },
+    {
+      "round": 2,
+      "position": 1,
+      "variant": "port",
+      "operations": 500,
+      "ns": 1116770075
+    },
+    {
+      "round": 2,
+      "position": 2,
+      "variant": "baseline",
+      "operations": 500,
+      "ns": 942854159
+    },
+    {
+      "round": 2,
+      "position": 3,
+      "variant": "parent",
+      "operations": 500,
+      "ns": 1203511520
+    },
+    {
+      "round": 3,
+      "position": 0,
+      "variant": "port",
+      "operations": 500,
+      "ns": 962518922
+    },
+    {
+      "round": 3,
+      "position": 1,
+      "variant": "baseline",
+      "operations": 500,
+      "ns": 1223572932
+    },
+    {
+      "round": 3,
+      "position": 2,
+      "variant": "parent",
+      "operations": 500,
+      "ns": 957972089
+    },
+    {
+      "round": 3,
+      "position": 3,
+      "variant": "fork",
+      "operations": 500,
+      "ns": 1196937113
+    },
+    {
+      "round": 4,
+      "position": 0,
+      "variant": "port",
+      "operations": 500,
+      "ns": 991490670
+    },
+    {
+      "round": 4,
+      "position": 1,
+      "variant": "fork",
+      "operations": 500,
+      "ns": 1117598159
+    },
+    {
+      "round": 4,
+      "position": 2,
+      "variant": "parent",
+      "operations": 500,
+      "ns": 902827631
+    },
+    {
+      "round": 4,
+      "position": 3,
+      "variant": "baseline",
+      "operations": 500,
+      "ns": 1105892485
+    },
+    {
+      "round": 5,
+      "position": 0,
+      "variant": "baseline",
+      "operations": 500,
+      "ns": 894694148
+    },
+    {
+      "round": 5,
+      "position": 1,
+      "variant": "port",
+      "operations": 500,
+      "ns": 1119894337
+    },
+    {
+      "round": 5,
+      "position": 2,
+      "variant": "fork",
+      "operations": 500,
+      "ns": 1012427425
+    },
+    {
+      "round": 5,
+      "position": 3,
+      "variant": "parent",
+      "operations": 500,
+      "ns": 1142643067
+    },
+    {
+      "round": 6,
+      "position": 0,
+      "variant": "parent",
+      "operations": 500,
+      "ns": 897806593
+    },
+    {
+      "round": 6,
+      "position": 1,
+      "variant": "baseline",
+      "operations": 500,
+      "ns": 953523960
+    },
+    {
+      "round": 6,
+      "position": 2,
+      "variant": "port",
+      "operations": 500,
+      "ns": 1282567116
+    },
+    {
+      "round": 6,
+      "position": 3,
+      "variant": "fork",
+      "operations": 500,
+      "ns": 1034916879
+    },
+    {
+      "round": 7,
+      "position": 0,
+      "variant": "fork",
+      "operations": 500,
+      "ns": 1120878614
+    },
+    {
+      "round": 7,
+      "position": 1,
+      "variant": "parent",
+      "operations": 500,
+      "ns": 992458957
+    },
+    {
+      "round": 7,
+      "position": 2,
+      "variant": "baseline",
+      "operations": 500,
+      "ns": 1151583190
+    },
+    {
+      "round": 7,
+      "position": 3,
+      "variant": "port",
+      "operations": 500,
+      "ns": 956532717
+    }
+  ]
+}
