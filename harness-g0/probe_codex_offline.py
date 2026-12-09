@@ -1,4 +1,5 @@
 """Check the Codex App Server handshake using an empty profile and no model calls."""
+import argparse
 import json
 import os
 from pathlib import Path
@@ -10,6 +11,11 @@ from tempfile import TemporaryDirectory
 
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--chatgpt-profile', type=Path, help='Dedicated profile already signed in through Codex')
+    args = parser.parse_args()
+    if args.chatgpt_profile is not None and not args.chatgpt_profile.is_dir():
+        parser.error('The dedicated Codex profile directory does not exist.')
     binary = shutil.which("codex")
     if binary is None:
         raise SystemExit("Codex CLI is needed for the offline probe.")
@@ -23,7 +29,7 @@ def main():
     with TemporaryDirectory() as profile:
         env = {key: os.environ[key] for key in ("PATH", "LANG", "SYSTEMROOT")
                if key in os.environ}
-        env["CODEX_HOME"] = str(Path(profile))
+        env["CODEX_HOME"] = str(args.chatgpt_profile.resolve()) if args.chatgpt_profile else profile
         replies = {}
         with subprocess.Popen(
             [binary, "app-server", "--listen", "stdio://"],
@@ -35,6 +41,10 @@ def main():
             deadline = time.monotonic() + 20
             try:
                 for request in requests:
+                    if request.get("id") == 3 and args.chatgpt_profile is not None:
+                        account = replies.get(2, {}).get("result", {}).get("account")
+                        if not isinstance(account, dict) or account.get("type") != "chatgpt":
+                            raise SystemExit("Managed ChatGPT login required; quota read skipped.")
                     process.stdin.write((json.dumps(request) + "\n").encode())
                     process.stdin.flush()
                     request_id = request.get("id")
@@ -53,6 +63,21 @@ def main():
                                 replies[message["id"]] = message
             finally:
                 process.kill()
+    if args.chatgpt_profile is not None:
+        limits = replies.get(3, {}).get("result", {}).get("rateLimits")
+        if not isinstance(limits, dict):
+            raise SystemExit("ChatGPT quota unavailable.")
+        summary = {"primary": {}, "secondary": {}}
+        for window in summary:
+            snapshot = limits.get(window)
+            if isinstance(snapshot, dict):
+                summary[window] = {key: snapshot[key] for key in
+                                   ("usedPercent", "windowDurationMins", "resetsAt")
+                                   if type(snapshot.get(key)) in (int, float)}
+        if not any("usedPercent" in window for window in summary.values()):
+            raise SystemExit("ChatGPT quota response lacks usage counters.")
+        print(json.dumps(summary))
+        return
     account = replies.get(2, {}).get("result", {})
     if "result" not in replies.get(1, {}) or "account" not in account or account["account"] is not None:
         raise SystemExit("Unexpected handshake or account state.")
