@@ -100,3 +100,31 @@ class FrameFragmentTests(unittest.TestCase):
         self.assertIn("section-event", document.targets)
         for target in document.targets:
             self.assertEqual(document.ids[target], 1, target)
+
+    def test_command_reports_file_errors(self):
+        directory = Path(__file__).resolve().parent
+        with TemporaryDirectory() as temporary:
+            scratch = Path(temporary)
+            broken = scratch / "broken.json"
+            broken.write_text("{", encoding="utf-8")
+            output = scratch / "frame.html"
+            output.write_text("previous output", encoding="utf-8")
+            absent_output = scratch / "absent" / "frame.html"
+            for source, destination, failing_path in (
+                (broken, output, broken),
+                (scratch / "missing.json", output, scratch / "missing.json"),
+                (directory / "frame.json", absent_output, absent_output),
+            ):
+                with self.subTest(path=failing_path):
+                    result = subprocess.run(
+                        [sys.executable, str(directory / "render.py"),
+                         str(source), str(destination)],
+                        cwd=scratch,
+                        capture_output=True,
+                        text=True,
+                        timeout=10,
+                    )
+                    self.assertEqual(result.returncode, 1)
+                    self.assertIn(f"{failing_path}:", result.stderr)
+                    self.assertNotIn("Traceback", result.stderr)
+            self.assertEqual(output.read_text(encoding="utf-8"), "previous output")
