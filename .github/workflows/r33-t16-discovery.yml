@@ -3,7 +3,8 @@ on:
   push:
     branches: [r33/t16-discovery]
     paths:
-      - 'discovery/v2/**'
+      - 'discovery/v2/*.py'
+      - 'discovery/v2/discover.sh'
       - '.github/workflows/r33-t16-discovery.yml'
 permissions:
   contents: read
@@ -19,6 +20,8 @@ jobs:
         working-directory: discovery/v2
       - name: Public metadata only
         working-directory: discovery/v2
+        env:
+          R33_GITHUB_TOKEN: ${{ github.token }}
         run: |
           bash discover.sh --inventory-only --upstream-only --repo craft-libs --repo craft-anything --repo morluto/rea --out "$RUNNER_TEMP/t16"
           python3 - "$RUNNER_TEMP/t16" <<'PY'

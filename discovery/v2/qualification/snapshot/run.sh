@@ -31,6 +31,8 @@ name = "t16_snapshot"
 path = "tests/t16_snapshot.rs"
 TOML
 mode=${R33_GUARD:-0}
+cli=${R33_CLI:-0}
+if [[ "$cli" == 1 ]]; then mode=1; fi
 if [[ "$mode" == 1 ]]; then
   cp "$H/guard.rs" crates/atomic/tests/t16_guard.rs
   cp "$H/guard.lock" Cargo.lock
@@ -44,6 +46,15 @@ serde_json = "=1.0.154"
 name = "t16_guard"
 path = "tests/t16_guard.rs"
 GUARD
+fi
+if [[ "$cli" == 1 ]]; then
+  cp "$H/cli/main.rs" crates/atomic/tests/t16_cli.rs
+  cat >> crates/atomic/Cargo.toml <<'CLI'
+
+[[example]]
+name="t16_snapshot_cli"
+path="tests/t16_cli.rs"
+CLI
 fi
 case "$(uname -s)" in
   Darwin)
@@ -64,4 +75,9 @@ if [[ "$mode" == 1 ]]; then
   "${C[@]}" test -p craft-atomic --release --locked --offline --test t16_guard -- --nocapture
 else
   "${C[@]}" test -p craft-atomic --release --locked --offline --test t16_snapshot -- --nocapture
+fi
+if [[ "$cli" == 1 ]]; then
+  "${C[@]}" build --release --locked --offline -p craft-atomic --example t16_snapshot_cli
+  PY=$(command -v python3)
+  "${I[@]}" env -i PATH=/usr/bin:/bin HOME="$OUT/tmp" TMPDIR="$OUT/tmp" "$PY" "$H/cli/e2e.py" "$OUT/target/release/examples/t16_snapshot_cli"
 fi

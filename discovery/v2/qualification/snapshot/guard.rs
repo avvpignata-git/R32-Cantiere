@@ -3,12 +3,12 @@ use craft_atomic::{NewFilePermissions,WriteOptions};
 use serde::Deserialize;
 use std::{io,path::Path};
 
-const LIMIT: usize = 1024 * 1024;
+pub(crate) const LIMIT: usize = 1024 * 1024;
 #[derive(Deserialize)]
 #[serde(deny_unknown_fields)]
 struct Envelope { schema_version: u32, generation: u64, content: String }
 
-fn publish(path:&Path, bytes:&[u8]) -> io::Result<()> {
+pub(crate) fn publish(path:&Path, bytes:&[u8]) -> io::Result<()> {
     if bytes.len()>LIMIT { return Err(io::Error::new(io::ErrorKind::InvalidData,"oversize snapshot")); }
     let frame:Envelope=serde_json::from_slice(bytes).map_err(|e|io::Error::new(io::ErrorKind::InvalidData,e))?;
     if frame.schema_version!=1 || frame.generation==0 || frame.content.trim().is_empty() {
