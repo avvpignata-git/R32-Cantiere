@@ -1,0 +1,44 @@
+name: R33 T16 DOCX move qualification (macOS arm64)
+on:
+  push:
+    branches: ['r33/t16-discovery']
+    paths:
+      - '.github/workflows/r33-t16-docx-moves.yml'
+permissions: {}
+jobs:
+  mac-arm64:
+    runs-on: macos-15
+    timeout-minutes: 18
+    steps:
+      - name: Fetch immutable public sources
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(uname -m)" = arm64
+          fetch() {
+            git init -q "$1"
+            git -C "$1" -c core.hooksPath=/dev/null fetch --no-tags --depth=1 "$2" "$3"
+            git -C "$1" cat-file -e "$3^{commit}"
+          }
+          fetch control https://github.com/avvpignata-git/R32-Cantiere.git "$GITHUB_SHA"
+          git -C control archive "$GITHUB_SHA" discovery/v2/qualification/docx-moves/ | tar xf -
+          fetch base https://github.com/storytold/craft-libs.git 4d175476c6d1f5edc677553509cf88e5178de228
+          fetch fork https://github.com/neilcawse/craft-libs.git e92bc8cbafedc037a54824acfa495bf5a3075a08
+          git -C fork -c core.hooksPath=/dev/null fetch --no-tags --depth=1 https://github.com/neilcawse/craft-libs.git ddcbd7bbed5162b0023666c29d06c2b5d0d82a82
+      - name: Build offline and verify synthetic OOXML
+        shell: bash
+        run: |
+          set -euo pipefail
+          rustup toolchain install 1.100.1 --profile minimal
+          export RUST_BIN="$(dirname "$(rustup which --toolchain 1.100.1 rustc)")"
+          export CACHE="$RUNNER_TEMP/t16-registry" FETCH=1
+          bash discovery/v2/qualification/docx-moves/run.sh base fork "$RUNNER_TEMP/t16"
+      - name: Emit reproducible oracle evidence
+        if: success()
+        shell: bash
+        run: |
+          uname -sm
+          sw_vers
+          cd "$RUNNER_TEMP/t16/evidence"
+          shasum -a 256 oracle.json
+          python3 -c 'import base64,gzip,pathlib; print("R33_DOCX_ORACLE="+base64.b64encode(gzip.compress(pathlib.Path("oracle.json").read_bytes(),mtime=0)).decode())'
