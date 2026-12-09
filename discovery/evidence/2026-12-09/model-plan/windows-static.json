@@ -1,0 +1,22 @@
+[
+  {
+    "target": "windows_amd64",
+    "vendor_version": "1.5.27",
+    "machine_hex": "0x8664",
+    "bytes": 285342472,
+    "vendor_sha512_match": true,
+    "embedded_pkcs7_present": true,
+    "windows_executed": false,
+    "authenticode_trust_verified": false
+  },
+  {
+    "target": "windows_arm64",
+    "vendor_version": "1.5.27",
+    "machine_hex": "0xaa64",
+    "bytes": 270035776,
+    "vendor_sha512_match": true,
+    "embedded_pkcs7_present": true,
+    "windows_executed": false,
+    "authenticode_trust_verified": false
+  }
+]

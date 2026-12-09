@@ -1,0 +1,99 @@
+[
+  {
+    "case": "rea_raw",
+    "source": "rea",
+    "input": "{\"evidence_id\":\"synthetic\",\"analysis_profile\":null,\"normalized_result\":{\"a\":1}}",
+    "expected": {
+      "admitted": true,
+      "trust": "untrusted",
+      "source_id_verified": false,
+      "input_sha256": "cd1b75806d3375762e2ad2d9e301bc78037ed9748a8ec76b204752cf150d387e"
+    }
+  },
+  {
+    "case": "rea_wrapper",
+    "source": "rea",
+    "input": "{\"structuredContent\":{\"evidence_id\":\"synthetic\",\"analysis_profile\":null,\"normalized_result\":{\"a\":1}}}",
+    "expected": {
+      "admitted": true,
+      "trust": "untrusted",
+      "source_id_verified": false,
+      "input_sha256": "5f3ee6a4747d8d78164d586bcb442462bb7b8c403b4f221c81ad4962c655bee9"
+    }
+  },
+  {
+    "case": "craft_minimal",
+    "source": "craft-anything",
+    "input": "{\"id\":\"synthetic\",\"subject\":{},\"operation\":\"observe\",\"result\":{\"a\":1},\"environment\":{}}",
+    "expected": {
+      "admitted": true,
+      "trust": "untrusted",
+      "source_id_verified": false,
+      "input_sha256": "8d3c749491480f8e3577ce65d49d1b9390ee3f52e6730de8e9bfa6822aaee99b"
+    }
+  },
+  {
+    "case": "rea_declared_error",
+    "source": "rea",
+    "input": "{\"isError\":true,\"structuredContent\":{\"evidence_id\":\"synthetic\",\"analysis_profile\":null,\"normalized_result\":{\"a\":1}}}",
+    "expected": {
+      "admitted": false
+    }
+  },
+  {
+    "case": "rea_error_is_not_permission",
+    "source": "rea",
+    "input": "{\"isError\":true}",
+    "expected": {
+      "admitted": false
+    }
+  },
+  {
+    "case": "duplicate_escaped_key",
+    "source": "rea",
+    "input": "{\"evidence_id\":\"synthetic\",\"analysis_profile\":null,\"normalized_result\":{\"a\":1,\"\\u0061\":2}}",
+    "expected": {
+      "admitted": false
+    }
+  },
+  {
+    "case": "craft_missing_environment",
+    "source": "craft-anything",
+    "input": "{\"id\":\"synthetic\",\"subject\":{},\"operation\":\"observe\",\"result\":{\"a\":1}}",
+    "expected": {
+      "admitted": false
+    }
+  },
+  {
+    "case": "rea_schema_wrong",
+    "source": "rea",
+    "input": "{\"evidence_id\":\"synthetic\",\"analysis_profile\":[],\"normalized_result\":{\"a\":1}}",
+    "expected": {
+      "admitted": false
+    }
+  },
+  {
+    "case": "rea_overflow",
+    "source": "rea",
+    "input": "{\"evidence_id\":\"synthetic\",\"analysis_profile\":null,\"normalized_result\":{\"a\":1e9999}}",
+    "expected": {
+      "admitted": false
+    }
+  },
+  {
+    "case": "rea_lone_surrogate",
+    "source": "rea",
+    "input": "{\"evidence_id\":\"synthetic\",\"analysis_profile\":null,\"normalized_result\":{\"a\":\"\\uD800\"}}",
+    "expected": {
+      "admitted": false
+    }
+  },
+  {
+    "case": "unsupported_source",
+    "source": "other",
+    "input": "{\"evidence_id\":\"synthetic\",\"analysis_profile\":null,\"normalized_result\":{\"a\":1}}",
+    "expected": {
+      "admitted": false
+    }
+  }
+]
