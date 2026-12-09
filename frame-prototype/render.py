@@ -64,4 +64,12 @@ if __name__ == "__main__":
     parser.add_argument("frame", type=Path)
     parser.add_argument("output", type=Path)
     args = parser.parse_args()
-    args.output.write_text(render(json.loads(args.frame.read_text(encoding="utf-8"))), encoding="utf-8")
+    try:
+        frame = json.loads(args.frame.read_text(encoding="utf-8"))
+        html = render(frame)
+    except (OSError, ValueError, KeyError, TypeError) as error:
+        parser.exit(1, f"{args.frame}: {error}\n")
+    try:
+        args.output.write_text(html, encoding="utf-8")
+    except OSError as error:
+        parser.exit(1, f"{args.output}: {error}\n")
