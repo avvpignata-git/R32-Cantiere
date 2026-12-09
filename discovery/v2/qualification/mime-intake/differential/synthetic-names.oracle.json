@@ -1,0 +1,20 @@
+[
+  {
+    "ordinal": 1,
+    "name": "prova.bin",
+    "decoded_size": 2,
+    "sha256": "06eb7d6a69ee19e5fbdf749018d3d2abfa04bcbd1365db312eb86dc7169389b8"
+  },
+  {
+    "ordinal": 2,
+    "name": "prova.bin",
+    "decoded_size": 1,
+    "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+  },
+  {
+    "ordinal": 3,
+    "name": "../perizia-é-🧪.bin",
+    "decoded_size": 3,
+    "sha256": "7e8d20ac6fc3f5fff436df1f54b0ee0e0b387d4ed998b32231e796d689ceff3b"
+  }
+]
