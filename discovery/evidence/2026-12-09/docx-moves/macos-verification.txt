@@ -1,0 +1,6 @@
+GitHub Actions run 48239625297, job 148083193822
+macOS 15.8.2, Darwin arm64
+rustc 1.100.1, aarch64-apple-darwin
+30 verified OOXML observations (3 revisions x 5 fixtures x 2 saves)
+Raw oracle SHA-256: 599f728523088cb97c483799b0f6d8432bd5f8be4422870db4295d13235176bd
+Byte-identical to the raw Linux oracle. The repository Linux JSON file is a compact representation.
