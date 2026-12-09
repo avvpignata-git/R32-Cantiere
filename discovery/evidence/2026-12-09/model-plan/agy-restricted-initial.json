@@ -1,0 +1,18 @@
+{
+  "auth_methods_advertised_not_used": [
+    "agent-platform",
+    "gemini-api-key",
+    "oauth-business",
+    "oauth-personal"
+  ],
+  "binary_version": "1.5.27",
+  "error_code": -32000,
+  "login_attempted": false,
+  "network": "isolated",
+  "project": "empty_tmpfs",
+  "prompt_sent": false,
+  "protocol": 1,
+  "session_new_empty_profile": "auth_required",
+  "subscription_billing_verified": false,
+  "transport": "stdio"
+}

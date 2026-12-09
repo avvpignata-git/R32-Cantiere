@@ -1,0 +1,41 @@
+[
+  {
+    "provider": "openai",
+    "offline_observation": "native_probe_auth_required",
+    "evidence_kind": "historical_offline",
+    "evidence_commit": "6447f4bf8a774c395ef6c33d0200e2a95503fcf6",
+    "reported_binary_version": null,
+    "current_transport": "not_checked",
+    "current_authentication": "not_checked",
+    "allowance_status": "not_verified",
+    "overage_status": "not_verified",
+    "dispatch_allowed": false,
+    "next_action": "verify_native_client_locally_then_verify_plan_and_overages"
+  },
+  {
+    "provider": "google",
+    "offline_observation": "native_probe_auth_required",
+    "evidence_kind": "historical_offline",
+    "evidence_commit": "424874d8f2f0e69b781cd858499f2a1611e5a4c1",
+    "reported_binary_version": "1.5.27",
+    "current_transport": "not_checked",
+    "current_authentication": "not_checked",
+    "allowance_status": "not_verified",
+    "overage_status": "not_verified",
+    "dispatch_allowed": false,
+    "next_action": "verify_native_client_locally_then_verify_plan_and_overages"
+  },
+  {
+    "provider": "anthropic",
+    "offline_observation": "native_probe_auth_required",
+    "evidence_kind": "historical_offline",
+    "evidence_commit": "a7d5f3e64c3ae00d96895d9ed031460d971e4afe",
+    "reported_binary_version": "2.1.332",
+    "current_transport": "not_checked",
+    "current_authentication": "not_checked",
+    "allowance_status": "not_verified",
+    "overage_status": "not_verified",
+    "dispatch_allowed": false,
+    "next_action": "verify_native_client_locally_then_verify_plan_and_overages"
+  }
+]
