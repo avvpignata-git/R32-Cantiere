@@ -1,0 +1,13 @@
+test_consumed_even_after_reopen_and_not_reinitialized (test_receipt_store.StoreTests.test_consumed_even_after_reopen_and_not_reinitialized) ... ok
+test_one_of_two_processes_reserves (test_receipt_store.StoreTests.test_one_of_two_processes_reserves) ... ok
+test_one_verification_does_not_issue_two_receipts (test_receipt_store.StoreTests.test_one_verification_does_not_issue_two_receipts) ... ok
+test_uncertain_result_does_not_restore_receipt (test_receipt_store.StoreTests.test_uncertain_result_does_not_restore_receipt) ... ok
+test_unknown_identifier_and_incomplete_verification_fail_closed (test_receipt_store.StoreTests.test_unknown_identifier_and_incomplete_verification_fail_closed) ... ok
+test_wrong_provider_profile_or_stale_status_never_consumes (test_receipt_store.StoreTests.test_wrong_provider_profile_or_stale_status_never_consumes) ... ok
+test_offline_probes_and_unknown_costs_do_not_clear_gate (test_smoke_receipt.ReceiptTests.test_offline_probes_and_unknown_costs_do_not_clear_gate) ... ok
+test_scoped_fresh_hypothetical_receipt (test_smoke_receipt.ReceiptTests.test_scoped_fresh_hypothetical_receipt) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.139s
+
+OK

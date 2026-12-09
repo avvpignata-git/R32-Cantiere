@@ -1,0 +1,20 @@
+[
+  {
+    "provider": "openai",
+    "offline_observation": "native_probe_auth_required",
+    "allowance_status": "not_verified",
+    "dispatch_allowed": false
+  },
+  {
+    "provider": "google",
+    "offline_observation": "native_probe_auth_required",
+    "allowance_status": "not_verified",
+    "dispatch_allowed": false
+  },
+  {
+    "provider": "anthropic",
+    "offline_observation": "native_probe_auth_required",
+    "allowance_status": "not_verified",
+    "dispatch_allowed": false
+  }
+]
