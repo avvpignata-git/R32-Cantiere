@@ -30,6 +30,21 @@ cat >> crates/atomic/Cargo.toml <<'TOML'
 name = "t16_snapshot"
 path = "tests/t16_snapshot.rs"
 TOML
+mode=${R33_GUARD:-0}
+if [[ "$mode" == 1 ]]; then
+  cp "$H/guard.rs" crates/atomic/tests/t16_guard.rs
+  cp "$H/guard.lock" Cargo.lock
+  cat >> crates/atomic/Cargo.toml <<'GUARD'
+
+[dev-dependencies]
+serde = {version = "=1.0.230", features = ["derive"]}
+serde_json = "=1.0.154"
+
+[[test]]
+name = "t16_guard"
+path = "tests/t16_guard.rs"
+GUARD
+fi
 case "$(uname -s)" in
   Darwin)
     [[ "$(uname -m)" == arm64 ]] || exit 2
@@ -45,4 +60,8 @@ fi
 C=("${I[@]}" env -i PATH="$RUST_BIN:/usr/bin:/bin" HOME="$OUT/tmp" TMPDIR="$OUT/tmp" CARGO_HOME="$CACHE" CARGO_TARGET_DIR="$OUT/target" "$RUST_BIN/cargo")
 "${C[@]}" tree --offline
 shasum -a 256 Cargo.lock LICENSE-MIT LICENSE-APACHE NOTICE
-"${C[@]}" test -p craft-atomic --release --locked --offline --test t16_snapshot -- --nocapture
+if [[ "$mode" == 1 ]]; then
+  "${C[@]}" test -p craft-atomic --release --locked --offline --test t16_guard -- --nocapture
+else
+  "${C[@]}" test -p craft-atomic --release --locked --offline --test t16_snapshot -- --nocapture
+fi
