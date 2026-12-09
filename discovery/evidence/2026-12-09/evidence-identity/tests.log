@@ -1,0 +1,115 @@
+warning: unused field `rust-version` in `workspace.package`
+ --> Cargo.toml:8:1
+  |
+8 | rust-version = "1.97"
+  | ^^^^^^^^^^^^
+  |
+  = note: `cargo::unused_workspace_package_fields` is set to `warn` by default
+help: consider removing the field `workspace.package.rust-version`
+warning: unused field `repository` in `workspace.package`
+ --> Cargo.toml:9:1
+  |
+9 | repository = "https://github.com/storytold/craft-anything"
+  | ^^^^^^^^^^
+  |
+help: consider removing the field `workspace.package.repository`
+warning: workspace (manifest) generated 2 warnings
+   Compiling proc-macro2 v1.0.107
+   Compiling version_check v0.9.5
+   Compiling unicode-ident v1.0.27
+   Compiling quote v1.0.47
+   Compiling typenum v1.20.1
+   Compiling serde_core v1.0.230
+   Compiling zmij v1.0.23
+   Compiling serde v1.0.230
+   Compiling thiserror v2.0.21
+   Compiling serde_json v1.0.154
+   Compiling itoa v1.0.18
+   Compiling memchr v2.8.3
+   Compiling cpufeatures v0.2.17
+   Compiling cfg-if v1.0.5
+   Compiling generic-array v0.14.7
+   Compiling hex v0.4.3
+   Compiling syn v3.0.9
+   Compiling block-buffer v0.10.4
+   Compiling crypto-common v0.1.7
+   Compiling digest v0.10.7
+   Compiling sha2 v0.10.9
+   Compiling serde_derive v1.0.230
+   Compiling thiserror-impl v2.0.21
+   Compiling craft-anything-evidence v0.7.0 (isolated workspace)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 5.05s
+     Running tests/r33_identity.rs (isolated workspace)
+
+running 5 tests
+test hash_microbench ... ignored, release microbenchmark
+test integral_float_remains_distinct_in_source_canonical_text ... ok
+test id_covers_result_but_not_display_name_or_content_flag ... ok
+test utf16_sort_escapes_and_hash_match_an_independent_node_oracle_where_expected ... ok
+test the_source_serializer_is_bounded_and_not_a_lossless_deep_representation ... ok
+
+test result: ok. 4 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+warning: unused field `rust-version` in `workspace.package`
+ --> Cargo.toml:8:1
+  |
+8 | rust-version = "1.97"
+  | ^^^^^^^^^^^^
+  |
+  = note: `cargo::unused_workspace_package_fields` is set to `warn` by default
+help: consider removing the field `workspace.package.rust-version`
+warning: unused field `repository` in `workspace.package`
+ --> Cargo.toml:9:1
+  |
+9 | repository = "https://github.com/storytold/craft-anything"
+  | ^^^^^^^^^^
+  |
+help: consider removing the field `workspace.package.repository`
+warning: workspace (manifest) generated 2 warnings
+   Compiling proc-macro2 v1.0.107
+   Compiling version_check v0.9.5
+   Compiling unicode-ident v1.0.27
+   Compiling quote v1.0.47
+   Compiling typenum v1.20.1
+   Compiling serde_core v1.0.230
+   Compiling zmij v1.0.23
+   Compiling serde v1.0.230
+   Compiling thiserror v2.0.21
+   Compiling serde_json v1.0.154
+   Compiling itoa v1.0.18
+   Compiling memchr v2.8.3
+   Compiling cpufeatures v0.2.17
+   Compiling cfg-if v1.0.5
+   Compiling hex v0.4.3
+   Compiling generic-array v0.14.7
+   Compiling syn v3.0.9
+   Compiling block-buffer v0.10.4
+   Compiling crypto-common v0.1.7
+   Compiling digest v0.10.7
+   Compiling sha2 v0.10.9
+   Compiling serde_derive v1.0.230
+   Compiling thiserror-impl v2.0.21
+   Compiling craft-anything-evidence v0.7.0 (isolated workspace)
+    Finished `release` profile [optimized] target(s) in 5.32s
+     Running tests/r33_identity.rs (isolated workspace)
+
+running 1 test
+small: canonical_plus_sha256_median_ns=360
+unicode_16KiB: canonical_plus_sha256_median_ns=36780
+test hash_microbench ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 4 filtered out; finished in 0.08s
+
+test_craft_order_and_target_taint (test_evidence_import.EvidenceTests.test_craft_order_and_target_taint) ... ok
+test_fail_closed (test_evidence_import.EvidenceTests.test_fail_closed) ... ok
+test_portable_rea_static_profile_can_be_null (test_evidence_import.EvidenceTests.test_portable_rea_static_profile_can_be_null) ... ok
+test_rea_raw_and_envelope_identity (test_evidence_import.EvidenceTests.test_rea_raw_and_envelope_identity) ... ok
+test_boundaries_fail_before_admission (test_identity_import.IdentityTests.test_boundaries_fail_before_admission) ... ok
+test_full_r33_envelope_tracks_excluded_source_metadata (test_identity_import.IdentityTests.test_full_r33_envelope_tracks_excluded_source_metadata) ... ok
+test_raw_digest_and_normalized_digest_are_not_aliases (test_identity_import.IdentityTests.test_raw_digest_and_normalized_digest_are_not_aliases) ... ok
+test_source_reference_cannot_bridge_source_namespaces (test_identity_import.IdentityTests.test_source_reference_cannot_bridge_source_namespaces) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.004s
+
+OK

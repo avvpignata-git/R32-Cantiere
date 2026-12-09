@@ -2,6 +2,7 @@
 import argparse
 import hashlib
 import json
+import math
 from pathlib import Path
 
 MAX_BYTES=1_048_576
@@ -11,9 +12,18 @@ PIN={
     "craft-anything":"214a5491f50eb2a5af3cb026bff88ed71fb0d979",
 }
 
+def _unicode_scalar_string(value):
+    # JSON escape syntax alone does not guarantee interoperable Unicode.
+    if not value.isascii():
+        try:
+            value.encode("utf-8")
+        except UnicodeEncodeError as err:
+            raise ValueError("Unpaired surrogate in evidence") from err
+
 def _pairs(pairs):
     out={}
     for key,value in pairs:
+        _unicode_scalar_string(key)
         if key in out:
             raise ValueError("Duplicate JSON key")
         out[key]=value
@@ -32,6 +42,10 @@ def read(data):
             value,depth=pending.pop()
             if depth>MAX_DEPTH:
                 raise ValueError("Payload too deep")
+            if isinstance(value,float) and not math.isfinite(value):
+                raise ValueError("Non-finite number")
+            if isinstance(value,str):
+                _unicode_scalar_string(value)
             if isinstance(value,dict):
                 pending.extend((v,depth+1) for v in value.values())
             elif isinstance(value,list):

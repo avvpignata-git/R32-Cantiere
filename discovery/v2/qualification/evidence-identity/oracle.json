@@ -1,0 +1,58 @@
+[
+  {
+    "name": "unicode-ordered",
+    "input": "{\"a\":3,\"𐀀\":2,\"\":1}",
+    "matches": true,
+    "serialized": "{\"a\":3,\"𐀀\":2,\"\":1}",
+    "sha256": "e7286ce065b2cc74ec502be56a09b4210f1533604cb4929d1ca01559ef1b8b76"
+  },
+  {
+    "name": "unicode-reordered",
+    "input": "{\"\":1,\"a\":3,\"𐀀\":2}",
+    "matches": true,
+    "serialized": "{\"a\":3,\"𐀀\":2,\"\":1}",
+    "sha256": "e7286ce065b2cc74ec502be56a09b4210f1533604cb4929d1ca01559ef1b8b76"
+  },
+  {
+    "name": "array-order",
+    "input": "{\"b\":[3,1,2],\"a\":true}",
+    "matches": true,
+    "serialized": "{\"a\":true,\"b\":[3,1,2]}",
+    "sha256": "354466254cc4e943a3398532bae8ecbd05dd622c46d3f745842552f51961c855"
+  },
+  {
+    "name": "array-reordered",
+    "input": "{\"b\":[1,2,3],\"a\":true}",
+    "matches": true,
+    "serialized": "{\"a\":true,\"b\":[1,2,3]}",
+    "sha256": "65bdc527a36773aa79e7697533d84311d7bd5559e225e64e932c64af4215ed3e"
+  },
+  {
+    "name": "integer-like-keys",
+    "input": "{\"2\":2,\"10\":10,\"1\":1}",
+    "matches": true,
+    "serialized": "{\"1\":1,\"10\":10,\"2\":2}",
+    "sha256": "c275fda38f0b687f7087b787ccd45762b4b2d2f423285407dd864feb1cf73635"
+  },
+  {
+    "name": "strings-and-controls",
+    "input": "{\"ñ\":\"🧪\",\"u\":\"line\\n\\u0001\\\\\\\"\"}",
+    "matches": true,
+    "serialized": "{\"u\":\"line\\n\\u0001\\\\\\\"\",\"ñ\":\"🧪\"}",
+    "sha256": "dbd34c312aab4ce0e8c8137c2b58f1959bda7bfef36662bbb00f2b723fb2458f"
+  },
+  {
+    "name": "whole-int",
+    "input": "{\"n\":1}",
+    "matches": true,
+    "serialized": "{\"n\":1}",
+    "sha256": "2bfd14f43d17fc7cea24e0917a8879b4b2f880b8baeec1b9d90fbaad655e71bd"
+  },
+  {
+    "name": "whole-float",
+    "input": "{\"n\":1.0}",
+    "matches": false,
+    "serialized": "{\"n\":1}",
+    "sha256": "2bfd14f43d17fc7cea24e0917a8879b4b2f880b8baeec1b9d90fbaad655e71bd"
+  }
+]
