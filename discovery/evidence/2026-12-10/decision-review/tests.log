@@ -1,0 +1,12 @@
+test_cross_project_and_outdated_context (test_decision_review.ReviewTests.test_cross_project_and_outdated_context) ... ok
+test_duplicate_or_missing_decision_stops (test_decision_review.ReviewTests.test_duplicate_or_missing_decision_stops) ... ok
+test_invalid_claims_emit_no_model_text (test_decision_review.ReviewTests.test_invalid_claims_emit_no_model_text) ... ok
+test_new_id_cannot_be_substituted (test_decision_review.ReviewTests.test_new_id_cannot_be_substituted) ... ok
+test_no_local_source_or_wrong_local_digest (test_decision_review.ReviewTests.test_no_local_source_or_wrong_local_digest) ... ok
+test_resume_between_two_processes_without_rewriting (test_decision_review.ReviewTests.test_resume_between_two_processes_without_rewriting) ... ok
+test_text_or_permission_is_not_an_acknowledgment (test_decision_review.ReviewTests.test_text_or_permission_is_not_an_acknowledgment) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 1.029s
+
+OK

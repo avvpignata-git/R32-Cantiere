@@ -1,0 +1,6 @@
+test_required_is_never_silently_removed (test_context_budget.BudgetTests.test_required_is_never_silently_removed) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.001s
+
+OK
