@@ -35,10 +35,10 @@ def render(frame):
              'article{border-top:1px solid #ccc;padding-bottom:1rem}a{color:#145c63}nav a{margin-right:1rem}'
              'article:target{outline:2px solid #145c63;outline-offset:.4rem}</style>',
              f'<main><h1>{title}</h1>', '<nav aria-label="Sezioni">']
-    parts.extend(f'<a href="#section-{kind}">{label}</a>' for kind, label in SECTIONS.items())
+    parts.extend(f'<a href="#section:{kind}">{label}</a>' for kind, label in SECTIONS.items())
     parts.append('</nav>')
     for kind, label in SECTIONS.items():
-        parts.append(f'<section id="section-{kind}"><h2>{label}</h2>')
+        parts.append(f'<section id="section:{kind}"><h2>{label}</h2>')
         for entry in entries:
             if entry["kind"] != kind:
                 continue
