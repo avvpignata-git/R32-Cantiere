@@ -1,0 +1,20 @@
+   Compiling proc-macro2 v1.0.107
+   Compiling quote v1.0.47
+   Compiling unicode-ident v1.0.26
+   Compiling serde_core v1.0.229
+   Compiling zmij v1.0.23
+   Compiling serde_json v1.0.154
+   Compiling serde v1.0.229
+   Compiling itoa v1.0.18
+   Compiling memchr v2.8.3
+   Compiling craft-atomic v0.1.0 (<workspace>/work/snapshot-t16/guard/crates/atomic)
+   Compiling syn v3.0.6
+   Compiling serde_derive v1.0.229
+    Finished `release` profile [optimized] target(s) in 5.00s
+     Running tests/t16_guard.rs (target/release/build/craft-atomic/6a981224436dba0d/out/t16_guard-6a981224436dba0d)
+
+running 1 test
+test rejects_bad_snapshots_without_replacing_last_valid_one ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+

@@ -1,0 +1,13 @@
+2026-12-09T07:08:10.6309420Z info: syncing channel updates for 1.100.1-aarch64-apple-darwin
+2026-12-09T07:08:15.9471960Z   1.100.1-aarch64-apple-darwin installed - rustc 1.100.1 (20ddd0171 2026-11-25)
+2026-12-09T07:08:16.0344800Z Darwin arm64
+2026-12-09T07:08:16.0505570Z host: aarch64-apple-darwin
+2026-12-09T07:08:16.5667380Z 319a7a7ad84fadbfe09571adc39646f0b4b074bde82a5b232159821cfb39fe2b  Cargo.lock
+2026-12-09T07:08:16.5668100Z 2f42c0cafc8ad394d91373fe1f342aee5453850b151a51405c68cae9ada86d26  LICENSE-MIT
+2026-12-09T07:08:16.5668560Z 0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594  LICENSE-APACHE
+2026-12-09T07:08:16.5669290Z f901fff94e8db7ffe2a80534643a72e1f51904a00ced2f809d68fac197f915d2  NOTICE
+2026-12-09T07:08:21.3419000Z test child_staged_snapshot ... ok
+2026-12-09T07:08:21.3640770Z test readers_only_see_complete_snapshot_and_open_reader_keeps_old_generation ... ok
+2026-12-09T07:08:21.4107610Z stale_staging_files_removed=1
+2026-12-09T07:08:21.4121470Z test forced_process_exit_before_rename_keeps_previous_generation ... ok
+2026-12-09T07:08:21.4122820Z test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.07s
