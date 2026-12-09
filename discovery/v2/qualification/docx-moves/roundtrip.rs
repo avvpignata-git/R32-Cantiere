@@ -17,7 +17,9 @@ fn roundtrip() {
         fixtures.push(input);
     }
     let iterations=100;
-    for _ in 0..5 {
+    let batches = env::var("T16_BATCHES").ok().and_then(|v| v.parse::<usize>().ok()).unwrap_or(5);
+    assert!((1..=10).contains(&batches));
+    for _ in 0..batches {
         let start=Instant::now();
         for _ in 0..iterations {
             for input in &fixtures {

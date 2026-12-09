@@ -1,0 +1,586 @@
+[
+  {
+    "fixture": "body",
+    "cycle": 1,
+    "matches_fork_normalized_xml": true,
+    "differs_from_baseline_normalized_xml": true,
+    "observed": [
+      {
+        "moveFromRangeStart": [
+          [
+            "1",
+            "move1"
+          ]
+        ],
+        "text": [
+          [
+            "moveFrom",
+            "Body moved",
+            "Synthetic",
+            "2026-01-02T03:04:05Z"
+          ],
+          [
+            null,
+            "Separator",
+            null,
+            null
+          ],
+          [
+            "moveTo",
+            "Body moved",
+            "Synthetic",
+            "2026-01-02T03:04:05Z"
+          ]
+        ],
+        "moveFromRangeEnd": [
+          [
+            "1",
+            null
+          ]
+        ],
+        "moveToRangeStart": [
+          [
+            "3",
+            "move1"
+          ]
+        ],
+        "moveToRangeEnd": [
+          [
+            "3",
+            null
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "fixture": "body",
+    "cycle": 2,
+    "matches_fork_normalized_xml": true,
+    "differs_from_baseline_normalized_xml": true,
+    "observed": [
+      {
+        "moveFromRangeStart": [
+          [
+            "1",
+            "move1"
+          ]
+        ],
+        "text": [
+          [
+            "moveFrom",
+            "Body moved",
+            "Synthetic",
+            "2026-01-02T03:04:05Z"
+          ],
+          [
+            null,
+            "Separator",
+            null,
+            null
+          ],
+          [
+            "moveTo",
+            "Body moved",
+            "Synthetic",
+            "2026-01-02T03:04:05Z"
+          ]
+        ],
+        "moveFromRangeEnd": [
+          [
+            "1",
+            null
+          ]
+        ],
+        "moveToRangeStart": [
+          [
+            "3",
+            "move1"
+          ]
+        ],
+        "moveToRangeEnd": [
+          [
+            "3",
+            null
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "fixture": "textbox",
+    "cycle": 1,
+    "matches_fork_normalized_xml": true,
+    "differs_from_baseline_normalized_xml": true,
+    "observed": [
+      {
+        "text": [
+          [
+            null,
+            "Body anchor",
+            null,
+            null
+          ]
+        ]
+      },
+      {
+        "moveFromRangeStart": [
+          [
+            "1",
+            "move1"
+          ]
+        ],
+        "text": [
+          [
+            "moveFrom",
+            "Box moved",
+            "Synthetic",
+            "2026-01-02T03:04:05Z"
+          ],
+          [
+            null,
+            "Separator",
+            null,
+            null
+          ],
+          [
+            "moveTo",
+            "Box moved",
+            "Synthetic",
+            "2026-01-02T03:04:05Z"
+          ]
+        ],
+        "moveFromRangeEnd": [
+          [
+            "1",
+            null
+          ]
+        ],
+        "moveToRangeStart": [
+          [
+            "3",
+            "move1"
+          ]
+        ],
+        "moveToRangeEnd": [
+          [
+            "3",
+            null
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "fixture": "textbox",
+    "cycle": 2,
+    "matches_fork_normalized_xml": true,
+    "differs_from_baseline_normalized_xml": true,
+    "observed": [
+      {
+        "text": [
+          [
+            null,
+            "Body anchor",
+            null,
+            null
+          ]
+        ]
+      },
+      {
+        "moveFromRangeStart": [
+          [
+            "1",
+            "move1"
+          ]
+        ],
+        "text": [
+          [
+            "moveFrom",
+            "Box moved",
+            "Synthetic",
+            "2026-01-02T03:04:05Z"
+          ],
+          [
+            null,
+            "Separator",
+            null,
+            null
+          ],
+          [
+            "moveTo",
+            "Box moved",
+            "Synthetic",
+            "2026-01-02T03:04:05Z"
+          ]
+        ],
+        "moveFromRangeEnd": [
+          [
+            "1",
+            null
+          ]
+        ],
+        "moveToRangeStart": [
+          [
+            "3",
+            "move1"
+          ]
+        ],
+        "moveToRangeEnd": [
+          [
+            "3",
+            null
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "fixture": "parallel",
+    "cycle": 1,
+    "matches_fork_normalized_xml": true,
+    "differs_from_baseline_normalized_xml": true,
+    "observed": [
+      {
+        "moveFromRangeStart": [
+          [
+            "1",
+            "move1"
+          ]
+        ],
+        "text": [
+          [
+            "moveFrom",
+            "Identical text",
+            "Synthetic",
+            "2026-01-02T03:04:05Z"
+          ],
+          [
+            "moveTo",
+            "Identical text",
+            "Synthetic",
+            "2026-01-02T03:04:05Z"
+          ]
+        ],
+        "moveFromRangeEnd": [
+          [
+            "1",
+            null
+          ]
+        ],
+        "moveToRangeStart": [
+          [
+            "7",
+            "move1"
+          ]
+        ],
+        "moveToRangeEnd": [
+          [
+            "7",
+            null
+          ]
+        ]
+      },
+      {
+        "moveFromRangeStart": [
+          [
+            "3",
+            "move2"
+          ]
+        ],
+        "text": [
+          [
+            "moveFrom",
+            "Identical text",
+            "Synthetic",
+            "2026-01-02T03:04:05Z"
+          ],
+          [
+            null,
+            "Separator",
+            null,
+            null
+          ],
+          [
+            "moveTo",
+            "Identical text",
+            "Synthetic",
+            "2026-01-02T03:04:05Z"
+          ]
+        ],
+        "moveFromRangeEnd": [
+          [
+            "3",
+            null
+          ]
+        ],
+        "moveToRangeStart": [
+          [
+            "5",
+            "move2"
+          ]
+        ],
+        "moveToRangeEnd": [
+          [
+            "5",
+            null
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "fixture": "parallel",
+    "cycle": 2,
+    "matches_fork_normalized_xml": true,
+    "differs_from_baseline_normalized_xml": true,
+    "observed": [
+      {
+        "moveFromRangeStart": [
+          [
+            "1",
+            "move1"
+          ]
+        ],
+        "text": [
+          [
+            "moveFrom",
+            "Identical text",
+            "Synthetic",
+            "2026-01-02T03:04:05Z"
+          ],
+          [
+            "moveTo",
+            "Identical text",
+            "Synthetic",
+            "2026-01-02T03:04:05Z"
+          ]
+        ],
+        "moveFromRangeEnd": [
+          [
+            "1",
+            null
+          ]
+        ],
+        "moveToRangeStart": [
+          [
+            "7",
+            "move1"
+          ]
+        ],
+        "moveToRangeEnd": [
+          [
+            "7",
+            null
+          ]
+        ]
+      },
+      {
+        "moveFromRangeStart": [
+          [
+            "3",
+            "move2"
+          ]
+        ],
+        "text": [
+          [
+            "moveFrom",
+            "Identical text",
+            "Synthetic",
+            "2026-01-02T03:04:05Z"
+          ],
+          [
+            null,
+            "Separator",
+            null,
+            null
+          ],
+          [
+            "moveTo",
+            "Identical text",
+            "Synthetic",
+            "2026-01-02T03:04:05Z"
+          ]
+        ],
+        "moveFromRangeEnd": [
+          [
+            "3",
+            null
+          ]
+        ],
+        "moveToRangeStart": [
+          [
+            "5",
+            "move2"
+          ]
+        ],
+        "moveToRangeEnd": [
+          [
+            "5",
+            null
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "fixture": "cross_unmarked",
+    "cycle": 1,
+    "matches_fork_normalized_xml": true,
+    "differs_from_baseline_normalized_xml": false,
+    "observed": [
+      {
+        "text": [
+          [
+            "del",
+            "Same cross text",
+            "Synthetic",
+            "2026-01-02T03:04:05Z"
+          ]
+        ]
+      },
+      {
+        "text": [
+          [
+            "ins",
+            "Same cross text",
+            "Synthetic",
+            "2026-01-02T03:04:05Z"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "fixture": "cross_unmarked",
+    "cycle": 2,
+    "matches_fork_normalized_xml": true,
+    "differs_from_baseline_normalized_xml": false,
+    "observed": [
+      {
+        "text": [
+          [
+            "del",
+            "Same cross text",
+            "Synthetic",
+            "2026-01-02T03:04:05Z"
+          ]
+        ]
+      },
+      {
+        "text": [
+          [
+            "ins",
+            "Same cross text",
+            "Synthetic",
+            "2026-01-02T03:04:05Z"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "fixture": "cross_named",
+    "cycle": 1,
+    "matches_fork_normalized_xml": true,
+    "differs_from_baseline_normalized_xml": false,
+    "observed": [
+      {
+        "moveFromRangeStart": [
+          [
+            "1",
+            "CrossExplicit"
+          ]
+        ],
+        "text": [
+          [
+            "moveFrom",
+            "Explicit cross text",
+            "Synthetic",
+            "2026-01-02T03:04:05Z"
+          ]
+        ],
+        "moveFromRangeEnd": [
+          [
+            "1",
+            null
+          ]
+        ]
+      },
+      {
+        "moveToRangeStart": [
+          [
+            "3",
+            "CrossExplicit"
+          ]
+        ],
+        "text": [
+          [
+            "moveTo",
+            "Explicit cross text",
+            "Synthetic",
+            "2026-01-02T03:04:05Z"
+          ]
+        ],
+        "moveToRangeEnd": [
+          [
+            "3",
+            null
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "fixture": "cross_named",
+    "cycle": 2,
+    "matches_fork_normalized_xml": true,
+    "differs_from_baseline_normalized_xml": false,
+    "observed": [
+      {
+        "moveFromRangeStart": [
+          [
+            "1",
+            "CrossExplicit"
+          ]
+        ],
+        "text": [
+          [
+            "moveFrom",
+            "Explicit cross text",
+            "Synthetic",
+            "2026-01-02T03:04:05Z"
+          ]
+        ],
+        "moveFromRangeEnd": [
+          [
+            "1",
+            null
+          ]
+        ]
+      },
+      {
+        "moveToRangeStart": [
+          [
+            "3",
+            "CrossExplicit"
+          ]
+        ],
+        "text": [
+          [
+            "moveTo",
+            "Explicit cross text",
+            "Synthetic",
+            "2026-01-02T03:04:05Z"
+          ]
+        ],
+        "moveToRangeEnd": [
+          [
+            "3",
+            null
+          ]
+        ]
+      }
+    ]
+  }
+]

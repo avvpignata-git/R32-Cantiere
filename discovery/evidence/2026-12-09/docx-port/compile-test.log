@@ -1,0 +1,79 @@
+   Compiling proc-macro2 v1.0.107
+   Compiling unicode-ident v1.0.26
+   Compiling quote v1.0.47
+   Compiling memchr v2.8.3
+   Compiling typenum v1.20.1
+   Compiling cfg-if v1.0.5
+   Compiling serde_core v1.0.229
+   Compiling thiserror v2.0.21
+   Compiling libc v0.2.190
+   Compiling serde v1.0.229
+   Compiling crc32fast v1.5.2
+   Compiling cmov v0.5.4
+   Compiling simd-adler32 v0.3.10
+   Compiling autocfg v1.5.1
+   Compiling const-oid v0.10.3
+   Compiling ctutils v0.4.8
+   Compiling quick-xml v0.41.0
+   Compiling getrandom v0.4.3
+   Compiling adler2 v2.0.1
+   Compiling miniz_oxide v0.9.1
+   Compiling num-traits v0.2.19
+   Compiling syn v3.0.6
+   Compiling hybrid-array v0.4.15
+   Compiling hashbrown v0.17.1
+   Compiling cpufeatures v0.3.1
+   Compiling zmij v1.0.23
+   Compiling equivalent v1.0.2
+   Compiling flate2 v1.1.10
+   Compiling crypto-common v0.2.2
+   Compiling block-buffer v0.12.1
+   Compiling inout v0.2.6
+   Compiling log v0.4.34
+   Compiling typed-path v0.13.0
+   Compiling getrandom v0.3.4
+   Compiling indexmap v2.14.2
+   Compiling arrayvec v0.7.8
+   Compiling serde_json v1.0.154
+   Compiling polycool v0.4.0
+   Compiling digest v0.11.3
+   Compiling cipher v0.5.2
+   Compiling roxmltree v0.21.2
+   Compiling base64 v0.23.1
+   Compiling itoa v1.0.18
+   Compiling zip v9.1.3
+   Compiling cpubits v0.1.1
+   Compiling smallvec v1.16.2
+   Compiling aes v0.9.4
+   Compiling chrono v0.4.45
+   Compiling thiserror-impl v2.0.21
+   Compiling serde_derive v1.0.229
+   Compiling kurbo v0.13.1
+   Compiling hmac v0.13.0
+   Compiling sha1 v0.11.0
+   Compiling sha2 v0.11.1
+   Compiling craft-cfb v0.1.0 (<workspace>/work/docx-moves/port/trial/crates/cfb)
+   Compiling zeroize v1.9.1
+   Compiling craft-zip v0.1.0 (<workspace>/work/docx-moves/port/trial/crates/zip)
+   Compiling unicode-segmentation v1.13.3
+   Compiling unicode-bidi v0.3.18
+   Compiling craft-xml v0.1.0 (<workspace>/work/docx-moves/port/trial/crates/xml)
+   Compiling craft-math v0.1.0 (<workspace>/work/docx-moves/port/trial/crates/math)
+   Compiling craft-drawingml v0.1.0 (<workspace>/work/docx-moves/port/trial/crates/drawingml)
+   Compiling craft-opc v0.1.0 (<workspace>/work/docx-moves/port/trial/crates/opc)
+   Compiling craft-offcrypto v0.1.0 (<workspace>/work/docx-moves/port/trial/crates/offcrypto)
+   Compiling craft-wordmodel v0.1.0 (<workspace>/work/docx-moves/port/trial/crates/wordmodel)
+   Compiling craft-docx v0.1.0 (<workspace>/work/docx-moves/port/trial/crates/docx)
+    Finished `release` profile [optimized] target(s) in 28.04s
+     Running tests/t16_moves.rs (../isolated-target/release/build/craft-docx/15e40a80b034b32a/out/t16_moves-15e40a80b034b32a)
+
+running 1 test
+roundtrip_n=500 wall_ns=974548746
+roundtrip_n=500 wall_ns=1063780621
+roundtrip_n=500 wall_ns=958855570
+roundtrip_n=500 wall_ns=1081738984
+roundtrip_n=500 wall_ns=969085105
+test roundtrip ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 5.07s
+
