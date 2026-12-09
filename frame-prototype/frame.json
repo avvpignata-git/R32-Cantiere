@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1-prototype",
+  "case_id": "synthetic-01",
+  "title": "Consegna del campione",
+  "entries": [
+    {
+      "id": "event-receipt",
+      "kind": "event",
+      "label": "Ricezione del campione",
+      "text": "Il registro sintetico indica la ricezione il 12 marzo.",
+      "links": [
+        "issue-delivery",
+        "source-register"
+      ]
+    },
+    {
+      "id": "issue-delivery",
+      "kind": "issue",
+      "label": "Data della consegna",
+      "text": "Verificare il collegamento tra registrazione e consegna.",
+      "links": [
+        "source-register"
+      ]
+    },
+    {
+      "id": "source-register",
+      "kind": "source",
+      "label": "Registro dimostrativo",
+      "text": "12 marzo · Campione ricevuto.",
+      "locator": "Riga 1",
+      "revision": "synthetic-v1",
+      "links": []
+    }
+  ]
+}
