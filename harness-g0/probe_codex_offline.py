@@ -18,6 +18,7 @@ def main():
          "params": {"clientInfo": {"name": "r33_g0", "version": "0.1.0"}}},
         {"method": "initialized"},
         {"id": 2, "method": "account/read", "params": {"refreshToken": False}},
+        {"id": 3, "method": "account/rateLimits/read"},
     ]
     with TemporaryDirectory() as profile:
         env = {key: os.environ[key] for key in ("PATH", "LANG", "SYSTEMROOT")
@@ -55,7 +56,12 @@ def main():
     account = replies.get(2, {}).get("result", {})
     if "result" not in replies.get(1, {}) or "account" not in account or account["account"] is not None:
         raise SystemExit("Unexpected handshake or account state.")
-    print("Handshake verified; empty profile; model and quota untested.")
+    quota_reply = replies.get(3, {})
+    quota_error = quota_reply.get("error", {})
+    if ("result" in quota_reply or quota_error.get("code") != -32600
+            or "authentication required" not in quota_error.get("message", "").lower()):
+        raise SystemExit("Unexpected response to unauthenticated quota read.")
+    print("Handshake verified; quota read requires authentication; no model call.")
 
 
 if __name__ == "__main__":
