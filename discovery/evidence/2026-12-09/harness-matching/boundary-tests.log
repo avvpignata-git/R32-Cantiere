@@ -1,0 +1,8 @@
+test_duplicate_id_cannot_be_chosen_by_order (test_identity_boundary.BoundaryTests.test_duplicate_id_cannot_be_chosen_by_order) ... ok
+test_exact_id_survives_reordering (test_identity_boundary.BoundaryTests.test_exact_id_survives_reordering) ... ok
+test_other_ids_do_not_replace_missing_decision (test_identity_boundary.BoundaryTests.test_other_ids_do_not_replace_missing_decision) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+OK
