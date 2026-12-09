@@ -1,0 +1,13 @@
+test_bad_fixtures_never_reach_runner (test_admitted_offline_probe.LaunchTests.test_bad_fixtures_never_reach_runner) ... ok
+test_exact_bytes_and_fixed_command_forwarded_once (test_admitted_offline_probe.LaunchTests.test_exact_bytes_and_fixed_command_forwarded_once) ... ok
+test_extras_and_route_overrides_never_reach_runner (test_admitted_offline_probe.LaunchTests.test_extras_and_route_overrides_never_reach_runner) ... ok
+test_incomplete_or_conflicting_permissions_never_reach_runner (test_admitted_offline_probe.LaunchTests.test_incomplete_or_conflicting_permissions_never_reach_runner) ... ok
+test_credit_switch_never_coerced (test_synthetic_profile_gate.GuardTests.test_credit_switch_never_coerced) ... ok
+test_duplicates_and_provider_override (test_synthetic_profile_gate.GuardTests.test_duplicates_and_provider_override) ... ok
+test_exact_fixture (test_synthetic_profile_gate.GuardTests.test_exact_fixture) ... ok
+test_permissions_are_fail_closed (test_synthetic_profile_gate.GuardTests.test_permissions_are_fail_closed) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.002s
+
+OK
