@@ -1,0 +1,22 @@
+   Compiling craft-xml v0.1.0 (<workspace>/work/docx-moves/fresh/fork/crates/xml)
+   Compiling craft-zip v0.1.0 (<workspace>/work/docx-moves/fresh/fork/crates/zip)
+   Compiling craft-cfb v0.1.0 (<workspace>/work/docx-moves/fresh/fork/crates/cfb)
+   Compiling craft-math v0.1.0 (<workspace>/work/docx-moves/fresh/fork/crates/math)
+   Compiling craft-opc v0.1.0 (<workspace>/work/docx-moves/fresh/fork/crates/opc)
+   Compiling craft-drawingml v0.1.0 (<workspace>/work/docx-moves/fresh/fork/crates/drawingml)
+   Compiling craft-offcrypto v0.1.0 (<workspace>/work/docx-moves/fresh/fork/crates/offcrypto)
+   Compiling craft-wordmodel v0.1.0 (<workspace>/work/docx-moves/fresh/fork/crates/wordmodel)
+   Compiling craft-docx v0.1.0 (<workspace>/work/docx-moves/fresh/fork/crates/docx)
+    Finished `release` profile [optimized] target(s) in 22.00s
+     Running tests/t16_moves.rs (<workspace>/work/qualification-docx/target/release/build/craft-docx/15e40a80b034b32a/out/t16_moves-15e40a80b034b32a)
+
+running 1 test
+roundtrip_n=500 wall_ns=1161944740
+roundtrip_n=500 wall_ns=939992532
+roundtrip_n=500 wall_ns=1140127015
+roundtrip_n=500 wall_ns=923155383
+roundtrip_n=500 wall_ns=1070804188
+test roundtrip ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 5.25s
+

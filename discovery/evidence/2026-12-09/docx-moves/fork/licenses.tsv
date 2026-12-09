@@ -1,0 +1,66 @@
+adler2	2.0.1	0BSD OR MIT OR Apache-2.0		crates.io
+aes	0.9.4	MIT OR Apache-2.0		crates.io
+arrayvec	0.7.8	MIT OR Apache-2.0		crates.io
+autocfg	1.5.1	Apache-2.0 OR MIT		crates.io
+base64	0.23.1	MIT OR Apache-2.0		crates.io
+block-buffer	0.12.1	MIT OR Apache-2.0		crates.io
+cfg-if	1.0.5	MIT OR Apache-2.0		crates.io
+chrono	0.4.45	MIT OR Apache-2.0		crates.io
+cipher	0.5.2	MIT OR Apache-2.0		crates.io
+cmov	0.5.4	Apache-2.0 OR MIT		crates.io
+const-oid	0.10.3	Apache-2.0 OR MIT		crates.io
+cpubits	0.1.1	MIT OR Apache-2.0		crates.io
+cpufeatures	0.3.1	MIT OR Apache-2.0		crates.io
+craft-cfb	0.1.0	MIT OR Apache-2.0		public git pin
+craft-docx	0.1.0	MIT OR Apache-2.0		public git pin
+craft-drawingml	0.1.0	MIT OR Apache-2.0		public git pin
+craft-math	0.1.0	MIT OR Apache-2.0		public git pin
+craft-offcrypto	0.1.0	MIT OR Apache-2.0		public git pin
+craft-opc	0.1.0	MIT OR Apache-2.0		public git pin
+craft-wordmodel	0.1.0	MIT OR Apache-2.0		public git pin
+craft-xml	0.1.0	MIT OR Apache-2.0		public git pin
+craft-zip	0.1.0	MIT OR Apache-2.0		public git pin
+crc32fast	1.5.2	MIT OR Apache-2.0		crates.io
+crypto-common	0.2.2	MIT OR Apache-2.0		crates.io
+ctutils	0.4.8	Apache-2.0 OR MIT		crates.io
+digest	0.11.3	MIT OR Apache-2.0		crates.io
+equivalent	1.0.2	Apache-2.0 OR MIT		crates.io
+flate2	1.1.10	MIT OR Apache-2.0		crates.io
+getrandom	0.3.4	MIT OR Apache-2.0		crates.io
+getrandom	0.4.3	MIT OR Apache-2.0		crates.io
+hashbrown	0.17.1	MIT OR Apache-2.0		crates.io
+hmac	0.13.0	MIT OR Apache-2.0		crates.io
+hybrid-array	0.4.15	MIT OR Apache-2.0		crates.io
+indexmap	2.14.2	Apache-2.0 OR MIT		crates.io
+inout	0.2.6	MIT OR Apache-2.0		crates.io
+itoa	1.0.18	MIT OR Apache-2.0		crates.io
+kurbo	0.13.1	Apache-2.0 OR MIT		crates.io
+libc	0.2.190	MIT OR Apache-2.0		crates.io
+log	0.4.34	MIT OR Apache-2.0		crates.io
+memchr	2.8.3	Unlicense OR MIT		crates.io
+miniz_oxide	0.9.1	MIT OR Zlib OR Apache-2.0		crates.io
+num-traits	0.2.19	MIT OR Apache-2.0		crates.io
+polycool	0.4.0	MIT OR Apache-2.0		crates.io
+proc-macro2	1.0.107	MIT OR Apache-2.0		crates.io
+quick-xml	0.41.0	MIT		crates.io
+quote	1.0.47	MIT OR Apache-2.0		crates.io
+roxmltree	0.21.2	MIT OR Apache-2.0		crates.io
+serde	1.0.229	MIT OR Apache-2.0		crates.io
+serde_core	1.0.229	MIT OR Apache-2.0		crates.io
+serde_derive	1.0.229	MIT OR Apache-2.0		crates.io
+serde_json	1.0.154	MIT OR Apache-2.0		crates.io
+sha1	0.11.0	MIT OR Apache-2.0		crates.io
+sha2	0.11.1	MIT OR Apache-2.0		crates.io
+simd-adler32	0.3.10	MIT		crates.io
+smallvec	1.16.2	MIT OR Apache-2.0		crates.io
+syn	3.0.6	MIT OR Apache-2.0		crates.io
+thiserror	2.0.21	MIT OR Apache-2.0		crates.io
+thiserror-impl	2.0.21	MIT OR Apache-2.0		crates.io
+typed-path	0.13.0	MIT OR Apache-2.0		crates.io
+typenum	1.20.1	MIT OR Apache-2.0		crates.io
+unicode-bidi	0.3.18	MIT OR Apache-2.0		crates.io
+unicode-ident	1.0.26	(MIT OR Apache-2.0) AND Unicode-3.0		crates.io
+unicode-segmentation	1.13.3	MIT OR Apache-2.0		crates.io
+zeroize	1.9.1	Apache-2.0 OR MIT		crates.io
+zip	9.1.3	MIT		crates.io
+zmij	1.0.23	MIT		crates.io

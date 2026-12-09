@@ -1,0 +1,39 @@
+
+baseline
+body 1 [{'del': 1, 'plain': 1, 'ins': 1}] text+meta=True final=True closed=True alt=True paired_per_story=True paired_whole=True {}
+body 2 [{'del': 1, 'plain': 1, 'ins': 1}] text+meta=True final=True closed=True alt=True paired_per_story=True paired_whole=True {}
+textbox 1 [{'plain': 1}, {'del': 1, 'plain': 1, 'ins': 1}] text+meta=True final=True closed=True alt=True paired_per_story=True paired_whole=True {}
+textbox 2 [{'plain': 1}, {'del': 1, 'plain': 1, 'ins': 1}] text+meta=True final=True closed=True alt=True paired_per_story=True paired_whole=True {}
+parallel 1 [{'del': 1, 'ins': 1}, {'del': 1, 'plain': 1, 'ins': 1}] text+meta=True final=True closed=True alt=True paired_per_story=True paired_whole=True {}
+parallel 2 [{'del': 1, 'ins': 1}, {'del': 1, 'plain': 1, 'ins': 1}] text+meta=True final=True closed=True alt=True paired_per_story=True paired_whole=True {}
+cross_unmarked 1 [{'del': 1}, {'ins': 1}] text+meta=True final=True closed=True alt=True paired_per_story=True paired_whole=True {}
+cross_unmarked 2 [{'del': 1}, {'ins': 1}] text+meta=True final=True closed=True alt=True paired_per_story=True paired_whole=True {}
+cross_named 1 [{'moveFrom': 1}, {'moveTo': 1}] text+meta=True final=True closed=True alt=True paired_per_story=False paired_whole=True {'moveFromRangeStart': [[('1', 'CrossExplicit')], []], 'moveToRangeStart': [[], [('3', 'CrossExplicit')]]}
+cross_named 2 [{'moveFrom': 1}, {'moveTo': 1}] text+meta=True final=True closed=True alt=True paired_per_story=False paired_whole=True {'moveFromRangeStart': [[('1', 'CrossExplicit')], []], 'moveToRangeStart': [[], [('3', 'CrossExplicit')]]}
+us/roundtrip median/min/max: 2350.42 1888.69 2431.68
+
+parent
+body 1 [{'moveFrom': 1, 'plain': 1, 'moveTo': 1}] text+meta=True final=True closed=True alt=True paired_per_story=True paired_whole=True {'moveFromRangeStart': [[('1', 'move1')]], 'moveToRangeStart': [[('3', 'move1')]]}
+body 2 [{'moveFrom': 1, 'plain': 1, 'moveTo': 1}] text+meta=True final=True closed=True alt=True paired_per_story=True paired_whole=True {'moveFromRangeStart': [[('1', 'move1')]], 'moveToRangeStart': [[('3', 'move1')]]}
+textbox 1 [{'plain': 1}, {'del': 1, 'plain': 1, 'ins': 1}] text+meta=True final=True closed=True alt=True paired_per_story=True paired_whole=True {}
+textbox 2 [{'plain': 1}, {'del': 1, 'plain': 1, 'ins': 1}] text+meta=True final=True closed=True alt=True paired_per_story=True paired_whole=True {}
+parallel 1 [{'moveFrom': 1, 'moveTo': 1}, {'del': 1, 'plain': 1, 'ins': 1}] text+meta=True final=True closed=True alt=True paired_per_story=True paired_whole=True {'moveFromRangeStart': [[('1', 'move1')], []], 'moveToRangeStart': [[('5', 'move1')], []]}
+parallel 2 [{'moveFrom': 1, 'moveTo': 1}, {'del': 1, 'plain': 1, 'ins': 1}] text+meta=True final=True closed=True alt=True paired_per_story=True paired_whole=True {'moveFromRangeStart': [[('1', 'move1')], []], 'moveToRangeStart': [[('5', 'move1')], []]}
+cross_unmarked 1 [{'del': 1}, {'ins': 1}] text+meta=True final=True closed=True alt=True paired_per_story=True paired_whole=True {}
+cross_unmarked 2 [{'del': 1}, {'ins': 1}] text+meta=True final=True closed=True alt=True paired_per_story=True paired_whole=True {}
+cross_named 1 [{'moveFrom': 1}, {'moveTo': 1}] text+meta=True final=True closed=True alt=True paired_per_story=False paired_whole=True {'moveFromRangeStart': [[('1', 'CrossExplicit')], []], 'moveToRangeStart': [[], [('3', 'CrossExplicit')]]}
+cross_named 2 [{'moveFrom': 1}, {'moveTo': 1}] text+meta=True final=True closed=True alt=True paired_per_story=False paired_whole=True {'moveFromRangeStart': [[('1', 'CrossExplicit')], []], 'moveToRangeStart': [[], [('3', 'CrossExplicit')]]}
+us/roundtrip median/min/max: 2028.44 1887.4 2320.77
+
+fork
+body 1 [{'moveFrom': 1, 'plain': 1, 'moveTo': 1}] text+meta=True final=True closed=True alt=True paired_per_story=True paired_whole=True {'moveFromRangeStart': [[('1', 'move1')]], 'moveToRangeStart': [[('3', 'move1')]]}
+body 2 [{'moveFrom': 1, 'plain': 1, 'moveTo': 1}] text+meta=True final=True closed=True alt=True paired_per_story=True paired_whole=True {'moveFromRangeStart': [[('1', 'move1')]], 'moveToRangeStart': [[('3', 'move1')]]}
+textbox 1 [{'plain': 1}, {'moveFrom': 1, 'plain': 1, 'moveTo': 1}] text+meta=True final=True closed=True alt=True paired_per_story=True paired_whole=True {'moveFromRangeStart': [[], [('1', 'move1')]], 'moveToRangeStart': [[], [('3', 'move1')]]}
+textbox 2 [{'plain': 1}, {'moveFrom': 1, 'plain': 1, 'moveTo': 1}] text+meta=True final=True closed=True alt=True paired_per_story=True paired_whole=True {'moveFromRangeStart': [[], [('1', 'move1')]], 'moveToRangeStart': [[], [('3', 'move1')]]}
+parallel 1 [{'moveFrom': 1, 'moveTo': 1}, {'moveFrom': 1, 'plain': 1, 'moveTo': 1}] text+meta=True final=True closed=True alt=True paired_per_story=True paired_whole=True {'moveFromRangeStart': [[('1', 'move1')], [('3', 'move2')]], 'moveToRangeStart': [[('7', 'move1')], [('5', 'move2')]]}
+parallel 2 [{'moveFrom': 1, 'moveTo': 1}, {'moveFrom': 1, 'plain': 1, 'moveTo': 1}] text+meta=True final=True closed=True alt=True paired_per_story=True paired_whole=True {'moveFromRangeStart': [[('1', 'move1')], [('3', 'move2')]], 'moveToRangeStart': [[('7', 'move1')], [('5', 'move2')]]}
+cross_unmarked 1 [{'del': 1}, {'ins': 1}] text+meta=True final=True closed=True alt=True paired_per_story=True paired_whole=True {}
+cross_unmarked 2 [{'del': 1}, {'ins': 1}] text+meta=True final=True closed=True alt=True paired_per_story=True paired_whole=True {}
+cross_named 1 [{'moveFrom': 1}, {'moveTo': 1}] text+meta=True final=True closed=True alt=True paired_per_story=False paired_whole=True {'moveFromRangeStart': [[('1', 'CrossExplicit')], []], 'moveToRangeStart': [[], [('3', 'CrossExplicit')]]}
+cross_named 2 [{'moveFrom': 1}, {'moveTo': 1}] text+meta=True final=True closed=True alt=True paired_per_story=False paired_whole=True {'moveFromRangeStart': [[('1', 'CrossExplicit')], []], 'moveToRangeStart': [[], [('3', 'CrossExplicit')]]}
+us/roundtrip median/min/max: 2141.61 1846.31 2323.89
