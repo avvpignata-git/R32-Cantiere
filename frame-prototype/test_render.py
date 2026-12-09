@@ -1,3 +1,5 @@
+from collections import Counter
+from html.parser import HTMLParser
 import json
 from pathlib import Path
 import unittest
@@ -30,3 +32,34 @@ class FrameViewTests(unittest.TestCase):
     def test_html_escaping(self):
         self.frame["title"] = "<em>Test</em>"
         self.assertIn("&lt;em&gt;Test&lt;/em&gt;", render(self.frame))
+
+class FragmentParser(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.ids = Counter()
+        self.targets = set()
+
+    def handle_starttag(self, tag, attrs):
+        attributes = dict(attrs)
+        if "id" in attributes:
+            self.ids[attributes["id"]] += 1
+        href = attributes.get("href", "")
+        if tag == "a" and href.startswith("#"):
+            self.targets.add(href[1:])
+
+
+class FrameFragmentTests(unittest.TestCase):
+    def test_fragment_links_resolve_after_entry_reordering(self):
+        fixture = Path(__file__).with_name("frame.json").read_text()
+        frame = json.loads(fixture)
+        original = FragmentParser()
+        original.feed(render(frame))
+        frame["entries"].reverse()
+        reordered = FragmentParser()
+        reordered.feed(render(frame))
+
+        self.assertTrue(original.targets)
+        self.assertEqual(original.targets, reordered.targets)
+        self.assertEqual(original.ids, reordered.ids)
+        for target in reordered.targets:
+            self.assertEqual(reordered.ids[target], 1, target)
