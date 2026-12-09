@@ -1,0 +1,25 @@
+Python email oracle: 3 positive fixtures; nested and top-level missing end markers independently detected
+   Compiling craft-mime v0.1.0 (isolated workspace)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.34s
+     Running tests/r33_mime.rs (isolated workspace)
+
+running 5 tests
+test bounded_microbench ... ignored, microbenchmark; run in release on an idle host
+test parser_marks_limit_but_not_missing_delimiter ... ok
+test each_budget_rejects_all ... ok
+test malformed_inputs_do_not_return_partial_entries ... ok
+test rust_and_python_names_and_decoded_bytes ... ok
+
+test result: ok. 4 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Compiling craft-mime v0.1.0 (isolated workspace)
+    Finished `release` profile [optimized] target(s) in 0.45s
+     Running tests/r33_mime.rs (isolated workspace)
+
+running 1 test
+small: bytes=808 parse_median_ns=3877 manifest_median_ns=12402
+700KiB_base64: bytes=980956 parse_median_ns=950483 manifest_median_ns=4586509
+test bounded_microbench ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 4 filtered out; finished in 2.67s
+
