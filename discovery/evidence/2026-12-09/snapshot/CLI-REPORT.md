@@ -1,0 +1,7 @@
+# R33 · T16 · CLI sperimentale per snapshot Frame
+
+Un eseguibile Rust ora legge al massimo 1 MiB + 1 byte dallo standard input, controlla il guscio JSON sintetico prima di scrivere e pubblica su un percorso esplicitamente selezionato con `craft-atomic`. Esiti di uscita: `0` pubblicato, `2` input rifiutato, `1` errore di scrittura. Il prototipo non fissa lo schema Frame, non ottiene privilegi e non è collegato a dati reali, UI o produzione.
+
+Sei casi end-to-end passano su Linux x86_64 e [macOS ARM64](https://github.com/avvpignata-git/R32-Cantiere/actions/runs/48250137699): pubblicazione valida, chiave duplicata, JSON troncato, input oltre soglia, argomento mancante, destinazione non utilizzabile. Gli errori lasciano l'ultima versione valida invariata. Il test assicura anche che una nuova destinazione non abbia permessi di gruppo o altri su Unix. La prova non copre scrittori concorrenti, file system remoti, guasto della macchina o affidabilità transazionale di più oggetti.
+
+**Lavoro successivo in corso:** adattatore MIME in sola lettura per ricavare un elenco allegati da messaggi .eml sintetici, con identificatori ordinali anche se il nome dichiarato coincide. Nessuna scrittura di allegati, nessuna attribuzione di autenticità o valore legale PEC. Prima qualificazione: confronto con un parser indipendente, gestione esplicita degli input parziali, distinzione fra nome dichiarato e percorso.
