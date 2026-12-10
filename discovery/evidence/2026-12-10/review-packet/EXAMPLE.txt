@@ -1,0 +1,10 @@
+Scheda di revisione (sola lettura)
+Stato: proposta non approvata
+Progetto: demo-pratica
+Bozza: richiesta-a · revisione: 3
+Procedura vigente: raccolta-v2
+Decisioni già approvate: conserva-originale
+Proposta: Chiedere l’elenco degli allegati prima di chiudere la checklist.
+Estratti verificati:
+  riga-verbale [documento verbale-demo, revisione v2]: Il verbale di consegna non reca l’elenco degli allegati.
+Riferimenti non disponibili: 1
