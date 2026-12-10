@@ -1,0 +1,6 @@
+test_packet_distinguishes_proposal_from_approved_record (test_review_packet.ReviewPacketTests.test_packet_distinguishes_proposal_from_approved_record) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.001s
+
+OK
