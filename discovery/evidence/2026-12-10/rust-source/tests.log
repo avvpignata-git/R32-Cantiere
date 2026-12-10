@@ -1,0 +1,21 @@
+rustc 1.100.1 (20ddd0171 2026-11-25)
+1160 shared range probes: 233 accepted, 927 refused
+
+running 14 tests
+test differential_ascii ... ok
+test differential_bad_head ... ok
+test differential_bad_tail ... ok
+test differential_bom ... ok
+test differential_control ... ok
+test differential_empty ... ok
+test differential_max_slice ... ok
+test differential_max_snapshot ... ok
+test differential_mixed ... ok
+test differential_oversize_slice ... ok
+test differential_oversize_snapshot ... ok
+test differential_surrogate ... ok
+test differential_truncated ... ok
+test source_slice::same_synthetic_excerpt_as_python_and_no_half_character ... ok
+
+test result: ok. 14 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
