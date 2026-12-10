@@ -1,0 +1,6 @@
+test_reads_fixed_main_part_only_from_synthetic_archive (test_docx_package_probe.DocxPackageProbeTests.test_reads_fixed_main_part_only_from_synthetic_archive) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.009s
+
+OK

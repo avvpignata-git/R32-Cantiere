@@ -1,0 +1,32 @@
+test_fields_notes_moves_and_formatting_refused_not_stripped (test_docx_quote_probe.DocxQuoteProbeTests.test_fields_notes_moves_and_formatting_refused_not_stripped) ... ok
+test_invalid_framing_mixed_text_size_and_missing_view_refused (test_docx_quote_probe.DocxQuoteProbeTests.test_invalid_framing_mixed_text_size_and_missing_view_refused) ... ok
+test_runs_are_joined_without_adding_spaces (test_docx_quote_probe.DocxQuoteProbeTests.test_runs_are_joined_without_adding_spaces) ... ok
+test_space_entities_and_unicode_preserved (test_docx_quote_probe.DocxQuoteProbeTests.test_space_entities_and_unicode_preserved) ... ok
+test_tracked_replacement_changes_exact_quote_verdict (test_docx_quote_probe.DocxQuoteProbeTests.test_tracked_replacement_changes_exact_quote_verdict) ... ok
+test_unsupported_content_in_hidden_revision_also_refused (test_docx_quote_probe.DocxQuoteProbeTests.test_unsupported_content_in_hidden_revision_also_refused) ... ok
+test_exact_quote_accepted_but_paraphrase_and_reversed_fact_are_not (test_citation_wording.CitationWordingTests.test_exact_quote_accepted_but_paraphrase_and_reversed_fact_are_not) ... ok
+test_input_limits (test_citation_wording.CitationWordingTests.test_input_limits) ... ok
+test_no_silent_punctuation_space_ellipsis_or_quote_stripping (test_citation_wording.CitationWordingTests.test_no_silent_punctuation_space_ellipsis_or_quote_stripping) ... ok
+test_scope_and_selection_checked_before_reading_sources (test_citation_wording.CitationWordingTests.test_scope_and_selection_checked_before_reading_sources) ... ok
+test_unavailable_source_is_not_the_same_as_a_mismatch_and_never_appears (test_citation_wording.CitationWordingTests.test_unavailable_source_is_not_the_same_as_a_mismatch_and_never_appears) ... ok
+test_unicode_and_line_endings_must_match_exactly (test_citation_wording.CitationWordingTests.test_unicode_and_line_endings_must_match_exactly) ... ok
+test_untrusted_control_characters_cannot_create_new_rendered_lines (test_citation_wording.CitationWordingTests.test_untrusted_control_characters_cannot_create_new_rendered_lines) ... ok
+test_changed_bytes_at_same_metadata (test_source_anchor.AnchorTests.test_changed_bytes_at_same_metadata) ... ok
+test_exact_quote_only_two_mock_transports (test_source_anchor.AnchorTests.test_exact_quote_only_two_mock_transports) ... ok
+test_invalid_span_and_type (test_source_anchor.AnchorTests.test_invalid_span_and_type) ... ok
+test_limits_and_invalid_utf8_outside_passage (test_source_anchor.AnchorTests.test_limits_and_invalid_utf8_outside_passage) ... ok
+test_new_revision_even_if_bytes_match (test_source_anchor.AnchorTests.test_new_revision_even_if_bytes_match) ... ok
+test_page_anchor_not_accepted_as_utf8_file (test_source_anchor.AnchorTests.test_page_anchor_not_accepted_as_utf8_file) ... ok
+test_scope_and_wrong_snapshot_key_metadata (test_source_anchor.AnchorTests.test_scope_and_wrong_snapshot_key_metadata) ... ok
+test_unknown_reference_and_object_not_interpreted_as_path (test_source_anchor.AnchorTests.test_unknown_reference_and_object_not_interpreted_as_path) ... ok
+test_budget_counts_only_eligible_sources (test_branch_sources.BranchSourcesTests.test_budget_counts_only_eligible_sources) ... ok
+test_common_source_inherited_once_order_stable (test_branch_sources.BranchSourcesTests.test_common_source_inherited_once_order_stable) ... ok
+test_no_overriding_local_derived_sources_or_active_state (test_branch_sources.BranchSourcesTests.test_no_overriding_local_derived_sources_or_active_state) ... ok
+test_other_project_source_and_unapproved_abstract_do_not_leak (test_branch_sources.BranchSourcesTests.test_other_project_source_and_unapproved_abstract_do_not_leak) ... ok
+test_sibling_kept_out_and_exact_after_switch (test_branch_sources.BranchSourcesTests.test_sibling_kept_out_and_exact_after_switch) ... ok
+test_stale_source_neither_resolved_nor_projected (test_branch_sources.BranchSourcesTests.test_stale_source_neither_resolved_nor_projected) ... ok
+
+----------------------------------------------------------------------
+Ran 27 tests in 0.004s
+
+OK
