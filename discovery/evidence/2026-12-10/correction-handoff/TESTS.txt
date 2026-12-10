@@ -1,0 +1,23 @@
+test_changed_opinion_or_outdated_response_never_forms_plan (test_correction_handoff.CorrectionHandoffTests.test_changed_opinion_or_outdated_response_never_forms_plan) ... ok
+test_continue_is_not_permission_to_plan_correction (test_correction_handoff.CorrectionHandoffTests.test_continue_is_not_permission_to_plan_correction) ... ok
+test_inactive_or_outdated_source_not_exported (test_correction_handoff.CorrectionHandoffTests.test_inactive_or_outdated_source_not_exported) ... ok
+test_no_discrepancy_no_citation_correction (test_correction_handoff.CorrectionHandoffTests.test_no_discrepancy_no_citation_correction) ... ok
+test_return_preserves_draft_and_names_only_the_verified_difference (test_correction_handoff.CorrectionHandoffTests.test_return_preserves_draft_and_names_only_the_verified_difference) ... ok
+test_writer_must_be_distinct_and_local (test_correction_handoff.CorrectionHandoffTests.test_writer_must_be_distinct_and_local) ... ok
+test_approval_and_malformed_binding_refused (test_review_choice_probe.ReviewChoiceProbeTests.test_approval_and_malformed_binding_refused) ... ok
+test_continue_is_not_approval_and_neither_choice_changes_document (test_review_choice_probe.ReviewChoiceProbeTests.test_continue_is_not_approval_and_neither_choice_changes_document) ... ok
+test_forged_scope_or_old_selection_does_not_match (test_review_choice_probe.ReviewChoiceProbeTests.test_forged_scope_or_old_selection_does_not_match) ... ok
+test_new_package_with_identical_visible_dossier_needs_a_new_response (test_review_choice_probe.ReviewChoiceProbeTests.test_new_package_with_identical_visible_dossier_needs_a_new_response) ... ok
+test_receipt_only_matches_the_reviewed_dossier (test_review_choice_probe.ReviewChoiceProbeTests.test_receipt_only_matches_the_reviewed_dossier) ... ok
+test_wrong_role_or_case_cannot_validate (test_review_choice_probe.ReviewChoiceProbeTests.test_wrong_role_or_case_cannot_validate) ... ok
+test_entry_point_matches_and_does_not_change_trusted_state (test_review_dossier_demo.ReviewDossierDemoTests.test_entry_point_matches_and_does_not_change_trusted_state) ... ok
+test_foreign_or_stale_opinion_blocks_entire_readout (test_review_dossier_demo.ReviewDossierDemoTests.test_foreign_or_stale_opinion_blocks_entire_readout) ... ok
+test_from_synthetic_word_to_single_human_review_readout (test_review_dossier_demo.ReviewDossierDemoTests.test_from_synthetic_word_to_single_human_review_readout) ... ok
+test_identical_wording_does_not_make_another_package_the_reviewed_version (test_review_dossier_demo.ReviewDossierDemoTests.test_identical_wording_does_not_make_another_package_the_reviewed_version) ... ok
+test_source_has_to_be_current_and_addressed_in_the_opinions (test_review_dossier_demo.ReviewDossierDemoTests.test_source_has_to_be_current_and_addressed_in_the_opinions) ... ok
+test_wrong_project_draft_or_selection_blocks_entire_readout (test_review_dossier_demo.ReviewDossierDemoTests.test_wrong_project_draft_or_selection_blocks_entire_readout) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.036s
+
+OK

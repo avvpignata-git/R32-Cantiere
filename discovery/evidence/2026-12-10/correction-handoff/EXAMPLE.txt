@@ -1,0 +1,7 @@
+Proposta di consegna in correzione (non assegnata)
+Pratica: demo-a | Incarico: controllo-fonte | Revisione: rev-2
+Bozza: bozza-a | Paragrafo: 2 | Redattore di prova: demo-redattore
+Testo non identico alla fonte: prima delle revisioni.
+Fonte verbale [documento verbale-demo, revisione v1]: Nel verbale manca la data della comunicazione.
+Ricontrollare il passaggio nella prossima proposta; è necessaria una nuova revisione.
+La bozza di partenza resta invariata e non approvata.

@@ -1,0 +1,6 @@
+test_independently_supplied_draft_reenters_review_unapproved (test_correction_rehearsal.CorrectionRehearsalTests.test_independently_supplied_draft_reenters_review_unapproved) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.005s
+
+OK
