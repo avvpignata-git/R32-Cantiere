@@ -38,7 +38,7 @@ pub struct Projection<'a> {
     pub not_eligible_count: usize,
 }
 
-fn id(value: &str) -> bool {
+pub fn id(value: &str) -> bool {
     let bytes = value.as_bytes();
     (1..=64).contains(&bytes.len())
         && (bytes[0].is_ascii_lowercase() || bytes[0].is_ascii_digit())
@@ -46,16 +46,23 @@ fn id(value: &str) -> bool {
                            || b"_.-".contains(b))
 }
 
-pub fn project_context<'a>(
-    project: &str, layers: &[Layer<'a>; 7], extras: &[Extra<'a>], budget: usize,
-    encode: impl Fn(&str, &[Layer<'a>; 7], &[Extra<'a>]) -> Option<Vec<u8>>,
-) -> Result<Projection<'a>, Stop> {
+pub fn validate_base(project: &str, layers: &[Layer<'_>; 7], budget: usize) -> Result<(), Stop> {
     if !id(project) || project == "studio" || !(1..=65536).contains(&budget)
-        || extras.len() > 32
         || layers.iter().zip(LAYERS).enumerate().any(|(i, (row, label))| {
             row.kind != label || row.scope != if i < 3 { "studio" } else { project }
                 || !id(row.revision) || !(1..=4096).contains(&row.text.len())
         }) {
+        return Err(Stop::InvalidInput);
+    }
+    Ok(())
+}
+
+pub fn project_context<'a, 'l>(
+    project: &str, layers: &[Layer<'l>; 7], extras: &[Extra<'a>], budget: usize,
+    encode: impl Fn(&str, &[Layer<'l>; 7], &[Extra<'a>]) -> Option<Vec<u8>>,
+) -> Result<Projection<'a>, Stop> {
+    validate_base(project, layers, budget)?;
+    if extras.len() > 32 {
         return Err(Stop::InvalidInput);
     }
     let mut ids = BTreeSet::new();

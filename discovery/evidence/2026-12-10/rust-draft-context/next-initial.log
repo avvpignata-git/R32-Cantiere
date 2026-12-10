@@ -1,0 +1,27 @@
+rustc 1.100.1 (20ddd0171 2026-11-25)
+
+running 21 tests
+test context_projection::unavailable_encoder_never_returns_partial_packet ... ok
+test draft_projection::tests::audit_mentions_only_available_active_ids_omitted_to_fit ... ok
+test draft_projection::tests::bad_base_or_tree_never_reaches_verifier_or_encoder ... ok
+test draft_projection::tests::stale_foreign_unapproved_or_changed_source_never_reaches_wire_or_audit_by_id ... ok
+test draft_projection::tests::switch_reads_only_active_sources_and_inherits_common_once ... ok
+test prepared_source::multiple_ranges_do_not_require_preparing_twice ... ok
+test source_slice::same_synthetic_excerpt_as_python_and_no_half_character ... ok
+test tests::batch_checks_every_reference_and_hashes_once ... ok
+test tests::content_changed_at_same_revision_is_refused_even_outside_passage ... ok
+test tests::duplicate_or_empty_request_is_refused_before_hash ... ok
+test tests::exactly_32_distinct_references_admitted_but_not_33 ... ok
+test tests::foreign_anchor_and_invalid_digest_are_never_used ... ok
+test tests::identical_bytes_in_distinct_documents_are_not_the_same_local_snapshot ... ok
+test tests::misbound_or_invalid_reference_refuses_entire_batch_before_hash ... ok
+test tests::no_reuse_of_verification_when_bytes_or_availability_change ... ok
+test tests::root_quote_is_shared_and_hash_is_independently_reproduced ... ok
+test tests::sibling_quote_is_unavailable_until_local_selection_changes ... ok
+test tests::stale_revision_and_mislabeled_metadata_are_refused_pre_hash ... ok
+test tests::unavailable_verifier_and_unknown_id_fail_closed ... ok
+test tests::valid_batch_matches_single_reads_in_request_order_and_does_not_write_state ... ok
+test work_selection::rejects_increment_overflow_but_allows_idempotent_selection_at_maximum ... ok
+
+test result: ok. 21 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.07s
+

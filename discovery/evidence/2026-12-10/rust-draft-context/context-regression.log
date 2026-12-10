@@ -1,0 +1,66 @@
+59 context cases; 8 actual Python JSON wire fixtures
+
+running 60 tests
+test differential_000 ... ok
+test differential_001 ... ok
+test differential_002 ... ok
+test differential_003 ... ok
+test differential_004 ... ok
+test differential_005 ... ok
+test differential_006 ... ok
+test differential_007 ... ok
+test differential_008 ... ok
+test differential_009 ... ok
+test differential_010 ... ok
+test differential_011 ... ok
+test differential_012 ... ok
+test differential_013 ... ok
+test differential_014 ... ok
+test differential_015 ... ok
+test differential_016 ... ok
+test differential_017 ... ok
+test differential_018 ... ok
+test differential_019 ... ok
+test differential_020 ... ok
+test differential_021 ... ok
+test differential_022 ... ok
+test differential_023 ... ok
+test differential_024 ... ok
+test differential_025 ... ok
+test differential_026 ... ok
+test differential_027 ... ok
+test differential_028 ... ok
+test differential_029 ... ok
+test differential_030 ... ok
+test differential_031 ... ok
+test differential_032 ... ok
+test differential_033 ... ok
+test differential_034 ... ok
+test differential_035 ... ok
+test differential_036 ... ok
+test differential_037 ... ok
+test differential_038 ... ok
+test differential_039 ... ok
+test differential_040 ... ok
+test differential_041 ... ok
+test differential_042 ... ok
+test differential_043 ... ok
+test differential_044 ... ok
+test differential_045 ... ok
+test differential_046 ... ok
+test differential_047 ... ok
+test differential_048 ... ok
+test differential_049 ... ok
+test differential_050 ... ok
+test differential_051 ... ok
+test differential_052 ... ok
+test differential_053 ... ok
+test differential_054 ... ok
+test differential_055 ... ok
+test differential_056 ... ok
+test differential_057 ... ok
+test differential_058 ... ok
+test rust_projection::unavailable_encoder_never_returns_partial_packet ... ok
+
+test result: ok. 60 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+

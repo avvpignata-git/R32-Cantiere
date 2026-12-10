@@ -111,7 +111,7 @@ mod tests {
 
     // Test harness only: a fixed Linux executable, no shell, paths or model
     // arguments. Bounded bytes travel over stdin. Not a runtime dependency.
-    fn gnu_sha256(input: &[u8]) -> Option<String> {
+    pub(super) fn gnu_sha256(input: &[u8]) -> Option<String> {
         let mut child = Command::new("/usr/bin/sha256sum")
             .arg("-").env_clear().env("LC_ALL", "C")
             .stdin(Stdio::piped()).stdout(Stdio::piped()).stderr(Stdio::null())
