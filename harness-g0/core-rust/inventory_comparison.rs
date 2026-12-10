@@ -104,4 +104,19 @@ mod tests {
         let right = Inventory { source: " ", rows: &[] };
         assert_eq!(compare(left, right, 1), Err(MissingSource));
     }
+
+    #[test]
+    fn distinguishes_unknown_version_from_absent_entry() {
+        let left = Inventory { source: "fixture-a", rows: &[("lib-a", None)] };
+        let right = Inventory { source: "fixture-b", rows: &[("lib-b", Some(" "))] };
+        let result = compare(left, right, 2).unwrap();
+        assert_eq!(
+            result.changes,
+            vec![
+                Change { name: "lib-a", before: Some(BTreeSet::new()), after: None },
+                Change { name: "lib-b", before: None, after: Some(BTreeSet::new()) },
+            ],
+        );
+        assert_eq!(result.total, 2);
+    }
 }
