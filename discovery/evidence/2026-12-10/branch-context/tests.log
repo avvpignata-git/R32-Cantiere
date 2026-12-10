@@ -1,0 +1,18 @@
+test_budget_counts_only_eligible_sources (test_branch_sources.BranchSourcesTests.test_budget_counts_only_eligible_sources) ... ok
+test_common_source_inherited_once_order_stable (test_branch_sources.BranchSourcesTests.test_common_source_inherited_once_order_stable) ... ok
+test_no_overriding_local_derived_sources_or_active_state (test_branch_sources.BranchSourcesTests.test_no_overriding_local_derived_sources_or_active_state) ... ok
+test_other_project_source_and_unapproved_abstract_do_not_leak (test_branch_sources.BranchSourcesTests.test_other_project_source_and_unapproved_abstract_do_not_leak) ... ok
+test_sibling_kept_out_and_exact_after_switch (test_branch_sources.BranchSourcesTests.test_sibling_kept_out_and_exact_after_switch) ... ok
+test_stale_source_neither_resolved_nor_projected (test_branch_sources.BranchSourcesTests.test_stale_source_neither_resolved_nor_projected) ... ok
+test_all_seven_layers_and_revisions_retained (test_context_budget.ContextTests.test_all_seven_layers_and_revisions_retained) ... ok
+test_duplicate_identity_and_false_like_approval_refused (test_context_budget.ContextTests.test_duplicate_identity_and_false_like_approval_refused) ... ok
+test_excluded_ids_and_text_never_leave_as_packet_or_audit (test_context_budget.ContextTests.test_excluded_ids_and_text_never_leave_as_packet_or_audit) ... ok
+test_limit_exact_and_under (test_context_budget.ContextTests.test_limit_exact_and_under) ... ok
+test_order_and_tracked_omission (test_context_budget.ContextTests.test_order_and_tracked_omission) ... ok
+test_utf8_is_bytes_not_characters (test_context_budget.ContextTests.test_utf8_is_bytes_not_characters) ... ok
+test_wrong_required_scope_or_missing_layer_refused (test_context_budget.ContextTests.test_wrong_required_scope_or_missing_layer_refused) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.003s
+
+OK
