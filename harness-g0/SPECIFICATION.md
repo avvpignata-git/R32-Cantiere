@@ -88,3 +88,15 @@ Fixture sintetica realistica: citazione con allegato, allegazione contestata e l
 
 ## Direttiva di perimetro del titolare — 10 dicembre 2026, ore 05:35 CET
 Priorità realizzativa: harness proprietario T17/T04, con G0 prioritario. Il Frame è un requisito di compatibilità futura, non un filone realizzativo parallelo. Conservare integralmente v0.3 come patrimonio progettuale differito; la precedente indicazione di sviluppo integrato non autorizza ora lo sviluppo del Frame. Predisporre soltanto interfacce minime e reversibili per lettura contestuale, interrogazione, proposte strutturate e notifiche di variazione, con fixture/stub sintetici ove necessari alla prova dell'harness. Non sviluppare ora modello informativo completo, motore probatorio, UI JSON/HTML o manutenzione del Frame; PR #5 resta sospesa. Nessuna dipendenza dal Frame effettivo per chiudere il ciclo minimo dell'harness. Non riaprire il filone senza decisione del titolare. Restano fermi G0, ricomposizione, indipendenza dai provider, organico, persistenza R33 e tutti i vincoli preesistenti. Questa direttiva prevale sulla sequenza realizzativa v0.3, senza cancellarne le specifiche future.
+
+
+## E — Riscontro operativo del 10 dicembre
+I file seguenti sono riferiti al commit 2022ec2eadc9e77ec242ca27ca56cd4816464c42, salvo l'esecuzione ACP precedente indicata. Rimane in vigore il perimetro delle 05:35. Il [mandato di consolidamento](https://github.com/avvpignata-git/R32-Cantiere/issues/4#issuecomment-7574767216) rimane la fonte della matrice e delle verifiche documentali.
+
+| Donatore o provenienza | Funzione | File | SHA verificato | Licenza e dipendenze | Prova | Residuo |
+| --- | --- | --- | --- | --- | --- | --- |
+| Google Antigravity, pacchetto T16 | Avvio ACP e arresto senza login | probe_antigravity_offline.py | 32373f52ff0210fac25aceb4e639357f1d33358d | CLI ufficiale esterna, binario non incorporato, Python, unshare, bwrap | Prova cloud precedente ACP 1 e richiesta di login | Accesso Google AI Pro, prompt, quota e addebiti |
+| OpenAI Codex | Lettura quota e blocco percorso API key | probe_codex_offline.py, test_quota.py | 2022ec2eadc9e77ec242ca27ca56cd4816464c42 | CLI ufficiale esterna, Python standard library | Handshake reale offline, due prove simulate superate | Accesso ChatGPT, prompt, quota e addebiti |
+| Codice originale R33 | Ripresa dello stesso progetto con due adapter | demo_project_resume.py, test_project_resume.py | 2022ec2eadc9e77ec242ca27ca56cd4816464c42 | Python standard library, nessun codice donatore incorporato | Cambio adapter simulato in processi distinti, contesto conservato e file intatto | Definire snapshot minimo lato Core e riprodurre la prova in Rust senza dipendenza dal Frame effettivo |
+
+Nessuna variante dei probe ha inviato un prompt in questo ciclo. Il prossimo segmento autorizzato è una fixture di snapshot con versione verificabile e controllo di corrispondenza della pratica. La prova in Rust e le licenze transitive di eventuali donatori restano aperte.
