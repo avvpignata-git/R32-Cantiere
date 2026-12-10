@@ -122,3 +122,5 @@ Pacchetto Drive R33-T16-Harness-Handoff.zip, SHA-256 `4f92b894561946db8f2717d994
 | REA, pista T16 | Evidenza di confronto tra artefatti | src/application/artifacts/ArtifactComparisonEvidence.ts | 3c32c85c816da6833be62abdc0978d4b04b92879 | Da verificare per sottoinsieme | Identificazione documentale T16 | Ispezione statica, qualificazione del sottoinsieme |
 
 Nessuna acquisizione di codice esterno. G0 dal vivo resta in attesa degli accessi ufficiali separati.
+
+Estensione Rust `f60f281f2d6511237bf0121c26bd46d9b3dc7a62`: il Core consegna all'adapter un AdapterContext con soli ID di memoria approvati e appartenenti alla pratica, in ordine stabile. ID selezionati duplicati causano rifiuto prima dell'adapter. Sette test cloud superati. Raccordo con la provenienza delle approvazioni nello store persistente e confronto completo con l'oracolo T16 ancora aperti. Il Frame è fuori dal percorso di esecuzione.
