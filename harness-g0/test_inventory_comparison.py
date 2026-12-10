@@ -24,3 +24,11 @@ class InventoryComparisonTest(unittest.TestCase):
     def test_missing_source_is_rejected(self):
         with self.assertRaises(ValueError):
             compare(("fixture-a", []), (" ", []), limit=1)
+
+    def test_zero_limit_still_counts_all_differences(self):
+        left = ("fixture-a", [("a", "1"), ("b", None)])
+        right = ("fixture-b", [("b", " "), ("c", "2")])
+        result = compare(left, right, limit=0)
+        self.assertEqual(result["changes"], [])
+        self.assertEqual(result["total"], 2)
+        self.assertTrue(result["truncated"])
