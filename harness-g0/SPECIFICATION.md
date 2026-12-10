@@ -159,3 +159,8 @@ Porting sperimentale, commit `204c7d9bfbfc34a6467498c31d2a29c7680139ec`, `harnes
 | Dopo il prompt | Conservare esito e riscontro nel pannello d'uso e di addebito del piano pertinente | Conservare esito, quota e riscontro nel pannello del piano ChatGPT; un contatore invariato da solo non prova l'assenza di addebiti |
 
 Le evidenze pubblicabili sono versione, data, esito e stato delle verifiche. Acquisire verità distinte per i due canali e lasciare in sospeso il riscontro economico se il pannello non ha ancora aggiornato i dati. Il completamento di un percorso non è precondizione dell'altro.
+
+Fonti ufficiali G0 verificate il 10 dicembre 2026. Per Antigravity il controllo è `Settings > Models > AI Credit Overages > Never`: Google documenta che questa impostazione interrompe l'uso automatico dei crediti una volta esaurita la quota base. Rilevare anche la quota del modello scelto. Per Codex, `Settings > Usage` mostra quota residua, ripristini e saldo crediti. Rilevare questi dati prima della prova; la documentazione generale non prova la configurazione dell'account di prova. Il ripristino a pagamento è un acquisto e resta fuori dal protocollo G0.
+
+- Google: https://antigravity.google/docs/plans/?app=antigravity e https://antigravity.google/docs/settings/?tab=ide
+- OpenAI: https://help.openai.com/en/articles/20001730-support-for-chatgpt-work-and-codex-usage-on-personal-plans e https://help.openai.com/en/articles/20001507-paid-weekly-work-and-codex-rate-limit-resets
