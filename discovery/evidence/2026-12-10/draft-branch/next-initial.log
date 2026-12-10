@@ -1,0 +1,6 @@
+test_sibling_reference_is_hidden_until_explicit_switch (test_branch_sources.BranchSourcesTests.test_sibling_reference_is_hidden_until_explicit_switch) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+OK

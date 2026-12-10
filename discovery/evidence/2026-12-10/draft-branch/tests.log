@@ -1,0 +1,13 @@
+test_cycle_rejected (test_work_branch.WorkBranchTests.test_cycle_rejected) ... ok
+test_invalid_or_overlong_lineage_rejected (test_work_branch.WorkBranchTests.test_invalid_or_overlong_lineage_rejected) ... ok
+test_orphan_or_foreign_parent_rejected (test_work_branch.WorkBranchTests.test_orphan_or_foreign_parent_rejected) ... ok
+test_same_project_but_different_tree_rejected (test_work_branch.WorkBranchTests.test_same_project_but_different_tree_rejected) ... ok
+test_same_tip_is_idempotent (test_work_branch.WorkBranchTests.test_same_tip_is_idempotent) ... ok
+test_sibling_candidate_stays_out_of_selected_history (test_work_branch.WorkBranchTests.test_sibling_candidate_stays_out_of_selected_history) ... ok
+test_stale_selection_rejected_even_after_return_to_same_tip (test_work_branch.WorkBranchTests.test_stale_selection_rejected_even_after_return_to_same_tip) ... ok
+test_switch_changes_only_local_selection (test_work_branch.WorkBranchTests.test_switch_changes_only_local_selection) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.001s
+
+OK
