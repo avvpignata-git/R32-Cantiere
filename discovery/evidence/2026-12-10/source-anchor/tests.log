@@ -1,0 +1,13 @@
+test_changed_bytes_at_same_metadata (test_source_anchor.AnchorTests.test_changed_bytes_at_same_metadata) ... ok
+test_exact_quote_only_two_mock_transports (test_source_anchor.AnchorTests.test_exact_quote_only_two_mock_transports) ... ok
+test_invalid_span_and_type (test_source_anchor.AnchorTests.test_invalid_span_and_type) ... ok
+test_limits_and_invalid_utf8_outside_passage (test_source_anchor.AnchorTests.test_limits_and_invalid_utf8_outside_passage) ... ok
+test_new_revision_even_if_bytes_match (test_source_anchor.AnchorTests.test_new_revision_even_if_bytes_match) ... ok
+test_page_anchor_not_accepted_as_utf8_file (test_source_anchor.AnchorTests.test_page_anchor_not_accepted_as_utf8_file) ... ok
+test_scope_and_wrong_snapshot_key_metadata (test_source_anchor.AnchorTests.test_scope_and_wrong_snapshot_key_metadata) ... ok
+test_unknown_reference_and_object_not_interpreted_as_path (test_source_anchor.AnchorTests.test_unknown_reference_and_object_not_interpreted_as_path) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.001s
+
+OK
