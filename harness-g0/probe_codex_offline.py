@@ -59,8 +59,11 @@ def main():
                         pending = lines.pop()
                         for line in lines:
                             message = json.loads(line)
-                            if "id" in message:
-                                replies[message["id"]] = message
+                            if (request_id is not None and type(message.get("id")) is int
+                                    and message["id"] == request_id
+                                    and "method" not in message
+                                    and ("result" in message) != ("error" in message)):
+                                replies[request_id] = message
             finally:
                 process.kill()
     if args.chatgpt_profile is not None:
