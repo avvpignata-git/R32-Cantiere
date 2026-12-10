@@ -109,3 +109,16 @@ Codice originale R33, `harness-g0/core-rust/project_resume.rs`, commit `0dd9c923
 Estensione del prototipo Rust, commit `7766780ffeefdb272a2bbdeca24b38218b8fcd17`: revisione esatta dello snapshot attesa dal chiamante, con rifiuto prima dell'adapter se differisce. Quattro test cloud superati. Il numero di revisione è un campo sperimentale; deve essere letto dall'autorità di persistenza del Core prima del raccordo. Nessuna prova di integrazione con storage o provider reali in questo segmento.
 
 Estensione Rust `1612752738cffa503cec038a71172b8f37294dae`: ProjectStore restituisce in unica lettura coerente revisione corrente e snapshot tipizzato; l'harness rifiuta pratica assente o revisione superata prima dell'adapter. Cinque test cloud con store in memoria superati. Raccordo con la persistenza effettiva del Core ancora da verificare. Nessuna dipendenza esterna aggiunta. G0 dal vivo attende i rispettivi accessi ufficiali.
+
+
+## E — Controprova del passaggio di contesto T16
+
+Pacchetto Drive R33-T16-Harness-Handoff.zip, SHA-256 `4f92b894561946db8f2717d994265523e69b01866132ef724c16c68f54823c4f`. Rieseguiti sette test con rete isolata, tutti superati. Il digest riguarda l'archivio, non un commit Git. La prova è un oracolo per il Core.
+
+| Donatore o provenienza | Funzione | File | SHA | Licenza e dipendenze | Prova | Residuo |
+| --- | --- | --- | --- | --- | --- | --- |
+| T16, codice originale R33 | Proiezione del contesto, esclusione delle sessioni pregresse e della memoria estranea o non approvata | handoff.py, test_handoff.py | Digest archivio sopra | Python standard library, nessuna dipendenza di terzi | 7 test riprodotti | Portare la proiezione selettiva nel Core Rust, adattando il contratto con il gestore dei progetti |
+| Craft Anything, pista T16 | Confronto passivo | crates/analysis/src/js_compare.rs | 214a5491f50eb2a5af3cb026bff88ed71fb0d979 | MIT/Apache-2.0 riportati da T16, transitive da verificare | Identificazione documentale T16 | Ispezione statica, licenze e test differenziale |
+| REA, pista T16 | Evidenza di confronto tra artefatti | src/application/artifacts/ArtifactComparisonEvidence.ts | 3c32c85c816da6833be62abdc0978d4b04b92879 | Da verificare per sottoinsieme | Identificazione documentale T16 | Ispezione statica, qualificazione del sottoinsieme |
+
+Nessuna acquisizione di codice esterno. G0 dal vivo resta in attesa degli accessi ufficiali separati.
