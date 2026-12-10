@@ -1,0 +1,15 @@
+LETTERALE
+Testo identico all’intero estratto verificato.
+Fonte verbale [documento verbale-demo, revisione v1]
+Testo proposto: Nel verbale manca la data della comunicazione.
+Passaggio della fonte: Nel verbale manca la data della comunicazione.
+
+PARAFRASI
+Testo non identico: non presentare come citazione letterale.
+Fonte verbale [documento verbale-demo, revisione v1]
+Testo proposto: La data della comunicazione non è riportata.
+Passaggio della fonte: Nel verbale manca la data della comunicazione.
+
+FONTE NON VERIFICABILE
+Fonte non verificabile: non presentare come citazione letterale.
+

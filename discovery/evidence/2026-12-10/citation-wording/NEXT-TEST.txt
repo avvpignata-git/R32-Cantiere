@@ -1,0 +1,6 @@
+test_paragraph_quote_split_into_runs_is_checked_against_source (test_docx_quote_probe.DocxQuoteProbeTests.test_paragraph_quote_split_into_runs_is_checked_against_source) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.001s
+
+OK
