@@ -1,0 +1,41 @@
+test_missing_context_or_foreign_project_refuses (test_replay_demo.ReplayDemoTests.test_missing_context_or_foreign_project_refuses) ... ok
+test_new_procedure_revision_or_layer_text_invalidates_receipt (test_replay_demo.ReplayDemoTests.test_new_procedure_revision_or_layer_text_invalidates_receipt) ... ok
+test_output_may_not_edit_state_and_must_ack_exact_decisions (test_replay_demo.ReplayDemoTests.test_output_may_not_edit_state_and_must_ack_exact_decisions) ... ok
+test_prior_branch_refused_even_when_decisions_match (test_replay_demo.ReplayDemoTests.test_prior_branch_refused_even_when_decisions_match) ... ok
+test_return_to_original_branch_does_not_restore_receipt (test_replay_demo.ReplayDemoTests.test_return_to_original_branch_does_not_restore_receipt) ... ok
+test_source_leaving_packet_invalidates_old_receipt (test_replay_demo.ReplayDemoTests.test_source_leaving_packet_invalidates_old_receipt) ... ok
+test_two_mock_formats_acknowledge_the_same_view_without_mutation (test_replay_demo.ReplayDemoTests.test_two_mock_formats_acknowledge_the_same_view_without_mutation) ... ok
+test_budget_counts_only_eligible_sources (test_branch_sources.BranchSourcesTests.test_budget_counts_only_eligible_sources) ... ok
+test_common_source_inherited_once_order_stable (test_branch_sources.BranchSourcesTests.test_common_source_inherited_once_order_stable) ... ok
+test_no_overriding_local_derived_sources_or_active_state (test_branch_sources.BranchSourcesTests.test_no_overriding_local_derived_sources_or_active_state) ... ok
+test_other_project_source_and_unapproved_abstract_do_not_leak (test_branch_sources.BranchSourcesTests.test_other_project_source_and_unapproved_abstract_do_not_leak) ... ok
+test_sibling_kept_out_and_exact_after_switch (test_branch_sources.BranchSourcesTests.test_sibling_kept_out_and_exact_after_switch) ... ok
+test_stale_source_neither_resolved_nor_projected (test_branch_sources.BranchSourcesTests.test_stale_source_neither_resolved_nor_projected) ... ok
+test_all_seven_layers_and_revisions_retained (test_context_budget.ContextTests.test_all_seven_layers_and_revisions_retained) ... ok
+test_duplicate_identity_and_false_like_approval_refused (test_context_budget.ContextTests.test_duplicate_identity_and_false_like_approval_refused) ... ok
+test_excluded_ids_and_text_never_leave_as_packet_or_audit (test_context_budget.ContextTests.test_excluded_ids_and_text_never_leave_as_packet_or_audit) ... ok
+test_limit_exact_and_under (test_context_budget.ContextTests.test_limit_exact_and_under) ... ok
+test_order_and_tracked_omission (test_context_budget.ContextTests.test_order_and_tracked_omission) ... ok
+test_utf8_is_bytes_not_characters (test_context_budget.ContextTests.test_utf8_is_bytes_not_characters) ... ok
+test_wrong_required_scope_or_missing_layer_refused (test_context_budget.ContextTests.test_wrong_required_scope_or_missing_layer_refused) ... ok
+test_changed_bytes_at_same_metadata (test_source_anchor.AnchorTests.test_changed_bytes_at_same_metadata) ... ok
+test_exact_quote_only_two_mock_transports (test_source_anchor.AnchorTests.test_exact_quote_only_two_mock_transports) ... ok
+test_invalid_span_and_type (test_source_anchor.AnchorTests.test_invalid_span_and_type) ... ok
+test_limits_and_invalid_utf8_outside_passage (test_source_anchor.AnchorTests.test_limits_and_invalid_utf8_outside_passage) ... ok
+test_new_revision_even_if_bytes_match (test_source_anchor.AnchorTests.test_new_revision_even_if_bytes_match) ... ok
+test_page_anchor_not_accepted_as_utf8_file (test_source_anchor.AnchorTests.test_page_anchor_not_accepted_as_utf8_file) ... ok
+test_scope_and_wrong_snapshot_key_metadata (test_source_anchor.AnchorTests.test_scope_and_wrong_snapshot_key_metadata) ... ok
+test_unknown_reference_and_object_not_interpreted_as_path (test_source_anchor.AnchorTests.test_unknown_reference_and_object_not_interpreted_as_path) ... ok
+test_cycle_rejected (test_work_branch.WorkBranchTests.test_cycle_rejected) ... ok
+test_invalid_or_overlong_lineage_rejected (test_work_branch.WorkBranchTests.test_invalid_or_overlong_lineage_rejected) ... ok
+test_orphan_or_foreign_parent_rejected (test_work_branch.WorkBranchTests.test_orphan_or_foreign_parent_rejected) ... ok
+test_same_project_but_different_tree_rejected (test_work_branch.WorkBranchTests.test_same_project_but_different_tree_rejected) ... ok
+test_same_tip_is_idempotent (test_work_branch.WorkBranchTests.test_same_tip_is_idempotent) ... ok
+test_sibling_candidate_stays_out_of_selected_history (test_work_branch.WorkBranchTests.test_sibling_candidate_stays_out_of_selected_history) ... ok
+test_stale_selection_rejected_even_after_return_to_same_tip (test_work_branch.WorkBranchTests.test_stale_selection_rejected_even_after_return_to_same_tip) ... ok
+test_switch_changes_only_local_selection (test_work_branch.WorkBranchTests.test_switch_changes_only_local_selection) ... ok
+
+----------------------------------------------------------------------
+Ran 36 tests in 0.006s
+
+OK
