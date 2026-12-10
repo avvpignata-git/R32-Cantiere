@@ -32,3 +32,19 @@ class InventoryComparisonTest(unittest.TestCase):
         self.assertEqual(result["changes"], [])
         self.assertEqual(result["total"], 2)
         self.assertTrue(result["truncated"])
+
+    def test_every_result_limit_matches_the_unlimited_result(self):
+        variants = [[], [("lib", None)], [("lib", "1")],
+                    [("lib", "2"), ("lib", "1"), ("lib", "1")]]
+        for before in variants:
+            for after in variants:
+                left = ("fixture-a", before + [("alpha", "1")])
+                right = ("fixture-b", after + [("zeta", "2")])
+                full = compare(left, right, limit=3)
+                for limit in range(4):
+                    with self.subTest(before=before, after=after, limit=limit):
+                        limited = compare(left, right, limit=limit)
+                        self.assertEqual(limited["sources"], full["sources"])
+                        self.assertEqual(limited["changes"], full["changes"][:limit])
+                        self.assertEqual(limited["total"], len(full["changes"]))
+                        self.assertEqual(limited["truncated"], limited["total"] > limit)
