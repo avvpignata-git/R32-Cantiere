@@ -5,6 +5,13 @@ pub enum ResumeError {
     UnsupportedVersion,
     WrongProject,
     StaleRevision,
+    DuplicateMemoryReference,
+}
+
+pub struct MemoryRef<'a> {
+    pub id: &'a str,
+    pub project_id: &'a str,
+    pub approved: bool,
 }
 
 pub struct Snapshot<'a> {
@@ -14,13 +21,23 @@ pub struct Snapshot<'a> {
     pub decision: &'a str,
     pub procedure_version: &'a str,
     pub next_step: &'a str,
+    pub memory: &'a [MemoryRef<'a>],
+}
+
+pub struct AdapterContext<'a> {
+    pub project_id: &'a str,
+    pub revision: u64,
+    pub decision: &'a str,
+    pub procedure_version: &'a str,
+    pub next_step: &'a str,
+    pub memory_ids: Vec<&'a str>,
 }
 
 pub fn resume<T>(
     snapshot: &Snapshot<'_>,
     expected_project: &str,
     expected_revision: u64,
-    adapter: impl FnOnce(&Snapshot<'_>) -> T,
+    adapter: impl FnOnce(AdapterContext<'_>) -> T,
 ) -> Result<T, ResumeError> {
     if snapshot.version != 1 {
         return Err(ResumeError::UnsupportedVersion);
@@ -31,7 +48,23 @@ pub fn resume<T>(
     if snapshot.revision != expected_revision {
         return Err(ResumeError::StaleRevision);
     }
-    Ok(adapter(snapshot))
+    let mut memory_ids: Vec<_> = snapshot.memory.iter()
+        .filter(|entry| entry.approved && entry.project_id == expected_project)
+        .map(|entry| entry.id)
+        .collect();
+    memory_ids.sort_unstable();
+    if memory_ids.windows(2).any(|pair| pair[0] == pair[1]) {
+        return Err(ResumeError::DuplicateMemoryReference);
+    }
+
+    Ok(adapter(AdapterContext {
+        project_id: snapshot.project_id,
+        revision: snapshot.revision,
+        decision: snapshot.decision,
+        procedure_version: snapshot.procedure_version,
+        next_step: snapshot.next_step,
+        memory_ids,
+    }))
 }
 
 /// A consistent read of the current revision and its candidate snapshot.
@@ -55,7 +88,7 @@ pub enum StoredResumeError<E> {
 pub fn resume_from_store<T, S: ProjectStore>(
     store: &S,
     project_id: &str,
-    adapter: impl FnOnce(&Snapshot<'_>) -> T,
+    adapter: impl FnOnce(AdapterContext<'_>) -> T,
 ) -> Result<T, StoredResumeError<S::Error>> {
     let stored = store.load(project_id).map_err(StoredResumeError::Load)?;
     resume(&stored.snapshot, project_id, stored.current_revision, adapter)
@@ -74,6 +107,7 @@ mod tests {
             decision: "retain sources",
             procedure_version: "2",
             next_step: "review",
+            memory: &[],
         }
     }
 
@@ -146,6 +180,33 @@ mod tests {
         assert_eq!(
             resume_from_store(&newer, "synthetic-project", |_| -> () { panic!("adapter called") }),
             Err(StoredResumeError::Validation(ResumeError::StaleRevision))
+        );
+    }
+
+    #[test]
+    fn projects_only_approved_memory_for_the_same_project() {
+        let memory = [
+            MemoryRef { id: "z", project_id: "synthetic-project", approved: true },
+            MemoryRef { id: "foreign", project_id: "other", approved: true },
+            MemoryRef { id: "unapproved", project_id: "synthetic-project", approved: false },
+            MemoryRef { id: "a", project_id: "synthetic-project", approved: true },
+        ];
+        let project = Snapshot { memory: &memory, ..fixture() };
+        let observed = resume(&project, project.project_id, project.revision, |context| {
+            context.memory_ids.into_iter().map(str::to_owned).collect::<Vec<_>>()
+        }).unwrap();
+        assert_eq!(observed, ["a", "z"]);
+    }
+
+    #[test]
+    fn refuses_duplicate_selected_memory_before_adapter() {
+        let memory = ["synthetic-project"; 2].map(|project_id| MemoryRef {
+            id: "duplicate", project_id, approved: true,
+        });
+        let project = Snapshot { memory: &memory, ..fixture() };
+        assert_eq!(
+            resume(&project, project.project_id, project.revision, |_| -> () { panic!("adapter called") }),
+            Err(ResumeError::DuplicateMemoryReference)
         );
     }
 }
