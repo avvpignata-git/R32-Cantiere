@@ -48,3 +48,10 @@ class InventoryComparisonTest(unittest.TestCase):
                         self.assertEqual(limited["changes"], full["changes"][:limit])
                         self.assertEqual(limited["total"], len(full["changes"]))
                         self.assertEqual(limited["truncated"], limited["total"] > limit)
+
+    def test_present_unknown_version_is_distinct_from_absence(self):
+        left = ("fixture-a", [("lib-a", None)])
+        right = ("fixture-b", [("lib-b", " ")])
+        result = compare(left, right, limit=2)
+        self.assertEqual(result["changes"], [("lib-a", (), None), ("lib-b", None, ())])
+        self.assertEqual(result["total"], 2)
