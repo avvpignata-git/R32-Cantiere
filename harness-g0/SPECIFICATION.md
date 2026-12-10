@@ -133,3 +133,11 @@ Estensione Rust `f60f281f2d6511237bf0121c26bd46d9b3dc7a62`: il Core consegna all
 | [REA](https://github.com/developer-doll/reverse-engineering-anything/tree/3c32c85c816da6833be62abdc0978d4b04b92879) | Confronto derivato da due inventari con riferimenti alle evidenze di origine | `src/application/artifacts/ArtifactComparisonEvidence.ts`, `LICENSE`, `package.json` | `3c32c85c816da6833be62abdc0978d4b04b92879` | MIT al commit indicato, riscontrata su LICENSE e manifesto | Moduli interni TypeScript per contratti, validazione, inventari e identità delle evidenze. Riferimento ai tipi Zod | Sorgente letto al commit indicato. Test dedicato non rieseguito | Identificare il test puntuale e verificare licenze transitive prima di qualunque riuso |
 
 Proposta di verifica differenziale, con codice originale R33: due inventari sintetici con versioni note, marcatori vuoti e una riga variata. Conservare identificativi delle due fonti, risultato deterministico e totali completi; aggiungere un caso con fonte mancante da respingere. Questa ispezione non acquisisce codice donatore e non dimostra equivalenza funzionale. Ripresa G0: accessi ufficiali separati sui due canali, quindi un solo prompt sintetico per canale, riscontro di quota inclusa e controllo degli addebiti.
+
+### E — Prova sintetica R33 del confronto
+
+| Provenienza | Funzione | File | SHA | Licenza e dipendenze | Test | Residuo |
+| --- | --- | --- | --- | --- | --- | --- |
+| Codice originale R33 | Confronto di versioni con identificativi delle fonti e conteggio completo | `harness-g0/inventory_comparison.py`, `harness-g0/test_inventory_comparison.py` | `f4c89b0eddbf27cfccec31f28e30f60e915b834e` | Nessun codice donatore; libreria standard Python | Tre test cloud con rete isolata, tutti superati | Portare il contratto in Rust e confrontarlo con gli esiti upstream. Gli ID delle fixture non attestano integrità crittografica. |
+
+Codex App Server, il 10 dicembre: ripetuti handshake e lettura quota nel profilo vuoto e con rete isolata. La lettura quota richiede accesso. Antigravity: riletto il rapporto nel pacchetto T16 e confermato il punto di ripresa ACP 1; il binario ufficiale non era presente nel runner di questo ciclo. Per entrambi restano accesso personale ufficiale, quota disponibile, verifica preventiva delle condizioni di addebito e una sola richiesta sintetica. Nessun prompt inviato.
