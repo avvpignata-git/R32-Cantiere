@@ -147,3 +147,15 @@ Estensione della prova sintetica, commit `8873d9ab82112b4c74ded236a2e7163a7a90d8
 Estensione della verifica R33, commit `0d86f6f3082e97b79ffd2b85e2b4b6351815278c`: cinque test offline superati, inclusa una regressione parametrica con 64 combinazioni di versioni e limiti. Per ogni combinazione le righe limitate corrispondono al prefisso del risultato completo e il totale coincide. La verifica compara due esecuzioni del prototipo Python; il confronto fra implementazioni resta aperto. Il compilatore Rust non era disponibile nel runner. Il probe Codex ha nuovamente confermato il requisito di autenticazione con rete isolata, senza chiamate al modello.
 
 Porting sperimentale, commit `204c7d9bfbfc34a6467498c31d2a29c7680139ec`, `harness-g0/core-rust/inventory_comparison.rs`: codice originale R33, sola libreria standard Rust. I due test predisposti coprono l'identità delle fonti, la conservazione delle versioni note, i limiti da zero alla cardinalità completa e il rifiuto della fonte mancante. Il sorgente è in bozza e il runner non dispone di rustc. Riprendere compilando il modulo con `rustc --edition 2021 --test harness-g0/core-rust/inventory_comparison.rs`, eseguire il binario di test e confrontarne le uscite con le fixture Python. Nessuna prova dal vivo G0 acquisita in questo segmento.
+
+### Riscontri distinti per la prova dal vivo G0
+
+| Passaggio | Antigravity CLI / ACP | Codex App Server |
+| --- | --- | --- |
+| Evidenza offline | Inizializzazione ACP 1 e richiesta di autenticazione con profilo vuoto, rapporto T16 | Handshake e risposta di autenticazione necessaria alla lettura quota, probe PR #6 |
+| Autenticazione da attestare | OAuth personale ufficiale dalla sessione dedicata al piano Google AI Pro | Accesso ufficiale ChatGPT nel profilo dedicato; il probe con `--chatgpt-profile` esige autenticazione ChatGPT gestita |
+| Prima del prompt | Rilevare quota inclusa disponibile e riscontro del blocco degli addebiti oltre quota per il percorso selezionato | Rilevare quota inclusa con `account/rateLimits/read` e verificare che la prova non possa attingere a crediti o modalità a consumo |
+| Richiesta sintetica | Un solo prompt testuale, senza file o strumenti, se i riscontri precedenti sono acquisiti | Stessa richiesta sintetica, una volta, in una sessione indipendente, alle stesse condizioni |
+| Dopo il prompt | Conservare esito e riscontro nel pannello d'uso e di addebito del piano pertinente | Conservare esito, quota e riscontro nel pannello del piano ChatGPT; un contatore invariato da solo non prova l'assenza di addebiti |
+
+Le evidenze pubblicabili sono versione, data, esito e stato delle verifiche. Acquisire verità distinte per i due canali e lasciare in sospeso il riscontro economico se il pannello non ha ancora aggiornato i dati. Il completamento di un percorso non è precondizione dell'altro.
