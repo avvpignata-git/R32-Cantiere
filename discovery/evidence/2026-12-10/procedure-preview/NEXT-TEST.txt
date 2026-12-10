@@ -1,0 +1,6 @@
+test_refused_requests_do_not_read_context_or_call_adapter (test_resume_dispatch.ResumeDispatchTests.test_refused_requests_do_not_read_context_or_call_adapter) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+OK

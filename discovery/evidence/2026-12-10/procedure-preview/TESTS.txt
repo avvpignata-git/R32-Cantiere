@@ -1,0 +1,25 @@
+test_crlf_final_newline_and_bare_cr_stay_visible (test_procedure_preview.ProcedurePreviewTests.test_crlf_final_newline_and_bare_cr_stay_visible) ... ok
+test_declared_scope_identity_and_revision_are_not_authority (test_procedure_preview.ProcedurePreviewTests.test_declared_scope_identity_and_revision_are_not_authority) ... ok
+test_diff_agrees_with_independent_byte_equality_for_unicode_and_endings (test_procedure_preview.ProcedurePreviewTests.test_diff_agrees_with_independent_byte_equality_for_unicode_and_endings) ... ok
+test_edited_baseline_at_same_revision_and_fake_digest_rejected (test_procedure_preview.ProcedurePreviewTests.test_edited_baseline_at_same_revision_and_fake_digest_rejected) ... ok
+test_empty_and_identity_are_different (test_procedure_preview.ProcedurePreviewTests.test_empty_and_identity_are_different) ... ok
+test_escape_is_unambiguous_and_keeps_printable_italian (test_procedure_preview.ProcedurePreviewTests.test_escape_is_unambiguous_and_keeps_printable_italian) ... ok
+test_limits_are_byte_and_line_based (test_procedure_preview.ProcedurePreviewTests.test_limits_are_byte_and_line_based) ... ok
+test_preview_identifies_changed_step_without_editing_baseline (test_procedure_preview.ProcedurePreviewTests.test_preview_identifies_changed_step_without_editing_baseline) ... ok
+test_changed_source_hides_id_and_identity (test_review_packet.ReviewPacketTests.test_changed_source_hides_id_and_identity) ... ok
+test_duplicate_invalid_or_excessive_references_refused (test_review_packet.ReviewPacketTests.test_duplicate_invalid_or_excessive_references_refused) ... ok
+test_false_version_and_excessive_summary_rejected (test_review_packet.ReviewPacketTests.test_false_version_and_excessive_summary_rejected) ... ok
+test_foreign_proposal_receives_no_packet (test_review_packet.ReviewPacketTests.test_foreign_proposal_receives_no_packet) ... ok
+test_packet_distinguishes_proposal_from_approved_record (test_review_packet.ReviewPacketTests.test_packet_distinguishes_proposal_from_approved_record) ... ok
+test_switch_new_revision_and_changed_approvals_do_not_view_old_proposal (test_review_packet.ReviewPacketTests.test_switch_new_revision_and_changed_approvals_do_not_view_old_proposal) ... ok
+test_budget_counts_only_eligible_sources (test_branch_sources.BranchSourcesTests.test_budget_counts_only_eligible_sources) ... ok
+test_common_source_inherited_once_order_stable (test_branch_sources.BranchSourcesTests.test_common_source_inherited_once_order_stable) ... ok
+test_no_overriding_local_derived_sources_or_active_state (test_branch_sources.BranchSourcesTests.test_no_overriding_local_derived_sources_or_active_state) ... ok
+test_other_project_source_and_unapproved_abstract_do_not_leak (test_branch_sources.BranchSourcesTests.test_other_project_source_and_unapproved_abstract_do_not_leak) ... ok
+test_sibling_kept_out_and_exact_after_switch (test_branch_sources.BranchSourcesTests.test_sibling_kept_out_and_exact_after_switch) ... ok
+test_stale_source_neither_resolved_nor_projected (test_branch_sources.BranchSourcesTests.test_stale_source_neither_resolved_nor_projected) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.005s
+
+OK

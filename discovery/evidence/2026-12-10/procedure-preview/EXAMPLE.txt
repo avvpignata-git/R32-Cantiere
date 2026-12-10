@@ -1,0 +1,11 @@
+Proposta non applicata
+Ambito: studio-test | Procedura: controllo-allegati | Revisione: v2
+SHA-256 vigente: a5bd54559ea58b98155ded2ccd6507a645007e849cd68b5b2ee6e290fcaf82f0
+SHA-256 proposto: 8046b8e7db5332b059b34323bbaa481f24e428a7bae45117d6fbaa6365a49356
+Fine riga e caratteri invisibili mostrati come escape.
+--- procedura-vigente
++++ proposta
+@@ -1,2 +1,3 @@
+ Verifica l’elenco\n
++Segnala gli allegati mancanti\n
+ Chiudi la checklist\n
