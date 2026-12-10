@@ -4,10 +4,12 @@
 pub enum ResumeError {
     UnsupportedVersion,
     WrongProject,
+    StaleRevision,
 }
 
 pub struct Snapshot<'a> {
     pub version: u32,
+    pub revision: u64,
     pub project_id: &'a str,
     pub decision: &'a str,
     pub procedure_version: &'a str,
@@ -17,6 +19,7 @@ pub struct Snapshot<'a> {
 pub fn resume<T>(
     snapshot: &Snapshot<'_>,
     expected_project: &str,
+    expected_revision: u64,
     adapter: impl FnOnce(&Snapshot<'_>) -> T,
 ) -> Result<T, ResumeError> {
     if snapshot.version != 1 {
@@ -24,6 +27,9 @@ pub fn resume<T>(
     }
     if snapshot.project_id != expected_project {
         return Err(ResumeError::WrongProject);
+    }
+    if snapshot.revision != expected_revision {
+        return Err(ResumeError::StaleRevision);
     }
     Ok(adapter(snapshot))
 }
@@ -35,6 +41,7 @@ mod tests {
     fn fixture() -> Snapshot<'static> {
         Snapshot {
             version: 1,
+            revision: 3,
             project_id: "synthetic-project",
             decision: "retain sources",
             procedure_version: "2",
@@ -45,10 +52,10 @@ mod tests {
     #[test]
     fn both_adapters_receive_the_same_context() {
         let project = fixture();
-        let google = resume(&project, project.project_id, |state| {
+        let google = resume(&project, project.project_id, 3, |state| {
             ("antigravity", state.decision.to_owned(), state.procedure_version.to_owned(), state.next_step.to_owned())
         }).unwrap();
-        let codex = resume(&project, project.project_id, |state| {
+        let codex = resume(&project, project.project_id, 3, |state| {
             ("codex", state.decision.to_owned(), state.procedure_version.to_owned(), state.next_step.to_owned())
         }).unwrap();
         assert_ne!(google.0, codex.0);
@@ -58,7 +65,7 @@ mod tests {
     #[test]
     fn rejects_wrong_project_before_adapter() {
         assert_eq!(
-            resume(&fixture(), "another-project", |_| -> () { panic!("adapter called") }),
+            resume(&fixture(), "another-project", 3, |_| -> () { panic!("adapter called") }),
             Err(ResumeError::WrongProject)
         );
     }
@@ -67,8 +74,17 @@ mod tests {
     fn rejects_unknown_version_before_adapter() {
         let project = Snapshot { version: 2, ..fixture() };
         assert_eq!(
-            resume(&project, project.project_id, |_| -> () { panic!("adapter called") }),
+            resume(&project, project.project_id, 3, |_| -> () { panic!("adapter called") }),
             Err(ResumeError::UnsupportedVersion)
+        );
+    }
+
+    #[test]
+    fn rejects_stale_revision_before_adapter() {
+        let project = fixture();
+        assert_eq!(
+            resume(&project, project.project_id, 2, |_| -> () { panic!("adapter called") }),
+            Err(ResumeError::StaleRevision)
         );
     }
 }
