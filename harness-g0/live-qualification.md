@@ -22,3 +22,7 @@ Il 9 dicembre il download ufficiale 1.5.27 ha superato la verifica SHA-512 dal m
 - Codex: nel profilo Codex dedicato avviare codex login --device-auth. Se necessario, abilitare l'accesso con codice dispositivo nelle impostazioni di sicurezza ChatGPT. Il titolare completa l'accesso sulla pagina ufficiale; eseguire poi il probe in sola lettura. https://developers.openai.com/codex/auth/
 
 Avviare i flussi quando il titolare può completarli nella stessa sessione di prova. Nessun codice temporaneo o cache OAuth nel repository. Il runner usato per la prova offline è effimero: il binario Antigravity va ripristinato dal manifest T16 e verificato prima del collaudo.
+
+## Verifica ripetibile del 10 dicembre
+
+Su Linux amd64, passare al comando `sh harness-g0/verify_offline.sh /percorso/archivio-ufficiale.tar.gz` l'archivio Antigravity 1.5.27 indicato nel manifest T16. Esito cloud sul commit 32373f52ff0210fac25aceb4e639357f1d33358d: archivio autentico accettato, ACP 1 e Codex raggiungibili, due test simulati Codex superati. Una fixture alterata è stata respinta al controllo SHA-512 prima di qualsiasi invocazione Python dei client, verificata con un eseguibile sentinella. Questa è evidenza offline, senza autenticazione, prompt o verifica di fatturazione.
