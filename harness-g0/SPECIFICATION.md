@@ -164,3 +164,7 @@ Fonti ufficiali G0 verificate il 10 dicembre 2026. Per Antigravity il controllo 
 
 - Google: https://antigravity.google/docs/plans/?app=antigravity e https://antigravity.google/docs/settings/?tab=ide
 - OpenAI: https://help.openai.com/en/articles/20001730-support-for-chatgpt-work-and-codex-usage-on-personal-plans e https://help.openai.com/en/articles/20001507-paid-weekly-work-and-codex-rate-limit-resets
+
+### E — Riscontro del Judge sulla PR #6
+
+Il [run 48612545210](https://github.com/avvpignata-git/R32-Cantiere/actions/runs/48612545210) sul commit candidato `376f3553b3b4ab63d6a35c1aec359167c4ec75cf` si conclude con errore. Il job ARM64 ha completato il checkout e si è fermato importando `cloud_qualification` per l'esercizio `sum_of_squares`. Il log non contiene esecuzioni del confronto inventari Rust o delle prove G0. Conservare il risultato del Judge come esito dell'esecuzione originale. Per riprendere, registrare il collaudo Rust su un runner di sviluppo e demandare ai responsabili del Judge l'eventuale definizione di controlli indipendenti pertinenti a T17. Nessun intervento al workflow del Judge.
