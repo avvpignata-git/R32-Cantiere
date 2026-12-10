@@ -1,0 +1,6 @@
+test_receipt_only_matches_the_reviewed_dossier (test_review_choice_probe.ReviewChoiceProbeTests.test_receipt_only_matches_the_reviewed_dossier) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.002s
+
+OK

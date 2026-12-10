@@ -1,0 +1,30 @@
+Dossier di collaudo: pratica fittizia
+Stato della bozza: non approvata
+Progetto: demo-a | Incarico: controllo-fonte | Revisione: rev-2
+Bozza: bozza-a | Selezione: 3 | Paragrafo: 2
+Procedura vigente: proc-v1
+Decisioni già approvate: decisione-vigente
+
+Citazione prima delle revisioni
+Testo non identico: non presentare come citazione letterale.
+Fonte verbale [documento verbale-demo, revisione v1]
+Testo proposto: Nel verbale compare la data della comunicazione.
+Passaggio della fonte: Nel verbale manca la data della comunicazione.
+
+Citazione nella versione che include le revisioni
+Testo identico all’intero estratto verificato.
+Fonte verbale [documento verbale-demo, revisione v1]
+Testo proposto: Nel verbale manca la data della comunicazione.
+Passaggio della fonte: Nel verbale manca la data della comunicazione.
+
+Confronto fra specialisti (sola lettura)
+Stato: decisione umana necessaria
+Progetto: demo-a | Bozza: bozza-a | Selezione: 3
+Incarico: controllo-fonte | Revisione: rev-2
+Pareri: divergenti
+Ruolo ricerca: favorevole
+  Motivazione: La regola individua il presupposto.
+  Fonte regola [documento regola-demo, revisione v1]: Il termine decorre dalla comunicazione.
+Ruolo revisione: contrario
+  Motivazione: La data del presupposto non è in atti.
+  Fonte verbale [documento verbale-demo, revisione v1]: Nel verbale manca la data della comunicazione.
