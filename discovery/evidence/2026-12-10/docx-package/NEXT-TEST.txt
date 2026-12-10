@@ -1,0 +1,6 @@
+test_from_synthetic_word_to_single_human_review_readout (test_review_dossier_demo.ReviewDossierDemoTests.test_from_synthetic_word_to_single_human_review_readout) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.001s
+
+OK

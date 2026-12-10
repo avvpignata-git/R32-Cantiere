@@ -1,0 +1,18 @@
+PRIMO PARAGRAFO
+Testo identico all’intero estratto verificato.
+Fonte verbale [documento verbale-demo, revisione v1]
+Testo proposto: Nel verbale manca la data della comunicazione.
+Passaggio della fonte: Nel verbale manca la data della comunicazione.
+
+SECONDO PARAGRAFO, PRIMA
+Testo non identico: non presentare come citazione letterale.
+Fonte verbale [documento verbale-demo, revisione v1]
+Testo proposto: Nel verbale compare la data della comunicazione.
+Passaggio della fonte: Nel verbale manca la data della comunicazione.
+
+SECONDO PARAGRAFO, DOPO
+Testo identico all’intero estratto verificato.
+Fonte verbale [documento verbale-demo, revisione v1]
+Testo proposto: Nel verbale manca la data della comunicazione.
+Passaggio della fonte: Nel verbale manca la data della comunicazione.
+
