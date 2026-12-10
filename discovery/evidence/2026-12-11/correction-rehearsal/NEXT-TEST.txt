@@ -1,0 +1,6 @@
+test_support_counter_evidence_and_unresolved_question_stay_separate (test_research_brief.ResearchBriefTests.test_support_counter_evidence_and_unresolved_question_stay_separate) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+OK
