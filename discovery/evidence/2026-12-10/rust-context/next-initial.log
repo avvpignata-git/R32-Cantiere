@@ -1,0 +1,6 @@
+
+running 1 test
+test draft_projection::rust_projection_never_encodes_inactive_sibling_abstract ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 17 filtered out; finished in 0.00s
+

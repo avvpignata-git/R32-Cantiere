@@ -1,23 +1,41 @@
-//! Initial Rust gate for the seven mandatory context layers.
-//! The caller supplies the sized wire encoder; this is not a JSON codec.
-const LAYERS: [&str; 7] = [
+//! Byte-bounded context selection with a locally chosen trusted wire encoder.
+//! No JSON codec, file retrieval, network or provider dependency.
+use std::collections::BTreeSet;
+
+pub const LAYERS: [&str; 7] = [
     "studio_rules", "specialist_skills", "practice_area_rules", "project_overview",
     "issue", "evidence_refs", "current_task",
 ];
 
-#[derive(Debug, Clone, Copy)]
-struct Layer<'a> {
-    kind: &'a str,
-    scope: &'a str,
-    revision: &'a str,
-    text: &'a str,
+#[derive(Debug, Clone, Copy, PartialEq, Eq)]
+pub struct Layer<'a> {
+    pub kind: &'a str,
+    pub scope: &'a str,
+    pub revision: &'a str,
+    pub text: &'a str,
+}
+
+#[derive(Debug, Clone, Copy, PartialEq, Eq)]
+pub struct Extra<'a> {
+    pub id: &'a str,
+    pub project: &'a str,
+    pub approved: bool,
+    pub priority: i32,
+    pub abstract_text: &'a str,
 }
 
 #[derive(Debug, PartialEq, Eq)]
-enum Stop {
+pub enum Stop {
     InvalidInput,
     EncoderUnavailable,
-    TooLarge { needed: usize },
+}
+
+#[derive(Debug, PartialEq, Eq)]
+pub struct Projection<'a> {
+    pub wire: Option<Vec<u8>>,
+    pub mandatory_bytes: usize,
+    pub omitted_for_budget: Vec<&'a str>,
+    pub not_eligible_count: usize,
 }
 
 fn id(value: &str) -> bool {
@@ -28,40 +46,65 @@ fn id(value: &str) -> bool {
                            || b"_.-".contains(b))
 }
 
-fn mandatory_wire(
-    project: &str, layers: &[Layer<'_>; 7], budget: usize,
-    encode: impl FnOnce(&[Layer<'_>; 7]) -> Option<Vec<u8>>,
-) -> Result<Vec<u8>, Stop> {
+pub fn project_context<'a>(
+    project: &str, layers: &[Layer<'a>; 7], extras: &[Extra<'a>], budget: usize,
+    encode: impl Fn(&str, &[Layer<'a>; 7], &[Extra<'a>]) -> Option<Vec<u8>>,
+) -> Result<Projection<'a>, Stop> {
     if !id(project) || project == "studio" || !(1..=65536).contains(&budget)
+        || extras.len() > 32
         || layers.iter().zip(LAYERS).enumerate().any(|(i, (row, label))| {
             row.kind != label || row.scope != if i < 3 { "studio" } else { project }
                 || !id(row.revision) || !(1..=4096).contains(&row.text.len())
-        })
-    {
+        }) {
         return Err(Stop::InvalidInput);
     }
-    let wire = encode(layers).filter(|bytes| !bytes.is_empty()).ok_or(Stop::EncoderUnavailable)?;
-    if wire.len() > budget {
-        return Err(Stop::TooLarge { needed: wire.len() });
+    let mut ids = BTreeSet::new();
+    let mut eligible = Vec::new();
+    for row in extras {
+        if row.project != project || !row.approved {
+            continue;
+        }
+        if !id(row.id) || !ids.insert(row.id) || !(0..=100).contains(&row.priority)
+            || !(1..=4096).contains(&row.abstract_text.len()) {
+            return Err(Stop::InvalidInput);
+        }
+        eligible.push(*row);
     }
-    Ok(wire)
+    eligible.sort_unstable_by_key(|row| (row.priority, row.id));
+    let not_eligible_count = extras.len() - eligible.len();
+    let encode_view = |items: &[Extra<'a>]| {
+        encode(project, layers, items).filter(|bytes| !bytes.is_empty()).ok_or(Stop::EncoderUnavailable)
+    };
+    let mut wire = encode_view(&[])?;
+    let mandatory_bytes = wire.len();
+    if mandatory_bytes > budget {
+        return Ok(Projection { wire: None, mandatory_bytes, not_eligible_count,
+            omitted_for_budget: eligible.into_iter().map(|row| row.id).collect() });
+    }
+    let mut admitted = Vec::new();
+    let mut omitted_for_budget = Vec::new();
+    for row in eligible {
+        admitted.push(row);
+        let candidate = encode_view(&admitted)?;
+        if candidate.len() > budget {
+            omitted_for_budget.push(row.id);
+            admitted.pop();
+        } else {
+            wire = candidate;
+        }
+    }
+    Ok(Projection { wire: Some(wire), mandatory_bytes, omitted_for_budget, not_eligible_count })
 }
 
 #[test]
-fn keep_all_seven_or_refuse_at_exact_wire_boundary() {
+fn unavailable_encoder_never_returns_partial_packet() {
     let layers = std::array::from_fn(|i| Layer {
         kind: LAYERS[i], scope: if i < 3 { "studio" } else { "demo-a" },
         revision: "v1", text: "È",
     });
-    let lab_codec = |rows: &[Layer<'_>; 7]| Some(
-        rows.iter().flat_map(|r| r.text.as_bytes().iter().copied()).collect()
-    );
-    let wire = "È".repeat(7).into_bytes();
-    assert_eq!(mandatory_wire("demo-a", &layers, 14, lab_codec), Ok(wire));
-    assert_eq!(mandatory_wire("demo-a", &layers, 13, lab_codec),
-               Err(Stop::TooLarge { needed: 14 }));
-    let mut invalid = layers;
-    invalid[6].scope = "another-project";
-    assert_eq!(mandatory_wire("demo-a", &invalid, 14, |_| panic!("unexpected encode")),
-               Err(Stop::InvalidInput));
+    let items = [Extra { id: "extra", project: "demo-a", approved: true, priority: 0,
+                         abstract_text: "un testo" }];
+    assert_eq!(project_context("demo-a", &layers, &items, 128, |_, _, admitted| {
+        if admitted.is_empty() { Some(vec![1]) } else { None }
+    }), Err(Stop::EncoderUnavailable));
 }
