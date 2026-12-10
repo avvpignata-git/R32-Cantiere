@@ -1,0 +1,6 @@
+test_exact_quote_accepted_but_paraphrase_and_reversed_fact_are_not (test_citation_wording.CitationWordingTests.test_exact_quote_accepted_but_paraphrase_and_reversed_fact_are_not) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+OK

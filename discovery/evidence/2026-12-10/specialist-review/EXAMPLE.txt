@@ -1,0 +1,11 @@
+Confronto fra specialisti (sola lettura)
+Stato: decisione umana necessaria
+Progetto: demo-a | Bozza: bozza-a | Selezione: 3
+Incarico: controllo-fonte | Revisione: rev-2
+Pareri: divergenti
+Ruolo ricerca: favorevole
+  Motivazione: La regola individua il presupposto.
+  Fonte regola [documento regola-demo, revisione v1]: Il termine decorre dalla comunicazione.
+Ruolo revisione: contrario
+  Motivazione: La data del presupposto non è in atti.
+  Fonte verbale [documento verbale-demo, revisione v1]: Nel verbale manca la data della comunicazione.
