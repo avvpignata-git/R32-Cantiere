@@ -1,16 +1,16 @@
 //! Initial experiment: validate UTF-8 once for one borrowed immutable snapshot.
 //! Does not cache provenance, digest, document identity or access permission.
-struct PreparedText<'a>(&'a str);
+pub(crate) struct PreparedText<'a>(&'a str);
 
 impl<'a> PreparedText<'a> {
-    fn new(snapshot: &'a [u8]) -> Option<Self> {
+    pub(crate) fn new(snapshot: &'a [u8]) -> Option<Self> {
         if snapshot.len() > 65536 {
             return None;
         }
         std::str::from_utf8(snapshot).ok().map(Self)
     }
 
-    fn passage(&self, start: usize, end: usize) -> Option<&'a str> {
+    pub(crate) fn passage(&self, start: usize, end: usize) -> Option<&'a str> {
         if start >= end || end - start > 4096 {
             return None;
         }

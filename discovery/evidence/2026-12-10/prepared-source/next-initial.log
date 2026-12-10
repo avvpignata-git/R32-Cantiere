@@ -1,0 +1,15 @@
+
+running 10 tests
+test prepared_source::multiple_ranges_do_not_require_preparing_twice ... ok
+test source_slice::same_synthetic_excerpt_as_python_and_no_half_character ... ok
+test tests::batch_checks_every_reference_and_hashes_once ... ok
+test tests::content_changed_at_same_revision_is_refused_even_outside_passage ... ok
+test tests::foreign_anchor_and_invalid_digest_are_never_used ... ok
+test tests::root_quote_is_shared_and_hash_is_independently_reproduced ... ok
+test tests::sibling_quote_is_unavailable_until_local_selection_changes ... ok
+test tests::stale_revision_and_mislabeled_metadata_are_refused_pre_hash ... ok
+test tests::unavailable_verifier_and_unknown_id_fail_closed ... ok
+test work_selection::rejects_increment_overflow_but_allows_idempotent_selection_at_maximum ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+

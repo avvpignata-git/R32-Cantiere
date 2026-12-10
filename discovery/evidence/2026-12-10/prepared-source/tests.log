@@ -1,0 +1,11 @@
+rustc 1.100.1 (20ddd0171 2026-11-25)
+Linux x86_64
+model name	: AMD EPYC 9V74 80-Core Processor
+
+running 3 tests
+test prepared_source::multiple_ranges_do_not_require_preparing_twice ... ok
+test same_results_as_one_pass_per_citation_at_document_and_range_limits ... ok
+test source_slice::same_synthetic_excerpt_as_python_and_no_half_character ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

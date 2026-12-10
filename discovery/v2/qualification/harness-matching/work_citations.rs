@@ -1,5 +1,7 @@
 //! Experimental branch- and version-scoped citation read. No external I/O here.
 mod source_slice;
+#[cfg(test)]
+mod prepared_source;
 mod work_selection;
 
 use std::collections::BTreeMap;
@@ -28,34 +30,69 @@ type Links<'a> = BTreeMap<(&'a str, &'a str), &'a [&'a str]>;
 type Anchors<'a> = BTreeMap<(&'a str, &'a str), LocalAnchor<'a>>;
 type Snapshots<'a> = BTreeMap<(&'a str, &'a str), LocalSnapshot<'a>>;
 
+fn locate_citation<'a, 'm>(
+    project: &'a str, path: &[&'a str], links: &Links<'a>,
+    anchors: &'m Anchors<'a>, snapshots: &'m Snapshots<'a>, id: &'a str,
+) -> Option<(&'m LocalAnchor<'a>, &'m LocalSnapshot<'a>)> {
+    if id.is_empty() || id.chars().take(129).count() > 128
+        || !path.iter().any(|tip| links.get(&(project, tip))
+                           .is_some_and(|ids| ids.contains(&id))) {
+        return None;
+    }
+    let anchor = anchors.get(&(project, id))?;
+    let snapshot = snapshots.get(&(project, anchor.document))?;
+    if anchor.project != project
+        || (snapshot.project, snapshot.document, snapshot.revision)
+            != (project, anchor.document, anchor.revision)
+        || snapshot.kind != "utf8-file"
+        || !is_lower_sha256(anchor.digest)
+    {
+        return None;
+    }
+    Some((anchor, snapshot))
+}
+
 fn read_citation<'a>(
     state: &Selection<'a>, records: &Catalog<'a>, links: &Links<'a>,
     anchors: &Anchors<'a>, snapshots: &Snapshots<'a>, id: &'a str,
     local_sha256: impl FnOnce(&[u8]) -> Option<String>,
 ) -> Option<&'a str> {
     // All maps and the verifier come from locally configured trusted code.
-    // The external request supplies only an ID, never paths/digests/metadata.
-    if id.is_empty() || id.chars().take(129).count() > 128 {
+    let path = lineage(state.project, records, state.active).ok()?;
+    if path.first() != Some(&state.root) {
+        return None;
+    }
+    let (anchor, snapshot) = locate_citation(state.project, &path, links, anchors, snapshots, id)?;
+    let passage = source_slice::checked_passage(snapshot.bytes, anchor.start, anchor.end)?;
+    (local_sha256(snapshot.bytes)?.as_str() == anchor.digest).then_some(passage)
+}
+
+// Experiment only: all-or-none and one immutable snapshot per call, no cache
+// between calls. Each reference still passes the same local gate.
+#[cfg(test)]
+fn read_batch_one_snapshot<'a>(
+    state: &Selection<'a>, records: &Catalog<'a>, links: &Links<'a>,
+    anchors: &Anchors<'a>, snapshots: &Snapshots<'a>, ids: &[&'a str],
+    local_sha256: impl FnOnce(&[u8]) -> Option<String>,
+) -> Option<Vec<&'a str>> {
+    if ids.is_empty() || ids.len() > 32 {
         return None;
     }
     let path = lineage(state.project, records, state.active).ok()?;
-    if path.first() != Some(&state.root)
-        || !path.iter().any(|tip| links.get(&(state.project, tip))
-                           .is_some_and(|ids| ids.contains(&id))) {
+    if path.first() != Some(&state.root) {
         return None;
     }
-    let anchor = anchors.get(&(state.project, id))?;
-    let snapshot = snapshots.get(&(state.project, anchor.document))?;
-    if anchor.project != state.project
-        || (snapshot.project, snapshot.document, snapshot.revision)
-            != (state.project, anchor.document, anchor.revision)
-        || snapshot.kind != "utf8-file"
-        || !is_lower_sha256(anchor.digest)
-    {
-        return None;
+    let (first, snapshot) = locate_citation(state.project, &path, links, anchors, snapshots, ids[0])?;
+    let prepared = prepared_source::PreparedText::new(snapshot.bytes)?;
+    let mut result = Vec::with_capacity(ids.len());
+    for id in ids {
+        let (anchor, current) = locate_citation(state.project, &path, links, anchors, snapshots, id)?;
+        if !std::ptr::eq(snapshot, current) || anchor.digest != first.digest {
+            return None;
+        }
+        result.push(prepared.passage(anchor.start, anchor.end)?);
     }
-    let passage = source_slice::checked_passage(snapshot.bytes, anchor.start, anchor.end)?;
-    (local_sha256(snapshot.bytes)?.as_str() == anchor.digest).then_some(passage)
+    (local_sha256(snapshot.bytes)?.as_str() == first.digest).then_some(result)
 }
 
 fn is_lower_sha256(value: &str) -> bool {
@@ -126,6 +163,22 @@ mod tests {
         let b = select(&STATE, &f.0, "b", 0).unwrap();
         assert_eq!(get(&f, &b, "ref-b"), Some("È B"));
         assert_eq!(STATE.decisions, b.decisions);
+    }
+
+    #[test]
+    fn batch_checks_every_reference_and_hashes_once() {
+        let f = fixture();
+        let ids = ["common", "ref-b"];
+        assert_eq!(read_batch_one_snapshot(&STATE, &f.0, &f.1, &f.2, &f.3, &ids,
+                                           |_| panic!("unexpected hash")), None);
+        let b = select(&STATE, &f.0, "b", 0).unwrap();
+        let calls = std::cell::Cell::new(0);
+        let excerpts = read_batch_one_snapshot(&b, &f.0, &f.1, &f.2, &f.3, &ids, |bytes| {
+            calls.set(calls.get() + 1);
+            gnu_sha256(bytes)
+        });
+        assert_eq!(excerpts, Some(vec!["nota", "È B"]));
+        assert_eq!(calls.get(), 1);
     }
 
     #[test]
