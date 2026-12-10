@@ -1,0 +1,24 @@
+test_approval_and_malformed_binding_refused (test_review_choice_probe.ReviewChoiceProbeTests.test_approval_and_malformed_binding_refused) ... ok
+test_continue_is_not_approval_and_neither_choice_changes_document (test_review_choice_probe.ReviewChoiceProbeTests.test_continue_is_not_approval_and_neither_choice_changes_document) ... ok
+test_forged_scope_or_old_selection_does_not_match (test_review_choice_probe.ReviewChoiceProbeTests.test_forged_scope_or_old_selection_does_not_match) ... ok
+test_new_package_with_identical_visible_dossier_needs_a_new_response (test_review_choice_probe.ReviewChoiceProbeTests.test_new_package_with_identical_visible_dossier_needs_a_new_response) ... ok
+test_receipt_only_matches_the_reviewed_dossier (test_review_choice_probe.ReviewChoiceProbeTests.test_receipt_only_matches_the_reviewed_dossier) ... ok
+test_wrong_role_or_case_cannot_validate (test_review_choice_probe.ReviewChoiceProbeTests.test_wrong_role_or_case_cannot_validate) ... ok
+test_entry_point_matches_and_does_not_change_trusted_state (test_review_dossier_demo.ReviewDossierDemoTests.test_entry_point_matches_and_does_not_change_trusted_state) ... ok
+test_foreign_or_stale_opinion_blocks_entire_readout (test_review_dossier_demo.ReviewDossierDemoTests.test_foreign_or_stale_opinion_blocks_entire_readout) ... ok
+test_from_synthetic_word_to_single_human_review_readout (test_review_dossier_demo.ReviewDossierDemoTests.test_from_synthetic_word_to_single_human_review_readout) ... ok
+test_identical_wording_does_not_make_another_package_the_reviewed_version (test_review_dossier_demo.ReviewDossierDemoTests.test_identical_wording_does_not_make_another_package_the_reviewed_version) ... ok
+test_source_has_to_be_current_and_addressed_in_the_opinions (test_review_dossier_demo.ReviewDossierDemoTests.test_source_has_to_be_current_and_addressed_in_the_opinions) ... ok
+test_wrong_project_draft_or_selection_blocks_entire_readout (test_review_dossier_demo.ReviewDossierDemoTests.test_wrong_project_draft_or_selection_blocks_entire_readout) ... ok
+test_agreement_in_either_direction_still_not_a_decision (test_specialist_review.SpecialistReviewTests.test_agreement_in_either_direction_still_not_a_decision) ... ok
+test_conflicting_opinions_and_sources_preserved (test_specialist_review.SpecialistReviewTests.test_conflicting_opinions_and_sources_preserved) ... ok
+test_foreign_stale_or_other_draft_opinions_are_rejected (test_specialist_review.SpecialistReviewTests.test_foreign_stale_or_other_draft_opinions_are_rejected) ... ok
+test_slot_must_be_distinct_and_local (test_specialist_review.SpecialistReviewTests.test_slot_must_be_distinct_and_local) ... ok
+test_source_and_reason_limits (test_specialist_review.SpecialistReviewTests.test_source_and_reason_limits) ... ok
+test_unavailable_source_yields_no_card_or_disclosed_id (test_specialist_review.SpecialistReviewTests.test_unavailable_source_yields_no_card_or_disclosed_id) ... ok
+test_untrusted_text_can_not_create_a_status_line (test_specialist_review.SpecialistReviewTests.test_untrusted_text_can_not_create_a_status_line) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.026s
+
+OK

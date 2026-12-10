@@ -1,0 +1,6 @@
+test_plan_requires_return_and_does_not_edit_draft (test_correction_handoff.CorrectionHandoffTests.test_plan_requires_return_and_does_not_edit_draft) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.004s
+
+OK
