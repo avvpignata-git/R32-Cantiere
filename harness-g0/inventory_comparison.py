@@ -12,20 +12,23 @@ def compare(left, right, *, limit):
     def index(rows):
         versions = defaultdict(set)
         for name, version in rows:
-            versions[name]
+            observed = versions[name]
             if version is not None and version.strip():
-                versions[name].add(version.strip())
+                observed.add(version.strip())
         return {name: tuple(sorted(values)) for name, values in versions.items()}
 
     before, after = index(left[1]), index(right[1])
-    changes = [
-        (name, before.get(name), after.get(name))
-        for name in sorted(before.keys() | after.keys())
-        if before.get(name) != after.get(name)
-    ]
+    changes = []
+    total = 0
+    for name in sorted(before.keys() | after.keys()):
+        old_versions, new_versions = before.get(name), after.get(name)
+        if old_versions != new_versions:
+            total += 1
+            if len(changes) < limit:
+                changes.append((name, old_versions, new_versions))
     return {
         "sources": (left[0], right[0]),
-        "changes": changes[:limit],
-        "total": len(changes),
-        "truncated": len(changes) > limit,
+        "changes": changes,
+        "total": total,
+        "truncated": total > limit,
     }
