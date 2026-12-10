@@ -34,6 +34,34 @@ pub fn resume<T>(
     Ok(adapter(snapshot))
 }
 
+/// A consistent read of the current revision and its candidate snapshot.
+pub struct StoredProject<'a> {
+    pub current_revision: u64,
+    pub snapshot: Snapshot<'a>,
+}
+
+pub trait ProjectStore {
+    type Error;
+
+    fn load(&self, project_id: &str) -> Result<StoredProject<'_>, Self::Error>;
+}
+
+#[derive(Debug, PartialEq, Eq)]
+pub enum StoredResumeError<E> {
+    Load(E),
+    Validation(ResumeError),
+}
+
+pub fn resume_from_store<T, S: ProjectStore>(
+    store: &S,
+    project_id: &str,
+    adapter: impl FnOnce(&Snapshot<'_>) -> T,
+) -> Result<T, StoredResumeError<S::Error>> {
+    let stored = store.load(project_id).map_err(StoredResumeError::Load)?;
+    resume(&stored.snapshot, project_id, stored.current_revision, adapter)
+        .map_err(StoredResumeError::Validation)
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
@@ -85,6 +113,39 @@ mod tests {
         assert_eq!(
             resume(&project, project.project_id, 2, |_| -> () { panic!("adapter called") }),
             Err(ResumeError::StaleRevision)
+        );
+    }
+
+    struct FixtureStore {
+        revision: u64,
+    }
+
+    impl ProjectStore for FixtureStore {
+        type Error = &'static str;
+
+        fn load(&self, project_id: &str) -> Result<StoredProject<'_>, Self::Error> {
+            if project_id != "synthetic-project" {
+                return Err("missing project");
+            }
+            Ok(StoredProject { current_revision: self.revision, snapshot: fixture() })
+        }
+    }
+
+    #[test]
+    fn uses_store_revision_and_propagates_missing_project() {
+        let current = FixtureStore { revision: 3 };
+        assert_eq!(
+            resume_from_store(&current, "synthetic-project", |snapshot| snapshot.revision),
+            Ok(3)
+        );
+        assert_eq!(
+            resume_from_store(&current, "missing", |_| -> () { panic!("adapter called") }),
+            Err(StoredResumeError::Load("missing project"))
+        );
+        let newer = FixtureStore { revision: 4 };
+        assert_eq!(
+            resume_from_store(&newer, "synthetic-project", |_| -> () { panic!("adapter called") }),
+            Err(StoredResumeError::Validation(ResumeError::StaleRevision))
         );
     }
 }
