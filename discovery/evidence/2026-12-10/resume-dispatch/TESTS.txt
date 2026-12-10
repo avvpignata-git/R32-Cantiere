@@ -1,0 +1,32 @@
+test_branch_switch_and_return_invalidates_old_selection (test_resume_dispatch.ResumeDispatchTests.test_branch_switch_and_return_invalidates_old_selection) ... ok
+test_inconsistent_rules_or_local_lineage_dont_call_adapter (test_resume_dispatch.ResumeDispatchTests.test_inconsistent_rules_or_local_lineage_dont_call_adapter) ... ok
+test_invalid_or_ambiguous_decisions_are_not_silently_removed (test_resume_dispatch.ResumeDispatchTests.test_invalid_or_ambiguous_decisions_are_not_silently_removed) ... ok
+test_refused_requests_do_not_read_context_or_call_adapter (test_resume_dispatch.ResumeDispatchTests.test_refused_requests_do_not_read_context_or_call_adapter) ... ok
+test_stale_source_never_reaches_adapter_even_when_task_can_proceed (test_resume_dispatch.ResumeDispatchTests.test_stale_source_never_reaches_adapter_even_when_task_can_proceed) ... ok
+test_two_simulations_receive_identical_bounded_context (test_resume_dispatch.ResumeDispatchTests.test_two_simulations_receive_identical_bounded_context) ... ok
+test_zero_calls_when_mandatory_context_does_not_fit (test_resume_dispatch.ResumeDispatchTests.test_zero_calls_when_mandatory_context_does_not_fit) ... ok
+test_budget_counts_only_eligible_sources (test_branch_sources.BranchSourcesTests.test_budget_counts_only_eligible_sources) ... ok
+test_common_source_inherited_once_order_stable (test_branch_sources.BranchSourcesTests.test_common_source_inherited_once_order_stable) ... ok
+test_no_overriding_local_derived_sources_or_active_state (test_branch_sources.BranchSourcesTests.test_no_overriding_local_derived_sources_or_active_state) ... ok
+test_other_project_source_and_unapproved_abstract_do_not_leak (test_branch_sources.BranchSourcesTests.test_other_project_source_and_unapproved_abstract_do_not_leak) ... ok
+test_sibling_kept_out_and_exact_after_switch (test_branch_sources.BranchSourcesTests.test_sibling_kept_out_and_exact_after_switch) ... ok
+test_stale_source_neither_resolved_nor_projected (test_branch_sources.BranchSourcesTests.test_stale_source_neither_resolved_nor_projected) ... ok
+test_all_seven_layers_and_revisions_retained (test_context_budget.ContextTests.test_all_seven_layers_and_revisions_retained) ... ok
+test_duplicate_identity_and_false_like_approval_refused (test_context_budget.ContextTests.test_duplicate_identity_and_false_like_approval_refused) ... ok
+test_excluded_ids_and_text_never_leave_as_packet_or_audit (test_context_budget.ContextTests.test_excluded_ids_and_text_never_leave_as_packet_or_audit) ... ok
+test_limit_exact_and_under (test_context_budget.ContextTests.test_limit_exact_and_under) ... ok
+test_order_and_tracked_omission (test_context_budget.ContextTests.test_order_and_tracked_omission) ... ok
+test_utf8_is_bytes_not_characters (test_context_budget.ContextTests.test_utf8_is_bytes_not_characters) ... ok
+test_wrong_required_scope_or_missing_layer_refused (test_context_budget.ContextTests.test_wrong_required_scope_or_missing_layer_refused) ... ok
+test_missing_context_or_foreign_project_refuses (test_replay_demo.ReplayDemoTests.test_missing_context_or_foreign_project_refuses) ... ok
+test_new_procedure_revision_or_layer_text_invalidates_receipt (test_replay_demo.ReplayDemoTests.test_new_procedure_revision_or_layer_text_invalidates_receipt) ... ok
+test_output_may_not_edit_state_and_must_ack_exact_decisions (test_replay_demo.ReplayDemoTests.test_output_may_not_edit_state_and_must_ack_exact_decisions) ... ok
+test_prior_branch_refused_even_when_decisions_match (test_replay_demo.ReplayDemoTests.test_prior_branch_refused_even_when_decisions_match) ... ok
+test_return_to_original_branch_does_not_restore_receipt (test_replay_demo.ReplayDemoTests.test_return_to_original_branch_does_not_restore_receipt) ... ok
+test_source_leaving_packet_invalidates_old_receipt (test_replay_demo.ReplayDemoTests.test_source_leaving_packet_invalidates_old_receipt) ... ok
+test_two_mock_formats_acknowledge_the_same_view_without_mutation (test_replay_demo.ReplayDemoTests.test_two_mock_formats_acknowledge_the_same_view_without_mutation) ... ok
+
+----------------------------------------------------------------------
+Ran 27 tests in 0.009s
+
+OK
