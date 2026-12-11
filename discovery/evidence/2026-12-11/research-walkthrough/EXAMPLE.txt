@@ -1,0 +1,34 @@
+=== Ricerca letterale ===
+Scheda di ricerca (sola lettura)
+Progetto demo-a | Bozza bozza-a | Selezione 3
+Incarico controllo-fonte | Revisione rev-2
+Quesito: La data della comunicazione è documentata ai fini della decorrenza?
+Fonti a favore:
+  a-regola (a-regola, rev. v1, byte [0, 39)): Il termine decorre dalla comunicazione.
+Fonti contrarie:
+  Nessuna fonte fornita per questa sezione.
+Verifiche aperte:
+  Cercare attestazioni di ricezione o mancata ricezione, anche con termini diversi.
+Fonti del campione; copertura e conclusioni non verificate.
+Risultati esaminati: 2.
+Risultati restituiti dalla ricerca ma non mostrati: 0.
+  Non pertinente: a-vicino: Comunicazione sulle ferie.
+
+=== Ricerca estesa ===
+Scheda di ricerca (sola lettura)
+Progetto demo-a | Bozza bozza-a | Selezione 3
+Incarico controllo-fonte | Revisione rev-2
+Quesito: La data della comunicazione è documentata ai fini della decorrenza?
+Fonti a favore:
+  a-sinonimo (a-sinonimo, rev. v1, byte [0, 43)): La ricevuta di recapito riporta il 4 marzo.
+  a-regola (a-regola, rev. v1, byte [0, 39)): Il termine decorre dalla comunicazione.
+Fonti contrarie:
+  a-negativa (a-negativa, rev. v1, byte [0, 48)): La data della notifica non risulta dal registro.
+Verifiche aperte:
+  Cercare attestazioni di ricezione o mancata ricezione, anche con termini diversi.
+Fonti del campione; copertura e conclusioni non verificate.
+Risultati esaminati: 5.
+Risultati restituiti dalla ricerca ma non mostrati: 0.
+  Non pertinente: a-estraneo: Aggiornamento software.
+  Non pertinente: a-vicino: Comunicazione sulle ferie.
+

@@ -1,38 +1,37 @@
-"""Start one runnable journey from retrieval to a readable search brief."""
+"""Observe the effects of retrieval in the final synthetic brief."""
 import unittest
-from hashlib import sha256
 
 from research_coverage import load_fixture, run_trial
-from research_screening import SearchBatch, Screening, candidate_view, make_screened_brief, view_id
-from research_screening_example import inputs
-from source_anchor import Anchor, Snapshot
+from research_walkthrough import NEXT_STEP, walkthrough
 
 
 class ResearchWalkthroughTests(unittest.TestCase):
     def test_expanded_search_emits_brief_but_retains_explicit_open_gap(self):
-        corpus = load_fixture()
-        results = run_trial(corpus)["decorrenza"]["expanded"][None]
-        f = inputs()
-        p = f["state"].project
-        hits = tuple(results["found"])
-        local = {k: f[k] for k in ("records", "associations", "allowed", "snapshots")}
-        local["associations"][(p, f["state"].active)] = hits
-        for rid in hits:
-            raw = corpus["documents"][rid].encode()
-            local["allowed"][(p, rid)] = Anchor(p, rid, "v1", sha256(raw).hexdigest(), 0, len(raw))
-            local["snapshots"][(p, rid)] = Snapshot(p, rid, "v1", "utf8-file", raw)
-        batch = SearchBatch(f["scope"], f["question"], "espansa", hits, results["truncated"])
-        view, _ = candidate_view(f["state"], batch, **local)
-        positions = {
-            "a-regola": ("a-favore", None), "a-sinonimo": ("a-favore", None),
-            "a-negativa": ("contrari", None), "a-estraneo": ("non-pertinente", "Aggiornamento software."),
-            "a-vicino": ("non-pertinente", "Comunicazione sulle ferie."),
-        }
-        packet, status = make_screened_brief(
-            f["state"], f["scope"], f["question"], batch, Screening(view_id(view), positions),
-            ("Verificare eventuali attestazioni formulate con altre parole.",), budget=8192, **local)
+        results = run_trial(load_fixture())["decorrenza"]["expanded"][None]
+        packet, status = walkthrough("expanded")
         self.assertEqual(status, "scheda-pronta")
         self.assertEqual(packet["esame-campione"]["fuori-dalla-lista"], 0)
         self.assertEqual(packet["contrari"][0]["riferimento"], "a-negativa")
-        self.assertTrue(packet["lacune"])
+        self.assertEqual(packet["lacune"], [NEXT_STEP])
         self.assertEqual(results["missed_adverse"], ["a-parafrasi"])
+
+    def test_literal_search_has_no_adverse_source_in_sheet_but_makes_no_claim(self):
+        literal, _ = walkthrough("baseline")
+        expanded, _ = walkthrough("expanded")
+        self.assertEqual(literal["quesito"], expanded["quesito"])
+        self.assertEqual(literal["bozza"], expanded["bozza"])
+        self.assertEqual(literal["lacune"], expanded["lacune"])
+        self.assertEqual(literal["stato-contrari"], "nessun-contrario-fornito")
+        self.assertEqual(expanded["stato-contrari"], "presenti-nel-campione")
+        self.assertEqual(len(expanded["a-favore"]) - len(literal["a-favore"]), 1)
+
+    def test_cutting_search_output_is_visible_even_without_any_adverse_source_in_sheet(self):
+        cut, status = walkthrough("expanded", 4)
+        self.assertEqual(status, "scheda-pronta")
+        self.assertEqual(cut["esame-campione"]["fuori-dalla-lista"], 1)
+        self.assertEqual(cut["contrari"], [])
+        self.assertEqual(cut["lacune"], [NEXT_STEP])
+
+    def test_tiny_budget_does_not_generate_partial_brief(self):
+        self.assertEqual(walkthrough("expanded", budget=300),
+                         (None, "scheda-integrale-fuori-budget"))
