@@ -16,6 +16,24 @@ class ProbeError(Exception):
     pass
 
 
+# Fixed public strings from the release's sandboxing/src/bwrap.rs.
+# Labels are safe to log; warnings are never accepted or emitted verbatim.
+_BWRAP_WARNINGS = {
+    ("Codex could not find bubblewrap on PATH. "
+     "Install bubblewrap with your OS package manager. "
+     "See the sandbox prerequisites: "
+     "https://developers.openai.com/codex/concepts/sandboxing#prerequisites. "
+     "Codex will use the bundled bubblewrap in the meantime."): "missing-bwrap",
+    ("Codex's Linux sandbox uses bubblewrap and needs access to create user namespaces."):
+        "bwrap-user-namespaces-unavailable",
+}
+
+
+def config_warning_label(params):
+    summary = params.get("summary") if isinstance(params, dict) else None
+    return _BWRAP_WARNINGS.get(summary, "unclassified") if isinstance(summary, str) else "unclassified"
+
+
 def thread_start_params(project):
     return {"cwd": str(project), "ephemeral": True,
             "sandbox": "read-only", "approvalPolicy": "never"}
@@ -94,6 +112,8 @@ def probe(executable):
                                  "deprecationNotice", "thread/status/changed",
                                  "account/updated", "error", "thread/started")
                         label = method if method in known else "other"
+                        if method == "configWarning":
+                            label += "/" + config_warning_label(params)
                         raise ProbeError("unexpected notification: " + label)
                     if ("method" in row or type(row["id"]) is not int or row["id"] != request_id
                             or ("result" in row) == ("error" in row)):

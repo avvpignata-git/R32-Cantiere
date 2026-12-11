@@ -3,7 +3,7 @@ from pathlib import Path
 import tempfile
 import unittest
 
-from probe_empty_thread import ProbeError, probe
+from probe_empty_thread import ProbeError, config_warning_label, probe
 
 PEER = """#! /usr/bin/python3
 import json, os, sys
@@ -22,6 +22,16 @@ send(dict(id=2,result=dict(thread=dict(ephemeral=True,turns=TURN_LIST,cwd=os.get
   approvalPolicy='never',cwd=os.getcwd(),sandbox=dict(type='readOnly',networkAccess=NET_ACCESS))))
 assert not sys.stdin.readline()
 """
+
+
+class WarningLabelsTest(unittest.TestCase):
+    def test_exact_upstream_fixed_summary(self):
+        actual = "Codex's Linux sandbox uses bubblewrap and needs access to create user namespaces."
+        self.assertEqual(config_warning_label({"summary": actual}), "bwrap-user-namespaces-unavailable")
+
+    def test_unrecognized_or_malformed_summary_is_not_exposed(self):
+        for value in ({"summary": "/private/source"}, {"summary": []}, None):
+            self.assertEqual(config_warning_label(value), "unclassified")
 
 
 @unittest.skipIf(os.name != "posix", "POSIX fixture executable; probe also designed for Windows")

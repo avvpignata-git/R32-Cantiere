@@ -10,6 +10,18 @@ jobs:
     runs-on: ubuntu-22.04
     timeout-minutes: 5
     steps:
+      - name: Provide the system sandbox on the disposable runner
+        shell: bash
+        run: |
+          set -euo pipefail
+          if ! command -v bwrap >/dev/null; then
+            echo "bubblewrap absent; installing the Ubuntu package on this runner only"
+            sudo apt-get -qq update
+            sudo apt-get -qq install --no-install-recommends bubblewrap
+          else
+            echo "bubblewrap already available"
+          fi
+          bwrap --version
       - name: Fetch public probe and pinned Codex release
         shell: bash
         run: |
