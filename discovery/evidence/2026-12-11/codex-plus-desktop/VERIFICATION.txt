@@ -1,0 +1,8 @@
+Source: R33 T16 f8171da88fb508fbfad86013f31ddc743c6d7946.
+Rust synthetic request regenerated with network isolation: PASS
+Existing dedicated projectless chat, one authorized send: PASS
+Exactly one additional completed turn: PASS
+Exact final text and no model tool actions observed: PASS
+Current scope accepts / stale fixture rejects the same actual reply: PASS
+Same quota windows, no visible counter delta, no purchase: observed; consumption unquantified.
+Direct cloud authentication: not tested.
