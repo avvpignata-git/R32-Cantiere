@@ -157,16 +157,24 @@ jobs:
           cargo +1.95.0 tree --locked --offline
           cargo +1.95.0 metadata --locked --offline --format-version 1 --filter-platform x86_64-unknown-linux-gnu > metadata.json
           python3 - <<'PY'
+          import hashlib
           import json
           from pathlib import Path
 
           metadata = json.loads(Path('metadata.json').read_text())
           resolved_ids = {node['id'] for node in metadata['resolve']['nodes']}
           for package in sorted(metadata['packages'], key=lambda item: (item['name'], item['version'])):
-              if package['id'] in resolved_ids:
-                  print(package['name'], package['version'], package['license'] or package['license_file'] or 'UNDECLARED', package['source'] or 'local probe', sep=' | ')
-              manifest_dir = Path(package['manifest_path']).parent
-              notices = sorted(path.name for path in manifest_dir.iterdir() if path.is_file() and path.name.upper().startswith(('LICENSE', 'COPYING', 'NOTICE', 'COPYRIGHT')))
-              print('  notices:', ', '.join(notices) or '(none at package root)')
+              if package['id'] not in resolved_ids or package['source'] is None:
+                  continue
+              print(package['name'], package['version'], package['license'] or package['license_file'] or 'UNDECLARED', package['source'], sep=' | ')
+              root = Path(package['manifest_path']).parent
+              candidates = list(root.iterdir())
+              if package['source'].startswith('git+') and root.parent.name == 'crates':
+                  candidates.extend(root.parent.parent.iterdir())
+              notices = sorted(path for path in candidates if path.is_file() and path.name.upper().startswith(('LICENSE', 'COPYING', 'NOTICE', 'COPYRIGHT')))
+              for path in notices:
+                  print('  notice:', path.name, hashlib.sha256(path.read_bytes()).hexdigest())
+              if not notices:
+                  print('  notice: manual review')
           PY
           cargo +1.95.0 test --locked --offline
