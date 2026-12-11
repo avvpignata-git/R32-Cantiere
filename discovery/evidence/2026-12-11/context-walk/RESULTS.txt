@@ -1,0 +1,6 @@
+decorrenza: indice: 7 file, 363 byte
+decorrenza: caricamento integrale: 15 file, 784 byte
+  Riscontri: a-regola, a-negativa, a-sinonimo, a-parafrasi
+integrita: indice: 6 file, 315 byte
+integrita: caricamento integrale: 15 file, 770 byte
+  Riscontri: b-regola, b-negativa, b-sinonimo
