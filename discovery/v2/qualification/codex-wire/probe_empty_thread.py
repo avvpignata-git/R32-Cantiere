@@ -16,6 +16,26 @@ class ProbeError(Exception):
     pass
 
 
+def thread_start_params(project):
+    return {"cwd": str(project), "ephemeral": True,
+            "sandbox": "read-only", "approvalPolicy": "never"}
+
+
+def is_empty_thread(result, project):
+    if not isinstance(result, dict):
+        return False
+    thread, sandbox = result.get("thread"), result.get("sandbox")
+    if not isinstance(thread, dict) or not isinstance(sandbox, dict):
+        return False
+    cwd = thread.get("cwd")
+    outer_cwd = result.get("cwd")
+    return (thread.get("ephemeral") is True and thread.get("turns") == []
+            and isinstance(cwd, str) and Path(cwd).resolve() == project.resolve()
+            and isinstance(outer_cwd, str) and Path(outer_cwd).resolve() == project.resolve()
+            and result.get("approvalPolicy") == "never" and sandbox.get("type") == "readOnly"
+            and sandbox.get("networkAccess", False) is False)
+
+
 def probe(executable):
     with tempfile.TemporaryDirectory(prefix="r33-empty-thread-") as root:
         home, profile, project = (Path(root, n) for n in ("home", "profile", "project"))
@@ -83,8 +103,7 @@ def probe(executable):
                 if "result" not in response(1):
                     raise ProbeError("initialize rejected")
                 send("initialized", {})
-                send("thread/start", {"cwd": str(project), "ephemeral": True,
-                                      "sandbox": "read-only", "approvalPolicy": "never"}, 2)
+                send("thread/start", thread_start_params(project), 2)
                 row = response(2)
                 if "error" in row:
                     err = row["error"]
@@ -92,16 +111,7 @@ def probe(executable):
                     reason = ("sandbox helper could not initialize" if isinstance(detail, str)
                               and "sandbox helper failed" in detail else "unspecified error")
                     raise ProbeError("thread/start rejected: " + reason)
-                result = row.get("result")
-                if not isinstance(result, dict):
-                    raise ProbeError("invalid result shape")
-                thread = result.get("thread")
-                sandbox = result.get("sandbox")
-                if (not isinstance(thread, dict) or thread.get("ephemeral") is not True
-                        or thread.get("turns") != [] or not isinstance(thread.get("cwd"), str)
-                        or Path(thread["cwd"]).resolve() != project.resolve()
-                        or result.get("approvalPolicy") != "never"
-                        or not isinstance(sandbox, dict) or sandbox.get("type") != "readOnly"):
+                if not is_empty_thread(row.get("result"), project):
                     raise ProbeError("not a read-only empty ephemeral thread in expected workdir")
                 print("Verified: read-only ephemeral thread, empty workdir, zero turns.")
             finally:

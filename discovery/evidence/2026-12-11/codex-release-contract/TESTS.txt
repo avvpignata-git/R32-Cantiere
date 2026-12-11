@@ -1,0 +1,38 @@
+v2/AgentMessageDeltaNotification.json: OK
+v2/ItemCompletedNotification.json: OK
+v2/ThreadStartParams.json: OK
+v2/ThreadStartResponse.json: OK
+v2/TurnCompletedNotification.json: OK
+v2/TurnStartParams.json: OK
+v2/TurnStartResponse.json: OK
+codex-cli 0.172.0-alpha.2
+
+schema
+TurnStartParams: conforms; missing input rejected
+TurnStartResponse: conforms; missing turn.items rejected
+AgentMessageDeltaNotification: conforms; missing itemId rejected
+ItemCompletedNotification: conforms; missing item.id rejected
+TurnCompletedNotification: conforms; missing turn.items rejected
+ThreadStartParams: valid; unsupported sandbox rejected by schema
+ThreadStartResponse: valid; missing turn list rejected by schema
+Valid schema alone is insufficient: network-enabled and different cwd rejected by probe
+
+release
+TurnStartParams: conforms; missing input rejected
+TurnStartResponse: conforms; missing turn.items rejected
+AgentMessageDeltaNotification: conforms; missing itemId rejected
+ItemCompletedNotification: conforms; missing item.id rejected
+TurnCompletedNotification: conforms; missing turn.items rejected
+ThreadStartParams: valid; unsupported sandbox rejected by schema
+ThreadStartResponse: valid; missing turn list rejected by schema
+Valid schema alone is insufficient: network-enabled and different cwd rejected by probe
+test_empty_thread_accepted (test_empty_thread_probe.EmptyThreadTest.test_empty_thread_accepted) ... ok
+test_existing_turn_refused (test_empty_thread_probe.EmptyThreadTest.test_existing_turn_refused) ... ok
+test_read_only_with_network_refused (test_empty_thread_probe.EmptyThreadTest.test_read_only_with_network_refused) ... ok
+test_remote_connection_refused (test_empty_thread_probe.EmptyThreadTest.test_remote_connection_refused) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.103s
+
+OK
+Verified: read-only ephemeral thread, empty workdir, zero turns.

@@ -1,0 +1,36 @@
+name: R33 T16 Codex empty session (offline)
+on:
+  push:
+    branches: [r33/t16-discovery]
+    paths: ['.github/workflows/r33-codex-empty.yml']
+permissions: {}
+jobs:
+  empty-session:
+    if: github.repository == 'avvpignata-git/R32-Cantiere' && github.event.repository.private == false
+    runs-on: ubuntu-22.04
+    timeout-minutes: 5
+    steps:
+      - name: Fetch public probe and pinned Codex release
+        shell: bash
+        run: |
+          set -euo pipefail
+          [[ "$GITHUB_SHA" =~ ^[0-9a-f]{40}$ ]]
+          git init probe-source
+          git -C probe-source fetch --no-tags --depth=1 https://github.com/avvpignata-git/R32-Cantiere.git "$GITHUB_SHA"
+          git -C probe-source checkout --detach FETCH_HEAD
+          mkdir stage
+          cd stage
+          curl -fsSL --max-time 120 --max-filesize 120012000 \
+            https://github.com/openai/codex/releases/download/rust-v0.177.0-alpha.2.1/codex-x86_64-unknown-linux-musl.tar.gz \
+            -o codex-linux.tar.gz
+          echo '0c92aad74eaf47dfad7c26f5610ad3b7a2eaff1dafc0197756dedf93e04dd19c  codex-linux.tar.gz' | sha256sum -c
+          tar -xzf codex-linux.tar.gz -- codex-x86_64-unknown-linux-musl
+      - name: Open an ephemeral read-only session with no turn and no network
+        shell: bash
+        run: |
+          set -euo pipefail
+          py="$(command -v python3)"
+          probe="$PWD/probe-source/discovery/v2/qualification/codex-wire/probe_empty_thread.py"
+          codex="$PWD/stage/codex-x86_64-unknown-linux-musl"
+          cd stage
+          unshare -Urn env -i PATH=/usr/bin:/bin LC_ALL=C "$py" "$probe" "$codex"
