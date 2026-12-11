@@ -89,7 +89,12 @@ def probe(executable):
                             continue
                         if request_id == 2 and row.get("method") == "thread/started":
                             continue
-                        raise ProbeError("unexpected notification")
+                        method = row.get("method")
+                        known = ("remoteControl/status/changed", "configWarning",
+                                 "deprecationNotice", "thread/status/changed",
+                                 "account/updated", "error", "thread/started")
+                        label = method if method in known else "other"
+                        raise ProbeError("unexpected notification: " + label)
                     if ("method" in row or type(row["id"]) is not int or row["id"] != request_id
                             or ("result" in row) == ("error" in row)):
                         raise ProbeError("unexpected request or invalid response")

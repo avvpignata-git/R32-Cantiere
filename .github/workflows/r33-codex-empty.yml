@@ -25,7 +25,7 @@ jobs:
             -o codex-linux.tar.gz
           echo '0c92aad74eaf47dfad7c26f5610ad3b7a2eaff1dafc0197756dedf93e04dd19c  codex-linux.tar.gz' | sha256sum -c
           tar -xzf codex-linux.tar.gz -- codex-x86_64-unknown-linux-musl
-      - name: Open an ephemeral read-only session with no turn and no network
+      - name: Check an empty session and classify unexpected events
         shell: bash
         run: |
           set -euo pipefail
