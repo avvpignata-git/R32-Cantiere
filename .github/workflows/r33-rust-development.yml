@@ -1,0 +1,19 @@
+name: R33 Rust development tests
+on:
+  push:
+    branches: [r33/t17-harness-discovery]
+    paths: ['harness-g0/core-rust/**', '.github/workflows/r33-rust-development.yml']
+permissions:
+  contents: read
+jobs:
+  rust:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: |
+          rustc --version
+          rustc --edition 2021 --test harness-g0/core-rust/inventory_comparison.rs -o "$RUNNER_TEMP/r33-inventory"
+          "$RUNNER_TEMP/r33-inventory"
