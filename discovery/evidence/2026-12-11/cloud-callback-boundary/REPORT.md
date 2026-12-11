@@ -1,0 +1,7 @@
+# T16 — Browser cloud e callback locale
+
+Il [flusso browser dell'App Server Codex](https://learn.chatgpt.com/docs/app-server) richiede che il browser possa raggiungere la callback locale. Prova di raggiungibilità con un servizio effimero innocuo, solo su 127.0.0.1, e un identificatore casuale di prova: il browser cloud ha restituito «connessione rifiutata». In un controllo separato, il processo shell e un proprio processo figlio hanno scambiato il marker sulla stessa interfaccia. Non è stato quindi dimostrato un loopback condiviso fra browser e processo. La pagina d'errore non è stata usata per aggirare il controllo del browser. Nessun login, segreto, code, porta pubblica o impostazione modificata.
+
+Il risultato vale per questo ambiente e questa configurazione. Il ponte desktop già verificato resta utilizzabile per prove autorizzate; il percorso diretto cloud non lo sostituisce finché non è qualificato. Per Antigravity Free, la modalità [Connect over SSH](https://antigravity.google/docs/ssh/) richiede un host e una sessione privata supportati; non è stato predisposto un servizio pubblico e il flusso Google non è stato avviato.
+
+Avviato un selettore Rust puramente informativo: preferisce il percorso cloud solo con account verificato e quota inclusa disponibile; può indicare il desktop per lo stesso provider. Non avvia richieste, non presume autorizzazioni e non passa a un provider diverso o a un percorso a consumo. Due test offline superati, nessuna scelta architetturale definitiva.
