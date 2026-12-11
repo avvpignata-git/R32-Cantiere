@@ -1,0 +1,7 @@
+ZIP SHA-256: c5ef8879a00120bedb6210d7fe87778c8e4e13c20a5249ad6cbecbc76decc3da
+test report_stories_from_donor_model_without_rewriting ... ok
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+body/0/after	Il termine è di quindici giorni
+body/0/before	Il termine è di trenta giorni
+body/0/linked-footnote/0	quindici giorni
+3/3 named model stories match the independent OOXML oracle.

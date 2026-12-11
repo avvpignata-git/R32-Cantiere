@@ -1,0 +1,9 @@
+# R33 · Un DOCX, tre origini di testo distinte
+
+Il lettore Rust `craft_docx::read`, al [commit pubblico 4d17547](https://github.com/storytold/craft-libs/tree/4d175476c6d1f5edc677553509cf88e5178de228/crates/docx), ha letto lo stesso DOCX fittizio dell'oracolo OOXML indipendente in Python. Nel modello prodotto dal lettore, la prova ha ricostruito la vista prima («Il termine è di trenta giorni»), la vista dopo («Il termine è di quindici giorni») e la nota collegata («quindici giorni»). Corrispondono **3 origini su 3**. Se il collegamento alla nota viene tolto in memoria, il banco non la cerca per somiglianza lessicale. I byte del DOCX restano invariati.
+
+Rust/Cargo 1.100.1, Linux x86_64. Ridotto il workspace alle dipendenze DOCX con la ricetta T16 già qualificata. Il lock ridotto contiene 83 voci di registro, 82 identiche al lock upstream e una sostituzione già usata nella qualifica T16, `kurbo 0.13.1` da crates.io al posto del fork vendorizzato. Il pin è nel lock incluso. Scaricati solo sorgenti pubblici prima del collaudo; prova eseguita con `cargo test --locked --offline` e rete isolata, senza accessi reali. Il deposito non copia il codice donatore. Il lock non equivale a verifica legale di tutte le dipendenze.
+
+Test di un solo paragrafo e una nota, non equivalenza generale con Word e non ancora una citazione R33 con impronta e riferimento strutturale. Le due viste sono ricostruite dal banco con i metadati del modello; non sono un motore di resa Word. Nessuna acquisizione definitiva.
+
+Per ripetere una volta preparata una cache Cargo pubblica dal lock: `bash discovery/v2/qualification/docx-source/qualify.sh /repo/donatore /path/cargo /path/rustc /cache/cargo`. Il banco in rete isolata e il confronto Python sono stati eseguiti; lo script di ripetizione è stato controllato con `bash -n`.
