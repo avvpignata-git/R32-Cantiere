@@ -54,11 +54,13 @@ def is_empty_thread(result, project):
             and sandbox.get("networkAccess", False) is False)
 
 
-def probe(executable):
+def probe(executable, *, setup=None, next_step=None):
     with tempfile.TemporaryDirectory(prefix="r33-empty-thread-") as root:
         home, profile, project = (Path(root, n) for n in ("home", "profile", "project"))
         for directory in (home, profile, project):
             directory.mkdir()
+        if setup is not None:
+            setup(profile)
         # Do not inherit auth, proxy, provider or shell configuration.
         names = ("SystemRoot", "WINDIR", "COMSPEC", "PATHEXT") if os.name == "nt" else ()
         env = {name: os.environ[name] for name in names if name in os.environ}
@@ -139,6 +141,8 @@ def probe(executable):
                 if not is_empty_thread(row.get("result"), project):
                     raise ProbeError("not a read-only empty ephemeral thread in expected workdir")
                 print("Verified: read-only ephemeral thread, empty workdir, zero turns.")
+                if next_step is not None:
+                    next_step(row["result"], send, rows)
             finally:
                 child.terminate()
                 try:

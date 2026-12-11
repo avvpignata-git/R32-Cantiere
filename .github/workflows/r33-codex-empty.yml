@@ -46,3 +46,21 @@ jobs:
           codex="$PWD/stage/codex-x86_64-unknown-linux-musl"
           cd stage
           unshare -Urn env -i PATH=/usr/bin:/bin LC_ALL=C "$py" "$probe" "$codex"
+      - name: Send the Rust test capsule only to simulated local Responses
+        shell: bash
+        run: |
+          set -euo pipefail
+          ng="$(command -v node)"
+          py="$(command -v python3)"
+          ip="$(command -v ip)"
+          rust="$(command -v rustc)"
+          src="$PWD/probe-source/discovery/v2/qualification/codex-wire"
+          codex="$PWD/stage/codex-x86_64-unknown-linux-musl"
+          cd stage
+          cp "$src/rust_capsule_first.rs" "$src/../harness-matching/context_projection.rs" .
+          unshare -Urn env -i PATH=/usr/bin:/bin LC_ALL=C bash -eu -c '
+            "$1" link set lo up
+            "$2" --edition=2024 rust_capsule_first.rs -o rust-capsule
+            ./rust-capsule > capsule.json
+            "$3" "$4" "$5" "$6" capsule.json
+          ' _ "$ip" "$rust" "$py" "$src/probe_mock_turn.py" "$codex" "$ng"
