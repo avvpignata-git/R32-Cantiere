@@ -1,0 +1,11 @@
+
+running 4 tests
+test context_projection::unavailable_encoder_never_returns_partial_packet ... ok
+test exact_serialized_budget_not_raw_text_length ... ok
+test foreign_draft_and_wrong_scope_stay_out ... ok
+test string_escapes_all_c0_without_touching_other_unicode ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+Python: exact seven layers, one source, 32 C0 characters; packet=789 bytes.
+Node: delimiters stayed literal; exact source and C0 round trip.
