@@ -1,0 +1,1 @@
+XML: testo Unicode, segni e CRLF preservati; NUL rifiutato prima della scrittura.
