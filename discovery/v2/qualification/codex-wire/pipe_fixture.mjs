@@ -14,9 +14,9 @@ if (row.method !== 'turn/start' || !Number.isSafeInteger(row.id)
     || !scope.context.includes('Nota di prova') || scope.context.includes('NON INOLTRARE')) process.exit(4);
 const send = o => process.stdout.write(JSON.stringify(o)+'\n');
 const params = {threadId:'fixture_thread'};
-const turn = {id:'fixture_turn'};
+const turn = {id:'fixture_turn',items:[],status:'inProgress'};
 send({id:row.id,result:{turn}});
-send({method:'item/agentMessage/delta',params:{...params,turnId:turn.id,delta:'Parziale'}});
-send({method:'item/completed',params:{...params,turnId:turn.id,
-  item:{type:'agentMessage',text:'È qui. Prossimo passo: confronta la nota.'}}});
+send({method:'item/agentMessage/delta',params:{...params,turnId:turn.id,itemId:'fixture_item',delta:'Parziale'}});
+send({method:'item/completed',params:{...params,turnId:turn.id,completedAtMs:0,
+  item:{type:'agentMessage',id:'fixture_item',text:'È qui. Prossimo passo: confronta la nota.'}}});
 send({method:'turn/completed',params:{...params,turn:{...turn,status:'completed'}}});

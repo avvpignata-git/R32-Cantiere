@@ -1,0 +1,19 @@
+v24.24.0
+rustc 1.100.1 (20ddd0171 2026-11-25)
+✔ Rust output flows over a pipe to the fixture and back as the complete matching answer (62.249005ms)
+✔ wrong project and revision cause no writes or child execution (1.376135ms)
+✔ a later revision cannot use the previous response (50.173969ms)
+✔ input carries context, procedure and next step unchanged (2.301946ms)
+✔ wrong project, stale revision, extra fields or oversized input create no request (0.255614ms)
+✔ only completed matching response is returned; never the delta (0.727277ms)
+✔ foreign provider thread or turn, or changed R33 state, cannot attach (0.47644ms)
+✔ failure, interruption, approval or command item do not become a result (0.302969ms)
+✔ bad framing, mismatched request ID and data after completion are refused (0.246444ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 206.858834
