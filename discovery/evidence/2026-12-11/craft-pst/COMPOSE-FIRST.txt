@@ -1,0 +1,9 @@
+
+running 4 tests
+test pst_inventory_probe::too_short_fixture_does_not_open_as_an_archive ... ok
+test pst_inventory_probe::small_attachment_cap_keeps_metadata_but_refuses_body ... ok
+test pst_inventory_probe::lists_folder_message_and_attachment_and_recovers_exact_bytes ... ok
+test recovers_incapsulated_text_from_a_synthetic_archive ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
