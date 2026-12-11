@@ -54,4 +54,15 @@ jobs:
           EOF
           cargo +1.95.0 fetch
           cargo +1.95.0 tree --locked --offline
+          cargo +1.95.0 metadata --locked --offline --format-version 1 --filter-platform x86_64-unknown-linux-gnu > metadata.json
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+
+          metadata = json.loads(Path('metadata.json').read_text())
+          resolved_ids = {node['id'] for node in metadata['resolve']['nodes']}
+          for package in sorted(metadata['packages'], key=lambda item: (item['name'], item['version'])):
+              if package['id'] in resolved_ids:
+                  print(package['name'], package['version'], package['license'] or package['license_file'] or 'UNDECLARED', package['source'] or 'local probe', sep=' | ')
+          PY
           cargo +1.95.0 test --locked --offline
