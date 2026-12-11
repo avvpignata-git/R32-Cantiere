@@ -17,7 +17,7 @@ jobs:
           rustc --version
           rustc --edition 2021 --test harness-g0/core-rust/inventory_comparison.rs -o "$RUNNER_TEMP/r33-inventory"
           "$RUNNER_TEMP/r33-inventory"
-      - name: Compare Python and Rust on the same synthetic case
+      - name: Compare Python and Rust on the same synthetic inventories
         run: |
           cat > harness-g0/core-rust/parity_driver.rs <<'RS'
           mod inventory_comparison;
@@ -25,23 +25,33 @@ jobs:
 
           fn main() {
               let left = Inventory { source: "left", rows: &[("a", Some("1")), ("z", None)] };
-              let right = Inventory { source: "right", rows: &[("a", Some("2")), ("a", Some(" "))] };
-              let result = compare(left, right, 1).unwrap();
-              let change = &result.changes[0];
-              println!("{} {} {} {} {} {} {}", result.sources[0], result.sources[1],
-                  change.name, change.before.as_ref().unwrap().first().unwrap(),
-                  change.after.as_ref().unwrap().first().unwrap(), result.total, result.truncated);
+              let right = Inventory { source: "right", rows: &[("a", Some("2")), ("a", Some(" ")), ("b", None)] };
+              let limit = std::env::args().nth(1).unwrap().parse().unwrap();
+              let result = compare(left, right, limit).unwrap();
+              println!("{} {} {} {}", result.sources[0], result.sources[1], result.total, result.truncated);
+              for change in result.changes {
+                  let format_versions = |versions: Option<std::collections::BTreeSet<&str>>| {
+                      versions.map_or_else(|| "-".to_owned(), |items| format!("[{}]", items.into_iter().collect::<Vec<_>>().join(",")))
+                  };
+                  println!("{} {} {}", change.name, format_versions(change.before), format_versions(change.after));
+              }
           }
           RS
           rustc --edition 2021 harness-g0/core-rust/parity_driver.rs -o "$RUNNER_TEMP/r33-parity"
-          "$RUNNER_TEMP/r33-parity" > "$RUNNER_TEMP/rust.txt"
+          for limit in 0 1 3; do
+            "$RUNNER_TEMP/r33-parity" "$limit"
+          done > "$RUNNER_TEMP/rust.txt"
           PYTHONPATH=harness-g0 python3 - <<'PY' > "$RUNNER_TEMP/python.txt"
           from inventory_comparison import compare
-          result = compare(("left", [("a", "1"), ("z", None)]),
-                           ("right", [("a", "2"), ("a", " ")]), limit=1)
-          name, before, after = result["changes"][0]
-          print(*result["sources"], name, before[0], after[0], result["total"],
-                str(result["truncated"]).lower())
+          def format_versions(versions):
+              return "-" if versions is None else "[" + ",".join(versions) + "]"
+
+          for limit in (0, 1, 3):
+              result = compare(("left", [("a", "1"), ("z", None)]),
+                               ("right", [("a", "2"), ("a", " "), ("b", None)]), limit=limit)
+              print(*result["sources"], result["total"], str(result["truncated"]).lower())
+              for name, before, after in result["changes"]:
+                  print(name, format_versions(before), format_versions(after))
           PY
           diff -u "$RUNNER_TEMP/python.txt" "$RUNNER_TEMP/rust.txt"
           cat "$RUNNER_TEMP/rust.txt"
