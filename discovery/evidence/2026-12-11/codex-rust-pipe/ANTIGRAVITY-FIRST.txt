@@ -1,0 +1,4 @@
+Antigravity CLI 1.5.27; fresh private profile, network disabled.
+usage --json exit: 1
+Error: Please sign in to view account usage. Launch the CLI without arguments to sign in.
+No authentication initiated; no prompt sent.

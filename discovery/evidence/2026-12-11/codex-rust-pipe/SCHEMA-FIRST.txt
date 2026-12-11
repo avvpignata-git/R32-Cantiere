@@ -1,0 +1,10 @@
+codex-cli 0.172.0-alpha.2
+v2/ThreadRealtimeItemCompletedNotification.json
+v2/TurnStartParams.json
+v2/TurnCompletedNotification.json
+v2/ItemCompletedNotification.json
+v2/RawResponseItemCompletedNotification.json
+TurnStartParams required fields confirmed: input, threadId
+ItemCompletedNotification required fields confirmed: item, threadId, turnId
+TurnCompletedNotification required fields confirmed: threadId, turn
+Offline schema-shape check only; no App Server session, no inference.
