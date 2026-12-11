@@ -1,0 +1,14 @@
+Scheda di ricerca (sola lettura)
+Progetto demo-a | Bozza bozza-a | Selezione 3
+Incarico controllo-fonte | Revisione rev-2
+Quesito: La data della comunicazione è documentata ai fini della decorrenza?
+Fonti a favore:
+  regola (regola-demo, rev. v1, byte [0, 39)): Il termine decorre dalla comunicazione.
+Fonti contrarie:
+  verbale (verbale-demo, rev. v1, byte [0, 46)): Nel verbale manca la data della comunicazione.
+Verifiche aperte:
+  Cercare una ricevuta con data verificabile.
+Fonti del campione; copertura e conclusioni non verificate.
+Risultati esaminati: 3.
+Risultati restituiti dalla ricerca ma non mostrati: 1.
+  Non pertinente: prospetto-ferie: Riguarda le ferie e non la comunicazione in esame.
