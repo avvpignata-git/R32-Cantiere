@@ -1,0 +1,57 @@
+name: R33 ArtCraft MIME qualification
+on:
+  push:
+    branches: [r33/t17-harness-discovery]
+    paths: ['.github/workflows/r33-artcraft-mime.yml']
+permissions: {}
+jobs:
+  mime:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - name: Compile synthetic probe
+        run: |
+          cd "$RUNNER_TEMP"
+          rustup toolchain install 1.95.0 --profile minimal
+          mkdir -p mime-probe/tests
+          cd mime-probe
+          cat > Cargo.toml <<'EOF'
+          [package]
+          name = "r33-mime-probe"
+          version = "0.1.0"
+          edition = "2024"
+
+          [dependencies]
+          craft-mime = { git = "https://github.com/storytold/craft-libs", rev = "32764922248316a8888aa68721cda80c368d505b", default-features = false }
+          EOF
+          cat > tests/message.rs <<'EOF'
+          use craft_mime::{Limits, parse};
+
+          const MESSAGE: &[u8] = concat!(
+              "Content-Type: multipart/mixed; boundary=r33\r\n\r\n",
+              "--r33\r\nContent-Type: text/plain\r\n\r\nR33\r\n",
+              "--r33\r\nContent-Type: application/octet-stream\r\n",
+              "Content-Transfer-Encoding: base64\r\n\r\nAQID\r\n",
+              "--r33--\r\n",
+          ).as_bytes();
+
+          #[test]
+          fn separates_body_and_decodes_attachment() {
+              let message = parse(MESSAGE, &Limits::DEFAULT);
+              assert!(!message.truncated);
+              let parts = message.root.parts();
+              assert_eq!(parts.len(), 2);
+              assert_eq!(parts[0].text(), "R33");
+              assert_eq!(parts[1].media_type(), "application/octet-stream");
+              assert_eq!(parts[1].data(), &[1, 2, 3]);
+          }
+
+          #[test]
+          fn reports_part_limit() {
+              let limits = Limits { max_parts: 1, ..Limits::DEFAULT };
+              assert!(parse(MESSAGE, &limits).truncated);
+          }
+          EOF
+          cargo +1.95.0 fetch
+          cargo +1.95.0 tree --locked --offline
+          cargo +1.95.0 test --locked --offline
