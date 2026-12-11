@@ -17,3 +17,31 @@ jobs:
           rustc --version
           rustc --edition 2021 --test harness-g0/core-rust/inventory_comparison.rs -o "$RUNNER_TEMP/r33-inventory"
           "$RUNNER_TEMP/r33-inventory"
+      - name: Compare Python and Rust on the same synthetic case
+        run: |
+          cat > harness-g0/core-rust/parity_driver.rs <<'RS'
+          mod inventory_comparison;
+          use inventory_comparison::{compare, Inventory};
+
+          fn main() {
+              let left = Inventory { source: "left", rows: &[("a", Some("1")), ("z", None)] };
+              let right = Inventory { source: "right", rows: &[("a", Some("2")), ("a", Some(" "))] };
+              let result = compare(left, right, 1).unwrap();
+              let change = &result.changes[0];
+              println!("{} {} {} {} {} {} {}", result.sources[0], result.sources[1],
+                  change.name, change.before.as_ref().unwrap().first().unwrap(),
+                  change.after.as_ref().unwrap().first().unwrap(), result.total, result.truncated);
+          }
+          RS
+          rustc --edition 2021 harness-g0/core-rust/parity_driver.rs -o "$RUNNER_TEMP/r33-parity"
+          "$RUNNER_TEMP/r33-parity" > "$RUNNER_TEMP/rust.txt"
+          PYTHONPATH=harness-g0 python3 - <<'PY' > "$RUNNER_TEMP/python.txt"
+          from inventory_comparison import compare
+          result = compare(("left", [("a", "1"), ("z", None)]),
+                           ("right", [("a", "2"), ("a", " ")]), limit=1)
+          name, before, after = result["changes"][0]
+          print(*result["sources"], name, before[0], after[0], result["total"],
+                str(result["truncated"]).lower())
+          PY
+          diff -u "$RUNNER_TEMP/python.txt" "$RUNNER_TEMP/rust.txt"
+          cat "$RUNNER_TEMP/rust.txt"
