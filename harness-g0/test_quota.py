@@ -9,7 +9,7 @@ import unittest
 
 
 class QuotaProbeTest(unittest.TestCase):
-    def run_probe(self, account_type):
+    def run_probe(self, account_type, *, interleave=False):
         probe = Path(__file__).with_name("probe_codex_offline.py").resolve()
         with TemporaryDirectory() as temporary:
             root = Path(temporary)
@@ -26,6 +26,10 @@ class QuotaProbeTest(unittest.TestCase):
                 f"    account = {{'type': {account_type!r}, 'email': 'sample@example.invalid'}}\n"
                 "    limits = {'primary': {'usedPercent': 12, 'opaque': 'sample'}}\n"
                 "    results = {1: {}, 2: {'account': account}, 3: {'rateLimits': limits}}\n"
+                f"    if {interleave!r} and call['id'] == 2:\n"
+                "        print(json.dumps({'id': 2, 'method': 'synthetic/event'}), flush=True)\n"
+                "        sys.stdout.flush()\n"
+                "        __import__('time').sleep(0.1)\n"
                 "    print(json.dumps({'id': call['id'], 'result': results[call['id']]}), flush=True)\n",
                 encoding="utf-8",
             )
@@ -42,6 +46,11 @@ class QuotaProbeTest(unittest.TestCase):
         self.assertEqual(result.returncode, 0, result.stderr)
         self.assertEqual(json.loads(result.stdout), {"primary": {"usedPercent": 12}, "secondary": {}})
         self.assertEqual(calls, ["initialize", "initialized", "account/read", "account/rateLimits/read"])
+
+    def test_incoming_request_with_same_id_does_not_replace_account_reply(self):
+        result, calls = self.run_probe("chatgpt", interleave=True)
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertEqual(calls[-1], "account/rateLimits/read")
 
     def test_api_key_stops_before_quota_read(self):
         result, calls = self.run_probe("apiKey")
