@@ -64,5 +64,11 @@ jobs:
           for package in sorted(metadata['packages'], key=lambda item: (item['name'], item['version'])):
               if package['id'] in resolved_ids:
                   print(package['name'], package['version'], package['license'] or package['license_file'] or 'UNDECLARED', package['source'] or 'local probe', sep=' | ')
+              manifest_dir = Path(package['manifest_path']).parent
+              notices = sorted(path.name for path in manifest_dir.iterdir() if path.is_file() and path.name.upper().startswith(('LICENSE', 'COPYING', 'NOTICE', 'COPYRIGHT')))
+              print('  notices:', ', '.join(notices) or '(none at package root)')
           PY
+          echo '::group::Resolved Cargo.lock'
+          cat Cargo.lock
+          echo '::endgroup::'
           cargo +1.95.0 test --locked --offline
