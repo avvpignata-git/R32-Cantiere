@@ -1,0 +1,22 @@
+
+running 7 tests
+test pst_inventory_probe::too_short_fixture_does_not_open_as_an_archive ... ok
+test pst_inventory_probe::lists_folder_message_and_attachment_and_recovers_exact_bytes ... ok
+test pst_inventory_probe::small_attachment_cap_keeps_metadata_but_refuses_body ... ok
+test recovers_encapsulated_text_from_a_synthetic_archive ... ok
+test rejects_attachment_above_explicit_limit ... ok
+test missing_attachment_returns_no_payload ... ok
+test detached_or_ordinary_attachment_is_not_embedded_text ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 5 tests
+test source_slice::same_synthetic_excerpt_as_python_and_no_half_character ... ok
+test pst_inventory_probe::too_short_fixture_does_not_open_as_an_archive ... ok
+test pst_inventory_probe::lists_folder_message_and_attachment_and_recovers_exact_bytes ... ok
+test pst_inventory_probe::small_attachment_cap_keeps_metadata_but_refuses_body ... ok
+test signed_attachment_text_can_supply_one_verbatim_excerpt_not_its_surroundings ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

@@ -5,7 +5,9 @@ use craft_pst::{
     test_writer::{AttachSpec, FileSpec, FolderSpec, Layout, MessageSpec, build},
 };
 
-pub fn archive(payload: &[u8]) -> Vec<u8> {
+pub fn archive(payload: &[u8]) -> Vec<u8> { archive_optional(Some(payload)) }
+
+pub fn archive_optional(payload: Option<&[u8]>) -> Vec<u8> {
     build(&FileSpec {
         layout: Layout::new(Format::Unicode, Encryption::None),
         password: None, password_ansi: false, name: "R33 archivio fittizio".into(),
@@ -14,10 +16,10 @@ pub fn archive(payload: &[u8]) -> Vec<u8> {
             messages: vec![MessageSpec {
                 class: "IPM.Note".into(),
                 subject: "Ricevuta sintetica: città".into(),
-                attachments: vec![AttachSpec::File {
+                attachments: payload.into_iter().map(|bytes| AttachSpec::File {
                     name: "allegato.r33".into(), mime: "application/octet-stream".into(),
-                    data: payload.to_vec(),
-                }],
+                    data: bytes.to_vec(),
+                }).collect(),
                 ..Default::default()
             }],
             children: Vec::new(),
@@ -26,13 +28,18 @@ pub fn archive(payload: &[u8]) -> Vec<u8> {
     })
 }
 
-pub fn metadata(reader: &mut Pst<Cursor<&[u8]>>) -> craft_pst::Message {
+pub fn find_ref(reader: &mut Pst<Cursor<&[u8]>>) -> MessageRef {
     let walk = reader.walk_folders().unwrap();
     let folder = walk.folders.iter().find(|f| f.folder.name == "Posta di prova").unwrap();
     let items = reader.items(folder.folder.id).unwrap();
     assert_eq!(items.items.len(), 1);
     assert_eq!(items.items[0].properties.text(0x0037).as_deref(), Some("Ricevuta sintetica: città"));
-    let message = reader.message(&MessageRef::item(items.items[0].id)).unwrap();
+    MessageRef::item(items.items[0].id)
+}
+
+pub fn metadata(reader: &mut Pst<Cursor<&[u8]>>) -> craft_pst::Message {
+    let id = find_ref(reader);
+    let message = reader.message(&id).unwrap();
     assert_eq!(message.attachments.len(), 1);
     assert_eq!(message.attachments[0].file_name.as_deref(), Some("allegato.r33"));
     message

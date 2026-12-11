@@ -21,5 +21,10 @@ openssl req -new -x509 -newkey rsa:2048 -nodes -days 1 -subj "/CN=R33 synthetic 
     -keyout local.pem -out local.crt > openssl.log 2>&1
 openssl cms -sign -binary -nodetach -in payload.txt -signer local.crt -inkey local.pem \
     -outform DER -out fixture.cms
+openssl cms -sign -binary -in payload.txt -signer local.crt -inkey local.pem \
+    -outform DER -out detached.cms
 ./compose
+"$r" --edition=2024 --test "$here/pst_source_excerpt.rs" --extern craft_pst=libcraft_pst.rlib \
+    --extern craft_ber=libcraft_ber.rlib -o excerpt
+./excerpt
 ' _ "$rustc" "$here"
