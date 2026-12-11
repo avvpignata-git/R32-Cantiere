@@ -1,0 +1,14 @@
+OpenSSL 3.5.10 1 Dec 2026 (Library: OpenSSL 3.5.10 1 Dec 2026)
+
+running 7 tests
+test tests::extracts_content_with_der_and_ber_oid_lengths ... ok
+test tests::rejects_missing_mandatory_signed_data_fields ... ok
+test tests::joins_indefinite_octet_string_pieces ... ok
+test tests::rejects_extra_signed_data_inside_explicit_container ... ok
+test tests::rejects_truncated_and_over_nested_input ... ok
+test tests::rejects_wrong_cms_container_and_oid_tags ... ok
+test tests::rejects_wide_inputs_before_unbounded_metadata_allocation ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.05s
+
+CMS DER sintetico: contenuto estratto identico in byte. Nessuna verifica della firma.
