@@ -1,0 +1,6 @@
+Run 48854384621 / job 150228072340 / commit f94582f0bd390a329106757cc18a1419ad6259f7
+wrong-project: rejected before App Server and mock start; zero dispatches.
+wrong-revision: rejected before App Server and mock start; zero dispatches.
+normal: one exact input, one correlated reply; reply accepted.
+late-revision: one exact input, one correlated reply; reply discarded after revision changed.
+Events per run: thread/started, warning, reply, thread/status/changed, turn/started, item/started, item/completed, item/started, item/completed, thread/tokenUsage/updated, account/rateLimits/updated, thread/status/changed, turn/completed.
