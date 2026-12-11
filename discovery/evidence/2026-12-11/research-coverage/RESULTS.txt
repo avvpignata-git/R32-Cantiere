@@ -1,0 +1,13 @@
+SQLite 3.46.1. I soli riscontri attesi sono quelli della fixture.
+decorrenza  baseline 2     pertinenti=1 omessi=3 contrari_omessi=2 rumore=1 tagliati=0
+decorrenza  baseline 4     pertinenti=1 omessi=3 contrari_omessi=2 rumore=1 tagliati=0
+decorrenza  baseline tutti pertinenti=1 omessi=3 contrari_omessi=2 rumore=1 tagliati=0
+decorrenza  expanded 2     pertinenti=1 omessi=3 contrari_omessi=2 rumore=1 tagliati=3
+decorrenza  expanded 4     pertinenti=2 omessi=2 contrari_omessi=2 rumore=2 tagliati=1
+decorrenza  expanded tutti pertinenti=3 omessi=1 contrari_omessi=1 rumore=2 tagliati=0
+integrita   baseline 2     pertinenti=1 omessi=2 contrari_omessi=2 rumore=1 tagliati=0
+integrita   baseline 4     pertinenti=1 omessi=2 contrari_omessi=2 rumore=1 tagliati=0
+integrita   baseline tutti pertinenti=1 omessi=2 contrari_omessi=2 rumore=1 tagliati=0
+integrita   expanded 2     pertinenti=1 omessi=2 contrari_omessi=1 rumore=1 tagliati=3
+integrita   expanded 4     pertinenti=2 omessi=1 contrari_omessi=1 rumore=2 tagliati=1
+integrita   expanded tutti pertinenti=3 omessi=0 contrari_omessi=0 rumore=2 tagliati=0

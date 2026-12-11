@@ -1,0 +1,28 @@
+{
+  "documents": {
+    "a-regola": "Il termine decorre dalla comunicazione.",
+    "a-negativa": "La data della notifica non risulta dal registro.",
+    "a-sinonimo": "La ricevuta di recapito riporta il 4 marzo.",
+    "a-parafrasi": "Il destinatario dichiara di non aver ricevuto la lettera.",
+    "a-estraneo": "Notifica: notifica automatica per aggiornare il programma.",
+    "a-vicino": "La comunicazione interna riguarda il prospetto ferie.",
+    "b-regola": "La restituzione richiede un bene integro.",
+    "b-negativa": "La merce resa non è integra: il vetro è incrinato.",
+    "b-sinonimo": "Il rientro del bene è accompagnato da fotografie dei danni.",
+    "b-estraneo": "Restituzione, restituzione: voce contabile del deposito cauzionale.",
+    "b-vicino": "Il rientro in ufficio è fissato per lunedì.",
+    "c-estraneo": "Il registro delle tariffe riporta un importo."
+  },
+  "topics": {
+    "decorrenza": {
+      "baseline": ["comunicazione"],
+      "expanded": ["comunicazione", "notifica", "recapito"],
+      "gold": {"a-regola": "supporto", "a-negativa": "contrario", "a-sinonimo": "supporto", "a-parafrasi": "contrario"}
+    },
+    "integrita": {
+      "baseline": ["restituzione"],
+      "expanded": ["restituzione", "resa", "rientro"],
+      "gold": {"b-regola": "supporto", "b-negativa": "contrario", "b-sinonimo": "contrario"}
+    }
+  }
+}
