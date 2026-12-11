@@ -263,3 +263,5 @@ Il [run 48854870857](https://github.com/avvpignata-git/R32-Cantiere/actions/runs
 | simdutf8 | 0.1.5 | MIT OR Apache-2.0 |
 
 `encoding_rs` dichiara BSD-3-Clause in aggiunta all'alternativa Apache-2.0/MIT. La grafia `MIT/Apache-2.0` di `core_detect` è riportata come pubblicata. Punto di ripresa: leggere i testi e le notifiche dei pacchetti e fissare il lockfile prima di proporre l'integrazione nel Core. L'inventario prova le dichiarazioni del grafo di collaudo.
+
+Il [run 48865500492](https://github.com/avvpignata-git/R32-Cantiere/actions/runs/48865500492) ha acquisito il lockfile e i nomi degli avvisi pubblicati nei pacchetti, con due test superati. Per `encoding_rs` sono presenti `COPYRIGHT`, `LICENSE-APACHE`, `LICENSE-MIT` e `LICENSE-WHATWG`. I nomi sono evidenza di presenza. Resta da leggere il contenuto e verificare quali testi accompagnerebbero una distribuzione. Il commit `13444cfea0cd6c4712894ce43b78383b69d5e51c` incorpora il lockfile generato dalla prova e impone `--locked` al download. Punto di ripresa: verificare il run del lockfile fissato e completare la lettura degli avvisi prima dell'integrazione nel Core.
