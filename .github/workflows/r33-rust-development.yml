@@ -17,6 +17,8 @@ jobs:
           rustc --version
           rustc --edition 2021 --test harness-g0/core-rust/inventory_comparison.rs -o "$RUNNER_TEMP/r33-inventory"
           "$RUNNER_TEMP/r33-inventory"
+          rustc --edition 2021 --test harness-g0/core-rust/project_resume.rs -o "$RUNNER_TEMP/r33-project-resume"
+          "$RUNNER_TEMP/r33-project-resume"
       - name: Compare Python and Rust on the same synthetic inventories
         run: |
           cat > harness-g0/core-rust/parity_driver.rs <<'RS'
