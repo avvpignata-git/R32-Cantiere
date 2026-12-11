@@ -1,0 +1,37 @@
+warning: associated function `platform` is never used
+   --> names.rs:167:18
+    |
+164 | impl CopyNumbering {
+    | ------------------ associated function in this implementation
+...
+167 |     pub const fn platform() -> CopyNumbering {
+    |                  ^^^^^^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: function `natural_cmp` is never used
+   --> names.rs:176:8
+    |
+176 | pub fn natural_cmp(a: &str, b: &str) -> Ordering {
+    |        ^^^^^^^^^^^
+
+warning: function `digit_run` is never used
+   --> names.rs:204:4
+    |
+204 | fn digit_run(it: &mut Peekable<Chars>) -> String {
+    |    ^^^^^^^^^
+
+warning: 3 warnings emitted
+
+
+running 7 tests
+test export_name_is_a_suggestion_and_fixed_fallback_also_needs_validation ... ok
+test names_tests::plain_file_names_stay_directly_in_the_folder ... ok
+test names_tests::ordinary_names_pass_unchanged_and_making_safe_is_stable ... ok
+test names_tests::user_text_becomes_a_safe_file_name ... ok
+test names_tests::taken_names_are_numbered_before_the_extension ... ok
+test names_tests::user_text_becomes_a_safe_file_stem ... ok
+test names_tests::windows_device_names_get_a_prefix ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
