@@ -209,4 +209,33 @@ mod tests {
             Err(ResumeError::DuplicateMemoryReference)
         );
     }
+
+    #[test]
+    fn propagates_store_io_error_before_calling_adapter() {
+        struct DiskStore(std::path::PathBuf);
+
+        impl ProjectStore for DiskStore {
+            type Error = std::io::Error;
+
+            fn load(&self, _: &str) -> Result<StoredProject<'_>, Self::Error> {
+                let text = std::fs::read_to_string(&self.0)?;
+                let revision = text.trim().parse().map_err(|error| {
+                    std::io::Error::new(std::io::ErrorKind::InvalidData, error)
+                })?;
+                Ok(StoredProject { current_revision: revision, snapshot: fixture() })
+            }
+        }
+
+        // A regular file cannot act as the parent of a project record.
+        let executable = std::env::current_exe().unwrap();
+        let store = DiskStore(executable.join("revision"));
+        match resume_from_store(&store, "synthetic-project", |_| -> () {
+            panic!("adapter called after storage failure")
+        }) {
+            Err(StoredResumeError::Load(error)) => {
+                assert_eq!(error.kind(), std::io::ErrorKind::NotADirectory);
+            }
+            other => panic!("expected filesystem error, got {other:?}"),
+        }
+    }
 }
