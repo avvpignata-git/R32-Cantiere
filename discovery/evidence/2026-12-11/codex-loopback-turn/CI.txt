@@ -1,0 +1,6 @@
+Run 48849016081 / job 150209090195 / commit 1d587e91030864f28bf05476401febfdac0eb562
+codex-linux.tar.gz: OK
+Verified: read-only ephemeral thread, empty workdir, zero turns.
+Verified: Rust capsule → official App Server → localhost fixture → matching text.
+Known event types: other,other,reply,thread/status/changed,turn/started,item/started,item/completed,item/started,item/completed,thread/tokenUsage/updated,other,thread/status/changed,turn/completed
+Loopback requests: 1 ; verified payloads: 1

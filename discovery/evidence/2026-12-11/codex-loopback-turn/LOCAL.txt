@@ -1,0 +1,5 @@
+Dot cloud / isolated Linux:
+- Rust 1.100.1 produced the fixed capsule; Node 24.24.0 generated the expected turn/start frame.
+- Two mismatched scopes created no frame; source from another project excluded upstream.
+- Six empty-session probe regressions passed.
+- Dot host does not permit querying/bringing up namespaced loopback (NETLINK denied); no standalone mock endpoint enabled outside isolation.
