@@ -1,8 +1,9 @@
 // Fixed synthetic case for the next composition. Not a general JSON codec.
+#[path = "context_projection.rs"]
 mod context_projection;
 use context_projection::{Extra, LAYERS, Layer, project_context};
 
-fn main() {
+pub fn fixture_capsule() -> String {
     let labels = ["Regola studio", "Specialista", "Materia", "Progetto A", "Quesito",
                   "Fonte locale", "Controlla «È qui»"];
     let layers = std::array::from_fn(|i| Layer {
@@ -23,5 +24,10 @@ fn main() {
     assert_eq!(p.not_eligible_count, 1);
     let printed = String::from_utf8(p.wire.unwrap()).unwrap();
     assert!(printed.contains("Nota di prova") && !printed.contains("NON INOLTRARE"));
-    println!("{printed}");
+    printed
+}
+
+#[cfg(not(test))]
+fn main() {
+    println!("{}", fixture_capsule());
 }

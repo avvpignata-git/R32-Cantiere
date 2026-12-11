@@ -1,0 +1,11 @@
+✔ uses the exact synthetic Rust input, including a next step and one eligible source (2.238543ms)
+✔ refuses other revisions and nonfixture context before preparing a prompt (0.199165ms)
+✔ accepts only exact result on the original project and revision (0.205866ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 77.312856
