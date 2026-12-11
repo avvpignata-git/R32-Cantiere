@@ -1,0 +1,13 @@
+ZIP SHA-256: c5ef8879a00120bedb6210d7fe87778c8e4e13c20a5249ad6cbecbc76decc3da
+test story_anchor::source_slice::same_synthetic_excerpt_as_python_and_no_half_character ... ok
+test story_anchor::wrong_project_document_or_revision_never_matches ... ok
+test report_stories_from_donor_model_without_rewriting ... ok
+test story_anchor::before_revision_does_not_inherit_words_from_after ... ok
+test story_anchor::same_words_have_two_distinct_sources ... ok
+test story_anchor::refuses_half_unicode_character_and_non_verbatim_phrase ... ok
+test story_anchor::changed_package_is_rejected_even_with_same_project_revision_and_wording ... ok
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.04s
+body/0/after	Il termine è di quindici giorni
+body/0/before	Il termine è di trenta giorni
+body/0/linked-footnote/0	quindici giorni
+3/3 named model stories match the independent OOXML oracle.

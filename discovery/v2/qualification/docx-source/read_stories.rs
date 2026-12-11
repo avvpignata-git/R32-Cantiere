@@ -57,3 +57,6 @@ fn report_stories_from_donor_model_without_rewriting() {
     assert_eq!(note(&detached,&doc),None);
     assert_eq!(fs::read(&path).unwrap(),bytes);
 }
+
+#[path="support/story_anchor.rs"]
+mod story_anchor;
