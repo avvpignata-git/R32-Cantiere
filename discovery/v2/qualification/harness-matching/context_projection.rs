@@ -61,6 +61,17 @@ pub fn project_context<'a, 'l>(
     project: &str, layers: &[Layer<'l>; 7], extras: &[Extra<'a>], budget: usize,
     encode: impl Fn(&str, &[Layer<'l>; 7], &[Extra<'a>]) -> Option<Vec<u8>>,
 ) -> Result<Projection<'a>, Stop> {
+    project_context_fit(project, layers, extras, budget, encode, |_| true)
+}
+
+// An additional transport can reject a fully serialized candidate without
+// confusing size rejection with an unavailable encoder. No condition may
+// recover an already rejected candidate or truncate any string.
+pub fn project_context_fit<'a, 'l>(
+    project: &str, layers: &[Layer<'l>; 7], extras: &[Extra<'a>], budget: usize,
+    encode: impl Fn(&str, &[Layer<'l>; 7], &[Extra<'a>]) -> Option<Vec<u8>>,
+    fits: impl Fn(&[u8]) -> bool,
+) -> Result<Projection<'a>, Stop> {
     validate_base(project, layers, budget)?;
     if extras.len() > 32 {
         return Err(Stop::InvalidInput);
@@ -84,7 +95,7 @@ pub fn project_context<'a, 'l>(
     };
     let mut wire = encode_view(&[])?;
     let mandatory_bytes = wire.len();
-    if mandatory_bytes > budget {
+    if mandatory_bytes > budget || !fits(&wire) {
         return Ok(Projection { wire: None, mandatory_bytes, not_eligible_count,
             omitted_for_budget: eligible.into_iter().map(|row| row.id).collect() });
     }
@@ -93,7 +104,7 @@ pub fn project_context<'a, 'l>(
     for row in eligible {
         admitted.push(row);
         let candidate = encode_view(&admitted)?;
-        if candidate.len() > budget {
+        if candidate.len() > budget || !fits(&candidate) {
             omitted_for_budget.push(row.id);
             admitted.pop();
         } else {

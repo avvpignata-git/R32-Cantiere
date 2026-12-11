@@ -1,5 +1,6 @@
 // R33 offline probe: fixed, provider-neutral output shape. No parser or runtime adapter.
 mod context_projection;
+mod transport_budget;
 use context_projection::{Extra,LAYERS,Layer,Projection,Stop,project_context};
 
 fn quoted(out:&mut String, text:&str) {
@@ -64,6 +65,9 @@ fn control_bytes()->String{(0u8..32).map(char::from).collect()}
 
 #[cfg(not(test))]
 fn main() {
+    if std::env::args().nth(1).as_deref()==Some("budget-lab") {
+        transport_budget::emit(); return
+    }
     let p=projected("demo-a",&rules(),&candidates(),8192).unwrap();
     println!("{}",String::from_utf8(p.wire.unwrap()).unwrap());
     let mut c=String::new();

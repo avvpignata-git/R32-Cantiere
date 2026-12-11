@@ -1,0 +1,19 @@
+
+running 7 tests
+test context_projection::unavailable_encoder_never_returns_partial_packet ... ok
+test exact_serialized_budget_not_raw_text_length ... ok
+test foreign_draft_and_wrong_scope_stay_out ... ok
+test string_escapes_all_c0_without_touching_other_unicode ... ok
+test transport_budget::exact_outer_line_boundary_keeps_mandatory_whole_or_nothing ... ok
+test transport_budget::required_content_that_fails_only_the_frame_is_stopped ... ok
+test transport_budget::similar_packet_bytes_different_final_sizes_and_no_partial_optional ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+Python: exact seven layers, one source, 32 C0 characters; packet=789 bytes.
+Node: delimiters stayed literal; exact source and C0 round trip.
+base 739 994 1426
+normal 789 1058 1518
+escaped 3684 6867 13155
+multibyte 3683 3946 4394
+Node oracle: all 12 Rust byte counts matched the real laboratory frame builder.
