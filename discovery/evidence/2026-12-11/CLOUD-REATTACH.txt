@@ -1,0 +1,9 @@
+Ambiente Dot cloud, Debian 13 Linux x86_64, glibc 2.41.
+Dopo nuovo collegamento in un'esecuzione separata, canary sintetico: SHA-256 identico.
+Antigravity ufficiale 1.5.27: pacchetto SHA-512 verificato contro pin del workflow T17.
+Ripetuto il probe offline T17 da HOME vuota e con rete isolata: ACP 1; oauth-personal
+annunciato; session/new -> Authentication required (-32000).
+Nessun login, modello, chiave API o prova di quota/crediti; non prova sopravvivenza a riavvio
+né persistenza del profilo autenticato. Chuwi non usato né necessario per questa prova.
+Riferimento: cc5591199144adf01fa6e295ed70ac1b9ea89e47, harness-g0/probe_antigravity_offline.py
+nel ramo T17; nessuna modifica a quel ramo.

@@ -1,0 +1,70 @@
+
+== craft-xml-lexical/qualify_xml_lexical.sh ==
+rustc 1.100.1 (20ddd0171 2026-11-25)
+
+running 3 tests
+test empty_values_remain_empty ... ok
+test bound_checks_utf8_bytes_across_both_fields ... ok
+test rejects_every_xml_invalid_control_or_bmp_noncharacter_before_output ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+Oracolo indipendente: 6 coppie, 12 campi UTF-8 identici.
+
+== craft-opc-names/qualify_opc_names.sh ==
+rustc 1.100.1 (20ddd0171 2026-11-25)
+
+running 5 tests
+test locates_related_internal_word_resources_without_opening_them ... ok
+test opc::tests::relative_targets_resolve_back ... ok
+test opc::tests::splits_and_names_relationship_parts ... ok
+test opc::tests::percent_decoding_requires_two_hex_digits ... ok
+test opc::tests::resolves_targets ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+declared and present: present	word/footnotes.xml
+declared, missing: missing-part
+present, undeclared: no-declaration
+declared external: not-internal
+two declarations: ambiguous-declaration
+two entries for one lookup key: ambiguous-part
+
+== craft-sqlite/qualify_craft_sqlite.sh ==
+rustc 1.100.1 (20ddd0171 2026-11-25)
+
+running 2 tests
+test wal::tests::committed_prefix_stops_before_uncommitted_or_partial_frame ... ok
+test wal::tests::committed_prefix_stops_at_a_frame_checksum_mismatch ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 16 tests
+test btree_page_header_and_cell_pointer_bounds ... ok
+test fixed_serial_types_have_exact_widths ... ok
+test leading_varint_preserves_following_bytes_and_accepts_padding ... ok
+test local_payload_keeps_full_width_payload_lengths ... ok
+test local_payload_refuses_unsupported_usable_sizes ... ok
+test local_payload_preserves_inline_and_overflow_boundaries ... ok
+test ninth_byte_keeps_all_bits_and_leaves_trailing_bytes ... ok
+test page_size_and_usable_validation ... ok
+test record_split_excludes_the_length_encoding ... ok
+test record_split_limits_a_serial_type_to_its_header ... ok
+test reserved_serial_types_are_refused ... ok
+test record_split_rejects_incomplete_and_out_of_range_lengths ... ok
+test variable_serial_type_widths_are_portable ... ok
+test varint_refuses_every_incomplete_prefix ... ok
+test signed_be_integers_decode_with_sign_extension ... ok
+test varints_decode_at_each_width ... ok
+
+test result: ok. 16 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+SQLite 3.46.1: 10 rows; 40 fields exact.
+Truncated snapshot: refused with no rows.
+solo-base: prefisso 0 byte, SELECT = iniziale.
+primo-commit: prefisso 568 byte, SELECT = prima.
+due-commit: prefisso 1104 byte, SELECT = seconda.
+ultimo-frame-incompleto: prefisso 568 byte, SELECT = prima.
+coda-incompleta: prefisso 1104 byte, SELECT = seconda.
+dopo-checkpoint: prefisso 0 byte, SELECT = seconda.
