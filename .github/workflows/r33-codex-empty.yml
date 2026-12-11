@@ -37,6 +37,10 @@ jobs:
             -o codex-linux.tar.gz
           echo '0c92aad74eaf47dfad7c26f5610ad3b7a2eaff1dafc0197756dedf93e04dd19c  codex-linux.tar.gz' | sha256sum -c
           tar -xzf codex-linux.tar.gz -- codex-x86_64-unknown-linux-musl
+          curl -fsSL --max-time 20 --max-filesize 2097152 \
+            https://raw.githubusercontent.com/openai/codex/39d015fba8c5c9c732be87450a28062a3d51ca1f/codex-rs/app-server-protocol/schema/json/ServerNotification.json \
+            -o ServerNotification.json
+          echo '8c62df3fbe7b913df98049db2e1a58ce88918b1b1ed5030fc1a5cee34a5a7bde  ServerNotification.json' | sha256sum -c
       - name: Check an empty session and classify unexpected events
         shell: bash
         run: |
@@ -62,5 +66,7 @@ jobs:
             "$1" link set lo up
             "$2" --edition=2024 rust_capsule_first.rs -o rust-capsule
             ./rust-capsule > capsule.json
-            "$3" "$4" "$5" "$6" capsule.json
+            for scenario in wrong-project wrong-revision normal late-revision; do
+              "$3" "$4" "$5" "$6" capsule.json ServerNotification.json "$scenario"
+            done
           ' _ "$ip" "$rust" "$py" "$src/probe_mock_turn.py" "$codex" "$ng"

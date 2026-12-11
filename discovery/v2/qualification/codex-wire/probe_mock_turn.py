@@ -12,23 +12,30 @@ import time
 
 from mock_response_first import EXPECTED_TEXT, render
 from probe_empty_thread import ProbeError, probe
+from resume_scope_first import Scope, accept_after_reply
 
 SCOPE = dict(project="demo-a", revision="v2")
-KNOWN = {"turn/started", "turn/completed", "item/started", "item/completed",
-         "item/agentMessage/delta", "thread/status/changed", "thread/tokenUsage/updated",
-         "remoteControl/status/changed", "thread/name/updated", "configWarning",
-         "error", "model/rerouted", "mcpServer/startupStatus/updated"}
+SENT = Scope(**SCOPE)
+SCENARIOS = {"normal", "late-revision", "wrong-project", "wrong-revision"}
+
+
+def official_event_names(schema):
+    fields = json.loads(schema.read_text())["oneOf"]
+    names = {name for row in fields
+             for name in row.get("properties", {}).get("method", {}).get("enum", [])}
+    if not {"thread/started", "turn/completed", "item/started"} <= names:
+        raise ProbeError("notification inventory does not match expected protocol")
+    return names
+
+
 CODE = """
 import {makeTurn} from './wire.mjs';
 let body = '';
 for await (const chunk of process.stdin) body += chunk;
 const capsule = JSON.parse(body);
 const thread = process.argv[1];
-const scope = {project:'demo-a',revision:'v2'};
-if (makeTurn({...scope, project:'demo-b'}, capsule, thread, 3) ||
-    makeTurn({...scope, revision:'v1'}, capsule, thread, 3)) process.exit(2);
+const scope = JSON.parse(process.argv[2]);
 const wire = makeTurn(scope, capsule, thread, 3);
-if (!wire) process.exit(2);
 console.log(JSON.stringify(wire));
 """
 
@@ -40,7 +47,7 @@ def isolated():
         raise ProbeError("unexpected IPv4 route")
 
 
-def run(executable, node, source):
+def run(executable, node, source, schema, scenario):
     isolated()
     if source.stat().st_size > 8192:
         raise ProbeError("unexpected capsule size")
@@ -49,6 +56,30 @@ def run(executable, node, source):
             capsule.get("procedure") != "P2" or capsule.get("nextStep") != "Confronta la nota"
             or "Nota di prova" not in capsule.get("context", "") or "NON INOLTRARE" in capsule["context"]):
         raise ProbeError("unexpected synthetic capsule")
+    names = official_event_names(schema)
+    scope_lock = threading.Lock()
+    current = {
+        "wrong-project": Scope("demo-b", SENT.revision),
+        "wrong-revision": Scope(SENT.project, "v1"),
+    }.get(scenario, SENT)
+
+    def read_scope():
+        with scope_lock:
+            return current
+
+    def frame(thread):
+        active = read_scope()
+        expected = json.dumps(dict(project=active.project, revision=active.revision))
+        return json.loads(subprocess.check_output(
+            [str(node), "--input-type=module", "-e", CODE, thread, expected],
+            cwd=Path(__file__).parent, input=source.read_text(), text=True, timeout=5))
+
+    if scenario.startswith("wrong-"):
+        if frame("lab_preflight_thread") is not None:
+            raise ProbeError("wrong initial scope produced an outgoing frame")
+        print(f"{scenario}: rejected before App Server and mock start; zero dispatches.")
+        return
+
     counts = dict(received=0, matched=0)
     payload = render().encode()
 
@@ -57,6 +88,7 @@ def run(executable, node, source):
             pass
 
         def do_POST(self):
+            nonlocal current
             counts["received"] += 1
             if (self.path != "/v1/responses" or counts["received"] != 1
                     or self.headers.get("Authorization") is not None):
@@ -80,6 +112,9 @@ def run(executable, node, source):
                 return self.send_error(400)
             if counts["matched"] != 1:
                 return self.send_error(400)
+            if scenario == "late-revision":
+                with scope_lock:
+                    current = Scope(SENT.project, "v3")
             self.send_response(200)
             self.send_header("Content-Type", "text/event-stream")
             self.send_header("Content-Length", str(len(payload)))
@@ -112,9 +147,9 @@ stream_max_retries = 0
             if result.get("modelProvider") != "r33_mock":
                 raise ProbeError("mock provider not active")
             thread_id = result["thread"]["id"]
-            request = json.loads(subprocess.check_output(
-                [str(node), "--input-type=module", "-e", CODE, thread_id],
-                cwd=Path(__file__).parent, input=source.read_text(), text=True, timeout=5))
+            request = frame(thread_id)
+            if request is None:
+                raise ProbeError("initial scope refused the fixture")
             send(request["method"], request["params"], request["id"])
             deadline = time.monotonic() + 24
             turn_id = None
@@ -127,7 +162,7 @@ stream_max_retries = 0
                     if not isinstance(row, dict):
                         break
                     method = row.get("method")
-                    seen.append(method if method in KNOWN else
+                    seen.append(method if method in names else
                                 "reply" if method is None and "id" in row else "other")
                     if "id" in row:
                         if method is not None or row["id"] != 3 or turn_id is not None:
@@ -156,7 +191,14 @@ stream_max_retries = 0
                                 final_items != [(turn_id, EXPECTED_TEXT)] or
                                 counts != {"received": 1, "matched": 1}):
                             raise ProbeError("completed reply did not match the fixed trial")
-                        print("Verified: Rust capsule → official App Server → localhost fixture → matching text.")
+                        accepted = accept_after_reply(SENT, read_scope, final_items[0][1])
+                        expected_scope = (Scope(SENT.project, "v3") if scenario == "late-revision" else SENT)
+                        if read_scope() != expected_scope or accepted != (
+                                None if scenario == "late-revision" else EXPECTED_TEXT):
+                            raise ProbeError("unexpected late-scope decision")
+                        print(f"{scenario}: one exact input, one correlated reply; "
+                              + ("reply discarded after revision changed."
+                                 if accepted is None else "reply accepted."))
                         return
                 raise ProbeError("no complete correlated synthetic reply")
             except queue.Empty:
@@ -174,9 +216,9 @@ stream_max_retries = 0
 
 if __name__ == "__main__":
     try:
-        if len(sys.argv) != 4 or sys.platform != "linux":
-            raise ProbeError("usage: probe_mock_turn.py CODEX NODE SYNTHETIC_CAPSULE")
-        run(*(Path(p).resolve(strict=True) for p in sys.argv[1:]))
+        if len(sys.argv) != 6 or sys.platform != "linux" or sys.argv[5] not in SCENARIOS:
+            raise ProbeError("usage: probe_mock_turn.py CODEX NODE SYNTHETIC_CAPSULE SCHEMA SCENARIO")
+        run(*(Path(p).resolve(strict=True) for p in sys.argv[1:5]), sys.argv[5])
     except ProbeError as exc:
         sys.exit(str(exc))
     except (ValueError, TypeError, KeyError, OSError, subprocess.SubprocessError):
