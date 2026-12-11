@@ -1,0 +1,27 @@
+
+running 22 tests
+test published_rule_tests::both_routes_receive_current_rule_and_no_draft ... ok
+test published_rule_tests::different_published_text_under_same_revision_is_not_equivalent ... ok
+test published_rule_tests::draft_update_does_not_invalidate_current_work ... ok
+test published_rule_tests::invalid_rule_never_produces_preview ... ok
+test published_rule_tests::old_request_and_in_flight_response_require_refresh ... ok
+test published_rule_tests::publication_updates_both_routes_without_adapter_change ... ok
+test route_evidence::tests::age_window_and_expiry_are_distinct ... ok
+test route_evidence::tests::conflicting_latest_observations_are_order_independent ... ok
+test route_evidence::tests::exact_profile_bucket_path_provider ... ok
+test route_evidence::tests::independent_desktop_can_still_qualify ... ok
+test route_evidence::tests::invalid_or_future_same_route_never_qualifies ... ok
+test route_evidence::tests::latest_observation_supersedes_even_when_restrictive ... ok
+test route_evidence::tests::no_subscription_guess ... ok
+test route_evidence::tests::prefers_cloud_only_with_evidence ... ok
+test rust_capsule_first::context_projection::unavailable_encoder_never_returns_partial_packet ... ok
+test tests::exact_same_rust_capsule_on_both_routes ... ok
+test tests::incomplete_and_changed_text_never_count_as_an_answer ... ok
+test tests::missing_quota_and_stale_quota_never_build_context ... ok
+test tests::stale_or_foreign_active_scope_discards_same_text ... ok
+test tests::successful_preview_builds_context_once ... ok
+test tests::wrong_initial_scope_never_builds_context ... ok
+test tests::wrong_route_or_request_does_not_inherit_the_reply ... ok
+
+test result: ok. 22 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
