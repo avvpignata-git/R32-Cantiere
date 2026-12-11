@@ -1,0 +1,13 @@
+
+running 8 tests
+test tests::age_window_and_expiry_are_distinct ... ok
+test tests::conflicting_latest_observations_are_order_independent ... ok
+test tests::exact_profile_bucket_path_provider ... ok
+test tests::independent_desktop_can_still_qualify ... ok
+test tests::invalid_or_future_same_route_never_qualifies ... ok
+test tests::latest_observation_supersedes_even_when_restrictive ... ok
+test tests::no_subscription_guess ... ok
+test tests::prefers_cloud_only_with_evidence ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
