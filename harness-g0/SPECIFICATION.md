@@ -242,3 +242,24 @@ Al [commit donatore fissato](https://github.com/storytold/craft-libs/tree/327649
 Provenienza e licenza come sopra. Verifica statica dei manifesti e delle API `parse`, `parts`, `data` e `truncated`. Il runner della sessione non offre `rustc` su PATH. Prossimo passo: eseguire i due casi in una build isolata Rust 1.95 sul ramo di sviluppo, mantenendo il Judge indipendente. Il Core non ha acquisito il crate.
 
 ArtCraft, 11 dicembre: le due prove sono implementate nel [workflow di sviluppo](https://github.com/avvpignata-git/R32-Cantiere/blob/cbf9dd5c47dd6349d1e6921dcdfabee5b60a7882/.github/workflows/r33-artcraft-mime.yml), riservato al ramo della PR #6. Il workflow prepara un crate temporaneo Rust 1.95, fissa il commit donatore, acquisisce le dipendenze, stampa il loro albero ed esegue entrambe le prove con Cargo offline dopo il download. Il [run di sviluppo 48843971096](https://github.com/avvpignata-git/R32-Cantiere/actions/runs/48843971096) è concluso con successo. Entrambi i test sintetici sono superati. Punto di ripresa: leggere l’albero delle dipendenze del commit `cbf9dd5c47dd6349d1e6921dcdfabee5b60a7882`, verificare la chiusura delle licenze transitive. Il workflow del Judge è separato.
+
+#### E — Licenze dichiarate dal grafo Cargo 
+
+Il [run 48854870857](https://github.com/avvpignata-git/R32-Cantiere/actions/runs/48854870857) ha ripetuto i due test con successo su Linux x86_64 e Rust 1.95.0. Ha inoltre estratto le espressioni dichiarate dai manifesti per il grafo risolto, incluse dipendenze di build e macro. Il probe locale è escluso dall'inventario dei donatori.
+
+| Crate | Versione | Dichiarazione nel manifest |
+| --- | --- | --- |
+| autocfg | 1.5.1 | Apache-2.0 OR MIT |
+| cfg-if | 1.0.5 | MIT OR Apache-2.0 |
+| chrono | 0.4.46 | MIT OR Apache-2.0 |
+| core_detect | 1.0.0 | MIT/Apache-2.0 |
+| craft-codepage | 0.1.0 | MIT OR Apache-2.0 |
+| craft-mime | 0.1.0 | MIT OR Apache-2.0 |
+| encoding_rs | 0.8.44 | (Apache-2.0 OR MIT) AND BSD-3-Clause |
+| multiversion_no_op | 1.0.0 | Apache-2.0 OR MIT |
+| num-traits | 0.2.19 | MIT OR Apache-2.0 |
+| rustversion | 1.0.23 | MIT OR Apache-2.0 |
+| scopeguard | 1.2.0 | MIT OR Apache-2.0 |
+| simdutf8 | 0.1.5 | MIT OR Apache-2.0 |
+
+`encoding_rs` dichiara BSD-3-Clause in aggiunta all'alternativa Apache-2.0/MIT. La grafia `MIT/Apache-2.0` di `core_detect` è riportata come pubblicata. Punto di ripresa: leggere i testi e le notifiche dei pacchetti e fissare il lockfile prima di proporre l'integrazione nel Core. L'inventario prova le dichiarazioni del grafo di collaudo.
