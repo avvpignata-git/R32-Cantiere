@@ -1,0 +1,6 @@
+ascii    92   B | Craft   227.7 ns | R33   300.6 ns | R33/Craft 1.25x [0.84,1.60]
+ascii    4094 B | Craft  8922.6 ns | R33 14546.8 ns | R33/Craft 1.52x [1.35,1.82]
+italiano 112  B | Craft   390.3 ns | R33   402.9 ns | R33/Craft 1.02x [0.41,1.21]
+italiano 4088 B | Craft 15822.0 ns | R33 15021.5 ns | R33/Craft 0.94x [0.76,1.04]
+markup   108  B | Craft   461.7 ns | R33   479.9 ns | R33/Craft 1.02x [0.53,1.95]
+markup   4068 B | Craft 16455.9 ns | R33 16727.9 ns | R33/Craft 1.05x [0.92,1.12]
