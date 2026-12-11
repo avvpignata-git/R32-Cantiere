@@ -1,0 +1,1 @@
+Three matched events; fixed text only; no server or credential.

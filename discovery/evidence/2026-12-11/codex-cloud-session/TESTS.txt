@@ -1,0 +1,12 @@
+test_empty_thread_accepted (test_empty_thread_probe.EmptyThreadTest.test_empty_thread_accepted) ... ok
+test_existing_turn_refused (test_empty_thread_probe.EmptyThreadTest.test_existing_turn_refused) ... ok
+test_read_only_with_network_refused (test_empty_thread_probe.EmptyThreadTest.test_read_only_with_network_refused) ... ok
+test_remote_connection_refused (test_empty_thread_probe.EmptyThreadTest.test_remote_connection_refused) ... ok
+test_exact_upstream_fixed_summary (test_empty_thread_probe.WarningLabelsTest.test_exact_upstream_fixed_summary) ... ok
+test_unrecognized_or_malformed_summary_is_not_exposed (test_empty_thread_probe.WarningLabelsTest.test_unrecognized_or_malformed_summary_is_not_exposed) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.120s
+
+OK
+Verified: read-only ephemeral thread, empty workdir, zero turns.

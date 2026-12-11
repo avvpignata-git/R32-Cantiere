@@ -1,0 +1,5 @@
+Run 48843024996 / job 150187817711 / commit efc6bdf851d298a7962f7d99bd1b7856dabbdab4
+bubblewrap absent; installing the Ubuntu package on this runner only
+bubblewrap 0.6.1
+codex-linux.tar.gz: OK
+Verified: read-only ephemeral thread, empty workdir, zero turns.

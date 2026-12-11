@@ -1,0 +1,7 @@
+# T16 — Prima sessione Codex reale nel cloud di prova
+
+Il [runner 48843024996](https://github.com/avvpignata-git/R32-Cantiere/actions/runs/48843024996) ha aperto una sessione effimera, in sola lettura, nella cartella di prova corretta, con zero turni. App Server ufficiale Linux 0.177.0-alpha.2.1, archivio con SHA-256 verificato, profilo vuoto e processo avviato in un namespace senza rete. Nessun account o prompt, né uso di quote. Non dimostra ancora lo scambio di un turno con Codex Plus.
+
+Il runner Ubuntu 22.04 era privo di bubblewrap. Installato esclusivamente in quella macchina di prova effimera il pacchetto ufficiale di Ubuntu (0.6.1), senza modificare le protezioni di sistema, il test riesce. Il [sorgente upstream](https://github.com/openai/codex/blob/39d015fba8c5c9c732be87450a28062a3d51ca1f/codex-rs/sandboxing/src/bwrap.rs) documenta il controllo; i log pubblici non includono il contenuto libero degli avvisi. Sei test locali fittizi passati, due dei quali sulle etichette diagnostiche.
+
+Prossimo passo già avviato: costruiti e verificati tre eventi fittizi seguendo il [banco prove ufficiale](https://github.com/openai/codex/blob/39d015fba8c5c9c732be87450a28062a3d51ca1f/codex-rs/core/tests/common/responses.rs). La fixture è solo testo fisso. Va collegata a un processo locale di prova che dialoghi con Codex in rete isolata, senza contattare un modello o usare account. Al momento non esiste ancora un server fittizio operativo.
