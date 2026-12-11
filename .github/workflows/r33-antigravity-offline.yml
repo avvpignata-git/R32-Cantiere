@@ -1,0 +1,31 @@
+name: R33 Antigravity offline probe
+on:
+  push:
+    branches: [r33/t17-harness-discovery]
+    paths: ['harness-g0/probe_antigravity_offline.py', '.github/workflows/r33-antigravity-offline.yml']
+permissions:
+  contents: read
+jobs:
+  acp:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Fetch and verify the official T16 distribution
+        working-directory: ${{ runner.temp }}
+        run: |
+          curl --fail --silent --show-error --proto '=https' --max-time 120 --output cli.tar.gz 'https://storage.googleapis.com/antigravity-public/antigravity-cli/1.5.27-6126849739325440/linux-x64/cli_linux_x64.tar.gz'
+          printf '%s  %s\n' '10e4b681c388e020d56f25e07c1838d5dee2a23a57b2cd36bc354c02a58d212b6cbc3b0b7e713c8acd697ac1e74317abbd60aeebb6351ae21c3a158c7ecef8be' cli.tar.gz | sha512sum --check
+          member=$(tar -tzf cli.tar.gz | awk '/(^|\/)antigravity$/ { print }')
+          test -n "$member"
+          tar -xOzf cli.tar.gz -- "$member" > agy
+          chmod 700 agy
+      - name: Run ACP in an empty namespace with networking disabled
+        run: |
+          if ! command -v bwrap >/dev/null; then
+            sudo apt-get update -q
+            sudo apt-get install -y --no-install-recommends bubblewrap
+          fi
+          python3 -I harness-g0/probe_antigravity_offline.py "$RUNNER_TEMP/agy"
