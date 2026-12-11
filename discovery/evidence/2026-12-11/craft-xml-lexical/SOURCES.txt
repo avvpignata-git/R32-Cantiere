@@ -1,0 +1,10 @@
+Linux x86_64
+Python 3.13.5
+license = "MIT OR Apache-2.0"
+rust-version = "1.95"
+LICENSE-MIT 2f42c0cafc8ad394d91373fe1f342aee5453850b151a51405c68cae9ada86d26  -
+LICENSE-APACHE 0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594  -
+NOTICE f901fff94e8db7ffe2a80534643a72e1f51904a00ced2f809d68fac197f915d2  -
+crates/xml/src/write.rs 9e302891e604f1457b8a22ce69876d22efd061116d1552f7c9d1992a89504169  -
+crates/xml/Cargo.toml a8baff4f94c9ce8a24d5353888702351af88ad9653f21d091373591f299ccd38  -
+crates/opc/src/name.rs d1b5adbbe9d628551a088c491de7c94de143e8de5608cd052c85bd525ff65f3d  -
