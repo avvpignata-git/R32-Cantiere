@@ -1,0 +1,14 @@
+empty	0	0
+italiano	28	8
+citazione	46	15
+testo-composto	38	11
+testo-decomposto	41	14
+utf8	18	9
+controlli	32	31
+speciale-letterale	49	20
+accentato-320	320	160
+ascii-320	320	40
+escape-320	320	160
+pratica-strutturata	789	242
+frasi-lunghe	28500	8500
+13 casi: 9210 ID di token coincidenti in esatto ordine.
