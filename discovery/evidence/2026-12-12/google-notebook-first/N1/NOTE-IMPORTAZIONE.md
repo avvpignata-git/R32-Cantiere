@@ -1,0 +1,22 @@
+# Gemini Notebook — controllo N1 sul contenuto importato
+
+Il collaudo C1 con i due registri rimane la prima prova pianificata. N1 è separato e non è coperto da eventuale consenso per C1. Il suo scopo è diagnosticare che cosa arriva al modello, non confrontare modelli.
+
+## Evidenza già disponibile
+
+Ho creato un Google Doc nativo interamente inventato nella cartella R33. Nel corpo, un prospetto dà la consegna per confermata; una nota a piè di pagina la mette in dubbio; un commento distinto chiede di ricontrollarla. L'originale è stato riletto, con il riferimento di nota collegato al suo segmento e il commento verificato separatamente. La derivata testuale N1-DERIVATA.txt conserva le tre parti in sezioni riconoscibili e non altera il Google Doc. Non è un PDF, non è un export automatico e non sostituisce l'originale.
+
+## Prima di misurare una risposta
+
+1. In una futura prova espressamente autorizzata, usare separatamente l'originale nativo e la derivata, ciascuno come sola fonte di un notebook privato (con Web e app escluse). Non metterli insieme: la derivata maschererebbe un'omissione della via nativa.
+2. Leggere la fonte nell'anteprima di Notebook **prima** di fare domande. Registrare per B1 (corpo), N1 (nota), C1 (commento) «presente», «non importato» o «non osservabile». Secondo la [guida di importazione Google](https://support.google.com/gemininotebook/answer/16215270?hl=en), l'importazione di file Google omette note a piè di pagina e commenti. Se un passo manca già nell'anteprima, registrarlo come limite d'importazione, non come errore di risposta. Non presumere che la derivata sia completamente importata finché non è stata confrontata.
+3. Solo sul materiale effettivamente visibile, verificare che la risposta attribuisca distintamente il corpo, la nota e il commento, e non presenti la consegna come accertata. Seguire i rimandi al punto. Se c'è solo un rimando all'intero documento, registrarlo come granularità non verificata, non equivalente al rimando preciso. Google segnala che le fonti molto brevi possono ricevere soltanto rimandi al documento.
+4. Si può considerare più avanti un PDF esportato, ma soltanto dopo un confronto con l'originale. Nessuna conversione approvata per usi professionali e nessuna scelta di Markdown come formato unico o del Frame.
+
+## Riservatezza
+
+Il [Privacy Hub di Workspace](https://knowledge.workspace.google.com/admin/generative-ai/generative-ai-in-google-workspace-privacy-hub#gemini-notebook) distingue copertura contrattuale/CDPA e controlli tecnici. Su licenza Workspace idonea, Notebook è un servizio centrale coperto dal contratto; Google spiega però che le copie di Notebook non ereditano le impostazioni di condivisione e Data Regions di Drive e che Workspace DLP non è integrato in Notebook. Non caricare fascicoli reali né trasporre automaticamente autorizzazioni e regole di residenza da Drive. Prima dell'uso reale accertare per account l'applicabilità contrattuale, condivisione, residenza/trasferimenti, conservazione, blocchi di esportazione e segreto professionale.
+
+Nota linguistica distinta: l'[annuncio Google per le skill di Workspace e Studio](https://workspaceupdates.googleblog.com/2026/11/skills-in-workspace.html) indica istruzioni e prompt in inglese. Iniziare l'eventuale prova Studio con la busta inglese, conservando fonti e citazioni in italiano senza tradurle. Non attribuire questa limitazione automaticamente a Notebook, ai Gems o a Gemini app, né dichiarare funzionante la busta prima di provarla. L'annuncio documenta l'editor Markdown; import/export effettivi e migrazione automatica restano da verificare.
+
+Stato: originale e derivata confrontati a monte. Nessun upload in Gemini Notebook, nessun invio, nessuna skill attivata, nessun modello o quota osservati.

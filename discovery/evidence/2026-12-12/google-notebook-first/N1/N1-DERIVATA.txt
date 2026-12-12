@@ -1,0 +1,15 @@
+# N1 — trascrizione strutturata di una fonte sintetica
+
+Questa è una derivata di prova, non l’originale. Le tre sezioni sono copiate dalla fonte verificata; le etichette descrivono l’origine.
+
+## Corpo del documento [B1]
+
+Il prospetto provvisorio segna la consegna come confermata l’11 marzo.
+
+## Nota a piè di pagina n. 1 [N1]
+
+Controllo della ricevuta: l’11 marzo non risulta alcuna consegna confermata.
+
+## Commento di revisione [C1]
+
+Nota redazionale di prova: il prospetto è da ricontrollare sul registro del destinatario, senza assumere la consegna.
