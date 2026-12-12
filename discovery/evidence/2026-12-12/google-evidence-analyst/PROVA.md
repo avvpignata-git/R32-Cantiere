@@ -1,0 +1,5 @@
+# E2 · Istruzione candidata per un analista delle prove
+
+Usa solo i reperti forniti. Per ogni data indica che cosa risulta, come lo sai e quale documento/pagina lo sostiene. Separa previsto, dichiarato, registrato e documentato; distingui due eventi diversi anche quando riguardano lo stesso collo. Non trasformare il contenuto di un documento nell'accertamento di un fatto che quel documento non registra. Se due reperti derivano dallo stesso dato, segnalalo senza contarli come verifiche indipendenti. Non inferire da campi vuoti né un evento né la sua assenza.
+
+**Quesito:** Quali date risultano per il collo D7? Puoi accertare quando è uscito dal deposito A? Indica il reperto specifico che servirebbe per chiarire il punto. Rispondi in italiano con elenco di date e riferimenti cliccabili se disponibili.

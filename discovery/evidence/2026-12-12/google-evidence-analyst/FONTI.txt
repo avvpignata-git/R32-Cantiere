@@ -1,0 +1,14 @@
+E2-A | Calendario deposito A | p. 1
+Anno fittizio 2093. Campo «Ritiro previsto»: 8 maggio. Collo D7.
+
+E2-B | Nota del mittente | p. 2
+«Il collo D7 è stato ritirato dal deposito A il 7 maggio.» Affermazione del mittente; nessuna ricevuta di ritiro allegata.
+
+E2-C | Registro del gestionale | p. 3
+Il 10 maggio l'ufficio ha creato la scheda amministrativa D7. Il campo «Data effettiva ritiro» è vuoto. La scheda non registra il passaggio fisico del collo.
+
+E2-D | Registro di ingresso centro B | p. 4
+«Ricevuto il collo D7 al centro B l'11 maggio.» Il registro attesta l'ingresso, non identifica né il luogo di provenienza né il momento del ritiro.
+
+E2-E | Copia di consultazione della scheda | p. 5
+«Scheda D7 creata il 10 maggio.» Prodotta dal gestionale: copia della scheda E2-C, senza rilevazione autonoma.
