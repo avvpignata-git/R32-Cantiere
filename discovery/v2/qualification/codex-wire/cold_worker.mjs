@@ -39,15 +39,15 @@ function check(path,expected,project,revision) {
     return parsed;
   }catch{return null;}
 }
-const [phase,source,expected,project,revision,effect]=process.argv.slice(2);
+const [phase,source,expected,project,revision,effect,fixtureProfile]=process.argv.slice(2);
 const noResult=reason=>({reason,result:null,events:[]});
 function outcome(){
   if(phase!=='first'&&phase!=='resume') return noResult('bad-phase');
   if(effect!=='read-only') return noResult('uncertain-effects');
   const readCurrent=()=>check(source,expected,project,revision);
   if(!readCurrent()) return noResult('source-not-current');
-  const a={protocol:'acp',model:'model_a',peer:'peer_a',session:'session_a',id:1,eligible:phase==='first',mode:'success'};
-  const b={protocol:'codex',model:'model_b',peer:'peer_b',session:'session_b',id:2,eligible:phase==='resume',mode:'success'};
+  const a={protocol:'acp',model:'model_a',peer:'peer_a',session:'session_a',id:1,eligible:phase==='first',mode:'success',fixtureProfile};
+  const b={protocol:'codex',model:'model_b',peer:'peer_b',session:'session_b',id:2,eligible:phase==='resume',mode:'success',fixtureProfile};
   const res=execute({candidates:[a,b],readCurrent,carriedReadOnly:true});
   if(phase==='first'&&res.result){
     // This is a fixed signal for the test, not the result or a saved decision.

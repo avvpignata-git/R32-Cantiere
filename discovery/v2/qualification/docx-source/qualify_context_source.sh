@@ -30,4 +30,5 @@ unshare -Urn env -i HOME="$tmp/home" PATH="$(dirname "$rust"):/usr/bin:/bin" LC_
     grep -E "^test (story_anchor::|report_stories_from)|^test result:" "$3/donor.txt"
     python3 "$2/compare_stories.py" "$3/oracle.txt" "$3/donor.txt"
     "$4" "$3/context_source_oracle.mjs" "$3/oracle.txt" "$3/donor.txt" "$R33_DOCX_FIXTURE"
+    "$4" "$2/word_restart.test.mjs" "$3/donor.txt" "$R33_DOCX_FIXTURE"
   ' _ "$cargo" "$here" "$tmp" "$node"

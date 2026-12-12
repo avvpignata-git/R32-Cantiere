@@ -1,0 +1,13 @@
+test result: ok. 17 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+3/3 named model stories match the independent OOXML oracle.
+body | body/0/after | 17..32 | quindici giorni | identica nel messaggio
+note | body/0/linked-footnote/0 | 0..15 | quindici giorni | identica nel messaggio
+✔ Word footnote returns through a different simulated route after actual worker death
+✔ same literal from the body cannot silently replace the note
+✔ old Word context does not start either peer when current revision advances
+ℹ tests 3
+ℹ pass 3
+ℹ fail 0
+ℹ tests 27
+ℹ pass 27
+ℹ fail 0

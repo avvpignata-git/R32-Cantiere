@@ -34,7 +34,7 @@ export function execute({candidates, readCurrent, carriedReadOnly=false, deadlin
     }
     const job=preview(candidate,current.scope,current.capsule);
     if(!job) return refusal('unsupported-route');
-    const child=spawnSync(process.execPath,[peer,candidate.protocol,candidate.mode,expected],{
+    const child=spawnSync(process.execPath,[peer,candidate.protocol,candidate.mode,expected,...(candidate.fixtureProfile ? [candidate.fixtureProfile] : [])],{
       input:job.frame,encoding:'utf8',timeout:deadline,maxBuffer:16384,env:{}
     });
     const checked=child.stderr?.trim()===('fixture-input-sha256 '+expected);
