@@ -1,0 +1,178 @@
+TAP version 13
+# Subtest: different claim types survive serialized handoff; actual date remains open
+ok 1 - different claim types survive serialized handoff; actual date remains open
+  ---
+  duration_ms: 8.359885
+  type: 'test'
+  ...
+# Subtest: a later positive receipt adds the documented date instead of upgrading either earlier claim
+ok 2 - a later positive receipt adds the documented date instead of upgrading either earlier claim
+  ---
+  duration_ms: 0.803261
+  type: 'test'
+  ...
+# Subtest: two documentary dates surface the conflict instead of choosing one
+ok 3 - two documentary dates surface the conflict instead of choosing one
+  ---
+  duration_ms: 0.5552
+  type: 'test'
+  ...
+# Subtest: neither a stated date nor a scheduled date may become documented by changing the label
+ok 4 - neither a stated date nor a scheduled date may become documented by changing the label
+  ---
+  duration_ms: 2.451685
+  type: 'test'
+  ...
+# Subtest: missing contrary material and invented certainty are rejected
+ok 5 - missing contrary material and invented certainty are rejected
+  ---
+  duration_ms: 0.26803
+  type: 'test'
+  ...
+# Subtest: foreign, duplicate and outdated references are refused
+ok 6 - foreign, duplicate and outdated references are refused
+  ---
+  duration_ms: 0.275081
+  type: 'test'
+  ...
+# Subtest: paraphrase and correct wording copied from the wrong location both fail
+ok 7 - paraphrase and correct wording copied from the wrong location both fail
+  ---
+  duration_ms: 0.467368
+  type: 'test'
+  ...
+# Subtest: positive and negative observations for the same date both survive
+ok 8 - positive and negative observations for the same date both survive
+  ---
+  duration_ms: 8.417571
+  type: 'test'
+  ...
+# Subtest: a finished report becomes unusable when the case advances
+ok 9 - a finished report becomes unusable when the case advances
+  ---
+  duration_ms: 0.44154
+  type: 'test'
+  ...
+# Subtest: a current-looking report may not omit the counter-observation
+ok 10 - a current-looking report may not omit the counter-observation
+  ---
+  duration_ms: 0.484664
+  type: 'test'
+  ...
+# Subtest: a matching phrase from a different case does not replace the real reference
+ok 11 - a matching phrase from a different case does not replace the real reference
+  ---
+  duration_ms: 0.440048
+  type: 'test'
+  ...
+# Subtest: cannot suppress conflict, declare certainty or promote the negative source
+ok 12 - cannot suppress conflict, declare certainty or promote the negative source
+  ---
+  duration_ms: 2.905052
+  type: 'test'
+  ...
+# Subtest: no recorded delivery is an observation, not proof of delivery or of non-delivery
+ok 13 - no recorded delivery is an observation, not proof of delivery or of non-delivery
+  ---
+  duration_ms: 0.378926
+  type: 'test'
+  ...
+# Subtest: a negative register entry about a different day does not contest the date on file
+ok 14 - a negative register entry about a different day does not contest the date on file
+  ---
+  duration_ms: 0.465025
+  type: 'test'
+  ...
+# Subtest: if the negative text changes without a new revision, the old quote still fails
+ok 15 - if the negative text changes without a new revision, the old quote still fails
+  ---
+  duration_ms: 0.475621
+  type: 'test'
+  ...
+# Subtest: expected current synthetic sources and exact citation pass with reference identities
+ok 16 - expected current synthetic sources and exact citation pass with reference identities
+  ---
+  duration_ms: 2.339506
+  type: 'test'
+  ...
+# Subtest: wrong role is refused even when the answer is exact
+ok 17 - wrong role is refused even when the answer is exact
+  ---
+  duration_ms: 0.366558
+  type: 'test'
+  ...
+# Subtest: missing, foreign-only, or duplicated sources are not substituted
+ok 18 - missing, foreign-only, or duplicated sources are not substituted
+  ---
+  duration_ms: 0.285537
+  type: 'test'
+  ...
+# Subtest: stale or draft source is not equivalent to current
+ok 19 - stale or draft source is not equivalent to current
+  ---
+  duration_ms: 0.76943
+  type: 'test'
+  ...
+# Subtest: same id and revision do not validate changed bytes
+ok 20 - same id and revision do not validate changed bytes
+  ---
+  duration_ms: 0.422492
+  type: 'test'
+  ...
+# Subtest: cannot use a future-dated pinned source
+ok 21 - cannot use a future-dated pinned source
+  ---
+  duration_ms: 0.236743
+  type: 'test'
+  ...
+# Subtest: valid method cannot compensate equal words from wrong source or no artifact
+ok 22 - valid method cannot compensate equal words from wrong source or no artifact
+  ---
+  duration_ms: 1.767601
+  type: 'test'
+  ...
+# Subtest: candidate inputs contain only the synthetic sources, not the rubric answers
+ok 23 - candidate inputs contain only the synthetic sources, not the rubric answers
+  ---
+  duration_ms: 0.681018
+  type: 'test'
+  ...
+# Subtest: all three generated control results pass the existing validator
+ok 24 - all three generated control results pass the existing validator
+  ---
+  duration_ms: 2.457563
+  type: 'test'
+  ...
+# Subtest: single scenario output cannot be substituted for another
+ok 25 - single scenario output cannot be substituted for another
+  ---
+  duration_ms: 0.266508
+  type: 'test'
+  ...
+# Subtest: rewriting a source quote or turning an allegation into a conclusion is rejected
+ok 26 - rewriting a source quote or turning an allegation into a conclusion is rejected
+  ---
+  duration_ms: 0.622821
+  type: 'test'
+  ...
+# Subtest: missing evidence, irrelevant source and unsupported field are rejected
+ok 27 - missing evidence, irrelevant source and unsupported field are rejected
+  ---
+  duration_ms: 0.296203
+  type: 'test'
+  ...
+# Subtest: markdown fence and invalid JSON are not a successful machine output
+ok 28 - markdown fence and invalid JSON are not a successful machine output
+  ---
+  duration_ms: 0.112287
+  type: 'test'
+  ...
+1..28
+# tests 28
+# suites 0
+# pass 28
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 98.761833
