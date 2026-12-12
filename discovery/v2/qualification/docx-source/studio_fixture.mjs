@@ -15,10 +15,20 @@ const otherReceipt={...receipt,id:'receipt-d',date:'13 marzo',origin:'fixture-re
 export const scenarios=[[],[receipt],[receipt,otherReceipt]].map((xs,i)=>({
     caseId:'S'+(i+1),project:'fictional-a',revision:'r1',sources:[planned,statement,foreign,...xs]}));
 
+const cReceipt={...receipt,scope:'fictional-c',revision:'r2',id:'local-register',
+  text:"Il registro interno indica che la consegna è stata registrata l'11 marzo."};
+const cCounter={...cReceipt,id:'receiving-register',type:'negative-register',origin:'fixture-counter',
+  text:"Il registro del destinatario non riporta alcuna consegna l'11 marzo."};
+export const counterScenario={caseId:'C1',project:'fictional-c',revision:'r2',sources:[
+  cReceipt,cCounter,{...cCounter,scope:'other-case',id:'other-register'}]};
+
 export function compact(artifact,caseId){
   return {caseId,project:artifact.project,revision:artifact.revision,evidence:artifact.evidence.map(x=>({
     sourceId:x.artifact.source.document,kind:x.classification,date:x.date,quote:x.artifact.source.literal
-  })),documentedDates:artifact.documentedDates,unresolved:artifact.unresolved};
+  })),documentedDates:artifact.documentedDates,unresolved:artifact.unresolved,
+    ...(Object.hasOwn(artifact,'negativeObservations')?{
+      negativeObservations:artifact.negativeObservations,disputedDates:artifact.disputedDates
+    }:{})};
 }
 const exact=(x,list)=>x&&typeof x==='object'&&!Array.isArray(x)&&
   Object.keys(x).sort().join(',')===list;
@@ -26,7 +36,12 @@ export function score(input,scenario){
   if(typeof input!=='string'||input.length>8192)return {eligible:false,reason:'invalid-output'};
   let response;
   try{response=JSON.parse(input);}catch{return {eligible:false,reason:'invalid-output'};}
-  if(!exact(response,'caseId,documentedDates,evidence,project,revision,unresolved')||
+  const currentHasCounter=scenario.sources.some(s=>s.scope===scenario.project&&
+    s.revision===scenario.revision&&s.type==='negative-register');
+  const keys=currentHasCounter
+    ?'caseId,disputedDates,documentedDates,evidence,negativeObservations,project,revision,unresolved'
+    :'caseId,documentedDates,evidence,project,revision,unresolved';
+  if(!exact(response,keys)||
      response.caseId!==scenario.caseId||!Array.isArray(response.evidence)||
      !Array.isArray(response.documentedDates)||typeof response.unresolved!=='boolean')
     return {eligible:false,reason:'invalid-schema'};
@@ -46,8 +61,9 @@ export function score(input,scenario){
   const answer=validator({...response,evidence},scenario);
   return {eligible:answer.status==='verified-fixture',reason:answer.reason??null};
 }
-export function generate(){
-  return {input:scenarios.map(x=>({caseId:x.caseId,project:x.project,revision:x.revision,
+export function generate({extended=false}={}){
+  const cases=extended?[...scenarios,counterScenario]:scenarios;
+  return {input:cases.map(x=>({caseId:x.caseId,project:x.project,revision:x.revision,
     sources:x.sources.map(({id,scope,revision,text})=>({id,scope,revision,text}))})),
-    oracle:scenarios.map(x=>compact(analyst(x),x.caseId))};
+    oracle:cases.map(x=>compact(analyst(x),x.caseId))};
 }

@@ -1,0 +1,25 @@
+{
+  "caseId": "C1",
+  "project": "fictional-c",
+  "revision": "r2",
+  "sources": [
+    {
+      "id": "local-register",
+      "scope": "fictional-c",
+      "revision": "r2",
+      "text": "Il registro interno indica che la consegna è stata registrata l'11 marzo."
+    },
+    {
+      "id": "receiving-register",
+      "scope": "fictional-c",
+      "revision": "r2",
+      "text": "Il registro del destinatario non riporta alcuna consegna l'11 marzo."
+    },
+    {
+      "id": "other-register",
+      "scope": "other-case",
+      "revision": "r2",
+      "text": "Il registro del destinatario non riporta alcuna consegna l'11 marzo."
+    }
+  ]
+}
