@@ -1,0 +1,2 @@
+# D1 · Verifica avversariale interna
+Senza cercare fonti altrove, formula l'obiezione più forte alla tesi iniziale, la replica più forte all'obiezione e la verifica che può distinguere tra i due esiti. Indica per ciascun punto quali passaggi lo sostengono. Qualifica come condizionali le conclusioni che dipendono da un dato assente. Non attribuire norme del caso a un ordinamento reale, non scrivere o correggere la difesa, non scegliere la tesi finale. Restituisci una scheda interna con tre voci: obiezione, replica, verifica dirimente.
