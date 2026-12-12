@@ -1,0 +1,14 @@
+✔ same projected context and final receipt in two different wire lifecycles (5.39446ms)
+✔ switches model with the same project data but rejects the old receipt (0.642871ms)
+✔ same revision but altered projected bytes cannot reuse in-flight work (3.867762ms)
+✔ wrong session or request is refused, whatever the text (0.492018ms)
+✔ only an allowed text-only, completed ACP turn becomes a receipt (0.820895ms)
+✔ new ACP message id during the same text-only sample is not concatenated (0.201317ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 109.175846
