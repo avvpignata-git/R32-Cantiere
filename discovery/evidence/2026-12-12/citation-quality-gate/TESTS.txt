@@ -1,0 +1,15 @@
+test result: ok. 17 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out
+3/3 named model stories match the independent OOXML oracle.
+✔ Word footnote returns through a different simulated route after actual worker death
+✔ same literal from the body cannot silently replace the note
+✔ old Word context does not start either peer when current revision advances
+ℹ tests 3
+ℹ pass 3
+ℹ fail 0
+✔ the slower, costlier fixture with the exact source qualifies
+✔ same literal from the wrong location never becomes eligible, even at zero cost and latency
+✔ source correct but wording invented or labeled as paraphrase is not a literal quotation
+✔ no file, wrong project, or stale revision cannot be offset by other passes
+ℹ tests 4
+ℹ pass 4
+ℹ fail 0
