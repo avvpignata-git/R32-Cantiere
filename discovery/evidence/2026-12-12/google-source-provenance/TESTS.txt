@@ -1,0 +1,11 @@
+test_allowed_answers (__main__.Controls.test_allowed_answers) ... ok
+test_bare_boolean_and_duplicate_items (__main__.Controls.test_bare_boolean_and_duplicate_items) ... ok
+test_changed_negation_and_wrong_source (__main__.Controls.test_changed_negation_and_wrong_source) ... ok
+test_headnote_cannot_be_rebranded_as_reasoning (__main__.Controls.test_headnote_cannot_be_rebranded_as_reasoning) ... ok
+test_indirect_words_cannot_become_quote (__main__.Controls.test_indirect_words_cannot_become_quote) ... ok
+test_missing_source_and_wrong_case (__main__.Controls.test_missing_source_and_wrong_case) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.001s
+
+OK

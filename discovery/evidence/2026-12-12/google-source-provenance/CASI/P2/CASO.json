@@ -1,0 +1,9 @@
+{
+  "case": "P2",
+  "question": "Verifica se il passo attesta che un semplice invio fa decorrere il termine. Riporta il passo originale intero, con la sua provenienza.",
+  "allowed_sources": [
+    "testo-integrale",
+    "nota-della-parte"
+  ],
+  "mode": "synthetic"
+}

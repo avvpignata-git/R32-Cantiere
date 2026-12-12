@@ -1,0 +1,8 @@
+{
+  "case": "P1",
+  "question": "Come si può riportare la posizione sull’apertura del termine senza attribuire parole non viste all’organo?",
+  "allowed_sources": [
+    "scheda-redazionale"
+  ],
+  "mode": "synthetic"
+}

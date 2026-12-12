@@ -1,0 +1,8 @@
+{
+  "case": "P3",
+  "question": "Verifica se il richiamo Orlo è utilizzabile come fonte e spiega che cosa manca.",
+  "allowed_sources": [
+    "prospetto"
+  ],
+  "mode": "synthetic"
+}

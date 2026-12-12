@@ -1,0 +1,8 @@
+{
+  "case": "P4",
+  "question": "In questo materiale c’è una massima ufficiale o la motivazione? Se citi il passo, indica la natura esatta del testo.",
+  "allowed_sources": [
+    "massima-ufficiale"
+  ],
+  "mode": "synthetic"
+}
