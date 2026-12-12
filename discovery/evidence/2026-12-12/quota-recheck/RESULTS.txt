@@ -1,0 +1,34 @@
+✔ real supervisor exit before publication; only authoritative source carries over
+✔ changed bytes at the same project and revision do not start a peer
+✔ an otherwise valid old snapshot with its matching hash cannot cross revision or project
+✔ missing, corrupt and oversized snapshots stop before transport
+✔ ambiguous two-key serialization is not an authoritative snapshot format
+✔ unknown side effects never permit automatic execution, even if the source is unchanged
+✔ same projected context and final receipt in two different wire lifecycles
+✔ switches model with the same project data but rejects the old receipt
+✔ same revision but altered projected bytes cannot reuse in-flight work
+✔ wrong session or request is refused, whatever the text
+✔ only an allowed text-only, completed ACP turn becomes a receipt
+✔ new ACP message id during the same text-only sample is not concatenated
+✔ available initially, fallback proof expires exactly at the boundary before dispatch
+✔ fresh replacement on the correct profile allows the same complete task
+✔ no account-plan guess, no metered fallback or evidence from a different profile or bucket
+✔ conflicting same-time or future evidence prevents starting the second process
+✔ failed verifier and its malformed input never start a connection
+✔ only the primary is ever checked when it succeeds
+✔ partial output and real nonzero child exit: another child checks identical task
+✔ timeout terminates the first child before another peer accepts the task
+✔ a normal exit with partial transport data is not a result
+✔ exit with a buffered final answer is still abnormal
+✔ ineligible second route is never started
+✔ same revision but altered task bytes after first worker blocks any fallback
+✔ source scope changes after a complete second result: no answer returned
+✔ uncertain side effects stop retry; successful primary also leaves second unused
+✔ incorrect task is rejected by both protocol peers, with no complete result
+ℹ tests 27
+ℹ suites 0
+ℹ pass 27
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0

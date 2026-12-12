@@ -7,7 +7,7 @@ import {preview,collect} from './dual_wire.mjs';
 const peer=fileURLToPath(new URL('./restart_peer.mjs',import.meta.url));
 const sha=s=>createHash('sha256').update(s,'utf8').digest('hex');
 
-export function execute({candidates, readCurrent, carriedReadOnly=false, deadline=1000}) {
+export function execute({candidates, readCurrent, carriedReadOnly=false, deadline=1000, recheckCandidate}) {
   const events=[];
   const refusal=reason=>({reason,events,result:null});
   if (!Array.isArray(candidates)||candidates.length!==2||typeof readCurrent!=='function'||
@@ -26,6 +26,12 @@ export function execute({candidates, readCurrent, carriedReadOnly=false, deadlin
   for(const candidate of candidates) {
     if(idOf(readCurrent())!==expected) return refusal('context-changed');
     if(candidate.eligible!==true) continue;
+    if (recheckCandidate!==undefined) {
+      let eligible=false;
+      try{eligible=recheckCandidate(candidate)===true;}catch{}
+      if(!eligible) continue;
+      if(idOf(readCurrent())!==expected) return refusal('context-changed');
+    }
     const job=preview(candidate,current.scope,current.capsule);
     if(!job) return refusal('unsupported-route');
     const child=spawnSync(process.execPath,[peer,candidate.protocol,candidate.mode,expected],{
