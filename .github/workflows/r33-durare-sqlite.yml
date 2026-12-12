@@ -2,7 +2,7 @@ name: R33 Durare SQLite qualification
 on:
   push:
     branches: [r33/t17-harness-discovery]
-    paths: ['.github/workflows/r33-durare-sqlite.yml']
+    paths: ['.github/workflows/r33-durare-sqlite.yml', 'harness-g0/durare-probe/Cargo.lock']
 permissions:
   contents: read
 jobs:
@@ -12,16 +12,19 @@ jobs:
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
+          path: r33
+          persist-credentials: false
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          path: donor
           repository: SamuelXing/durare
           ref: a8b3af709f1c9921871f986de4328f1ad5bb715f
           persist-credentials: false
       - name: Compile SQLite backend and test restart
+        working-directory: donor
         run: |
           rustup toolchain install 1.95.0 --profile minimal
-          cargo +1.95.0 generate-lockfile
-          echo '::group::Durare Cargo.lock'
-          cat Cargo.lock
-          echo '::endgroup::'
+          cp ../r33/harness-g0/durare-probe/Cargo.lock Cargo.lock
           cargo +1.95.0 tree --locked --no-default-features --features sqlite
           cargo +1.95.0 test --locked --no-default-features --features sqlite --test sqlite --no-run
           for test in sqlite_recovers_across_restart sqlite_recovery_replays_checkpointed_step_without_rerunning sqlite_transaction_replays_on_recovery_without_rerunning_body; do
