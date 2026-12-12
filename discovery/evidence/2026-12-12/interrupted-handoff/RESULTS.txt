@@ -1,0 +1,22 @@
+✔ same projected context and final receipt in two different wire lifecycles
+✔ switches model with the same project data but rejects the old receipt
+✔ same revision but altered projected bytes cannot reuse in-flight work
+✔ wrong session or request is refused, whatever the text
+✔ only an allowed text-only, completed ACP turn becomes a receipt
+✔ new ACP message id during the same text-only sample is not concatenated
+✔ partial output and real nonzero child exit: another child checks identical task
+✔ timeout terminates the first child before another peer accepts the task
+✔ a normal exit with partial transport data is not a result
+✔ exit with a buffered final answer is still abnormal
+✔ ineligible second route is never started
+✔ same revision but altered task bytes after first worker blocks any fallback
+✔ source scope changes after a complete second result: no answer returned
+✔ uncertain side effects stop retry; successful primary also leaves second unused
+✔ incorrect task is rejected by both protocol peers, with no complete result
+ℹ tests 15
+ℹ suites 0
+ℹ pass 15
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0

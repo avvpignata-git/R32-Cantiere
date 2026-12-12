@@ -1,0 +1,38 @@
+// Disposable synthetic protocol peer. No model, account, tools or effects.
+import {createHash} from 'node:crypto';
+import {readFileSync} from 'node:fs';
+const [protocol,mode,expectedDigest]=process.argv.slice(2);
+const request=JSON.parse(readFileSync(0,'utf8'));
+const acp=protocol==='acp';
+const codex=protocol==='codex';
+if (!(acp||codex)||request.method!==(acp?'session/prompt':'turn/start')) process.exit(44);
+const item=acp?request.params.prompt[0]:request.params.input[0];
+const value=item?.text;
+if (item.type!=='text'||typeof value!=='string') process.exit(44);
+const digest=createHash('sha256').update(value,'utf8').digest('hex');
+const task=JSON.parse(value);
+const context=JSON.parse(task.context);
+if(digest!==expectedDigest||task.project!=='demo-a'||task.revision!=='v2'||
+   task.procedure!=='P2'||task.nextStep!=='Riscontra la citazione'||
+   context.project!==task.project||context.layers.length!==7) process.exit(44);
+const id=request.id, session=acp?request.params.sessionId:request.params.threadId;
+const turnId='synthetic_turn';
+const expected='Riscontro completo, senza copia-incolla.';
+const chunk=text=>acp?{jsonrpc:'2.0',method:'session/update',params:{sessionId:session,update:{
+  sessionUpdate:'agent_message_chunk',content:{type:'text',text}
+}}}:{method:'item/agentMessage/delta',params:{threadId:session,turnId,delta:text}};
+const begin={id,result:{turn:{id:turnId}}};
+const receipt=(part=expected)=>acp?[chunk(part),{jsonrpc:'2.0',id,result:{stopReason:'end_turn'}}]:
+  [begin,{method:'item/completed',params:{threadId:session,turnId,
+   item:{type:'agentMessage',text:part}}},{method:'turn/completed',params:{threadId:session,
+   turn:{id:turnId,status:'completed'}}}];
+const send=xs=>process.stdout.write(xs.map(x=>JSON.stringify(x)).join('\n')+'\n');
+process.stderr.write('fixture-input-sha256 '+digest+'\n');
+switch(mode) {
+  case 'success': send(receipt()); break;
+  case 'exit-after-complete': send(receipt()); process.exitCode=9; break;
+  case 'partial-exit': send(acp?[chunk('Frammento da scartare')]:[begin,chunk('Frammento da scartare')]); process.exitCode=9; break;
+  case 'partial-timeout': send(acp?[chunk('Frammento da scartare')]:[begin,chunk('Frammento da scartare')]); setTimeout(()=>{},10000); break;
+  case 'invalid-completion': send(acp?[chunk('Frammento da scartare')]:[begin,chunk('Frammento da scartare')]); break;
+  default: process.exitCode=44;
+}
