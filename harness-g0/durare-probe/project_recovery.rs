@@ -1,3 +1,6 @@
+#[path = "../../r33/harness-g0/core-rust/project_resume.rs"]
+mod project_resume;
+
 use durare::{DurableContext, DurableEngine, Error, Result, SqliteProvider, WorkflowOptions};
 use std::sync::{Arc, atomic::{AtomicUsize, Ordering}};
 
@@ -50,6 +53,25 @@ async fn reopens_project_without_repeating_checkpoint() -> Result<()> {
                 WorkflowOptions::with_id(project),
             ).await?.result().await?;
             assert_eq!(result, SessionCheckpoint::for_project(project.to_owned()));
+            let memory = [project_resume::MemoryRef {
+                id: &result.source_reference,
+                project_id: &result.project_id,
+                approved: true,
+            }];
+            let snapshot = project_resume::Snapshot {
+                version: 1,
+                revision: u64::from(result.revision),
+                project_id: &result.project_id,
+                decision: "retain sources",
+                procedure_version: "1",
+                next_step: &result.next_step,
+                memory: &memory,
+            };
+            project_resume::resume(&snapshot, project, 1, |context| {
+                assert_eq!(context.project_id, project);
+                assert_eq!(context.next_step, "review-sources");
+                assert_eq!(context.memory_ids, vec![result.source_reference.as_str()]);
+            }).expect("resume persisted project through the Core contract");
         }
     }
     assert_eq!(calls.load(Ordering::SeqCst), if replay { 0 } else { 2 });
