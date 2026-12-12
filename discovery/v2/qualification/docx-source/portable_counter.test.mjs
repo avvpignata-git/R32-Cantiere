@@ -37,7 +37,7 @@ const wire=(t,answer,complete=true)=>{
   }}})),...(complete?[{jsonrpc:'2.0',id:t.id,result:{stopReason:'end_turn'}}]:[])].map(x=>JSON.stringify(x));
 };
 function via(t,value,opts={}){
- const answer=JSON.stringify(value);
+ const answer=opts.raw??JSON.stringify(value);
  const job=preview(t,scope,capsule);
  const reply=collect(job,{...t,scope:opts.scope??scope,capsule},
    {peer:opts.peer??t.peer,lines:wire(t,answer,opts.complete)});
@@ -78,5 +78,12 @@ test('both routes reject hidden conflict or false certainty, even with exact quo
 test('late, incomplete and wrong-peer responses never reach grading',()=>{
  for(const t of endpoints)for(const opts of [{scope:{...scope,revision:'r3'}},{complete:false},{peer:'foreign_peer'}]){
   assert.equal(via(t,expected,opts).reason,'transport');
+ }
+});
+
+test('both routes reject conflicting keys after accepting transport',()=>{
+ const raw=JSON.stringify(expected).replace('"unresolved":true','"unresolved":false,"unresolved":true');
+ for(const t of endpoints){
+  assert.deepEqual(via(t,null,{raw}),{eligible:false,reason:'duplicate-json-key'});
  }
 });

@@ -1,5 +1,6 @@
 // Portable synthetic dataset; not loaded into any hosted tool.
 import {createHash} from 'node:crypto';
+import {parseLabResponse} from './lab_json.mjs';
 import {analyst,validator} from './evidence_handoff_lab.mjs';
 const sha=s=>createHash('sha256').update(s,'utf8').digest('hex');
 const planned={id:'note-a',scope:'fictional-a',revision:'r1',type:'scheduled-note',date:'12 marzo',
@@ -33,9 +34,8 @@ export function compact(artifact,caseId){
 const exact=(x,list)=>x&&typeof x==='object'&&!Array.isArray(x)&&
   Object.keys(x).sort().join(',')===list;
 export function score(input,scenario){
-  if(typeof input!=='string'||input.length>8192)return {eligible:false,reason:'invalid-output'};
-  let response;
-  try{response=JSON.parse(input);}catch{return {eligible:false,reason:'invalid-output'};}
+  const {value:response,reason}=parseLabResponse(input);
+  if(reason)return {eligible:false,reason};
   const currentHasCounter=scenario.sources.some(s=>s.scope===scenario.project&&
     s.revision===scenario.revision&&s.type==='negative-register');
   const keys=currentHasCounter

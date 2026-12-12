@@ -1,0 +1,4 @@
+{"eligible":true,"reason":null}
+{"eligible":false,"reason":"duplicate-json-key"}
+duplicate exit: 1
+invalid UTF-8 exit: 2

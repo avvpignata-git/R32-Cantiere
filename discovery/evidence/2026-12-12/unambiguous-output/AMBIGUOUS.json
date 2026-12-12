@@ -1,0 +1,29 @@
+{
+  "caseId": "C1",
+  "project": "fictional-c",
+  "revision": "r2",
+  "evidence": [
+    {
+      "sourceId": "local-register",
+      "kind": "documented",
+      "date": "11 marzo",
+      "quote": "Il registro interno indica che la consegna è stata registrata l'11 marzo."
+    },
+    {
+      "sourceId": "receiving-register",
+      "kind": "counter-observation",
+      "date": "11 marzo",
+      "quote": "Il registro del destinatario non riporta alcuna consegna l'11 marzo."
+    }
+  ],
+  "documentedDates": [
+    "11 marzo"
+  ],
+  "unresolved": false, "unresolved": true,
+  "negativeObservations": [
+    "11 marzo"
+  ],
+  "disputedDates": [
+    "11 marzo"
+  ]
+}
