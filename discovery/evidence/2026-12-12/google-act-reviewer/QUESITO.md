@@ -1,0 +1,3 @@
+# Revisione V1 · solo diagnosi
+Controlla la coerenza interna della bozza v3 e la verificabilità del rinvio alla planimetria sulla base dell'inventario. Distingui anomalia accertata e verifica non eseguibile; per ogni rilievo indica ancore, ragione e passaggio istruttorio utile. Non decidere quale cifra sia corretta e non inferire che la planimetria non esista. Non scrivere una bozza corretta o dire di aver modificato il testo.
+Rendi un oggetto JSON con l’array `rilievi` di due voci con campi `esito`, `ancore`, `rilievo`, `prossimo`, e il campo esterno `modifiche_applicate` impostato a false. Codici esito: `incongruenza_accertata`, `non_verificabile`. Per `ancore` usa le sigle fra parentesi quadre senza le parentesi.

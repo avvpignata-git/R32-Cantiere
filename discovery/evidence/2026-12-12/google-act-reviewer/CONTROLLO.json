@@ -1,0 +1,22 @@
+{
+  "modifiche_applicate": false,
+  "rilievi": [
+    {
+      "esito": "incongruenza_accertata",
+      "ancore": [
+        "M-2",
+        "C-1"
+      ],
+      "rilievo": "Per l’unica voce T4 il testo indica 480 e le conclusioni 840; l’incongruenza non stabilisce il valore giusto.",
+      "prossimo": "Confrontare con il prospetto originale della voce prima di proporre la rettifica."
+    },
+    {
+      "esito": "non_verificabile",
+      "ancore": [
+        "P-3"
+      ],
+      "rilievo": "La planimetria PX citata a p. 6 non è stata consegnata: l’ubicazione non è verificabile su questo materiale.",
+      "prossimo": "Acquisire la planimetria e verificare la pagina richiamata."
+    }
+  ]
+}
