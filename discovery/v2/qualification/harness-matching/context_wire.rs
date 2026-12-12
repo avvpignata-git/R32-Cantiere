@@ -63,8 +63,50 @@ fn candidates()->[Extra<'static>;3] {
 }
 fn control_bytes()->String{(0u8..32).map(char::from).collect()}
 
+
+// Fixed synthetic C1 data, cross-checked byte-for-byte as decoded values
+// against the independently stored fixture by the Node qualification.
+#[cfg(not(test))]
+fn emit_counter() {
+    const PROJECT:&str="fictional-c";
+    const REVISION:&str="r2";
+    const A:&str="Il registro interno indica che la consegna è stata registrata l'11 marzo.";
+    const B:&str="Il registro del destinatario non riporta alcuna consegna l'11 marzo.";
+    let rows=[("local-register",PROJECT,REVISION,A),
+              ("receiving-register",PROJECT,REVISION,B),
+              ("other-register","other-case",REVISION,B)];
+    let mut scoped=String::from(r#"{"caseId":"C1","project":"fictional-c","revision":"r2","sources":["#);
+    for (i,(id,scope,revision,text)) in rows.into_iter()
+        .filter(|(_,scope,revision,_)|*scope==PROJECT&&*revision==REVISION).enumerate() {
+        if i!=0 {scoped.push(',');}
+        scoped.push_str(r#"{"id":"#);quoted(&mut scoped,id);
+        scoped.push_str(r#","scope":"#);quoted(&mut scoped,scope);
+        scoped.push_str(r#","revision":"#);quoted(&mut scoped,revision);
+        scoped.push_str(r#","text":"#);quoted(&mut scoped,text);
+        scoped.push('}');
+    }
+    scoped.push_str("]}");
+    let labels=["Usa solo i dati forniti.","Confronta registri.","Non decidere il merito.",
+        "Pratica inventata.","Che cosa risulta sulla data?",scoped.as_str(),
+        "Rendi citazioni e conflitto nel formato concordato."];
+    let layers=std::array::from_fn(|i|Layer{kind:LAYERS[i],
+        scope:if i<3{"studio"}else{PROJECT}, revision:REVISION,text:labels[i]});
+    let extras=[Extra{id:"memo",project:PROJECT,approved:true,priority:0,abstract_text:"Nota accessoria."},
+        Extra{id:"foreign-extra",project:"other-case",approved:true,priority:0,abstract_text:"Materiale estraneo."}];
+    let full=projected(PROJECT,&layers,&extras,4096).unwrap();
+    let boundary=full.mandatory_bytes;
+    for (label,budget) in [("full",4096),("boundary",boundary),("short",boundary-1)] {
+        let p=projected(PROJECT,&layers,&extras,budget).unwrap();
+        let omitted=p.omitted_for_budget.join(",");
+        let wire=p.wire.map(|b|String::from_utf8(b).unwrap()).unwrap_or("null".into());
+        println!(r#"{{"mode":"{label}","budget":{budget},"mandatory":{},"notEligible":{},"omitted":"{omitted}","packet":{wire}}}"#,
+            p.mandatory_bytes,p.not_eligible_count);
+    }
+}
+
 #[cfg(not(test))]
 fn main() {
+    if std::env::args().nth(1).as_deref()==Some("counter-lab") {emit_counter();return}
     if std::env::args().nth(1).as_deref()==Some("budget-lab") {
         transport_budget::emit(); return
     }

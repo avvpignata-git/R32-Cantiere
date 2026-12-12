@@ -1,0 +1,3 @@
+full: budget=4096, mandatory=1135, packet=yes, omitted=none
+boundary: budget=1135, mandatory=1135, packet=yes, omitted=memo
+short: budget=1134, mandatory=1135, packet=no, omitted=memo

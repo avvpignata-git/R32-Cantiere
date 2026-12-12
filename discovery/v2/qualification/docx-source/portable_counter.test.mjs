@@ -1,4 +1,5 @@
 import {test} from 'node:test';
+import {readFileSync} from 'node:fs';
 import assert from 'node:assert/strict';
 import {generate,score,counterScenario} from './studio_fixture.mjs';
 import {preview,collect} from '../codex-wire/dual_wire.mjs';
@@ -38,8 +39,9 @@ const wire=(t,answer,complete=true)=>{
 };
 function via(t,value,opts={}){
  const answer=opts.raw??JSON.stringify(value);
- const job=preview(t,scope,capsule);
- const reply=collect(job,{...t,scope:opts.scope??scope,capsule},
+ const outbound=opts.capsule??capsule;
+ const job=preview(t,scope,outbound);
+ const reply=collect(job,{...t,scope:opts.scope??scope,capsule:outbound},
    {peer:opts.peer??t.peer,lines:wire(t,answer,opts.complete)});
  return reply ? score(reply.text,counterScenario) : {eligible:false,reason:'transport'};
 }
@@ -87,3 +89,62 @@ test('both routes reject conflicting keys after accepting transport',()=>{
   assert.deepEqual(via(t,null,{raw}),{eligible:false,reason:'duplicate-json-key'});
  }
 });
+
+if(process.env.R33_COUNTER_PROJECTED){
+ const rows=readFileSync(process.env.R33_COUNTER_PROJECTED,'utf8').trim().split('\n').map(l=>JSON.parse(l));
+ const fixture=JSON.parse(readFileSync(process.env.R33_COUNTER_INPUT,'utf8'));
+ const [full,boundary,short]=rows;
+ const expectedSources=fixture.sources.filter(s=>s.scope===fixture.project&&s.revision===fixture.revision);
+ const endPacket=row=>({...capsule,context:JSON.stringify(row.packet)});
+ const rawPacket=mode=>readFileSync(process.env.R33_COUNTER_PROJECTED,'utf8')
+  .trim().split('\n').find(l=>JSON.parse(l).mode===mode).split('"packet":')[1].slice(0,-1);
+ test('real Rust bytes preserve all seven layers and current evidence at both budgets',()=>{
+  assert.equal(rows.length,3);
+  assert.deepEqual(rows.map(x=>x.mode),['full','boundary','short']);
+  const kinds=['studio_rules','specialist_skills','practice_area_rules','project_overview',
+    'issue','evidence_refs','current_task'];
+  for(const row of [full,boundary]){
+   assert.deepEqual(row.packet.layers.map(l=>l.kind),kinds);
+   assert.deepEqual(row.packet.layers.map(l=>l.scope),['studio','studio','studio',...Array(4).fill(scope.project)]);
+   assert.ok(row.packet.layers.every(l=>l.revision===scope.revision));
+   const ctx=JSON.parse(row.packet.layers[5].text);
+   assert.deepEqual(ctx,{...fixture,sources:expectedSources});
+   assert.equal(rawPacket(row.mode),JSON.stringify(row.packet));
+   assert.equal(row.notEligible,1);
+   assert.doesNotMatch(rawPacket(row.mode),/foreign-extra|other-register|Materiale estraneo/);
+  }
+  assert.deepEqual(full.packet.sources.map(s=>s.id),['memo']);
+  assert.deepEqual(boundary.packet.sources,[]);
+  assert.equal(boundary.omitted,'memo');
+  assert.equal(Buffer.byteLength(rawPacket('boundary')),boundary.mandatory);
+  assert.equal(boundary.budget,boundary.mandatory);
+ });
+ test('actual issued context gives identical previews and grading on both simulated connections',()=>{
+  for(const row of [full,boundary]){
+   const outgoing=endPacket(row);
+   const requestA=JSON.parse(preview(endpoints[0],scope,outgoing).frame).params.input[0].text;
+   const requestB=JSON.parse(preview(endpoints[1],scope,outgoing).frame).params.prompt[0].text;
+   assert.equal(requestA,requestB);
+   assert.equal(JSON.parse(requestA).context,rawPacket(row.mode));
+   for(const t of endpoints){
+    assert.equal(via(t,expected,{capsule:outgoing}).eligible,true);
+    assert.equal(via(t,{...expected,evidence:expected.evidence.slice(0,1)},{capsule:outgoing}).reason,
+      'missing-relevant-evidence');
+   }
+  }
+ });
+ test('one byte below mandatory prevents creating either preview',()=>{
+  function issue(row,connect){
+   if(row.packet===null)return null;
+   return connect(endPacket(row));
+  }
+  let entered=0;
+  assert.equal(short.budget,short.mandatory-1);
+  assert.equal(short.mandatory,boundary.mandatory);
+  for(const t of endpoints) assert.equal(issue(short,outgoing=>{
+   entered++;
+   return preview(t,scope,outgoing);
+  }),null);
+  assert.equal(entered,0);
+ });
+}

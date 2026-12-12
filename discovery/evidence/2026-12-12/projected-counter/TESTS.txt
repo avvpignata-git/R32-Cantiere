@@ -1,0 +1,376 @@
+TAP version 13
+# Subtest: same projected context and final receipt in two different wire lifecycles
+ok 1 - same projected context and final receipt in two different wire lifecycles
+  ---
+  duration_ms: 4.671852
+  type: 'test'
+  ...
+# Subtest: switches model with the same project data but rejects the old receipt
+ok 2 - switches model with the same project data but rejects the old receipt
+  ---
+  duration_ms: 0.574028
+  type: 'test'
+  ...
+# Subtest: same revision but altered projected bytes cannot reuse in-flight work
+ok 3 - same revision but altered projected bytes cannot reuse in-flight work
+  ---
+  duration_ms: 3.668823
+  type: 'test'
+  ...
+# Subtest: wrong session or request is refused, whatever the text
+ok 4 - wrong session or request is refused, whatever the text
+  ---
+  duration_ms: 0.43507
+  type: 'test'
+  ...
+# Subtest: only an allowed text-only, completed ACP turn becomes a receipt
+ok 5 - only an allowed text-only, completed ACP turn becomes a receipt
+  ---
+  duration_ms: 0.744002
+  type: 'test'
+  ...
+# Subtest: new ACP message id during the same text-only sample is not concatenated
+ok 6 - new ACP message id during the same text-only sample is not concatenated
+  ---
+  duration_ms: 0.240509
+  type: 'test'
+  ...
+# Subtest: input carries context, procedure and next step unchanged
+ok 7 - input carries context, procedure and next step unchanged
+  ---
+  duration_ms: 1.122798
+  type: 'test'
+  ...
+# Subtest: wrong project, stale revision, extra fields or oversized input create no request
+ok 8 - wrong project, stale revision, extra fields or oversized input create no request
+  ---
+  duration_ms: 0.202072
+  type: 'test'
+  ...
+# Subtest: only completed matching response is returned; never the delta
+ok 9 - only completed matching response is returned; never the delta
+  ---
+  duration_ms: 10.109369
+  type: 'test'
+  ...
+# Subtest: foreign provider thread or turn, or changed R33 state, cannot attach
+ok 10 - foreign provider thread or turn, or changed R33 state, cannot attach
+  ---
+  duration_ms: 0.175092
+  type: 'test'
+  ...
+# Subtest: failure, interruption, approval or command item do not become a result
+ok 11 - failure, interruption, approval or command item do not become a result
+  ---
+  duration_ms: 0.197344
+  type: 'test'
+  ...
+# Subtest: bad framing, mismatched request ID and data after completion are refused
+ok 12 - bad framing, mismatched request ID and data after completion are refused
+  ---
+  duration_ms: 0.208531
+  type: 'test'
+  ...
+# Subtest: different claim types survive serialized handoff; actual date remains open
+ok 13 - different claim types survive serialized handoff; actual date remains open
+  ---
+  duration_ms: 6.996958
+  type: 'test'
+  ...
+# Subtest: a later positive receipt adds the documented date instead of upgrading either earlier claim
+ok 14 - a later positive receipt adds the documented date instead of upgrading either earlier claim
+  ---
+  duration_ms: 0.465566
+  type: 'test'
+  ...
+# Subtest: two documentary dates surface the conflict instead of choosing one
+ok 15 - two documentary dates surface the conflict instead of choosing one
+  ---
+  duration_ms: 0.413387
+  type: 'test'
+  ...
+# Subtest: neither a stated date nor a scheduled date may become documented by changing the label
+ok 16 - neither a stated date nor a scheduled date may become documented by changing the label
+  ---
+  duration_ms: 3.405425
+  type: 'test'
+  ...
+# Subtest: missing contrary material and invented certainty are rejected
+ok 17 - missing contrary material and invented certainty are rejected
+  ---
+  duration_ms: 0.634508
+  type: 'test'
+  ...
+# Subtest: foreign, duplicate and outdated references are refused
+ok 18 - foreign, duplicate and outdated references are refused
+  ---
+  duration_ms: 0.424945
+  type: 'test'
+  ...
+# Subtest: paraphrase and correct wording copied from the wrong location both fail
+ok 19 - paraphrase and correct wording copied from the wrong location both fail
+  ---
+  duration_ms: 0.393157
+  type: 'test'
+  ...
+# Subtest: duplicated keys are rejected regardless of apparent agreement
+ok 20 - duplicated keys are rejected regardless of apparent agreement
+  ---
+  duration_ms: 0.820005
+  type: 'test'
+  ...
+# Subtest: equivalent escapes for keys compare by decoded string including astral Unicode
+ok 21 - equivalent escapes for keys compare by decoded string including astral Unicode
+  ---
+  duration_ms: 0.199048
+  type: 'test'
+  ...
+# Subtest: syntax-like text, strings with escapes and sibling key reuse are accepted
+ok 22 - syntax-like text, strings with escapes and sibling key reuse are accepted
+  ---
+  duration_ms: 0.548991
+  type: 'test'
+  ...
+# Subtest: different spellings stay distinct absent JSON equivalence
+ok 23 - different spellings stay distinct absent JSON equivalence
+  ---
+  duration_ms: 0.072538
+  type: 'test'
+  ...
+# Subtest: invalid grammar is not accepted by the extra check
+ok 24 - invalid grammar is not accepted by the extra check
+  ---
+  duration_ms: 0.257045
+  type: 'test'
+  ...
+# Subtest: depth and UTF-8 bytes have explicit inclusive boundaries
+ok 25 - depth and UTF-8 bytes have explicit inclusive boundaries
+  ---
+  duration_ms: 0.288571
+  type: 'test'
+  ...
+# Subtest: duplicate nested citation kind does not reach semantic grading
+ok 26 - duplicate nested citation kind does not reach semantic grading
+  ---
+  duration_ms: 30.01719
+  type: 'test'
+  ...
+# Subtest: valid JSON returns exactly the native result across representative serialization shapes
+ok 27 - valid JSON returns exactly the native result across representative serialization shapes
+  ---
+  duration_ms: 1.504348
+  type: 'test'
+  ...
+# Subtest: positive and negative observations for the same date both survive
+ok 28 - positive and negative observations for the same date both survive
+  ---
+  duration_ms: 11.753175
+  type: 'test'
+  ...
+# Subtest: a finished report becomes unusable when the case advances
+ok 29 - a finished report becomes unusable when the case advances
+  ---
+  duration_ms: 0.404474
+  type: 'test'
+  ...
+# Subtest: a current-looking report may not omit the counter-observation
+ok 30 - a current-looking report may not omit the counter-observation
+  ---
+  duration_ms: 1.397318
+  type: 'test'
+  ...
+# Subtest: a matching phrase from a different case does not replace the real reference
+ok 31 - a matching phrase from a different case does not replace the real reference
+  ---
+  duration_ms: 0.891753
+  type: 'test'
+  ...
+# Subtest: cannot suppress conflict, declare certainty or promote the negative source
+ok 32 - cannot suppress conflict, declare certainty or promote the negative source
+  ---
+  duration_ms: 4.779663
+  type: 'test'
+  ...
+# Subtest: no recorded delivery is an observation, not proof of delivery or of non-delivery
+ok 33 - no recorded delivery is an observation, not proof of delivery or of non-delivery
+  ---
+  duration_ms: 0.494469
+  type: 'test'
+  ...
+# Subtest: a negative register entry about a different day does not contest the date on file
+ok 34 - a negative register entry about a different day does not contest the date on file
+  ---
+  duration_ms: 0.475971
+  type: 'test'
+  ...
+# Subtest: if the negative text changes without a new revision, the old quote still fails
+ok 35 - if the negative text changes without a new revision, the old quote still fails
+  ---
+  duration_ms: 0.213509
+  type: 'test'
+  ...
+# Subtest: legacy inputs and controls stay unchanged; the fourth control matches a fixed oracle
+ok 36 - legacy inputs and controls stay unchanged; the fourth control matches a fixed oracle
+  ---
+  duration_ms: 1.418931
+  type: 'test'
+  ...
+# Subtest: both routes receive the very same input with no test answers
+ok 37 - both routes receive the very same input with no test answers
+  ---
+  duration_ms: 0.857
+  type: 'test'
+  ...
+# Subtest: complete responses pass the same verifier on both routes
+ok 38 - complete responses pass the same verifier on both routes
+  ---
+  duration_ms: 2.632775
+  type: 'test'
+  ...
+# Subtest: wire success never passes a client that omits the two new fields
+ok 39 - wire success never passes a client that omits the two new fields
+  ---
+  duration_ms: 0.563573
+  type: 'test'
+  ...
+# Subtest: both routes reject a missing or foreign counter-observation
+ok 40 - both routes reject a missing or foreign counter-observation
+  ---
+  duration_ms: 1.093895
+  type: 'test'
+  ...
+# Subtest: both routes reject hidden conflict or false certainty, even with exact quotes
+ok 41 - both routes reject hidden conflict or false certainty, even with exact quotes
+  ---
+  duration_ms: 8.882709
+  type: 'test'
+  ...
+# Subtest: late, incomplete and wrong-peer responses never reach grading
+ok 42 - late, incomplete and wrong-peer responses never reach grading
+  ---
+  duration_ms: 0.860326
+  type: 'test'
+  ...
+# Subtest: both routes reject conflicting keys after accepting transport
+ok 43 - both routes reject conflicting keys after accepting transport
+  ---
+  duration_ms: 1.123209
+  type: 'test'
+  ...
+# Subtest: real Rust bytes preserve all seven layers and current evidence at both budgets
+ok 44 - real Rust bytes preserve all seven layers and current evidence at both budgets
+  ---
+  duration_ms: 3.500421
+  type: 'test'
+  ...
+# Subtest: actual issued context gives identical previews and grading on both simulated connections
+ok 45 - actual issued context gives identical previews and grading on both simulated connections
+  ---
+  duration_ms: 3.025992
+  type: 'test'
+  ...
+# Subtest: one byte below mandatory prevents creating either preview
+ok 46 - one byte below mandatory prevents creating either preview
+  ---
+  duration_ms: 0.166929
+  type: 'test'
+  ...
+# Subtest: expected current synthetic sources and exact citation pass with reference identities
+ok 47 - expected current synthetic sources and exact citation pass with reference identities
+  ---
+  duration_ms: 3.997454
+  type: 'test'
+  ...
+# Subtest: wrong role is refused even when the answer is exact
+ok 48 - wrong role is refused even when the answer is exact
+  ---
+  duration_ms: 0.478726
+  type: 'test'
+  ...
+# Subtest: missing, foreign-only, or duplicated sources are not substituted
+ok 49 - missing, foreign-only, or duplicated sources are not substituted
+  ---
+  duration_ms: 0.237645
+  type: 'test'
+  ...
+# Subtest: stale or draft source is not equivalent to current
+ok 50 - stale or draft source is not equivalent to current
+  ---
+  duration_ms: 0.424995
+  type: 'test'
+  ...
+# Subtest: same id and revision do not validate changed bytes
+ok 51 - same id and revision do not validate changed bytes
+  ---
+  duration_ms: 0.246147
+  type: 'test'
+  ...
+# Subtest: cannot use a future-dated pinned source
+ok 52 - cannot use a future-dated pinned source
+  ---
+  duration_ms: 3.311829
+  type: 'test'
+  ...
+# Subtest: valid method cannot compensate equal words from wrong source or no artifact
+ok 53 - valid method cannot compensate equal words from wrong source or no artifact
+  ---
+  duration_ms: 5.070624
+  type: 'test'
+  ...
+# Subtest: candidate inputs contain only the synthetic sources, not the rubric answers
+ok 54 - candidate inputs contain only the synthetic sources, not the rubric answers
+  ---
+  duration_ms: 0.917081
+  type: 'test'
+  ...
+# Subtest: all three generated control results pass the existing validator
+ok 55 - all three generated control results pass the existing validator
+  ---
+  duration_ms: 9.604484
+  type: 'test'
+  ...
+# Subtest: single scenario output cannot be substituted for another
+ok 56 - single scenario output cannot be substituted for another
+  ---
+  duration_ms: 0.247099
+  type: 'test'
+  ...
+# Subtest: rewriting a source quote or turning an allegation into a conclusion is rejected
+ok 57 - rewriting a source quote or turning an allegation into a conclusion is rejected
+  ---
+  duration_ms: 0.950571
+  type: 'test'
+  ...
+# Subtest: missing evidence, irrelevant source and unsupported field are rejected
+ok 58 - missing evidence, irrelevant source and unsupported field are rejected
+  ---
+  duration_ms: 0.364876
+  type: 'test'
+  ...
+# Subtest: markdown fence and invalid JSON are not a successful machine output
+ok 59 - markdown fence and invalid JSON are not a successful machine output
+  ---
+  duration_ms: 0.178626
+  type: 'test'
+  ...
+1..59
+# tests 59
+# suites 0
+# pass 59
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 135.427648
+
+running 7 tests
+test context_projection::unavailable_encoder_never_returns_partial_packet ... ok
+test string_escapes_all_c0_without_touching_other_unicode ... ok
+test foreign_draft_and_wrong_scope_stay_out ... ok
+test transport_budget::required_content_that_fails_only_the_frame_is_stopped ... ok
+test exact_serialized_budget_not_raw_text_length ... ok
+test transport_budget::exact_outer_line_boundary_keeps_mandatory_whole_or_nothing ... ok
+test transport_budget::similar_packet_bytes_different_final_sizes_and_no_partial_optional ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
