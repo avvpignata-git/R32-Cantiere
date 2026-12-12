@@ -1,6 +1,6 @@
 #!/bin/bash
 set -euo pipefail
-[ "$#" -eq 6 ] || { echo "usage: bash $0 PDFCRAFT_GIT CRAFT_LIBS_GIT CARGO RUSTC REGISTRY_CACHE PDFTOTEXT" >&2; exit 2; }
+[ "$#" -eq 6 ] || { [ "$#" -eq 7 ] && [ "$7" = anchor ]; } || { echo "usage: bash $0 PDFCRAFT_GIT CRAFT_LIBS_GIT CARGO RUSTC REGISTRY_CACHE PDFTOTEXT [anchor]" >&2; exit 2; }
 p="$(realpath -e "$1")"
 c="$(realpath -e "$2")"
 cargo="$(realpath -e "$3")"
@@ -32,4 +32,13 @@ unshare -Urn env -i HOME="$tmp/home" PATH="$(dirname "$rust"):/usr/bin:/bin" LC_
     for p in 1 2; do "$3" -f "$p" -l "$p" -enc UTF-8 -nopgbrk synthetic.pdf "page-$p.txt"; done
     python3 "$2/compare.py"
     cat rust.tsv
-' _ "$cargo" "$d" "$poppler"
+    if [ "$4" = anchor ]; then
+        python3 "$2/fixture.py" repetitions.pdf repeat
+        "$3" -f 1 -l 1 -enc UTF-8 -nopgbrk repetitions.pdf repetitions.txt
+        grep -qx "quindici giorni" repetitions.txt
+        sed -i "/^\\[dependencies\\]/a sha2=\"=0.11.1\"" Cargo.toml
+        cp "$2/anchor.lock" Cargo.lock
+        cp "$2/anchor_probe.rs" src/main.rs
+        "$1" run --locked --offline -- synthetic.pdf repetitions.pdf
+    fi
+' _ "$cargo" "$d" "$poppler" "${7:-extract-only}"

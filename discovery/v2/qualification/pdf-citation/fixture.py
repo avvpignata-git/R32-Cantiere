@@ -9,8 +9,8 @@ objects=[
 ]
 def stream(body):
  return b'<< /Length %d >>\nstream\n'%len(body)+body+b'endstream'
-for name in (b'pagina prima',b'pagina seconda'):
- objects.append(stream(b'BT /F1 12 Tf 25 145 Td (Termine fittizio: quindici giorni) Tj 0 -18 Td ('+name+b') Tj ET\n'))
+for index,name in enumerate((b'pagina prima',b'pagina seconda')):
+ objects.append(stream(b'BT /F1 12 Tf 25 145 Td (Termine fittizio: quindici giorni) Tj 0 -18 Td ('+name+b') Tj'+(b' 0 -18 Td (quindici giorni) Tj' if index==0 and len(sys.argv)>2 and sys.argv[2]=='repeat' else b'')+b' ET\n'))
 objects.append(b'<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>')
 raw=bytearray(b'%PDF-1.4\n')
 offsets=[]
