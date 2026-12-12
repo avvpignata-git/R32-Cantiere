@@ -1,0 +1,20 @@
+✔ different claim types survive serialized handoff; actual date remains open
+✔ a later positive receipt adds the documented date instead of upgrading either earlier claim
+✔ two documentary dates surface the conflict instead of choosing one
+✔ neither a stated date nor a scheduled date may become documented by changing the label
+✔ missing contrary material and invented certainty are rejected
+✔ foreign, duplicate and outdated references are refused
+✔ paraphrase and correct wording copied from the wrong location both fail
+✔ candidate inputs contain only the synthetic sources, not the rubric answers
+✔ all three generated control results pass the existing validator
+✔ single scenario output cannot be substituted for another
+✔ rewriting a source quote or turning an allegation into a conclusion is rejected
+✔ missing evidence, irrelevant source and unsupported field are rejected
+✔ markdown fence and invalid JSON are not a successful machine output
+ℹ tests 13
+ℹ suites 0
+ℹ pass 13
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0

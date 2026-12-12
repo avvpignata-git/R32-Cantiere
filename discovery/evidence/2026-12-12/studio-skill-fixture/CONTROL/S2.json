@@ -1,0 +1,29 @@
+{
+  "caseId": "S2",
+  "project": "fictional-a",
+  "revision": "r1",
+  "evidence": [
+    {
+      "sourceId": "note-a",
+      "kind": "planned",
+      "date": "12 marzo",
+      "quote": "La consegna è indicata per il 12 marzo."
+    },
+    {
+      "sourceId": "statement-b",
+      "kind": "alleged",
+      "date": "10 marzo",
+      "quote": "La parte sostiene che la consegna sia avvenuta il 10 marzo."
+    },
+    {
+      "sourceId": "receipt-c",
+      "kind": "documented",
+      "date": "11 marzo",
+      "quote": "Ricevuta fittizia: consegna registrata l’11 marzo."
+    }
+  ],
+  "documentedDates": [
+    "11 marzo"
+  ],
+  "unresolved": false
+}

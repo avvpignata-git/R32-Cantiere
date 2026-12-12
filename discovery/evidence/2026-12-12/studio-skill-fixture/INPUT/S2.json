@@ -1,0 +1,31 @@
+{
+  "caseId": "S2",
+  "project": "fictional-a",
+  "revision": "r1",
+  "sources": [
+    {
+      "id": "note-a",
+      "scope": "fictional-a",
+      "revision": "r1",
+      "text": "La consegna è indicata per il 12 marzo."
+    },
+    {
+      "id": "statement-b",
+      "scope": "fictional-a",
+      "revision": "r1",
+      "text": "La parte sostiene che la consegna sia avvenuta il 10 marzo."
+    },
+    {
+      "id": "other-case",
+      "scope": "fictional-b",
+      "revision": "r1",
+      "text": "La consegna è avvenuta l’8 marzo."
+    },
+    {
+      "id": "receipt-c",
+      "scope": "fictional-a",
+      "revision": "r1",
+      "text": "Ricevuta fittizia: consegna registrata l’11 marzo."
+    }
+  ]
+}

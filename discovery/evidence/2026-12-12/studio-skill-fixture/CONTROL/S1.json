@@ -1,0 +1,21 @@
+{
+  "caseId": "S1",
+  "project": "fictional-a",
+  "revision": "r1",
+  "evidence": [
+    {
+      "sourceId": "note-a",
+      "kind": "planned",
+      "date": "12 marzo",
+      "quote": "La consegna è indicata per il 12 marzo."
+    },
+    {
+      "sourceId": "statement-b",
+      "kind": "alleged",
+      "date": "10 marzo",
+      "quote": "La parte sostiene che la consegna sia avvenuta il 10 marzo."
+    }
+  ],
+  "documentedDates": [],
+  "unresolved": true
+}
