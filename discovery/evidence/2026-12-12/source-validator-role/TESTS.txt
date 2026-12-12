@@ -1,0 +1,14 @@
+✔ expected current synthetic sources and exact citation pass with reference identities
+✔ wrong role is refused even when the answer is exact
+✔ missing, foreign-only, or duplicated sources are not substituted
+✔ stale or draft source is not equivalent to current
+✔ same id and revision do not validate changed bytes
+✔ cannot use a future-dated pinned source
+✔ valid method cannot compensate equal words from wrong source or no artifact
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
