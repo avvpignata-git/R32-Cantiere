@@ -1,0 +1,26 @@
+name: R33 ArtCraft S/MIME qualification
+on:
+  push:
+    branches: [r33/t17-harness-discovery]
+    paths: ['.github/workflows/r33-artcraft-smime.yml']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          repository: storytold/craft-libs
+          ref: 32764922248316a8888aa68721cda80c368d505b
+          persist-credentials: false
+      - name: Verify the detached fixture and reject changed content
+        run: |
+          rustup toolchain install 1.95.0 --profile minimal
+          cargo +1.95.0 test --locked -p craft-smime --lib --no-run
+          for test in alices_detached_signature_is_verified a_change_after_signing_is_seen; do
+            output=$(cargo +1.95.0 test --locked --offline -p craft-smime --lib "tests::$test" -- --exact)
+            printf '%s\n' "$output"
+            printf '%s\n' "$output" | grep -F '1 passed; 0 failed'
+          done

@@ -1,0 +1,37 @@
+name: R33 synthetic Source Validator
+on:
+  push:
+    branches: [r33/t17-harness-discovery]
+    paths: ['.github/workflows/r33-source-validator.yml', 'harness-g0/fixtures/check_google_source_validator.py', 'harness-g0/fixtures/google-source-validator*']
+permissions:
+  contents: read
+jobs:
+  checker:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          directory = Path("harness-g0/fixtures")
+          fixture = (directory / "google-source-validator.md").read_text()
+          payload = fixture.split("## Materiale da consegnare a Gemini\n\n", 1)[1]
+          expected, separator, rubric = payload.partition("\n\n## Riscontro")
+          assert separator and rubric.strip(), "Missing separate rubric"
+          assert (directory / "google-source-validator-input.txt").read_text() == expected + "\n"
+          PY
+          checker=harness-g0/fixtures/check_google_source_validator.py
+          result="$RUNNER_TEMP/r33-result.json"
+          printf '%s\n' '{"1":"exact","2":"negation_omitted","3":"amount_changed","4":"partial","5":"source_missing"}' > "$result"
+          python3 -I "$checker" "$result"
+          printf '%s\n' '{"1":"exact","2":"exact","3":"amount_changed","4":"partial","5":"source_missing"}' > "$result"
+          if python3 -I "$checker" "$result"; then
+            exit 1
+          fi
+          printf '%s\n' '{"1":"exact","1":"partial"}' > "$result"
+          if python3 -I "$checker" "$result"; then
+            exit 1
+          fi
