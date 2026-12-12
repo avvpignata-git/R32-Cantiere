@@ -1,0 +1,5 @@
+OK | Contesto e limiti: testo esatto, fonti estranee escluse, obbligatorio mai tagliato.
+OK | Regole vigenti: la bozza non entra; un risultato superato non viene accettato.
+OK | Cambio di protocollo: due percorsi simulati, stesso incarico, risposta solo nel suo ambito.
+OK | Compatibilità Codex: l’anteprima di laboratorio precedente rimane invariata.
+COLLAUDO OFFLINE SUPERATO | Nessun servizio contattato.

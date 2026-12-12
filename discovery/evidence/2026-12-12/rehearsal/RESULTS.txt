@@ -1,0 +1,3 @@
+4 suite conformi da estrazione Git pulita con il solo nuovo launcher aggiunto.
+Controllo negativo: file di prova non disponibile a metà, codice 1, nome della suite, nessun esito generale.
+Controllo negativo: Node non disponibile, codice 2, nessuna suite dichiarata passata.
