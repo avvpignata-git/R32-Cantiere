@@ -46,7 +46,10 @@ jobs:
               let path = std::env::temp_dir().join(format!("r33-{}.db", uuid::Uuid::new_v4()));
               let url = format!("sqlite://{}", path.display());
               let calls = Arc::new(AtomicUsize::new(0));
-              for _ in 0..2 {
+              let restart_dir = std::env::var_os("R33_RESTART_DIR");
+              let replay = std::env::var_os("R33_REPLAY").is_some();
+              let url = restart_dir.as_ref().map(|dir| format!("sqlite://{}", std::path::Path::new(dir).join("projects.db").display())).unwrap_or(url);
+              for _ in 0..if restart_dir.is_some() { 1 } else { 2 } {
                   let mut engine = DurableEngine::new(Arc::new(SqliteProvider::connect(&url).await?)).await?;
                   register(&mut engine, Arc::clone(&calls));
                   for project in ["synthetic-a", "synthetic-b"] {
@@ -58,9 +61,12 @@ jobs:
                       assert_eq!(result, format!("{project}:review-sources"));
                   }
               }
-              assert_eq!(calls.load(Ordering::SeqCst), 2);
+              assert_eq!(calls.load(Ordering::SeqCst), if replay { 0 } else { 2 });
               let _ = std::fs::remove_file(path);
               Ok(())
           }
           RUST
-          cargo +1.95.0 test --locked --no-default-features --features sqlite --test r33_project
+          restart_dir=$(mktemp -d)
+          trap 'rm -rf -- "$restart_dir"' EXIT
+          R33_RESTART_DIR="$restart_dir" cargo +1.95.0 test --locked --no-default-features --features sqlite --test r33_project
+          R33_RESTART_DIR="$restart_dir" R33_REPLAY=1 cargo +1.95.0 test --locked --offline --no-default-features --features sqlite --test r33_project
