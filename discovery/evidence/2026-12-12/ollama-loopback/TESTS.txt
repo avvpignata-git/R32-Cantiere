@@ -1,0 +1,12 @@
+test_changed_authority_during_request_discards_result (__main__.TestLoopback.test_changed_authority_during_request_discards_result) ... ok
+test_exact_context_crosses_real_sockets (__main__.TestLoopback.test_exact_context_crosses_real_sockets) ... ok
+test_incomplete_or_wrong_model (__main__.TestLoopback.test_incomplete_or_wrong_model) ... ok
+test_malformed_or_oversized_results_are_rejected (__main__.TestLoopback.test_malformed_or_oversized_results_are_rejected) ... ok
+test_redirect_is_never_followed (__main__.TestLoopback.test_redirect_is_never_followed) ... ok
+test_tools_and_non_assistant_reply_are_rejected (__main__.TestLoopback.test_tools_and_non_assistant_reply_are_rejected) ... ok
+test_wrong_version_or_digest_stops_before_request (__main__.TestLoopback.test_wrong_version_or_digest_stops_before_request) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.007s
+
+OK
