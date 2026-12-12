@@ -1,0 +1,17 @@
+running 11 tests
+test context_projection::unavailable_encoder_never_returns_partial_packet ... ok
+test exact_serialized_budget_not_raw_text_length ... ok
+test foreign_draft_and_wrong_scope_stay_out ... ok
+test string_escapes_all_c0_without_touching_other_unicode ... ok
+test transport_budget::exact_outer_line_boundary_keeps_mandatory_whole_or_nothing ... ok
+test transport_budget::required_content_that_fails_only_the_frame_is_stopped ... ok
+test transport_budget::similar_packet_bytes_different_final_sizes_and_no_partial_optional ... ok
+test transport_budget::combined_budget::unknown_profile_and_wrong_project_do_not_count_or_emit ... ok
+mandatory: 739 packet bytes / 994 message bytes / 1426 frame bytes / 284 local tokens
+optional packets of equal transport size: 402 vs 375 local tokens
+test transport_budget::combined_budget::literal_text_and_reference_scope_are_unchanged ... ok
+test transport_budget::combined_budget::required_content_passes_exact_boundaries_or_is_not_emitted ... ok
+test transport_budget::combined_budget::excludes_token_heavy_extra_but_keeps_later_whole_same_length_extra ... ok
+
+test result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.06s
+
