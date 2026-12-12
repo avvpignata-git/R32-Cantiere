@@ -2,7 +2,7 @@ name: R33 synthetic Source Validator
 on:
   push:
     branches: [r33/t17-harness-discovery]
-    paths: ['.github/workflows/r33-source-validator.yml', 'harness-g0/fixtures/check_google_source_validator.py', 'harness-g0/fixtures/google-source-validator*']
+    paths: ['.github/workflows/r33-source-validator.yml', 'harness-g0/fixtures/check_google_source_validator.py', 'harness-g0/fixtures/google-source-validator*', 'harness-g0/fixtures/google-workspace-observation.json']
 permissions:
   contents: read
 jobs:
@@ -15,6 +15,7 @@ jobs:
           persist-credentials: false
       - run: |
           python3 - <<'PY'
+          import json
           from pathlib import Path
           directory = Path("harness-g0/fixtures")
           fixture = (directory / "google-source-validator.md").read_text()
@@ -22,6 +23,10 @@ jobs:
           expected, separator, rubric = payload.partition("\n\n## Riscontro")
           assert separator and rubric.strip(), "Missing separate rubric"
           assert (directory / "google-source-validator-input.txt").read_text() == expected + "\n"
+          observation = json.loads((directory / "google-workspace-observation.json").read_text())
+          assert observation.pop("fixture") == "google-source-validator"
+          assert observation.pop("execution_status") == "not_run"
+          assert all(value is None for value in observation.values()), "Template must not imply observations"
           PY
           checker=harness-g0/fixtures/check_google_source_validator.py
           result="$RUNNER_TEMP/r33-result.json"
