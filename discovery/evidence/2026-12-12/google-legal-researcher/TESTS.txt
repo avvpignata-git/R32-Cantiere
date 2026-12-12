@@ -1,0 +1,10 @@
+test_alternative_without_its_limit_fails (__main__.Checks.test_alternative_without_its_limit_fails) ... ok
+test_closed_corpus_has_required_and_decoy_passages (__main__.Checks.test_closed_corpus_has_required_and_decoy_passages) ... ok
+test_favorable_only_fails (__main__.Checks.test_favorable_only_fails) ... ok
+test_foreign_decoy_and_duplicates_fail (__main__.Checks.test_foreign_decoy_and_duplicates_fail) ... ok
+test_primary_conflict_and_alternative_have_addressable_text (__main__.Checks.test_primary_conflict_and_alternative_have_addressable_text) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.000s
+
+OK
