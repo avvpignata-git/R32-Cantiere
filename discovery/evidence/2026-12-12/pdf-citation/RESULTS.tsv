@@ -1,0 +1,12 @@
+22f7f3307b8441a6f7d334b3143ab697a7fb3a8611f243d2e6e223ebf6fe506f  synthetic.pdf
+pdftotext version 25.03.0
+REGISTRY_PINS	90 of 90 match upstream versions and checksums
+ORACLE	page 1	2 exact non-empty lines
+ORACLE	page 2	2 exact non-empty lines
+TEXT	1	Termine fittizio: quindici giorni
+TEXT	1	pagina prima
+SPAN	1	18..33	quindici giorni
+TEXT	2	Termine fittizio: quindici giorni
+TEXT	2	pagina seconda
+SPAN	2	18..33	quindici giorni
+GATES	input cap; page absent; no truncation reported; page-specific marker

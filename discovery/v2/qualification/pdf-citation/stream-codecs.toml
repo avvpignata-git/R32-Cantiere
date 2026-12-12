@@ -1,0 +1,11 @@
+[package]
+name="craft-stream-codecs"
+version="0.1.0"
+edition="2024"
+publish=false
+license="MIT OR Apache-2.0"
+[dependencies]
+fax="0.2.7"
+hayro-ccitt={version="0.3",default-features=false}
+hayro-jbig2={path="../../vendor/hayro-jbig2",version="=0.3.0",default-features=false,features=["std"]}
+thiserror="2"

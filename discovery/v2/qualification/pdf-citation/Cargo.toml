@@ -1,0 +1,18 @@
+[package]
+name = "r33-pdf-citation-probe"
+version = "0.0.0"
+edition = "2024"
+publish = false
+[dependencies]
+pdfcraft-cos={path="crates/cos"}
+craft-pdf = {path="crates/pdf", default-features=false, features=["interpret"]}
+kurbo = "=0.13.1"
+unicode-bidi = "=0.3.18"
+[workspace]
+exclude = ["vendor/hayro-syntax","vendor/hayro-interpret","vendor/hayro-cmap","vendor/hayro-postscript","vendor/hayro-jbig2"]
+[patch.crates-io]
+hayro-syntax={path="vendor/hayro-syntax"}
+hayro-interpret={path="vendor/hayro-interpret"}
+hayro-cmap={path="vendor/hayro-cmap"}
+hayro-postscript={path="vendor/hayro-postscript"}
+hayro-jbig2={path="vendor/hayro-jbig2"}
