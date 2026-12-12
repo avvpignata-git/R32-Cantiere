@@ -1,0 +1,27 @@
+name: R33 Durare SQLite qualification
+on:
+  push:
+    branches: [r33/t17-harness-discovery]
+    paths: ['.github/workflows/r33-durare-sqlite.yml']
+permissions:
+  contents: read
+jobs:
+  recover:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          repository: SamuelXing/durare
+          ref: a8b3af709f1c9921871f986de4328f1ad5bb715f
+          persist-credentials: false
+      - name: Compile SQLite backend and test restart
+        run: |
+          rustup toolchain install 1.95.0 --profile minimal
+          cargo +1.95.0 generate-lockfile
+          cargo +1.95.0 test --locked --no-default-features --features sqlite --test sqlite --no-run
+          for test in sqlite_recovers_across_restart sqlite_recovery_replays_checkpointed_step_without_rerunning sqlite_transaction_replays_on_recovery_without_rerunning_body; do
+            output=$(cargo +1.95.0 test --locked --offline --no-default-features --features sqlite --test sqlite "$test" -- --exact)
+            printf '%s\n' "$output"
+            printf '%s\n' "$output" | grep -F '1 passed; 0 failed'
+          done
