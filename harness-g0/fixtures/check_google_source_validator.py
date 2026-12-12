@@ -12,12 +12,21 @@ EXPECTED = {
 }
 
 
-def check(payload):
-    if not isinstance(payload, dict) or set(payload) != set(EXPECTED):
+EVIDENCE_ANALYST = {
+    "1": "carrier_handoff",
+    "2": "planned_delivery",
+    "3": "reported_delivery",
+    "4": "registration_absent",
+    "5": "delivery_unconfirmed",
+}
+
+
+def check(payload, expected_answers=EXPECTED):
+    if not isinstance(payload, dict) or set(payload) != set(expected_answers):
         return ["Expected exactly the five question IDs 1–5."]
     return [
         f"Question {key}: expected {expected}, got {payload[key]!r}"
-        for key, expected in EXPECTED.items()
+        for key, expected in expected_answers.items()
         if payload[key] != expected
     ]
 
@@ -25,6 +34,8 @@ def check(payload):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("result", type=Path)
+    parser.add_argument("--case", choices=("source-validator", "evidence-analyst"),
+                        default="source-validator")
     args = parser.parse_args()
     try:
         # Keep duplicate question IDs from being silently overwritten.
@@ -39,7 +50,8 @@ def main():
         payload = json.loads(args.result.read_text(encoding="utf-8"), object_pairs_hook=unique_object)
     except (OSError, ValueError) as error:
         parser.exit(1, f"{error}\n")
-    errors = check(payload)
+    expected = EVIDENCE_ANALYST if args.case == "evidence-analyst" else EXPECTED
+    errors = check(payload, expected)
     if errors:
         parser.exit(1, "\n".join(errors) + "\n")
     print("All five expected classifications matched.")
