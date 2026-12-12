@@ -1,0 +1,25 @@
+test story_anchor::context_wire::context_projection::unavailable_encoder_never_returns_partial_packet ... ok
+test story_anchor::context_wire::exact_serialized_budget_not_raw_text_length ... ok
+test story_anchor::context_wire::foreign_draft_and_wrong_scope_stay_out ... ok
+test story_anchor::context_wire::string_escapes_all_c0_without_touching_other_unicode ... ok
+test story_anchor::context_wire::transport_budget::required_content_that_fails_only_the_frame_is_stopped ... ok
+test story_anchor::context_wire::transport_budget::exact_outer_line_boundary_keeps_mandatory_whole_or_nothing ... ok
+test report_stories_from_donor_model_without_rewriting ... ok
+test story_anchor::source_slice::same_synthetic_excerpt_as_python_and_no_half_character ... ok
+test story_anchor::wrong_project_document_or_revision_never_matches ... ok
+test story_anchor::context_wire::transport_budget::similar_packet_bytes_different_final_sizes_and_no_partial_optional ... ok
+test story_anchor::context_wire::context_source_probe::mandatory_word_reference_cannot_fallback_or_sneak_in_from_another_scope ... ok
+test story_anchor::changed_package_is_rejected_even_with_same_project_revision_and_wording ... ok
+test story_anchor::before_revision_does_not_inherit_words_from_after ... ok
+test story_anchor::context_wire::context_source_probe::emits_body_and_explicit_note_as_distinct_verified_provenance ... ok
+test story_anchor::same_words_have_two_distinct_sources ... ok
+test story_anchor::refuses_half_unicode_character_and_non_verbatim_phrase ... ok
+test story_anchor::context_wire::context_source_probe::changed_archive_and_tight_budget_emit_no_packet ... ok
+test result: ok. 17 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+body/0/after	Il termine è di quindici giorni
+body/0/before	Il termine è di trenta giorni
+body/0/linked-footnote/0	quindici giorni
+3/3 named model stories match the independent OOXML oracle.
+body | body/0/after | 17..32 | quindici giorni | identica nel messaggio
+note | body/0/linked-footnote/0 | 0..15 | quindici giorni | identica nel messaggio
+Oracolo: 2 origini e intervalli, stesso testo; esito simulato scartato su revisione diversa.
