@@ -1,0 +1,7 @@
+# R33/T16 — Modello locale: il nome non basta
+
+Il prototipo controlla che il modello previsto risulti installato e caricato, con lo stesso nome esatto e la stessa impronta attesa sia prima della richiesta sia prima di accettare la risposta. Usa in sola lettura [GET /api/tags](https://docs.ollama.com/api/tags) e [GET /api/ps](https://docs.ollama.com/api/ps), più il banco chat già qualificato. Un modello omonimo con impronta diversa non viene avviato. Se l'impronta cambia dopo l'invio, la risposta non viene usata. Non si carica automaticamente un modello che risulta solo installato.
+
+6 nuovi gruppi + 7 regressioni, con pacchetto del proiettore Rust, client e peer HTTP fittizio in namespace senza rete. Prima/dopo coerenti; installato ma non caricato; impronta diversa; alias incoerente, duplicati o inventario invalido; sostituzione del modello a richiesta già inviata; revisione dell'incarico cambiata al ritorno. Ripetizione: `bash discovery/evidence/2026-12-12/ollama-loopback/qualify.sh RUSTC`.
+
+Le due letture sono osservazioni, non sono legate atomicamente alla generazione. Non dimostrano che il runtime carichi davvero quei pesi, né sono autenticazione del servizio, prova di isolamento o garanzia di latenza. Come nel precedente banco, si utilizza una coppia di socket Unix al posto della connessione TCP all'interno del namespace. Nessuna installazione, acquisto, invio a un servizio, esecuzione di un modello reale, prova sul Mac o scelta architetturale definitiva.

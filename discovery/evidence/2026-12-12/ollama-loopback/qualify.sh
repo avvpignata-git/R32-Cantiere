@@ -13,4 +13,5 @@ unshare -Urn env -i HOME="$tmp" PATH=/usr/bin:/bin:/usr/sbin LC_ALL=C.UTF-8 bash
   "$1" --edition=2024 "$2" -o "$3/context"
   "$3/context" > "$3/input.jsonl"
   python3 -B "$4/test_local_route.py" "$3/input.jsonl"
+  python3 -B "$4/test_model_identity.py" "$3/input.jsonl"
 ' _ "$rust" "$src" "$tmp" "$here"

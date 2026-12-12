@@ -28,6 +28,7 @@ class Case:
     def __init__(self,status=200,raw=encoded(GOOD),ctype="application/json",loc=None):
         self.status,self.raw,self.ctype,self.loc=status,raw,ctype,loc
         self.seen=[]
+        self.inventories={}
     def __enter__(self):
         case=self
         class Handler(BaseHTTPRequestHandler):
@@ -41,6 +42,15 @@ class Case:
                 if case.loc: self.send_header("Location",case.loc)
                 self.end_headers()
                 self.wfile.write(case.raw)
+            def do_GET(self):
+                case.seen.append((self.path,None))
+                payload = case.inventories.get(self.path, [])
+                status, raw = payload.pop(0) if payload else (404,b"")
+                self.send_response(status)
+                self.send_header("Content-Type","application/json")
+                self.send_header("Content-Length",str(len(raw)))
+                self.end_headers()
+                self.wfile.write(raw)
         self.port=next(PORTS)
         self.handler=Handler
         self.threads=[]
