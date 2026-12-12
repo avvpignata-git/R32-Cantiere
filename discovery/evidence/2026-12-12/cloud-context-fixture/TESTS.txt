@@ -1,0 +1,12 @@
+{"synthetic": true, "bytes": 1061, "sha256": "85d5d060d7d59d5db269149cdc1f8b1bf575572787794aafdab7b46eddfab923", "expected": "demo-a|v2|Il termine è di quindici giorni", "ready_to_send": false, "missing": ["zero_extra_cost", "specific_confirmation"]}
+test_changed_question_has_different_result_same_revision (__main__.TestCloudFixture.test_changed_question_has_different_result_same_revision) ... ok
+test_cross_project_is_rejected (__main__.TestCloudFixture.test_cross_project_is_rejected) ... ok
+test_exact_answer_not_available_as_copy (__main__.TestCloudFixture.test_exact_answer_not_available_as_copy) ... ok
+test_false_provenance (__main__.TestCloudFixture.test_false_provenance) ... ok
+test_no_actions_or_partial_return (__main__.TestCloudFixture.test_no_actions_or_partial_return) ... ok
+test_stale_revision (__main__.TestCloudFixture.test_stale_revision) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.001s
+
+OK
