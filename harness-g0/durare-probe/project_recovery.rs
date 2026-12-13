@@ -25,6 +25,7 @@ impl SessionCheckpoint {
 
 struct CheckpointStore<'a> {
     checkpoint: &'a SessionCheckpoint,
+    current_revision: u64,
     memory: [project_resume::MemoryRef<'a>; 1],
 }
 
@@ -38,7 +39,7 @@ impl project_resume::ProjectStore for CheckpointStore<'_> {
         }
         let revision = u64::from(checkpoint.revision);
         Ok(project_resume::StoredProject {
-            current_revision: revision,
+            current_revision: self.current_revision,
             snapshot: project_resume::Snapshot {
                 version: 1,
                 revision,
@@ -84,6 +85,7 @@ async fn reopens_project_without_repeating_checkpoint() -> Result<()> {
             assert_eq!(result, SessionCheckpoint::for_project(project.to_owned()));
             let store = CheckpointStore {
                 checkpoint: &result,
+                current_revision: 1,
                 memory: [project_resume::MemoryRef {
                     id: &result.source_reference,
                     project_id: &result.project_id,
@@ -99,6 +101,15 @@ async fn reopens_project_without_repeating_checkpoint() -> Result<()> {
             assert_eq!(
                 project_resume::resume_from_store(&store, other, |_| ()),
                 Err(project_resume::StoredResumeError::Load("project not found")),
+            );
+            let stale_store = CheckpointStore { current_revision: 2, ..store };
+            assert_eq!(
+                project_resume::resume_from_store(&stale_store, project, |_| {
+                    panic!("adapter invoked for stale checkpoint");
+                }),
+                Err(project_resume::StoredResumeError::Validation(
+                    project_resume::ResumeError::StaleRevision,
+                )),
             );
         }
     }
