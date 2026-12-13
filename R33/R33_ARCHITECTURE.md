@@ -5,12 +5,24 @@ Stato: proposta per collaudo, non decisione definitiva. Specifiche e repertorio 
 ## 1. Principi e confini
 Qualità professionale inderogabile; coordinamento deterministico; cognizione ibrida; abbonamenti valorizzati; indipendenza dei runtime. Un solo coordinatore operativo, nessuna duplicazione dei sette motori. Separare identità, modello, runtime, metodo e stato. Antigravity primo candidato operativo, non scelta esclusiva. Nessun sistema amministrativo autorizzazioni né storico indiscriminato delle decisioni; conservare contributi e dissensi agentici professionalmente utili. Frame differito, nessuna memoria concorrente.
 
+### Unità di lavoro
+
+L’unità da preservare è l’elaborazione professionale attraverso tutte le sue revisioni. Il criterio decisivo è che il secondo avvocato, il giorno seguente e con un altro esecutore, possa intervenire sul medesimo testo, conoscendo ciò che resta da decidere e ritrovando le prove, senza ricostruire la conversazione.
+
+Il Context Manager frontier riceve ogni richiesta scritta o dettata. L’esecutore è distinto. Per i lavori complessi il Case Director temporaneo dirige gli specialisti e risponde dell’unità della pratica. Il coordinatore tecnico esegue e riprende i passi. Nessuno dei tre sostituisce l’avvocato nelle approvazioni. Una lettura autonoma dello specialista non è una nuova richiesta dell’avvocato.
+
+### Infrastruttura proposta
+
+Due MacBook indipendenti dal finanziamento, Drive per originali, documenti correnti e patrimonio metodologico, esecutori prevalentemente cloud. Un nodo dello Studio, separato dalle postazioni, mantiene lo stato operativo, esegue i connettori e ospita gli indici necessari. Il mini-PC N100 da 32 GB è un banco di prova. Per dimensionarlo contano memoria di picco, tempi di ripresa e carico concorrente dei due avvocati, senza dimensionarlo per modelli locali.
+
+Prima ipotesi Debian minimale con systemd e, per i soli servizi che lo richiedono, Compose. Preferire NixOS se la ricostruzione verificata su un nodo pulito e il ritorno alla versione precedente riducono la manutenzione complessiva. Confrontare anche le alternative M10–M13. Il ripristino della macchina e il recupero dei dati sono prove diverse. Conservare una copia indipendente di fonti, testi, competenze e stato corrente. Ripristinare una pratica a campione senza accesso al deposito primario e verificare testi approvati e riferimenti. Nessun NAS o acceleratore quale prerequisito.
+
 ## 2. Componenti e contratti
 | Responsabilità | Candidati | Residuo R33 |
 |---|---|---|
 | Agent | Antigravity SDK, Strands, Gembassy | identità canoniche, qualificazione |
 | Task | Orkestra, Strands, LangGraph, Dynamic Workflows | unico kernel, stato durevole ed effetti esterni |
-| Context | ICM, OpenViking, SDK, MCPMate | selezione obbligatoria/progressiva e sufficienza |
+| Context | Context Manager frontier, ICM, strumenti nativi, OpenViking, MCPMate | lettura per revisione, estrazione, controllo delle dipendenze e composizione selettiva |
 | Memory | sessioni native, CodMate, Hermes, Claude Mem | handoff cognitivo e stato operativo |
 | Workspace | Workspace MCP, ArtCraft, MCP Apps | raccordi forensi |
 | Model Router | ACP, CLI, PyModel, Decisions | ammissibilità, qualità, costo e quota |
@@ -19,26 +31,122 @@ Qualità professionale inderogabile; coordinamento deterministico; cognizione ib
 Contratto proposto executor: start/resume/status/cancel, risultati tipizzati, riferimenti artefatti, modello effettivo, modalità economica, errori quota, checkpoint; separare sessione nativa e handoff neutro. Contratto task: incarico, pratica, specialista, dipendenze, risorse obbligatorie, criteri di uscita, risultato, stato, tentativi e identificativo idempotente per effetti esterni. Nessun LLM necessario per transizioni ordinarie. Planner cognitivo su richiesta; non nuovo ruolo permanente. Case Director dirige professionalmente la pratica e gli atti; nessun Act Director.
 
 ## 3. Alternative da collaudare
-A: SDK Antigravity dominante, Dynamic Workflows, delega ACP/MCP/CLI.
-B: Strands AI Functions dominante, Coordinator/Thread e adattatori, SDK Google ove utile.
-C: kernel Orkestra estratto da dominio coding, SQLite e runtime delegati.
-D: LangGraph con checkpoint e runtime delegati.
+
+| Configurazione | Composizione | Prova che ne decide l’utilità |
+|---|---|---|
+| A · Minima | Workspace, Context Manager ed esecutore distinto su canali ufficiali, skill esterne, stato essenziale sul nodo | Riprendere un atto fuori dalla sessione Google con le parti approvate intatte. Se basta, fermarsi qui. |
+| B · Modulare | Un motore durevole, adattatori separati, indice specializzato ed eventuale memoria derivata | Misurare se ripresa per passo e recupero aggiuntivo compensano gestione e dipendenze. |
+| C · Integrata | Una piattaforma copre agenti, sessioni e strumenti. R33 conserva le fonti e il contratto di uscita | Esportare e proseguire senza la piattaforma. Se il passaggio dipende da uno stato privato non esportabile, limitare l’uso al singolo servizio. |
+| D · Ibrida preferenziale | Workspace e harness esistenti, ingresso frontier, risorse ICM, stato corrente esterno, primitive documentali selettive | Inserire un solo componente ulteriore per volta, a fronte di una lacuna riprodotta in A. Togliere il componente se non migliora la prova. |
+
+La preferenza per D riguarda il disegno. A stabilisce quanto poco sia necessario installare. La continuità documentale e il controllo del perimetro di modifica devono funzionare già nella configurazione minima.
+
+### Possibili implementazioni del coordinatore
+
+Le quattro varianti K riguardano il solo coordinatore. Ciascuna è valutabile dentro più configurazioni.
+
+K-A. SDK Antigravity dominante, Dynamic Workflows, delega ACP/MCP/CLI.
+
+K-B. Strands AI Functions dominante, Coordinator/Thread e adattatori, SDK Google ove utile.
+
+K-C. kernel Orkestra estratto da dominio coding, SQLite e runtime delegati.
+
+K-D. LangGraph con checkpoint e runtime delegati.
 Non sovrapporre quattro coordinatori. Confrontare ciascuno con fixture identica; preferire soluzione minima che superi requisiti inderogabili. Rust per primitive documentali e componenti che lo giustifichino, non obbligo universale; Python per SDK/workflow/lab, TS per bridge, SwiftUI eventuale, MD/YAML canonici.
 
 ## 4. Organico e Brain
-Tredici identità permanenti: Chief of Staff, Secretary, Evidence Analyst, Legal Researcher, Legal Strategist, Act Writer, Act Reviewer, Defence Reviewer, Devil’s Advocate, Source Validator, Style Editor, Document Formatter, Document Controller; Case Director temporaneo. Definizioni indipendenti da modello e runtime, risorse comuni e specifiche. Gembassy dimostra modello condiviso e ruoli sequenziali, non qualità legale; PASS solo consultazioni facoltative. Maestro candidato generatore multi-runtime; adattatore SDK da provare.
+Quattordici identità permanenti, il Context Manager e i tredici ruoli professionali: Chief of Staff, Secretary, Evidence Analyst, Legal Researcher, Legal Strategist, Act Writer, Act Reviewer, Defence Reviewer, Devil’s Advocate, Source Validator, Style Editor, Document Formatter, Document Controller; Case Director temporaneo. Definizioni indipendenti da modello e runtime, risorse comuni e specifiche. Gembassy dimostra modello condiviso e ruoli sequenziali, non qualità legale; PASS solo consultazioni facoltative. Maestro candidato generatore multi-runtime; adattatore SDK da provare.
 Constitution, Agent Library, Skill Library, Procedure Library, Decision Library, Knowledge Library, Template Library, Evaluation Library, Skill Factory, Runtime Adapters. Recuperare PCR approvate integralmente, preferenze Pignata/Cau distinte. Manifest, schema, dipendenze acicliche, risorse obbligatorie, progressive discovery, test. Hydrogen/Neon prima destinazione Google, poi altri. Learn, Hermes, Gembassy per proposte; LegalQuants e L-MARS per metodo; GEPA/Meta-Harness/RRSI per ottimizzazione; PCR-LAB holdout indipendente, approvazione prima della promozione.
 
-## 5. Context e memoria
+Le regole approvate e gli esempi restano risorse esterne. Drive presenta cartelle comprensibili agli avvocati. Le relazioni fra skill, modelli di atto, fasi e documenti puntano agli stessi oggetti per ID. ICM espone mappa e istruzioni di fase. Infinite Brain OS è candidato per le convenzioni relazionali. Un Notebook dedicato può raccogliere materiali per una competenza. La Skill Factory propone una skill portabile, la confronta con esempi positivi e negativi e la sottopone ad approvazione. Una correzione locale resta circoscritta al suo incarico.
+
+## 5. Contesto e memoria
+
+### Il ciclo della revisione
+
+1. Il Context Manager riceve la richiesta originale, con il riferimento alla pratica, alla sezione attiva e alla revisione corrente, ove disponibili. Se il destinatario di una correzione è ambiguo, sospende la sola modifica dubbia.
+2. Confronta la richiesta con lo stato in vigore. Un chiarimento può non mutare nulla. Una rettifica modifica le sole istruzioni o dipendenze interessate. L’istruzione testuale dell’avvocato accompagna la selezione del Manager.
+3. Fornisce all’esecutore distinto solo le integrazioni necessarie alla fase. Le porzioni stabili sono riutilizzabili finché valide. Se materia, esecutore o fonti cambiano, verifica quali parti ricostruire. La nuova sessione si apre solo quando serve.
+4. L’esecutore può chiedere un’integrazione oppure aprire direttamente la fonte. Se una richiesta ripetuta non produce nuovi elementi, segnala la lacuna. Source Validator e Devil’s Advocate partono dall’inventario completo e formano il primo giudizio senza ricevere la conclusione suggerita.
+5. Il nucleo confronta la base di lavoro con la revisione corrente, verifica il perimetro della modifica e protegge le parti approvate. In presenza di una nuova versione concorrente conserva la proposta separatamente e non sovrascrive il testo. Un controllo letterale positivo lascia aperto il giudizio sulla portata della prova.
+
+**Esempio.** L’avvocato chiede di sostituire una data nel terzo paragrafo e lasciare intatte le conclusioni. L’esecutore riceve il paragrafo, la richiesta e il documento pertinente. Se scopre che la stessa data nelle conclusioni è incompatibile, segnala il conflitto e lascia intatte le conclusioni. Alla ripresa, il nuovo esecutore ritrova il punto aperto senza riproporre la modifica non autorizzata.
+
+### Stato portabile e limiti della delega
+
+| Oggetto | Fonte autorevole | Che cosa trasferire |
+|---|---|---|
+| Elaborato | Documento corrente su Drive | ID, revisione, sezioni, testo esatto recuperabile e impronte delle parti approvate |
+| Incarico | Stato corrente sul nodo | Obiettivo, istruzioni letterali vigenti, ambito modificabile, questioni aperte, esclusioni ancora efficaci e prossimo passo |
+| Prova | Originale identificato e verificato | Riferimenti, estratti, natura probatoria, fonti contrarie e dipendenze |
+| Metodo | Company Brain dello Studio | Identità, competenze e procedure applicabili con versione |
+| Sessione | Esecutore | Solo informazioni necessarie per riprendere, senza presumere trasferibili cache o ragionamenti interni |
+
+Il Working Context Package è una vista ricostruibile di questi oggetti. Se un riferimento non è risolvibile, la lacuna è esplicita. Un testo recuperato da un indice obsoleto non può sostituire l’originale. Dopo una rettifica, invalidare solo i risultati dipendenti e riesaminare anche le inferenze collegate.
+
+Lo stesso Manager riparte dallo stato esterno. Vietare che una sua conversazione cumulativa diventi la memoria esclusiva del sistema. Il Manager può proporre la selezione, interpretare la pertinenza e riconoscere lacune. Il nucleo determina quali byte sono stati letti, se la revisione è attuale, se un passo coincide e se una modifica oltrepassa il perimetro. Il Context Engine può quindi ridursi a primitive condivise. Il grado di riduzione dell’intero harness dipende soprattutto da ripresa affidabile, portabilità e integrità documentale.
+
+### Metodi e donatori da confrontare
 ICM RinDig contratti di fase, gerarchia di pertinenza R33 distinta da profondità OpenViking L0/L1/L2. Selezione deterministica obbligatori, grafo dipendenze, lessicale/semantica, rerank, decision models, scoperta autonoma e sufficiency gate. Catalogo MCP trasversale e proiezioni per ruolo; confrontare lazy tools SDK con MCPMate. No omissioni per budget. Separare memoria conversazionale nativa, osservazioni derivate, checkpoint cognitivo (questioni, acquisizioni ancorate, ipotesi, dissenso, prossimi passi), stato operativo durevole, patrimonio professionale futuro Frame. Originali autorevoli. CodMate, Hermes, Claude Mem e OpenViking donatori selettivi, non archivi concorrenti.
 
 ## 6. Cognizione e contraddittorio
-LOCAL/SUB_DPA/API_DPA/SUB_CONSUMER; qualificare specifico servizio, dati e condizioni, poi capacità professionale, infine costo e quota. SDK cloud API, locale senza cloud; CLI/ACP ufficiali per abbonamenti, no proxy inferenziale né riuso OAuth. Gateway a consumo. API infrastrutturali 10–20 EUR/USD mensili ordine accettabile, 100 da valutare; non autorizzazione di spesa. Misurare consumi separati e non duplicare materiali nel planner. Mac Studio 64 GB, LiteRT/MLX/oMLX/llama.cpp da confrontare; modello condiviso fra identità. Decision Tool decide/assess/score, quesiti dinamici dagli LLM, incertezza/astensione, verifica originale; mai probabilità di vittoria. L-MAD indipendenza iniziale, confronto mirato, fonti, dissenso; L-MARS esistenza, identificazione, fedeltà, pertinenza, supporto, applicabilità. No consenso forzato.
+LOCAL/SUB_DPA/API_DPA/SUB_CONSUMER; qualificare specifico servizio, dati e condizioni, poi capacità professionale, infine costo e quota. SDK cloud API, locale senza cloud; CLI/ACP ufficiali per abbonamenti, no proxy inferenziale né riuso OAuth. Gateway a consumo. API infrastrutturali 10–20 EUR/USD mensili ordine accettabile, 100 da valutare; non autorizzazione di spesa. Misurare consumi separati e non duplicare materiali nel planner. Inferenza locale eventuale, da confrontare su Apple Silicon, NVIDIA, AMD e altre architetture idonee. Mac Studio 64 GB, LiteRT/MLX/oMLX/llama.cpp fra le ipotesi; modello condiviso fra identità. Decision Tool decide/assess/score, quesiti dinamici dagli LLM, incertezza/astensione, verifica originale; mai probabilità di vittoria. L-MAD indipendenza iniziale, confronto mirato, fonti, dissenso; L-MARS esistenza, identificazione, fedeltà, pertinenza, supporto, applicabilità. No consenso forzato.
 
 ## 7. Strumenti e scrivania
-Workspace MCP ufficiali dove sufficienti, ArtCraft/WorkCraft e craft-libs per documenti, locator e PEC; PCT/eSAW, firma, FatturaPA, agenda, Tasks, Drive, mobilità Apple. MCP Apps prototipo prima di dimensionare SwiftUI; CodMate donatore viste/sessioni, non intera applicazione. Frame futuro indipendente via MCP, formato non deciso, Archive originale distinto. Nessun tablet, nessun obbligo offline permanente.
+Workspace MCP ufficiali dove sufficienti, ArtCraft/WordCraft e craft-libs per documenti, locator e PEC; PCT/eSAW, firma, FatturaPA, agenda, Tasks, Drive, mobilità Apple. MCP Apps prototipo prima di dimensionare SwiftUI; CodMate donatore viste/sessioni, non intera applicazione. Frame futuro indipendente via MCP, formato non deciso, Archive originale distinto. Nessun tablet, nessun obbligo offline permanente.
 
 ## 8. Qualificazione e acquisizione
+
+### Matrice di scelta per funzione
+
+Il repertorio tecnico del Master conserva i riferimenti puntuali ai file, alle revisioni e alle licenze già esaminate. Le righe seguenti individuano ciò che vale la pena acquisire e la condizione per farlo. Un candidato senza revisione, licenza e prova pertinente resta in valutazione. Le stime di impegno sono relative alla configurazione minima.
+
+| Funzione | Candidati e parte utile | Scelta proposta, costo e discriminante |
+|---|---|---|
+| Nodo | Debian, NixOS, sistemi dichiarativi e piattaforme M10–M13 | Debian come termine di confronto. Investire nella dichiaratività se riduce il lavoro di ripristino. Nessuna dipendenza da hardware dedicato. |
+| Ambiente di lavoro | Drive, Docs, Notebook, Gemini, Agent, Minis, Studio | Acquisire le funzioni native qualificate. Misurare i passaggi manuali e la possibilità di esportare senza perdere le fonti. |
+| Accesso | Antigravity, Gemini CLI, Codex, Claude Code, OpenCode, OpenCodeGo | Adattatori sottili per canale. Separare abbonamento, API e condizioni. Un connettore funzionante non prova la copertura della quota. |
+| Interoperabilità | MCP e RMCP, ACP, A2A | Distinguere accesso a strumenti, controllo di sessioni e delega fra agenti. Nessun protocollo ulteriore se basta un canale ufficiale. |
+| Durata | Ripresa nativa, SQLite con Durare, Restate, Temporal, Obelisk e alternative M14 | Conservare il minimo che riprende correttamente il passo. Un server ulteriore ha costo permanente. Decisivo l’arresto fra effetto remoto e registrazione. |
+| Runtime | Rig, Strands, Orkestra, LangGraph, SDK Google, ZeroClaw, IronClaw | Estrarre solo adattatori, invocazione strumenti e gestione di sessione mancanti. Evitare un secondo ciclo di orchestrazione. |
+| Coordinamento | Paperclip, BuckyOS, OpenDAN, GigaOS, AgentsOS, ChittiOS e altri candidati M14–M19 | Valutare risveglio, delega e sospensione. Evitare una struttura gestionale parallela. Se manca codice riutilizzabile, resta il principio. |
+| Autonomia | FreeHand, harness adattivi, esecutori nativi | Delegare all’esecutore la strategia di ricerca. Conservare il controllo delle revisioni fuori dalla sua memoria modificabile. |
+| Metodo | ICM, Infinite Brain OS, Agent Skills, Maestro, Uliya | Acquisire convenzioni, indici e verifiche strutturali selettive. Un’unica definizione approvata per più destinazioni. |
+| Ricerca | Drive, FTS5, GBrain, OpenViking | Partire da ricerca diretta e confronto lessicale. Giustificare ogni indice aggiuntivo con recuperi utili e tempi di rigenerazione. |
+| Memoria | Hindsight, Letta/MemGPT, Hermes, CodMate, Claude Mem | Confrontare recupero temporale e gestione dei blocchi. Scartare l’uso probatorio di una ricostruzione priva di riscontro. Misurare anche scrittura e consolidamento. |
+| Integrità | ArtCraft, WordCraft, PdfCraft, craft-libs, strumenti nativi | Privilegiare locator, estrazione e confronto circoscritto. Qualificare separatamente motori documentali, verifica PEC ed effetti esterni. |
+| Revisione | Source Validator, Devil’s Advocate, L-MARS, L-MAD, Legal Performance Lab | Conservare accesso autonomo, verifica della pertinenza e dissenso. Nessuna media assorbe una regressione critica. |
+
+### Sviluppo residuo e modello economico
+
+La scelta progettuale confermata riguarda la separazione fra metodo, contesto, esecuzione e prova. La disponibilità di codice per un’intera piattaforma non equivale alla disponibilità di un modulo indipendente. Sono candidati all’estrazione singola gli adattatori di sessione, i lettori di documenti, i controlli strutturali e i meccanismi di ripresa indicati nel repertorio. Prima dell’incorporazione occorrono dipendenze chiuse, licenza verificata sul componente, prova isolata e confronto con la funzione nativa.
+
+Stima preliminare per un prototipo sintetico D con due esecutori accessibili e un formato documentale. Sono giornate tecniche di lavoro, ipotesi di pianificazione interne, non preventivo o impegno del fornitore.
+
+| Lavoro residuo | Giornate | Principale variabile |
+|---|---:|---|
+| Risoluzione pratica, stato corrente e pacchetto portabile | 3–5 | Stabilità di ID e revisioni |
+| Ingresso frontier, scambio bidirezionale e due adattatori | 3–6 | Ripresa ufficiale o ricostruzione esterna |
+| Protezione di sezioni, riscontri e conflitti | 4–8 | Qualità degli identificativi strutturali |
+| Ripresa, verifica indipendente ed esportazione | 3–6 | Effetti ambigui e disponibilità degli strumenti |
+| Totale indicativo | 13–25 | Esclusi esercizio, tempi di attesa, campagne lunghe, integrazioni PEC/PCT, UI nativa e Frame |
+
+Ogni funzione già qualificata riduce il corrispondente lavoro. Se occorre costruire un editor, un runtime o una via di accesso non disponibile, la stima decade e va rivalutata l’alternativa. Non dedurre ore residue del fornitore o conformità al finanziamento da questa forchetta.
+
+Nel quadro B26 del Master, da verificare sugli originali, le due postazioni valgono complessivamente 2.987,28 euro. Escludendo dal solo confronto tecnico l’acceleratore di 3.311,87 euro rimangono 4.732,29 euro di hardware inclusi monitor e UPS. Nessuna variazione al preventivo. Il riuso del nodo disponibile comporta zero acquisti per la prova. Per NAS e acceleratore l’esborso iniziale proposto è zero. Restano da dimensionare backup, energia e manutenzione.
+
+Il riferimento B26 per Workspace equivale a 50,45 euro mensili complessivi su 24 mesi. È un importo progettuale, non un prezzo corrente. Il costo mensile effettivo comprende canoni attivi senza duplicare gli inclusi, copie indipendenti, energia, manutenzione e consumi espressamente autorizzati. Per il nodo sempre attivo ogni watt medio aggiunge circa 0,73 kWh al mese. Per ciascun incarico separare quota assorbita, marginale fatturato e canoni allocati. Non sommare due volte token già inclusi nell’ingresso. Contare scrittura e lettura della cache secondo il canale, output, correzioni, controlli, riprese e Manager. Le simulazioni M57 non sono aggregabili.
+
+### G0 e programma di decisione
+
+Per ogni combinazione di servizio, piano, modello e canale accertare in successione accesso ufficiale, titolo contrattuale, DPA e trattamento applicabile, identificazione del modello, incarico sintetico, quota osservata, addebito, ripresa ed esportazione. Se manca una misura, indicarla come ignota. Una prova su account personale con dati sintetici non abilita l’uso professionale. Nessuna spesa implicita.
+
+Il prototipo M61 verifica l’intero tragitto da una richiesta naturale a una ripresa con altro esecutore. M62 verifica che un organico mantenga ruoli distinti e accesso indipendente. M63 misura la continuità a 100, 200 e 500 iterazioni sullo stesso elaborato. M64 isola l’apporto di ciascun donatore. Il confronto breve A–F sulla selezione delle fonti non sostituisce le serie lunghe. Le varianti senza Manager sono controlli sperimentali. Gli incarichi non possono perdere un’istruzione vincolante o modificare una parte approvata al cambio di fornitore. A qualità equivalente decidono lavoro manuale residuo, costo, quota, latenza e manutenzione.
+
+Restano al committente la promozione di regole generali, l’uso di dati professionali su un nuovo canale, gli acquisti, le spese ricorrenti ulteriori e le eventuali modifiche del perimetro finanziato. Nessun nuovo acquisto è necessario per decidere fra le prime ipotesi.
+
+### Qualificazione tecnica
+
 H01–H15 come §11 del Context Master. Fake executor, fault injection, lease/fencing/idempotenza effetti, ripresa, quota, cambio runtime; test qualità giuridica, fonti, integrità, riservatezza non compensabili. REA/Craft Anything: estrazione isolata per file/commit/licenza, compilazione, test differenziali, costi residui. Priorità operative nel Current State. AGPL/GPL da qualificare, non importare indiscriminatamente. Non main/merge, nessuna spesa autonoma, dati sintetici/pubblici, impegno Matteini ≤ R30 e deroghe secondo vincoli amministrativi. 
 
 ## 9. Esclusioni architetturali e motivazioni
