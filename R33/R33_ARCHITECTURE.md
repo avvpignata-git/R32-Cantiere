@@ -9,7 +9,19 @@ Qualità professionale inderogabile; coordinamento deterministico; cognizione ib
 
 L’unità da preservare è l’elaborazione professionale attraverso tutte le sue revisioni. Il criterio decisivo è che il secondo avvocato, il giorno seguente e con un altro esecutore, possa intervenire sul medesimo testo, conoscendo ciò che resta da decidere e ritrovando le prove, senza ricostruire la conversazione.
 
-Il Context Manager frontier riceve ogni richiesta scritta o dettata. L’esecutore è distinto. Per i lavori complessi il Case Director temporaneo dirige gli specialisti e risponde dell’unità della pratica. Il coordinatore tecnico esegue e riprende i passi. Nessuno dei tre sostituisce l’avvocato nelle approvazioni. Una lettura autonoma dello specialista non è una nuova richiesta dell’avvocato.
+### Divisione del lavoro cognitivo
+
+Ogni richiesta scritta o dettata arriva nella sua formulazione originale, in parallelo, allo specialista incaricato e ai due assistenti. L’esecutore professionale è al centro dell’elaborazione. Può essere il redattore, il ricercatore, il revisore, un altro specialista o lo stesso Case Director quando svolge un incarico proprio. Nessun assistente riscrive il mandato per conto dell’avvocato, decide la tesi o filtra in via esclusiva l’accesso alle fonti.
+
+| Funzione | Patrimonio e continuità | Contributo alla singola operazione |
+|---|---|---|
+| Case Assistant | Fascicolo, agenda, comunicazioni, accordi, memoria della pratica e futuro Frame. Una continuità distinta per ciascuna pratica | Prepara documenti, ricerche, sentenze e passi esatti. Richiama decisioni ancora rilevanti e segnala anche spontaneamente fatti trascurati o incompatibili |
+| Esecutore professionale | Identità e competenza dello specialista incaricato. Durata legata all’incarico | Interpreta la richiesta, governa il ragionamento, chiede integrazioni, verifica gli elementi decisivi e produce l’elaborato |
+| Skill Assistant | Company Brain trasversale allo Studio, con selezioni separate per incarico | Anticipa e porge la skill, lo strumento, il precedente redazionale o la procedura pertinente nella versione adatta all’esecutore |
+
+La sala operatoria descrive questo rapporto. Il medico di base conosce la storia del paziente, il chirurgo esegue l’intervento, la strumentista segue l’operazione e prepara quanto occorre al passo successivo. Lo Skill Assistant non interrompe il ragionamento per illustrare il catalogo o prescrivere una strategia.
+
+Per lavori complessi il Case Director temporaneo dirige gli specialisti e risponde dell’unità della pratica. Il coordinatore tecnico esegue e riprende i passi. Nessun terzo gestore del contesto o passaggio sistematico attraverso il Case Director. Le approvazioni spettano all’avvocato. Una lettura autonoma dello specialista non è una nuova richiesta dell’avvocato.
 
 ### Infrastruttura proposta
 
@@ -22,7 +34,7 @@ Prima ipotesi Debian minimale con systemd e, per i soli servizi che lo richiedon
 |---|---|---|
 | Agent | Antigravity SDK, Strands, Gembassy | identità canoniche, qualificazione |
 | Task | Orkestra, Strands, LangGraph, Dynamic Workflows | unico kernel, stato durevole ed effetti esterni |
-| Context | Context Manager frontier, ICM, strumenti nativi, OpenViking, MCPMate | lettura per revisione, estrazione, controllo delle dipendenze e composizione selettiva |
+| Context | Case Assistant e Skill Assistant, ICM, strumenti nativi, OpenViking, MCPMate | lettura per revisione, estrazione, controllo delle dipendenze e composizione selettiva |
 | Memory | sessioni native, CodMate, Hermes, Claude Mem | handoff cognitivo e stato operativo |
 | Workspace | Workspace MCP, ArtCraft, MCP Apps | raccordi forensi |
 | Model Router | ACP, CLI, PyModel, Decisions | ammissibilità, qualità, costo e quota |
@@ -30,14 +42,16 @@ Prima ipotesi Debian minimale con systemd e, per i soli servizi che lo richiedon
 
 Contratto proposto executor: start/resume/status/cancel, risultati tipizzati, riferimenti artefatti, modello effettivo, modalità economica, errori quota, checkpoint; separare sessione nativa e handoff neutro. Contratto task: incarico, pratica, specialista, dipendenze, risorse obbligatorie, criteri di uscita, risultato, stato, tentativi e identificativo idempotente per effetti esterni. Nessun LLM necessario per transizioni ordinarie. Planner cognitivo su richiesta; non nuovo ruolo permanente. Case Director dirige professionalmente la pratica e gli atti; nessun Act Director.
 
+Il coordinatore associa i tre contributi alla stessa richiesta, alla pratica pertinente e alla revisione di base. La trasmissione simultanea riguarda l’input, senza duplicare il fascicolo nelle tre sessioni. Prima di applicare un contributo tardivo, verificare che la revisione e lo scopo siano ancora attuali. Un assistente privo di integrazioni utili può limitarsi a confermare la disponibilità delle risorse predisposte. Se manca un elemento decisivo, l’esecutore lo recupera direttamente o esplicita il limite prima di concludere sul punto.
+
 ## 3. Alternative da collaudare
 
 | Configurazione | Composizione | Prova che ne decide l’utilità |
 |---|---|---|
-| A · Minima | Workspace, Context Manager ed esecutore distinto su canali ufficiali, skill esterne, stato essenziale sul nodo | Riprendere un atto fuori dalla sessione Google con le parti approvate intatte. Se basta, fermarsi qui. |
+| A · Minima | Workspace, due assistenti ed esecutore distinti su canali ufficiali, skill esterne, stato essenziale sul nodo | Riprendere un atto fuori dalla sessione Google con le parti approvate intatte. Se basta, fermarsi qui. |
 | B · Modulare | Un motore durevole, adattatori separati, indice specializzato ed eventuale memoria derivata | Misurare se ripresa per passo e recupero aggiuntivo compensano gestione e dipendenze. |
 | C · Integrata | Una piattaforma copre agenti, sessioni e strumenti. R33 conserva le fonti e il contratto di uscita | Esportare e proseguire senza la piattaforma. Se il passaggio dipende da uno stato privato non esportabile, limitare l’uso al singolo servizio. |
-| D · Ibrida preferenziale | Workspace e harness esistenti, ingresso frontier, risorse ICM, stato corrente esterno, primitive documentali selettive | Inserire un solo componente ulteriore per volta, a fronte di una lacuna riprodotta in A. Togliere il componente se non migliora la prova. |
+| D · Ibrida preferenziale | Workspace e harness esistenti, richiesta originale in parallelo alle tre funzioni, risorse ICM, stato corrente esterno, primitive documentali selettive | Inserire un solo componente ulteriore per volta, a fronte di una lacuna riprodotta in A. Togliere il componente se non migliora la prova. |
 
 La preferenza per D riguarda il disegno. A stabilisce quanto poco sia necessario installare. La continuità documentale e il controllo del perimetro di modifica devono funzionare già nella configurazione minima.
 
@@ -55,7 +69,7 @@ K-D. LangGraph con checkpoint e runtime delegati.
 Non sovrapporre quattro coordinatori. Confrontare ciascuno con fixture identica; preferire soluzione minima che superi requisiti inderogabili. Rust per primitive documentali e componenti che lo giustifichino, non obbligo universale; Python per SDK/workflow/lab, TS per bridge, SwiftUI eventuale, MD/YAML canonici.
 
 ## 4. Organico e Brain
-Quattordici identità permanenti, il Context Manager e i tredici ruoli professionali: Chief of Staff, Secretary, Evidence Analyst, Legal Researcher, Legal Strategist, Act Writer, Act Reviewer, Defence Reviewer, Devil’s Advocate, Source Validator, Style Editor, Document Formatter, Document Controller; Case Director temporaneo. Definizioni indipendenti da modello e runtime, risorse comuni e specifiche. Gembassy dimostra modello condiviso e ruoli sequenziali, non qualità legale; PASS solo consultazioni facoltative. Maestro candidato generatore multi-runtime; adattatore SDK da provare.
+Quindici identità permanenti, il Case Assistant, lo Skill Assistant e i tredici ruoli professionali: Chief of Staff, Secretary, Evidence Analyst, Legal Researcher, Legal Strategist, Act Writer, Act Reviewer, Defence Reviewer, Devil’s Advocate, Source Validator, Style Editor, Document Formatter, Document Controller; Case Director temporaneo. Definizioni indipendenti da modello e runtime, risorse comuni e specifiche. Gembassy dimostra modello condiviso e ruoli sequenziali, non qualità legale; PASS solo consultazioni facoltative. Maestro candidato generatore multi-runtime; adattatore SDK da provare.
 Constitution, Agent Library, Skill Library, Procedure Library, Decision Library, Knowledge Library, Template Library, Evaluation Library, Skill Factory, Runtime Adapters. Recuperare PCR approvate integralmente, preferenze Pignata/Cau distinte. Manifest, schema, dipendenze acicliche, risorse obbligatorie, progressive discovery, test. Hydrogen/Neon prima destinazione Google, poi altri. Learn, Hermes, Gembassy per proposte; LegalQuants e L-MARS per metodo; GEPA/Meta-Harness/RRSI per ottimizzazione; PCR-LAB holdout indipendente, approvazione prima della promozione.
 
 Le regole approvate e gli esempi restano risorse esterne. Drive presenta cartelle comprensibili agli avvocati. Le relazioni fra skill, modelli di atto, fasi e documenti puntano agli stessi oggetti per ID. ICM espone mappa e istruzioni di fase. Infinite Brain OS è candidato per le convenzioni relazionali. Un Notebook dedicato può raccogliere materiali per una competenza. La Skill Factory propone una skill portabile, la confronta con esempi positivi e negativi e la sottopone ad approvazione. Una correzione locale resta circoscritta al suo incarico.
@@ -64,10 +78,10 @@ Le regole approvate e gli esempi restano risorse esterne. Drive presenta cartell
 
 ### Il ciclo della revisione
 
-1. Il Context Manager riceve la richiesta originale, con il riferimento alla pratica, alla sezione attiva e alla revisione corrente, ove disponibili. Se il destinatario di una correzione è ambiguo, sospende la sola modifica dubbia.
-2. Confronta la richiesta con lo stato in vigore. Un chiarimento può non mutare nulla. Una rettifica modifica le sole istruzioni o dipendenze interessate. L’istruzione testuale dell’avvocato accompagna la selezione del Manager.
-3. Fornisce all’esecutore distinto solo le integrazioni necessarie alla fase. Le porzioni stabili sono riutilizzabili finché valide. Se materia, esecutore o fonti cambiano, verifica quali parti ricostruire. La nuova sessione si apre solo quando serve.
-4. L’esecutore può chiedere un’integrazione oppure aprire direttamente la fonte. Se una richiesta ripetuta non produce nuovi elementi, segnala la lacuna. Source Validator e Devil’s Advocate partono dall’inventario completo e formano il primo giudizio senza ricevere la conclusione suggerita.
+1. L’esecutore riceve la richiesta originale insieme ai due assistenti, con il riferimento alla pratica, alla sezione attiva e alla revisione corrente, ove disponibili. Se il destinatario di una correzione è ambiguo, sospende la sola modifica dubbia.
+2. Il Case Assistant confronta la richiesta con lo stato in vigore, individua le fonti e verifica quali indicazioni restano efficaci. Un chiarimento può non mutare nulla. Una rettifica modifica le sole istruzioni o dipendenze interessate. L’istruzione testuale dell’avvocato resta disponibile integralmente.
+3. Contemporaneamente lo Skill Assistant predispone le risorse metodologiche. Entrambi distinguono ciò che serve ora sulla scrivania da ciò che rimane pronto, reperibile nel fascicolo o consultabile in biblioteca. Se cambiano materia, esecutore o fonti, rivalutano soltanto le risorse interessate. Le porzioni stabili sono riutilizzabili finché valide. La nuova sessione si apre solo quando serve.
+4. L’esecutore può interpellare separatamente ciascun assistente oppure aprire direttamente la fonte. Se una richiesta ripetuta non produce nuovi elementi, segnala la lacuna. Source Validator e Devil’s Advocate partono dall’inventario completo e formano il primo giudizio senza ricevere la conclusione suggerita.
 5. Il nucleo confronta la base di lavoro con la revisione corrente, verifica il perimetro della modifica e protegge le parti approvate. In presenza di una nuova versione concorrente conserva la proposta separatamente e non sovrascrive il testo. Un controllo letterale positivo lascia aperto il giudizio sulla portata della prova.
 
 **Esempio.** L’avvocato chiede di sostituire una data nel terzo paragrafo e lasciare intatte le conclusioni. L’esecutore riceve il paragrafo, la richiesta e il documento pertinente. Se scopre che la stessa data nelle conclusioni è incompatibile, segnala il conflitto e lascia intatte le conclusioni. Alla ripresa, il nuovo esecutore ritrova il punto aperto senza riproporre la modifica non autorizzata.
@@ -80,11 +94,13 @@ Le regole approvate e gli esempi restano risorse esterne. Drive presenta cartell
 | Incarico | Stato corrente sul nodo | Obiettivo, istruzioni letterali vigenti, ambito modificabile, questioni aperte, esclusioni ancora efficaci e prossimo passo |
 | Prova | Originale identificato e verificato | Riferimenti, estratti, natura probatoria, fonti contrarie e dipendenze |
 | Metodo | Company Brain dello Studio | Identità, competenze e procedure applicabili con versione |
+| Riserva informativa | Case Assistant, con rinvii alle fonti della sola pratica | ID, revisione, locator, pertinenza e contraddizioni aperte |
+| Riserva strumentale | Skill Assistant, con rinvii al Company Brain | Competenze predisposte, versioni e compatibilità per ruolo, fase e modello |
 | Sessione | Esecutore | Solo informazioni necessarie per riprendere, senza presumere trasferibili cache o ragionamenti interni |
 
 Il Working Context Package è una vista ricostruibile di questi oggetti. Se un riferimento non è risolvibile, la lacuna è esplicita. Un testo recuperato da un indice obsoleto non può sostituire l’originale. Dopo una rettifica, invalidare solo i risultati dipendenti e riesaminare anche le inferenze collegate.
 
-Lo stesso Manager riparte dallo stato esterno. Vietare che una sua conversazione cumulativa diventi la memoria esclusiva del sistema. Il Manager può proporre la selezione, interpretare la pertinenza e riconoscere lacune. Il nucleo determina quali byte sono stati letti, se la revisione è attuale, se un passo coincide e se una modifica oltrepassa il perimetro. Il Context Engine può quindi ridursi a primitive condivise. Il grado di riduzione dell’intero harness dipende soprattutto da ripresa affidabile, portabilità e integrità documentale.
+Entrambi gli assistenti ripartono dallo stato esterno. Le loro conversazioni sono sostituibili. Il Case Assistant ricostruisce anche perché un’opzione è stata esclusa, quando serve a evitare di riproporla. Lo Skill Assistant distingue una correzione della pratica da un criterio generale proponibile alla Skill Factory. Nessuna promozione senza approvazione. Il nucleo determina quali byte sono stati letti, se la revisione è attuale, se un passo coincide e se una modifica oltrepassa il perimetro. Il Context Engine può quindi ridursi a primitive condivise. Il grado di riduzione dell’intero harness dipende soprattutto da ripresa affidabile, portabilità e integrità documentale.
 
 ### Metodi e donatori da confrontare
 ICM RinDig contratti di fase, gerarchia di pertinenza R33 distinta da profondità OpenViking L0/L1/L2. Selezione deterministica obbligatori, grafo dipendenze, lessicale/semantica, rerank, decision models, scoperta autonoma e sufficiency gate. Catalogo MCP trasversale e proiezioni per ruolo; confrontare lazy tools SDK con MCPMate. No omissioni per budget. Separare memoria conversazionale nativa, osservazioni derivate, checkpoint cognitivo (questioni, acquisizioni ancorate, ipotesi, dissenso, prossimi passi), stato operativo durevole, patrimonio professionale futuro Frame. Originali autorevoli. CodMate, Hermes, Claude Mem e OpenViking donatori selettivi, non archivi concorrenti.
@@ -126,7 +142,7 @@ Stima preliminare per un prototipo sintetico D con due esecutori accessibili e u
 | Lavoro residuo | Giornate | Principale variabile |
 |---|---:|---|
 | Risoluzione pratica, stato corrente e pacchetto portabile | 3–5 | Stabilità di ID e revisioni |
-| Ingresso frontier, scambio bidirezionale e due adattatori | 3–6 | Ripresa ufficiale o ricostruzione esterna |
+| Distribuzione parallela, dialogo con gli assistenti e due adattatori | 3–6 | Ripresa ufficiale o ricostruzione esterna |
 | Protezione di sezioni, riscontri e conflitti | 4–8 | Qualità degli identificativi strutturali |
 | Ripresa, verifica indipendente ed esportazione | 3–6 | Effetti ambigui e disponibilità degli strumenti |
 | Totale indicativo | 13–25 | Esclusi esercizio, tempi di attesa, campagne lunghe, integrazioni PEC/PCT, UI nativa e Frame |
@@ -135,13 +151,19 @@ Ogni funzione già qualificata riduce il corrispondente lavoro. Se occorre costr
 
 Nel quadro B26 del Master, da verificare sugli originali, le due postazioni valgono complessivamente 2.987,28 euro. Escludendo dal solo confronto tecnico l’acceleratore di 3.311,87 euro rimangono 4.732,29 euro di hardware inclusi monitor e UPS. Nessuna variazione al preventivo. Il riuso del nodo disponibile comporta zero acquisti per la prova. Per NAS e acceleratore l’esborso iniziale proposto è zero. Restano da dimensionare backup, energia e manutenzione.
 
-Il riferimento B26 per Workspace equivale a 50,45 euro mensili complessivi su 24 mesi. È un importo progettuale, non un prezzo corrente. Il costo mensile effettivo comprende canoni attivi senza duplicare gli inclusi, copie indipendenti, energia, manutenzione e consumi espressamente autorizzati. Per il nodo sempre attivo ogni watt medio aggiunge circa 0,73 kWh al mese. Per ciascun incarico separare quota assorbita, marginale fatturato e canoni allocati. Non sommare due volte token già inclusi nell’ingresso. Contare scrittura e lettura della cache secondo il canale, output, correzioni, controlli, riprese e Manager. Le simulazioni M57 non sono aggregabili.
+Il riferimento B26 per Workspace equivale a 50,45 euro mensili complessivi su 24 mesi. È un importo progettuale, non un prezzo corrente. Il costo mensile effettivo comprende canoni attivi senza duplicare gli inclusi, copie indipendenti, energia, manutenzione e consumi espressamente autorizzati. Per il nodo sempre attivo ogni watt medio aggiunge circa 0,73 kWh al mese. Per ciascun incarico separare quota assorbita, marginale fatturato e canoni allocati. Non sommare due volte token già inclusi nell’ingresso. Contare scrittura e lettura della cache secondo il canale, output, correzioni, controlli, riprese e consumi di ciascun assistente, inclusa la preparazione non utilizzata. Le simulazioni M57 non sono aggregabili.
 
 ### G0 e programma di decisione
 
 Per ogni combinazione di servizio, piano, modello e canale accertare in successione accesso ufficiale, titolo contrattuale, DPA e trattamento applicabile, identificazione del modello, incarico sintetico, quota osservata, addebito, ripresa ed esportazione. Se manca una misura, indicarla come ignota. Una prova su account personale con dati sintetici non abilita l’uso professionale. Nessuna spesa implicita.
 
-Il prototipo M61 verifica l’intero tragitto da una richiesta naturale a una ripresa con altro esecutore. M62 verifica che un organico mantenga ruoli distinti e accesso indipendente. M63 misura la continuità a 100, 200 e 500 iterazioni sullo stesso elaborato. M64 isola l’apporto di ciascun donatore. Il confronto breve A–F sulla selezione delle fonti non sostituisce le serie lunghe. Le varianti senza Manager sono controlli sperimentali. Gli incarichi non possono perdere un’istruzione vincolante o modificare una parte approvata al cambio di fornitore. A qualità equivalente decidono lavoro manuale residuo, costo, quota, latenza e manutenzione.
+Il prototipo M61 verifica l’intero tragitto da una richiesta naturale a una ripresa con altro esecutore. M62 verifica che un organico mantenga ruoli distinti e accesso indipendente. M63 misura la continuità a 100, 200 e 500 iterazioni sullo stesso elaborato. M64 isola l’apporto di ciascun donatore. Il confronto breve A–F sulla selezione delle fonti non sostituisce le serie lunghe. Il Context Manager unitario e le varianti con assistenza assente o parziale sono controlli sperimentali. Gli incarichi non possono perdere un’istruzione vincolante o modificare una parte approvata al cambio di fornitore. A qualità equivalente decidono lavoro manuale residuo, costo, quota, latenza e manutenzione.
+
+### Qualificazione distinta dei tre profili
+
+Selezionare per ruolo sulla medesima pratica. Per il Case Assistant prevalgono ricostruzione documentale e temporale, fedeltà dei passi e capacità di anticipare omissioni. Per lo Skill Assistant contano pertinenza della scelta, compatibilità, tempestività e assenza di istruzioni superflue. Per l’esecutore contano qualità del ragionamento, tenuta dell’argomentazione e fedeltà alle istruzioni. Partire da modelli frontier di riferimento e verificare separatamente se un modello più leggero possa sostenere la funzione strumentale senza regressioni. Nessuna scelta automatica per costo. Tre funzioni distinte possono impiegare lo stesso modello con sessioni separate.
+
+Misurare anche il tempo effettivo fino alla risposta utilizzabile, distinguendolo dalla somma dei tempi dei tre attori che lavorano in parallelo. Confrontare, a parità di compito e di stato portabile, assistenza unitaria, sola assistenza informativa, sola assistenza strumentale e coppia completa. Verificare che un cambio dell’esecutore lasci intatta la memoria della pratica e comporti la sola rivalutazione degli strumenti dipendenti dal destinatario.
 
 Restano al committente la promozione di regole generali, l’uso di dati professionali su un nuovo canale, gli acquisti, le spese ricorrenti ulteriori e le eventuali modifiche del perimetro finanziato. Nessun nuovo acquisto è necessario per decidere fra le prime ipotesi.
 
