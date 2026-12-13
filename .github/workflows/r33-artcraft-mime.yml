@@ -1,0 +1,246 @@
+name: R33 ArtCraft MIME qualification
+on:
+  push:
+    branches: [r33/t17-harness-discovery]
+    paths: ['.github/workflows/r33-artcraft-mime.yml']
+permissions: {}
+jobs:
+  mime:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - name: Compile synthetic probe
+        run: |
+          cd "$RUNNER_TEMP"
+          rustup toolchain install 1.95.0 --profile minimal
+          mkdir -p mime-probe/tests
+          cd mime-probe
+          cat > Cargo.toml <<'EOF'
+          [package]
+          name = "r33-mime-probe"
+          version = "0.1.0"
+          edition = "2024"
+
+          [dependencies]
+          craft-mime = { git = "https://github.com/storytold/craft-libs", rev = "32764922248316a8888aa68721cda80c368d505b", default-features = false }
+          EOF
+          cat > tests/message.rs <<'EOF'
+          use craft_mime::{Limits, parse};
+
+          const MESSAGE: &[u8] = concat!(
+              "Content-Type: multipart/mixed; boundary=r33\r\n\r\n",
+              "--r33\r\nContent-Type: text/plain\r\n\r\nR33\r\n",
+              "--r33\r\nContent-Type: application/octet-stream\r\n",
+              "Content-Transfer-Encoding: base64\r\n\r\nAQID\r\n",
+              "--r33--\r\n",
+          ).as_bytes();
+
+          #[test]
+          fn separates_body_and_decodes_attachment() {
+              let message = parse(MESSAGE, &Limits::DEFAULT);
+              assert!(!message.truncated);
+              let parts = message.root.parts();
+              assert_eq!(parts.len(), 2);
+              assert_eq!(parts[0].text(), "R33");
+              assert_eq!(parts[1].media_type(), "application/octet-stream");
+              assert_eq!(parts[1].data(), &[1, 2, 3]);
+          }
+
+          #[test]
+          fn reports_part_limit() {
+              let limits = Limits { max_parts: 1, ..Limits::DEFAULT };
+              assert!(parse(MESSAGE, &limits).truncated);
+          }
+
+          use craft_mime::Message;
+
+          #[derive(Debug, PartialEq, Eq)]
+          struct TruncatedMessage;
+
+          fn parse_complete(bytes: &[u8], limits: &Limits) -> Result<Message, TruncatedMessage> {
+              let message = parse(bytes, limits);
+              if message.truncated {
+                  return Err(TruncatedMessage);
+              }
+              Ok(message)
+          }
+
+          #[test]
+          fn adapter_returns_complete_message() {
+              let message = parse_complete(MESSAGE, &Limits::DEFAULT).unwrap();
+              assert_eq!(message.root.parts().len(), 2);
+          }
+
+          #[test]
+          fn adapter_rejects_truncation_at_input_and_part_limits() {
+              for limits in [
+                  Limits { max_parts: 1, ..Limits::DEFAULT },
+                  Limits { max_input: MESSAGE.len() - 1, ..Limits::DEFAULT },
+              ] {
+                  assert_eq!(parse_complete(MESSAGE, &limits), Err(TruncatedMessage));
+              }
+          }
+
+          #[test]
+          fn preserves_signed_envelope_and_nested_attachment() {
+              let envelope = concat!(
+                  "Content-Type: multipart/signed; boundary=outer; protocol=\"application/pkcs7-signature\"\r\n\r\n",
+                  "--outer\r\nContent-Type: multipart/mixed; boundary=inner\r\n\r\n",
+                  "--inner\r\nContent-Type: text/plain\r\n\r\nR33\r\n",
+                  "--inner\r\nContent-Type: application/octet-stream\r\n\r\nexample\r\n",
+                  "--inner--\r\n",
+                  "--outer\r\nContent-Type: application/pkcs7-signature\r\n",
+                  "Content-Transfer-Encoding: base64\r\n\r\nAA==\r\n",
+                  "--outer--\r\n",
+              );
+              let message = parse_complete(envelope.as_bytes(), &Limits::DEFAULT).unwrap();
+              assert_eq!(message.root.media_type(), "multipart/signed");
+              let signed_parts = message.root.parts();
+              assert_eq!(signed_parts.len(), 2);
+              let payload = signed_parts[0].parts();
+              assert_eq!(payload.len(), 2);
+              assert_eq!(payload[1].media_type(), "application/octet-stream");
+              assert_eq!(payload[1].data(), b"example");
+              assert_eq!(signed_parts[1].media_type(), "application/pkcs7-signature");
+              assert_eq!(signed_parts[1].data(), &[0]);
+          }
+
+          #[test]
+          fn preserves_original_signed_part_octets() {
+              let signed = b"Content-Type: text/plain\r\nX-Example: exact\r\n\r\n\xff\r\n";
+              let body = [
+                  b"--outer\r\n".as_slice(),
+                  signed,
+                  b"\r\n--outer\r\nContent-Type: application/pkcs7-signature\r\n\r\nAA==\r\n--outer--\r\n",
+              ].concat();
+              let parts = craft_mime::split_multipart(&body, "outer", 3);
+              assert_eq!(parts.len(), 2);
+              assert_eq!(parts[0], signed);
+          }
+          EOF
+          cat > Cargo.lock <<'EOF'
+          # This file is automatically @generated by Cargo.
+          # It is not intended for manual editing.
+          version = 4
+          
+          [[package]]
+          name = "autocfg"
+          version = "1.5.1"
+          source = "registry+https://github.com/rust-lang/crates.io-index"
+          checksum = "f2032f911046de80f0a198e0901378627c33f59ea0ac00e363d481118bd70a53"
+          
+          [[package]]
+          name = "cfg-if"
+          version = "1.0.5"
+          source = "registry+https://github.com/rust-lang/crates.io-index"
+          checksum = "4e7648175b45a9a48536d676f68d918270699102aa8dab5496df06904c914600"
+          
+          [[package]]
+          name = "chrono"
+          version = "0.4.46"
+          source = "registry+https://github.com/rust-lang/crates.io-index"
+          checksum = "5431821880927e54cba8ee9780c01a498b96e7ae3e8fc9916bdd85c073c1e8cb"
+          dependencies = [
+           "num-traits",
+          ]
+          
+          [[package]]
+          name = "core_detect"
+          version = "1.0.0"
+          source = "registry+https://github.com/rust-lang/crates.io-index"
+          checksum = "7f8f80099a98041a3d1622845c271458a2d73e688351bf3cb999266764b81d48"
+          
+          [[package]]
+          name = "craft-codepage"
+          version = "0.1.0"
+          source = "git+https://github.com/storytold/craft-libs?rev=32764922248316a8888aa68721cda80c368d505b#32764922248316a8888aa68721cda80c368d505b"
+          
+          [[package]]
+          name = "craft-mime"
+          version = "0.1.0"
+          source = "git+https://github.com/storytold/craft-libs?rev=32764922248316a8888aa68721cda80c368d505b#32764922248316a8888aa68721cda80c368d505b"
+          dependencies = [
+           "chrono",
+           "craft-codepage",
+           "encoding_rs",
+          ]
+          
+          [[package]]
+          name = "encoding_rs"
+          version = "0.8.44"
+          source = "registry+https://github.com/rust-lang/crates.io-index"
+          checksum = "89253175e704ab869b04f9db224d38630e0211a53841a79181deae0889e169f5"
+          dependencies = [
+           "cfg-if",
+           "core_detect",
+           "multiversion_no_op",
+           "rustversion",
+           "scopeguard",
+           "simdutf8",
+          ]
+          
+          [[package]]
+          name = "multiversion_no_op"
+          version = "1.0.0"
+          source = "registry+https://github.com/rust-lang/crates.io-index"
+          checksum = "743fb55ba31b18fb1ecef6bdc9aa2743314978ac084044301a7eee33fb99a20d"
+          
+          [[package]]
+          name = "num-traits"
+          version = "0.2.19"
+          source = "registry+https://github.com/rust-lang/crates.io-index"
+          checksum = "071dfc062690e90b734c0b2273ce72ad0ffa95f0c74596bc250dcfd960262841"
+          dependencies = [
+           "autocfg",
+          ]
+          
+          [[package]]
+          name = "r33-mime-probe"
+          version = "0.1.0"
+          dependencies = [
+           "craft-mime",
+          ]
+          
+          [[package]]
+          name = "rustversion"
+          version = "1.0.23"
+          source = "registry+https://github.com/rust-lang/crates.io-index"
+          checksum = "cf54715a573b99ac80df0bc206da022bcd442c974952c7b9720069370852e21f"
+          
+          [[package]]
+          name = "scopeguard"
+          version = "1.2.0"
+          source = "registry+https://github.com/rust-lang/crates.io-index"
+          checksum = "94143f37725109f92c262ed2cf5e59bce7498c01bcc1502d7b9afe439a4e9f49"
+          
+          [[package]]
+          name = "simdutf8"
+          version = "0.1.5"
+          source = "registry+https://github.com/rust-lang/crates.io-index"
+          checksum = "e3a9fe34e3e7a50316060351f37187a3f546bce95496156754b601a5fa71b76e"
+          EOF
+          cargo +1.95.0 fetch --locked
+          cargo +1.95.0 tree --locked --offline
+          cargo +1.95.0 metadata --locked --offline --format-version 1 --filter-platform x86_64-unknown-linux-gnu > metadata.json
+          python3 - <<'PY'
+          import hashlib
+          import json
+          from pathlib import Path
+
+          metadata = json.loads(Path('metadata.json').read_text())
+          resolved_ids = {node['id'] for node in metadata['resolve']['nodes']}
+          for package in sorted(metadata['packages'], key=lambda item: (item['name'], item['version'])):
+              if package['id'] not in resolved_ids or package['source'] is None:
+                  continue
+              print(package['name'], package['version'], package['license'] or package['license_file'] or 'UNDECLARED', package['source'], sep=' | ')
+              root = Path(package['manifest_path']).parent
+              candidates = list(root.iterdir())
+              if package['source'].startswith('git+') and root.parent.name == 'crates':
+                  candidates.extend(root.parent.parent.iterdir())
+              notices = sorted(path for path in candidates if path.is_file() and path.name.upper().startswith(('LICENSE', 'COPYING', 'NOTICE', 'COPYRIGHT')))
+              for path in notices:
+                  print('  notice:', path.name, hashlib.sha256(path.read_bytes()).hexdigest())
+              if not notices:
+                  print('  notice: manual review')
+          PY
+          cargo +1.95.0 test --locked --offline

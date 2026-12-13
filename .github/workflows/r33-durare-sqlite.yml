@@ -1,0 +1,39 @@
+name: R33 Durare SQLite qualification
+on:
+  push:
+    branches: [r33/t17-harness-discovery]
+    paths: ['.github/workflows/r33-durare-sqlite.yml', 'harness-g0/durare-probe/**']
+permissions:
+  contents: read
+jobs:
+  recover:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          path: r33
+          persist-credentials: false
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          path: donor
+          repository: SamuelXing/durare
+          ref: a8b3af709f1c9921871f986de4328f1ad5bb715f
+          persist-credentials: false
+      - name: Compile SQLite backend and test restart
+        working-directory: donor
+        run: |
+          rustup toolchain install 1.95.0 --profile minimal
+          cp ../r33/harness-g0/durare-probe/Cargo.lock Cargo.lock
+          cargo +1.95.0 tree --locked --no-default-features --features sqlite
+          cargo +1.95.0 test --locked --no-default-features --features sqlite --test sqlite --no-run
+          for test in sqlite_recovers_across_restart sqlite_recovery_replays_checkpointed_step_without_rerunning sqlite_transaction_replays_on_recovery_without_rerunning_body; do
+            output=$(cargo +1.95.0 test --locked --offline --no-default-features --features sqlite --test sqlite "$test" -- --exact)
+            printf '%s\n' "$output"
+            printf '%s\n' "$output" | grep -F '1 passed; 0 failed'
+          done
+          cp ../r33/harness-g0/durare-probe/project_recovery.rs tests/r33_project.rs
+          restart_dir=$(mktemp -d)
+          trap 'rm -rf -- "$restart_dir"' EXIT
+          R33_RESTART_DIR="$restart_dir" cargo +1.95.0 test --locked --no-default-features --features sqlite --test r33_project
+          R33_RESTART_DIR="$restart_dir" R33_REPLAY=1 cargo +1.95.0 test --locked --offline --no-default-features --features sqlite --test r33_project

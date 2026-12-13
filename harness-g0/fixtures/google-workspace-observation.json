@@ -1,0 +1,15 @@
+{
+  "fixture": "google-source-validator",
+  "execution_status": "not_run",
+  "channel": null,
+  "workspace_edition": null,
+  "availability_in_italy": null,
+  "model_visible_label": null,
+  "model_observed_identifier": null,
+  "model_selection_mode": null,
+  "quota_before": null,
+  "quota_after": null,
+  "additional_charge_observation": null,
+  "classification_result": null,
+  "independent_review": null
+}

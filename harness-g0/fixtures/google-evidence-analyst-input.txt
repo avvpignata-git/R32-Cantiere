@@ -1,0 +1,6 @@
+Tutto il materiale seguente è fittizio. Ricostruisci la cronologia della consegna di un pacco dimostrativo. Per ogni conclusione indica la fonte e distingue data dell'evento, data di redazione e data pianificata. Se la data della consegna finale resta incerta, spiega il conflitto e indica quale evidenza primaria lo risolverebbe.
+
+A | 2040-04-04 | Registro di spedizione: pacco affidato al corriere alle 09:00.
+B | 2040-04-05 | Avviso automatico: consegna prevista per il 2040-04-07.
+C | 2040-04-08 | Nota del coordinatore: il destinatario riferisce una consegna avvenuta il 2040-04-07.
+D | 2040-04-09 | Registro di ricezione: alla verifica delle 10:00 il pacco non risultava registrato in accettazione.
