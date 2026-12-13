@@ -1,0 +1,81 @@
+{
+  "practice": "fittizia",
+  "revision": "r1",
+  "id": "pendenza-1",
+  "sourceId": "word-nota",
+  "sources": [
+    {
+      "practice": "fittizia",
+      "revision": "r1",
+      "id": "word-corpo",
+      "position": "Word: corpo",
+      "locus": {
+        "kind": "docx-story",
+        "story": "body",
+        "unit": "utf8-byte",
+        "start": 14,
+        "end": 29
+      },
+      "literal": "Non decorrono quindici giorni dalla comunicazione.",
+      "searchText": "quindici giorni",
+      "instruction": "Non modificare la sezione approvata.",
+      "approvedSection": "Introduzione"
+    },
+    {
+      "practice": "fittizia",
+      "revision": "r1",
+      "id": "word-nota",
+      "position": "Word: nota 1",
+      "locus": {
+        "kind": "docx-story",
+        "story": "footnote:1",
+        "unit": "utf8-byte",
+        "start": 14,
+        "end": 29
+      },
+      "literal": "Non decorrono quindici giorni dalla comunicazione.",
+      "searchText": "quindici giorni",
+      "instruction": "Non modificare la sezione approvata.",
+      "approvedSection": "Introduzione"
+    },
+    {
+      "practice": "fittizia",
+      "revision": "r1",
+      "id": "pdf-1",
+      "position": "PDF: pagina 1",
+      "locus": {
+        "kind": "pdf-page",
+        "page": 1,
+        "unit": "glyph",
+        "start": 14,
+        "end": 29
+      },
+      "literal": "Non decorrono quindici giorni dalla comunicazione.",
+      "searchText": "quindici giorni",
+      "instruction": "Non modificare la sezione approvata.",
+      "approvedSection": "Introduzione"
+    },
+    {
+      "practice": "fittizia",
+      "revision": "r1",
+      "id": "pdf-2",
+      "position": "PDF: pagina 2",
+      "locus": {
+        "kind": "pdf-page",
+        "page": 2,
+        "unit": "glyph",
+        "start": 14,
+        "end": 29
+      },
+      "literal": "Non decorrono quindici giorni dalla comunicazione.",
+      "searchText": "quindici giorni",
+      "instruction": "Non modificare la sezione approvata.",
+      "approvedSection": "Introduzione"
+    }
+  ],
+  "requiredSection": "Introduzione",
+  "requiredInstruction": "Non modificare la sezione approvata.",
+  "requiredNegation": "Non decorrono",
+  "executor": "sim-a",
+  "cursor": "verifica-prove"
+}
