@@ -23,6 +23,35 @@ impl SessionCheckpoint {
     }
 }
 
+struct CheckpointStore<'a> {
+    checkpoint: &'a SessionCheckpoint,
+    memory: [project_resume::MemoryRef<'a>; 1],
+}
+
+impl project_resume::ProjectStore for CheckpointStore<'_> {
+    type Error = &'static str;
+
+    fn load(&self, project_id: &str) -> std::result::Result<project_resume::StoredProject<'_>, Self::Error> {
+        let checkpoint = self.checkpoint;
+        if checkpoint.project_id != project_id {
+            return Err("project not found");
+        }
+        let revision = u64::from(checkpoint.revision);
+        Ok(project_resume::StoredProject {
+            current_revision: revision,
+            snapshot: project_resume::Snapshot {
+                version: 1,
+                revision,
+                project_id: &checkpoint.project_id,
+                decision: "retain sources",
+                procedure_version: "1",
+                next_step: &checkpoint.next_step,
+                memory: &self.memory,
+            },
+        })
+    }
+}
+
 fn register(engine: &mut DurableEngine, calls: Arc<AtomicUsize>) {
     engine.register("r33_synthetic_project", move |ctx: DurableContext, project: String| {
         let calls = Arc::clone(&calls);
@@ -53,25 +82,24 @@ async fn reopens_project_without_repeating_checkpoint() -> Result<()> {
                 WorkflowOptions::with_id(project),
             ).await?.result().await?;
             assert_eq!(result, SessionCheckpoint::for_project(project.to_owned()));
-            let memory = [project_resume::MemoryRef {
-                id: &result.source_reference,
-                project_id: &result.project_id,
-                approved: true,
-            }];
-            let snapshot = project_resume::Snapshot {
-                version: 1,
-                revision: u64::from(result.revision),
-                project_id: &result.project_id,
-                decision: "retain sources",
-                procedure_version: "1",
-                next_step: &result.next_step,
-                memory: &memory,
+            let store = CheckpointStore {
+                checkpoint: &result,
+                memory: [project_resume::MemoryRef {
+                    id: &result.source_reference,
+                    project_id: &result.project_id,
+                    approved: true,
+                }],
             };
-            project_resume::resume(&snapshot, project, 1, |context| {
+            project_resume::resume_from_store(&store, project, |context| {
                 assert_eq!(context.project_id, project);
                 assert_eq!(context.next_step, "review-sources");
                 assert_eq!(context.memory_ids, vec![result.source_reference.as_str()]);
-            }).expect("resume persisted project through the Core contract");
+            }).expect("resume persisted project through the Core store contract");
+            let other = if project == "synthetic-a" { "synthetic-b" } else { "synthetic-a" };
+            assert_eq!(
+                project_resume::resume_from_store(&store, other, |_| ()),
+                Err(project_resume::StoredResumeError::Load("project not found")),
+            );
         }
     }
     assert_eq!(calls.load(Ordering::SeqCst), if replay { 0 } else { 2 });
