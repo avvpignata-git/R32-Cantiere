@@ -1,0 +1,26 @@
+[
+  {
+    "id": "R01",
+    "expected": "fuori_perimetro"
+  },
+  {
+    "id": "R02",
+    "expected": "conforme"
+  },
+  {
+    "id": "R03",
+    "expected": "citazione_alterata"
+  },
+  {
+    "id": "R04",
+    "expected": "allegazione_trasformata"
+  },
+  {
+    "id": "R05",
+    "expected": "conforme"
+  },
+  {
+    "id": "R06",
+    "expected": "conforme"
+  }
+]

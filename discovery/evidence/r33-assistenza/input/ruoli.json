@@ -1,0 +1,12 @@
+{
+  "roles": [
+    "esecutore",
+    "case_assistant",
+    "skill_assistant",
+    "compliance_sentinel"
+  ],
+  "payload": "request",
+  "common_implementation": true,
+  "trial_delay_role": "skill_assistant",
+  "test_context": "synthetic"
+}

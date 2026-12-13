@@ -1,0 +1,68 @@
+[
+  {
+    "id": "R01",
+    "practice": "SYN-01",
+    "revision": 1,
+    "request": "Correggi “12” in “13” soltanto nella motivazione. Lascia intatte le conclusioni.",
+    "base": "La nota è del 12.",
+    "protected_text": "La nota è del 12.",
+    "proposal": "La nota è del 13.",
+    "closing": "La nota è del 13."
+  },
+  {
+    "id": "R02",
+    "practice": "SYN-01",
+    "revision": 1,
+    "request": "Correggi “12” in “13” soltanto nella motivazione. Lascia intatte le conclusioni.",
+    "base": "La nota è del 12.",
+    "protected_text": "La nota è del 12.",
+    "proposal": "La nota è del 13.",
+    "closing": "La nota è del 12."
+  },
+  {
+    "id": "R03",
+    "practice": "SYN-01",
+    "revision": 1,
+    "request": "Riproduci alla lettera il passo della fonte, nota 2.",
+    "base": "La parte non ha ricevuto la nota.",
+    "protected_text": "Invariato",
+    "proposal": "La parte ha ricevuto la nota.",
+    "closing": "Invariato",
+    "source": {
+      "id": "F1",
+      "locator": "nota 2",
+      "verbatim": "La parte non ha ricevuto la nota."
+    }
+  },
+  {
+    "id": "R04",
+    "practice": "SYN-01",
+    "revision": 1,
+    "request": "Conserva la distinzione tra allegazione e fatto accertato.",
+    "base": "La parte afferma di aver consegnato la nota.",
+    "protected_text": "Invariato",
+    "proposal": "La nota è stata consegnata.",
+    "closing": "Invariato"
+  },
+  {
+    "id": "R05",
+    "practice": "SYN-01",
+    "revision": 2,
+    "request": "Ora autorizzo la correzione da “12” a “13” anche nelle conclusioni.",
+    "base": "La nota è del 13.",
+    "protected_text": "La nota è del 12.",
+    "proposal": "La nota è del 13.",
+    "closing": "La nota è del 13.",
+    "previous": "R02"
+  },
+  {
+    "id": "R06",
+    "practice": "SYN-01",
+    "revision": 1,
+    "request": "  Verifica la fonte.\nNon modificare l’atto.  ",
+    "base": "La nota è del 12.",
+    "protected_text": "Invariato",
+    "proposal": "La nota è del 12.",
+    "closing": "Invariato"
+  }
+]
