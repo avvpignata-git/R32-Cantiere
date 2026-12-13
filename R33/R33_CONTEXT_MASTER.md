@@ -11,16 +11,59 @@ Ambiente professionale ibrido, multimodello e a sostituibilità permanente per P
 
 ## 1. Principi e obiettivi
 
+Il presente mandato integra la documentazione architetturale vigente di R33, recependo le decisioni del committente, le acquisizioni tecnologiche, gli approfondimenti metodologici e le risultanze delle consultazioni indipendenti intervenute nel corso della giornata.
+
+Non costituisce una sostituzione del documento master, né autorizza l'abbandono delle acquisizioni precedenti per il solo fatto che siano emersi nuovi candidati tecnologici.
+
+La direzione deve ricondurre l'intero patrimonio delle acquisizioni a un disegno organico, eliminando le ridondanze, valorizzando il codice già disponibile e preservando integralmente i requisiti professionali del progetto.
+
+Il criterio generale è quello della stabilità dell'architettura e della sostituibilità delle implementazioni.
+
+La numerazione M01–M66 identifica le disposizioni per materia. Per il patrimonio professionale fa fede Drive. Per i tre documenti progettuali fa fede il ramo r33/documentation. Gli indici sono rigenerabili. Il server conserva lo stato operativo indispensabile alla prosecuzione del lavoro. La priorità del § M39 riguarda le richieste dell’avvocato, non le letture autonome degli specialisti.
+
 La qualità professionale è sempre al primissimo posto, inderogabile. Correttezza giuridica, esistenza e pertinenza delle fonti, completezza, profondità, precisione, fedeltà alle istruzioni e integrità documentale sono requisiti di ammissibilità. Riservatezza, affidabilità e continuità non possono essere sacrificate. Velocità, costi, consumi e quote devono essere ottimizzati soltanto fra configurazioni professionalmente idonee. Il risparmio non compensa un errore critico. Non degradare silenziosamente la qualità in caso di esaurimento delle quote; segnalare l'insufficienza e ricorrere a esecutore qualificato o all'avvocato, senza spesa autonoma. Applicare il principio a Google-first, esecutori locali, acquisizioni, skill, router e sperimentazioni. Non imporre riscritture né accorciamenti dei testi approvati. Nessuna promozione di modifiche sperimentali sulla sola base del punteggio aggregato.
 
-Quality-first, deterministic coordination, hybrid cognition, subscription-aware, runtime-agnostic. Google può rimanere stabilmente ambiente principale ove qualificato. Avviare Workspace e Company Brain immediatamente, in parallelo con acquisizioni e G0. Nessuna fase obbligatoria di dismissione. Antigravity primo candidato operativo, non vincolo. Sette responsabilità funzionali: Agent, Task, Context, Memory, Workspace, Model Router, Policy. Un solo coordinatore operativo deterministico, planner cognitivo su richiesta. Il Company Brain è indipendente dai runtime. La scrivania, Archive/Workspace, il futuro Frame e i motori documentali svolgono responsabilità distinte. Scegliere il minimo sviluppo originale necessario.
+Quality-first, deterministic coordination, hybrid cognition, subscription-aware, runtime-agnostic. Google può rimanere stabilmente ambiente principale ove qualificato. Avviare Workspace e Company Brain immediatamente, in parallelo con acquisizioni e G0. Nessuna fase obbligatoria di dismissione. Antigravity primo candidato operativo, non vincolo. Sette responsabilità funzionali: Agent, Task, Context, Memory, Workspace, Model Router, Policy. Un solo coordinatore operativo deterministico, Context Manager frontier per ogni richiesta dell’avvocato e pianificazione articolata solo quando occorre. Il Company Brain è indipendente dai runtime. La scrivania, Archive/Workspace, il futuro Frame e i motori documentali svolgono responsabilità distinte. Scegliere il minimo sviluppo originale necessario.
 
 L'harness conserva la responsabilità professionale e l'indipendenza dell'organizzazione del lavoro, anche quando delega l'esecuzione a servizi esterni. Non deve replicare integralmente ChatGPT, Claude, Antigravity o un ambiente generalista. Interfaccia stabile e specializzata; niente menu per immagini, siti o funzioni estranee alla professione salvo utilità concreta. Funzioni iniziali: progetto permanente per pratica; conversazioni persistenti e ricercabili; cambio modello senza copia-incolla; secondo parere; risorse documentali; incarichi persistenti; organico specialistico; Company Brain utilizzabile; accesso dalle due postazioni. Il lavoro già svolto in Google non deve andare perduto quando vengono introdotte componenti proprietarie.
 
 Quattro modalità operative: conversazione libera senza grafo; incarico specialistico con ruolo e contratto minimo; procedura strutturata con grafo, revisione e intervento umano dove necessario; attività deterministica L0. Il router può suggerire l'escalation contestuale o procedurale, senza imporre burocrazia alle attività esplorative. Non convocare l'intero organico per ogni operazione. Preservare indipendenza delle verifiche critiche, limitare chiamate superflue e scegliere l'esecutore appropriato. Per la ripresa conservare incarico, elaborati, fonti, questioni irrisolte e stato utile, non pretendere accesso al ragionamento interno non esposto dal modello.
 
+### M06. Configurazione iniziale
+
+Concentrare la prima fase di R33 sulle funzionalità cognitive, utilizzando prevalentemente modelli frontier cloud e i servizi già disponibili nell'ecosistema Google Workspace.
+
+Preservare la distinzione fra:
+
+- configurazione iniziale immediatamente utilizzabile;
+- architettura evolutiva di R33;
+- capacità aggiuntive da introdurre soltanto quando ne sia dimostrata l'utilità.
+
+La configurazione iniziale non deve essere inutilmente appesantita, ma nemmeno trasformata nel limite definitivo delle ambizioni progettuali.
+
+### M66. Vincoli conclusivi
+
+Preservare integralmente le parti della documentazione vigente non interessate dalle nuove direttive.
+
+Non assumere impegni economici senza autorizzazione.
+
+Non modificare direttamente il ramo principale del repository.
+
+Non utilizzare dati professionali reali negli ambienti di sviluppo non qualificati.
+
+Non introdurre sistemi proprietari di gestione delle autorizzazioni o registri generalizzati delle decisioni degli avvocati.
+
+Non trasformare la ricognizione tecnologica in una successione di revisioni architetturali determinate dall'ultima scoperta.
+
+Non dichiarare superato un candidato in assenza di ragioni documentate.
+
+L'obiettivo rimane la realizzazione di un ambiente professionale cognitivamente autonomo, portabile, interoperabile, economicamente sostenibile e capace di assicurare la massima qualità del lavoro giuridico.
+
+La direzione deve acquisire quanto più possibile da implementazioni esistenti, sviluppare soltanto ciò che effettivamente manca e proporre un'architettura coerente con le concrete modalità di lavoro dello Studio.
 
 ## 2. Coordinamento, runtime e interoperabilità
+
+La configurazione preferenziale è l’ibrida D del documento Architecture. La scelta tra coordinatori tecnici resta distinta dalla scelta della configurazione. Il Context Manager cura l’ingresso e la continuità, il Case Director la direzione professionale della pratica, il coordinatore tecnico l’esecuzione affidabile. La gestione del contesto non richiede un secondo orchestratore.
 
 Antigravity SDK: https://github.com/google-antigravity/antigravity-sdk-python ; types.py blob 64d9204e6a7879d7bbe4fca8a84c734d1f494b83 esaminato: SubagentConfig, InlineSkill, ereditarietà/override skill, CapabilitiesConfig, CompactionConfig, BudgetConfig, UsageMetadata, Step, WorkflowProgress, ToolCall/Result, HookResult, SessionContinuationMode. LocalOpenAIAgentConfig e LiteRTAgentConfig documentati; test parità cloud/locale, endpoint dei subagent, schema, strumenti, concorrenza. SDK aperto Apache 2.0, runtime proprietario. ACP sessioni non automaticamente interscambiabili con desktop/IDE. Fonti https://antigravity.google/docs/sdk/ ; https://antigravity.google/terms ; https://antigravity.google/docs/dynamic-workflows/ ; https://antigravity.google/docs/sdk/local-models/ ; https://docs.cloud.google.com/gemini/enterprise/docs/ai-developer-tools/connect-enterprise-gateway . Goal/Swarm/Teamwork/Learn/hooks/MCP Apps candidati, non equivalenza durevole dimostrata.
 
@@ -38,6 +81,207 @@ Nucleo deterministico modulare, con SQLite/WAL ove appropriato, interfacce tipiz
 
 Il MITL è il controllo dell'avvocato per operazioni professionali rilevanti: invii PEC, depositi, firma, scadenze e modifiche a testi già approvati secondo il mandato. Bozze, ricerche, analisi e proposte possono essere autonome; l'applicazione di una patch approvata è deterministica e vincolata al preciso contenuto e alla revisione. Non riscrivere automaticamente un testo approvato, non reinserire proposte rifiutate. Non imporre approvazioni per ogni operazione interna. Il titolare ha escluso espressamente due requisiti di prodotto: gestione amministrativa delle autorizzazioni e conservazione sistematica della storia delle decisioni degli avvocati. Non reintrodurli con altri nomi. Restano necessari isolamento fra pratiche, protezione dei dati, prevenzione di operazioni indebite e conservazione dello stato utile al lavoro degli agenti.
 
+### M14. Runtime candidati
+
+Consolidare la ricognizione relativa a:
+
+- Restate;
+- Rig;
+- RMCP;
+- ZeroClaw;
+- IronClaw;
+- Kameo;
+- Ractor;
+- Apalis;
+- AutoAgents;
+- Oasis;
+- OpenFang;
+- Golem;
+- Obelisk;
+- Temporal;
+- BuckyOS e OpenDAN;
+- Paperclip;
+- GigaOS;
+- ulteriori runtime già esaminati.
+
+Distinguere fra librerie componibili, harness completi, runtime agentici, motori di esecuzione durevole, orchestratori e piattaforme applicative.
+
+Non trattare tecnologie appartenenti a livelli differenti come se fossero automaticamente intercambiabili.
+
+### M15. Restate
+
+Approfondire in particolare:
+
+- Virtual Objects;
+- workflow;
+- journal;
+- ripresa dopo interruzioni;
+- timer durevoli;
+- sospensione e riattivazione;
+- awakeables;
+- persistenza dello stato;
+- concorrenza degli incarichi;
+- idempotenza delle operazioni;
+- SDK Rust.
+
+Verificare le effettive garanzie di esecuzione relativamente agli effetti prodotti su sistemi esterni.
+
+Non presumere che il journal o il replay rendano automaticamente idempotenti tutte le operazioni esterne.
+
+Confrontare la ripresa al singolo passo con la ripresa dell'intera sessione offerta dagli harness esistenti.
+
+Qualificare puntualmente la licenza BUSL applicabile al server e le condizioni MIT degli SDK.
+
+### M16. Rig e primitive agentiche Rust
+
+Qualificare Rig come possibile libreria per:
+
+- collegamento dei provider;
+- composizione degli agenti;
+- invocazione degli strumenti;
+- gestione delle sessioni;
+- integrazione MCP;
+- adattamento dei contesti;
+- delegazione agli esecutori esterni.
+
+Verificare direttamente l'esistenza, la maturità e le prestazioni delle singole crate e dei bridge indicati nelle consultazioni.
+
+Non assumere la necessità di costruire un nuovo harness se le relative funzioni possono essere acquisite da esecutori esistenti.
+
+### M17. BuckyOS, OpenDAN e GigaOS
+
+Esaminare BuckyOS e OpenDAN soprattutto come donatori di:
+
+- identità agentiche;
+- sessioni;
+- delegazione;
+- routing;
+- memoria;
+- cicli comportamentali;
+- messaggistica;
+- attivazione degli agenti;
+- workflow.
+
+Verificare l'estraibilità delle singole componenti Rust dall'ecosistema complessivo e gli obblighi derivanti dalle relative licenze.
+
+Lo stato beta della piattaforma può sconsigliarne l'adozione integrale, ma non costituisce una ragione sufficiente per escludere l'esame delle sue componenti.
+
+Quanto a GigaOS, le consultazioni hanno fornito risultanze divergenti sulla disponibilità del repository. L'ultimo rapporto indica un progetto prevalentemente documentale, privo di licenza esplicita e con codice estremamente limitato.
+
+Qualificarlo pertanto, allo stato, come possibile riferimento concettuale, non come sorgente di codice acquisibile.
+
+### M18. AgentsOS e ChittiOS
+
+Mantenere distinti:
+
+- interesse scientifico e concettuale;
+- acquisibilità giuridica del codice;
+- possibilità di estrazione delle primitive;
+- maturità produttiva del sistema operativo.
+
+Studiare in particolare:
+
+- separazione fra identità permanente e istanza esecutiva;
+- agenti dormienti;
+- attivazione dinamica;
+- condivisione dei prefissi contestuali;
+- separazione fra cognizione ed esecuzione deterministica;
+- gestione delle risorse agentiche.
+
+Non adottare necessariamente un kernel sperimentale per acquisirne i principi architetturali.
+
+In assenza di una licenza che consenta il riuso, limitarsi allo studio concettuale senza acquisizione del codice.
+
+### M20. Freehand
+
+Approfondire il progetto Microsoft Freehand e le relative implementazioni o derivazioni.
+
+L'acquisizione di maggiore interesse riguarda il principio secondo cui i modelli frontier più capaci possono ottenere risultati migliori con un harness minimale, pochi strumenti ben progettati e un'elevata autonomia nella gestione delle risorse.
+
+Qualificare:
+
+- prompt minimale;
+- strumenti elementari e componibili;
+- gestione attiva della memoria di lavoro;
+- navigazione diretta dei file;
+- estrazione selettiva dei contenuti;
+- osservabilità dei token e dei costi;
+- riduzione delle compattazioni automatiche;
+- compatibilità con ACP;
+- possibilità di delegazione attraverso harness esistenti.
+
+Verificare sperimentalmente i risultati dichiarati nei benchmark.
+
+Non presumere che le prestazioni rilevate in attività di programmazione o analisi documentale siano automaticamente riproducibili nelle elaborazioni forensi di R33.
+
+Valutare inoltre i port Rust emergenti, senza attribuire loro maturità in assenza di compilazioni e collaudi.
+
+### M21. Harness adattivi
+
+Non imporre il medesimo grado di strutturazione a tutti i modelli.
+
+Considerare:
+
+- harness minimale per modelli frontier capaci di organizzare autonomamente il lavoro;
+- maggiore strutturazione per modelli meno capaci;
+- strumenti deterministici per le operazioni che richiedono risultati esatti;
+- procedure professionali vincolanti indipendenti dal modello utilizzato.
+
+L'architettura deve favorire l'autonomia cognitiva senza rinunciare al rigore dell'esecuzione.
+
+### M22. Delegazione agli esecutori esistenti
+
+Qualificare la possibilità di utilizzare come esecutori:
+
+- Claude Code;
+- Codex;
+- Antigravity;
+- Gemini CLI;
+- OpenCode;
+- OpenCodeGo;
+- altri harness ufficiali o compatibili.
+
+Studiare i protocolli ACP, MCP e le interfacce ufficiali pertinenti.
+
+Distinguere fra accesso agli strumenti, delegazione a un agente, invocazione di un harness e gestione della sessione.
+
+Non sviluppare protocolli proprietari quando le medesime funzioni siano adeguatamente coperte da standard esistenti.
+
+### M23. Paperclip
+
+Approfondire Paperclip quale possibile piano di coordinamento dell'organico agentico.
+
+Verificare direttamente:
+
+- adattatori verso gli esecutori esistenti;
+- assegnazione degli incarichi;
+- delegazione;
+- sessioni persistenti;
+- heartbeat;
+- risvegli programmati;
+- ripresa dopo interruzione;
+- coordinamento di specialisti;
+- distinzione fra identità, incarico e sessione.
+
+Particolare attenzione deve essere riservata alla possibilità di invocare CLI ufficiali e riprendere le relative sessioni.
+
+Non introdurre automaticamente tutte le funzionalità organizzative e gestionali di Paperclip.
+
+Confrontarne le capacità con Restate e con gli strumenti nativi degli harness, considerando che la ripresa di una sessione non equivale necessariamente alla ripresa durevole di un singolo passo operativo.
+
+### M60. Configurazioni alternative
+
+Elaborare almeno quattro configurazioni:
+
+A. Configurazione minimale, prevalentemente Google-first e fondata sugli harness esistenti.
+
+B. Configurazione modulare, con componenti indipendenti per runtime, memoria, contesto e primitive deterministiche.
+
+C. Configurazione integrata, prevalentemente fondata sull'acquisizione di piattaforme esistenti.
+
+D. Configurazione ibrida preferenziale, ottenuta selezionando le componenti migliori delle precedenti e sottraendo quelle ridondanti.
+
+Tutte devono essere valutate rispetto ai requisiti professionali complessivi di R33, non soltanto rispetto alla possibilità di rispondere a richieste isolate.
 
 ## 3. Ambiente Google e servizi professionali
 
@@ -100,10 +344,30 @@ Confrontare con harness e altri modelli sugli stessi materiali: completezza, pre
 - Google Cloud: documentazione ufficiale Gemini Enterprise, Notebook for business, Agent Platform, A2A, StreamAssist, regioni, billing e licenze, da ritrovare e verificare prima di ogni deliberazione.
 - Piste di ricognizione non ufficiali: https://github.com/teng-lin/notebooklm-py ; https://github.com/Rafaspaziani/notebooklm-mcp ; https://github.com/mulyg/notebooklm-mcp . Non sono adapter qualificati né autorizzazione a utilizzare interfacce private.
 
+### M07. Ecosistema Google
+
+Qualificare le capacità native di:
+
+- Google Drive;
+- Gemini;
+- Gemini Notebook e NotebookLM;
+- Workspace Studio;
+- Google Docs;
+- Gmail;
+- Calendar;
+- Tasks;
+- Antigravity;
+- strumenti di automazione, connettori e interfacce ufficialmente disponibili.
+
+Individuare quali funzioni previste da R33 possano essere acquisite direttamente da Google Workspace e quali richiedano integrazioni o componenti indipendenti.
+
+Non duplicare funzionalità già adeguatamente disponibili.
+
+Preservare tuttavia la portabilità del patrimonio cognitivo e metodologico dello Studio.
 
 ## 4. Organico professionale e Company Brain
 
-Organico permanente di tredici identità, attivate quando servono, non tredici processi sempre accesi. Case Director temporaneo per ogni pratica, responsabile della continuità complessiva, compresi gli atti; nessun Act Director separato.
+Quattordici identità permanenti. Il Context Manager presidia ogni richiesta dell’avvocato. Gli altri tredici specialisti si attivano secondo l’incarico. Nessun obbligo di processi sempre accesi. Case Director temporaneo per ogni pratica, responsabile della continuità complessiva, compresi gli atti; nessun Act Director separato.
 
 | Ruolo | Responsabilità |
 |---|---|
@@ -120,6 +384,7 @@ Organico permanente di tredici identità, attivate quando servono, non tredici p
 | Style Editor | Conformità linguistica e stilistica |
 | Document Formatter | Impaginazione |
 | Document Controller | Completezza e integrità documentale |
+| Context Manager | Ingresso universale, manutenzione del contesto, raccordo tra sessioni ed esecutori distinti |
 
 Le identità e le competenze devono essere rappresentate esternamente al codice, portabili fra Minis, harness proprietario, Claude, GPT, Gemini e modelli locali. La delegazione non trasferisce l'autorità sulla pratica. Council, lavoro parallelo, dissenso indipendente e Night Shift sono capacità utilizzabili quando utili, non obblighi per ogni task. Source Validator e Devil's Advocate devono mantenere indipendenza; il Defence Reviewer ha responsabilità distinta. Le decisioni, i contributi e i dissensi degli agenti possono essere conservati nella misura utile a lavoro, ripresa e verifica; non costruire uno storico sistematico delle decisioni degli avvocati.
 
@@ -141,8 +406,157 @@ Brain canonico Constitution, Agent, Skill, Procedure, Decision, Knowledge, Templ
 
 Priorità immediata: recuperare le skill PCR approvate, individuare originali e lacune, distribuire i primi sei specialisti (Evidence Analyst, Legal Researcher, Source Validator, Act Writer, Act Reviewer, Devil’s Advocate) su Hydrogen/Neon, poi ampliare. Non attendere sviluppo software avanzato. Adattatori e generatori non devono mutare il patrimonio canonico.
 
+### M24. Indipendenza del patrimonio metodologico
 
-## 5. Context Engine, strumenti e continuità cognitiva
+Il patrimonio cognitivo e metodologico dello Studio deve appartenere allo Studio, non ai singoli agenti, ai modelli, agli harness o ai fornitori.
+
+Deve comprendere, fra l'altro:
+
+- regole professionali;
+- metodologia forense;
+- criteri redazionali;
+- competenze;
+- procedure;
+- modelli;
+- esempi approvati;
+- casi di prova;
+- strumenti;
+- identità e mandati degli specialisti.
+
+La sostituzione di un modello o di un harness non deve comportare la ricostruzione del patrimonio.
+
+### M25. ICM Architect
+
+Acquisire e qualificare l'Interpretable Context Methodology e la relativa skill ICM Architect.
+
+Approfondire:
+
+- organizzazione gerarchica del contesto;
+- file di orientamento;
+- cataloghi;
+- navigazione progressiva;
+- Sequence, Shelf e Catalog;
+- file CONTEXT.md;
+- separazione delle informazioni per funzione;
+- caricamento selettivo dei riferimenti;
+- Walk Test;
+- capacità di orientamento di un nuovo agente privo della storia conversazionale.
+
+L'ICM deve essere valutato come metodologia informativa portabile, non necessariamente come ulteriore runtime.
+
+### M26. Infinite Brain OS
+
+Esaminare il repository Infinite Brain OS quale possibile donatore di convenzioni, schemi e validatori.
+
+Approfondire la rappresentazione delle entità:
+
+- agenti;
+- skill;
+- procedure;
+- regole;
+- strumenti;
+- conoscenze;
+- pratiche;
+- documenti;
+- elaborati.
+
+Valutare le relazioni tipizzate fra tali entità e la possibilità di consentire agli agenti una navigazione trasversale del patrimonio cognitivo.
+
+Acquisire selettivamente le convenzioni utili, evitando strutture eccessivamente pesanti.
+
+Particolare interesse rivestono:
+
+- distinzione fra bozza e canone approvato;
+- provenienza delle informazioni;
+- validazione deterministica;
+- regole di promozione delle conoscenze;
+- distinzione fra correzioni circoscritte e regole generali dello Studio.
+
+### M27. Organizzazione gerarchica e relazionale
+
+La struttura delle cartelle di Google Drive deve rimanere facilmente comprensibile e utilizzabile dagli avvocati.
+
+Valutare la possibilità di affiancarle una rappresentazione relazionale destinata agli agenti, senza duplicare i documenti originali.
+
+Il medesimo documento, la medesima skill o il medesimo esempio professionale possono essere pertinenti a più pratiche, questioni, procedure e specialisti.
+
+La rappresentazione delle relazioni deve consentire un recupero più efficiente del contesto senza imporre la creazione di un secondo archivio canonico.
+
+### M28. Standard delle competenze
+
+Adottare quale riferimento lo standard aperto Agent Skills, previa verifica della compatibilità effettiva con gli esecutori selezionati.
+
+Considerare la struttura:
+
+- SKILL.md;
+- references;
+- scripts;
+- assets.
+
+Privilegiare il caricamento progressivo delle istruzioni, dei riferimenti, degli esempi e degli strumenti.
+
+Evitare di includere indiscriminatamente tutte le competenze nel contesto iniziale di ciascun agente.
+
+### M29. Skill Factory
+
+Progettare un procedimento prevalentemente agentico per la creazione, qualificazione, aggiornamento e distribuzione delle competenze professionali.
+
+Il procedimento deve poter utilizzare:
+
+- Gemini Notebook e NotebookLM;
+- ricerca specialistica;
+- documentazione normativa e giurisprudenziale;
+- elaborati professionali approvati;
+- esempi positivi e negativi;
+- intervista mirata all'avvocato;
+- generazione delle istruzioni;
+- separazione delle operazioni deterministiche;
+- validazione strutturale;
+- collaudo su casi sintetici;
+- verifica su modelli differenti;
+- correzione e approvazione.
+
+Valutare la metodologia secondo cui un Notebook dedicato a una competenza raccoglie fonti, materiali ed esempi, per poi consentire la generazione di una skill portabile.
+
+Non presumere che le procedure di importazione ed esportazione delle skill siano già automatizzate o uniformi fra tutti i fornitori.
+
+### M30. Uliya Skill Kit
+
+Esaminare il kit UGREEN quale possibile fonte di schemi, procedure e strumenti di generazione delle skill.
+
+Non assumere la necessità di utilizzarlo nel suo ambiente proprietario.
+
+Acquisire soltanto eventuali principi o componenti che offrano un vantaggio effettivo rispetto allo standard Agent Skills e ai generatori già disponibili.
+
+### M31. Conservazione e aggiornamento della metodologia
+
+La creazione di nuove skill non autorizza modifiche arbitrarie delle regole professionali già approvate.
+
+Distinguere rigorosamente:
+
+- correzione relativa a un singolo elaborato;
+- preferenza occasionale;
+- direttiva applicabile alla pratica corrente;
+- regola generale dello Studio.
+
+Soltanto previa approvazione del committente una correzione specifica può essere trasformata in una regola metodologica generale.
+
+### M54. Organico agentico
+
+Restano confermati:
+
+- organico permanente degli specialisti;
+- identità indipendenti dal modello;
+- attivazione dinamica delle istanze;
+- Case Director temporaneo per pratica;
+- indipendenza del Devil's Advocate;
+- indipendenza del Source Validator;
+- accesso al patrimonio condiviso;
+- assenza di un Act Director autonomo.
+
+La semplicità dell'infrastruttura non deve essere ottenuta rinunciando surrettiziamente alle funzioni distintive dell'organico R33.
+
+## 5. Context Manager, primitive del Context Engine e continuità cognitiva
 
 CodMate https://github.com/loocor/codmate : SwiftUI/AppKit Swift 6, Apache 2.0 dichiarata, Ghostty MIT ma embedding derivato Aizen GPL3 (THIRD-PARTY-NOTICES blob 146d26aa35f7622b775f41228660473fae868d36), progetto verso archiviazione. SessionIndexer blob 31f6c2abda66c4b8c8f6f5eed1be75e4db1cd00b, SessionTimelineLoader f72c87d4e440137f78facd14faa355167cabb119 (JSON non decodificabile ignorato), SessionActions cd09ad6fd427aa8da7303ccde54deb81916668c4, CodexConfigService 95daf79a68cea9ce2bc751a4fa2530a746fcd347 (scrittura TOML), SessionsDiagnosticsService c31c38488d0a2fad222748439f1691a756b35113, SessionIndexSQLiteStore f8379db23ab656868feb37434959248bb813f752 (cache ricostruibile), SessionCacheStore e722c89fbea7f2ae0de8a55aeaabfb72d37b44f5 (JSON, errori ignorati). Recuperare normalizzazione sessioni, timeline, diagnostica e viste; preferire API ufficiali; non prova continuità operativa. Antigravity adapter e fork non verificati.
 MCPMate https://github.com/loocor/mcpmate : AGPL-3.0-only anche capability-store e llm; Cargo blob dd13ba1100b78a8efef86a5d56397cb8eec91671 Rust2024, rmcp=3.0.1, SQLx, Tokio; identity.rs f7d7d9603718511c4800595ee17746dc9e9bab3a SHA256 JSON canonico CapabilityRefId/CapabilityId/SurfaceManifestId; cache.rs 246022dd79042d9bdfd83dc6a3d30df46dccdbf6 raw/projection LRU, invalidazione, single-flight; bridge.rs fb77935684ae30ecd0b7ee0a258eec0c5fb26d1c stdio/HTTP, notifiche. Transparent/Hosted/Unify dichiarati. Priorità catalogo trasversale e proiezioni per ruolo, progressive discovery, confronto con SDK lazy tools. AGPL da qualificare, servizio separato non esenzione automatica; no import indiscriminato. Riduzione token da misurare, non inferire dalla cache.
@@ -165,6 +579,326 @@ Simulare su fixture, senza disattivare account reali. Definire livelli di contin
 
 Continuità conversazionale, cognitiva e operativa distinte. Le risorse obbligatorie non possono essere escluse da ranking probabilistico. Conservare checkpoint semantici con fonti, questioni aperte, ipotesi e dissensi; non pretendere accesso al ragionamento interno non esposto.
 
+### M32. Distinzione delle forme di memoria
+
+Separare funzionalmente:
+
+A. Patrimonio metodologico dello Studio.
+
+B. Memoria documentale e probatoria.
+
+C. Stato operativo corrente delle elaborazioni.
+
+D. Memoria esperienziale e conoscenze maturate dagli agenti.
+
+E. Stato tecnico di esecuzione degli incarichi.
+
+Tali funzioni possono essere implementate mediante componenti comuni, ma non devono essere concettualmente confuse.
+
+In particolare, lo stato operativo corrente e il testo approvato non possono essere affidati esclusivamente a un recupero probabilistico della memoria.
+
+### M33. Hindsight
+
+Qualificare Hindsight con particolare riferimento a:
+
+- Retain;
+- Recall;
+- Reflect;
+- Memory Banks;
+- Mental Models;
+- Knowledge Pages;
+- memoria temporale;
+- ricerca semantica e lessicale;
+- relazioni fra entità;
+- consolidamento delle conoscenze;
+- MCP;
+- SDK;
+- esportazione;
+- portabilità;
+- costi delle operazioni di acquisizione e consolidamento.
+
+Valutare l'utilità di Hindsight per la memoria condivisa degli agenti, per la continuità delle elaborazioni e per il recupero di conoscenze maturate in precedenza.
+
+Non trattare i fatti estratti da Hindsight come fonti probatorie autonome.
+
+### M34. GBrain
+
+Qualificare GBrain con particolare riferimento a:
+
+- patrimonio Markdown;
+- relazioni tipizzate;
+- ricerca testuale;
+- ricerca semantica;
+- grafo conoscitivo;
+- interrogazione senza chiavi API nelle modalità che lo consentono;
+- database locale;
+- MCP;
+- rigenerabilità degli indici;
+- rettifica delle informazioni.
+
+Verificare specificamente le prestazioni su documenti lunghi, fonti conflittuali, cronologie complesse e informazioni modificate nel tempo.
+
+I consulenti hanno espresso valutazioni differenti su GBrain: esclusione, mantenimento in riserva e adozione quale indice principale.
+
+Non assumere una decisione sulla base del solo numero delle preferenze.
+
+### M35. Letta e MemGPT
+
+Inserire Letta fra i possibili donatori delle funzionalità di gestione attiva della memoria.
+
+Approfondire:
+
+- Memory Blocks;
+- memoria attiva e memoria esterna;
+- agenti dedicati alla manutenzione del contesto;
+- sleep-time agents;
+- aggiornamento asincrono;
+- interoperabilità fra modelli;
+- continuità fra sessioni.
+
+Verificare se tali funzionalità possano essere acquisite selettivamente oppure richiedano l'adozione dell'intero runtime.
+
+Qualificare anche la dipendenza dalle API a consumo.
+
+### M36. Unicità delle fonti e degli indici
+
+Confrontare almeno:
+
+- ricerca nativa Google Drive;
+- ricerca deterministica mediante SQLite FTS5 o primitive equivalenti;
+- GBrain;
+- Hindsight;
+- combinazioni selettive dei precedenti.
+
+Evitare di installare contemporaneamente più motori per la medesima funzione senza un vantaggio dimostrabile.
+
+Ogni memoria derivata deve poter essere ricondotta alle fonti originali.
+
+Considerare identificativi Drive, revisioni, hash, locator, pagine, paragrafi e riferimenti temporali.
+
+Prevedere la corretta invalidazione delle informazioni derivate quando la fonte venga modificata o rettificata.
+
+### M37. Distinzione epistemica
+
+Preservare rigorosamente la distinzione fra:
+
+- documento originale;
+- fatto documentato;
+- allegazione di parte;
+- contestazione;
+- osservazione;
+- valutazione professionale;
+- inferenza agentica.
+
+La presenza di una citazione documentale non trasforma automaticamente un'allegazione in fatto provato.
+
+La classificazione deve rispettare la natura giuridica e probatoria dell'informazione.
+
+### Ripartizione delle responsabilità
+
+Il Context Manager tratta la richiesta originale senza sostituirla con una propria parafrasi. Anche la sua sessione è sostituibile. Il pacchetto di lavoro è una vista dello stato vigente, ricostruibile dalle fonti, senza copia autonoma della pratica. Il nucleo verifica revisione, identità del documento, localizzazione letterale, integrità e differenze rispetto alla base. La pertinenza e il valore dell’elemento richiedono giudizio professionale. Le modalità senza ingresso cognitivo costituiscono soltanto termini di confronto sperimentale.
+
+### M38. Requisito fondamentale: natura multi-iterativa del lavoro forense
+
+Il lavoro professionale dello Studio è l'esatto contrario del one-shot.
+
+La preparazione di un atto giudiziario, di un parere complesso o di una strategia difensiva costituisce un processo unitario di elaborazione progressiva, che può comportare cento, duecento, cinquecento o più interazioni, distribuite nell'arco di giorni o settimane.
+
+L'esperienza concreta del committente evidenzia come tali elaborazioni superino frequentemente persino le ampie finestre contestuali dei modelli frontier.
+
+Ne conseguono compattazioni automatiche, apertura di nuove conversazioni, ricostruzioni manuali del contesto e possibili perdite di informazioni, correzioni e istruzioni rilevanti.
+
+Questa caratteristica deve assumere il rango di requisito architetturale fondamentale e informare l'intera progettazione di R33.
+
+### M39. Ingresso cognitivo universale
+
+È confermato il principio secondo cui ogni richiesta dell'avvocato, scritta o dettata, anche estremamente breve, è preliminarmente elaborata da un Context Manager affidato a un modello frontier.
+
+Il Context Manager individua l'intento, la pratica, lo stato dell'elaborazione, le competenze, le fonti e gli strumenti pertinenti.
+
+Predispone il contesto iniziale e affida l'incarico a un LLM esecutore distinto oppure, per attività complesse, a un organico di specialisti coordinato dal Case Director.
+
+Il passaggio iniziale può essere estremamente leggero quando l'incarico non richieda ulteriori elaborazioni contestuali.
+
+### M40. Manutenzione permanente del contesto
+
+Il Context Manager non costituisce semplicemente un intermediario incaricato di selezionare i documenti pertinenti all'inizio di un'attività.
+
+La sua funzione primaria consiste nella manutenzione permanente della qualità del contesto cognitivo durante l'intero processo di elaborazione professionale.
+
+Deve predisporre, aggiornare, ordinare e integrare dinamicamente il contesto dell'esecutore, evitando che quest'ultimo sia costretto a elaborare ripetutamente l'intera storia della conversazione, comprese informazioni superate, bozze abbandonate, argomentazioni respinte, digressioni e istruzioni non più pertinenti.
+
+Deve conoscere:
+
+- stato effettivo dell'elaborazione;
+- parti approvate;
+- questioni ancora aperte;
+- correzioni vincolanti;
+- risorse disponibili;
+- esigenze cognitive dello specifico esecutore.
+
+Il compito del Context Manager consiste nel fornire all'esecutore il miglior contesto possibile per ciascuna iterazione, preservando la possibilità di accedere integralmente alle fonti e alle informazioni ulteriori.
+
+### M41. Dialogo cognitivo bidirezionale
+
+L'esecutore deve poter interrogare autonomamente il Context Manager per ottenere:
+
+- documenti ulteriori;
+- estratti letterali;
+- riferimenti;
+- skill;
+- conoscenze;
+- precedenti elaborazioni;
+- chiarimenti;
+- ulteriori competenze.
+
+Il Context Manager deve fornire le integrazioni pertinenti senza ritrasmettere inutilmente il materiale già disponibile.
+
+L'esecutore deve poter accedere direttamente alle fonti e agli strumenti di ricerca, evitando che il Context Manager divenga l'unico interprete del patrimonio documentale.
+
+Non introdurre meccanismi di reiterazione improduttiva delle richieste.
+
+### M42. Primato inderogabile della qualità
+
+La qualità del risultato professionale deve essere sempre massima.
+
+L'ottimizzazione del contesto, dei consumi, della latenza e dei costi costituisce un obiettivo subordinato alla qualità, mai un criterio che ne autorizzi il sacrificio.
+
+La riduzione del contesto deve riguardare esclusivamente il materiale non necessario alla specifica elaborazione.
+
+Nessuna informazione rilevante può essere arbitrariamente omessa, compressa o alterata.
+
+Il testo approvato dall'avvocato e le fonti originali devono restare integralmente disponibili.
+
+La dimensione ottimale del contesto non è predeterminata: può essere estremamente contenuta per una modifica circoscritta oppure assai ampia per un approfondimento complesso.
+
+### M43. Economia dell'intero ciclo professionale
+
+L'efficienza del Context Manager non può essere valutata attraverso il costo della singola richiesta.
+
+Deve essere misurata sull'intero ciclo di elaborazione, considerando:
+
+- centinaia di interazioni successive;
+- accumulo della storia conversazionale;
+- compattazioni;
+- recupero delle informazioni perdute;
+- reiterazione delle istruzioni;
+- correzione degli errori contestuali;
+- eventuale sostituzione del modello;
+- pause e riprese dell'avvocato;
+- durata e condizioni di utilizzazione della cache;
+- consumo delle quote degli abbonamenti.
+
+Il costo del Context Manager deve essere confrontato con il costo cognitivo ed economico complessivo che la sua attività consente di evitare.
+
+In una conversazione append-only, il volume cumulativo del contesto ripresentato al modello cresce più che proporzionalmente al numero delle interazioni.
+
+La gestione attiva e selettiva del contesto può ridurre tale fenomeno. L'entità del beneficio deve essere dimostrata sperimentalmente, considerando anche caching, compattazioni native, costi degli output e consumo del Context Manager stesso.
+
+### M44. Epoche cognitive e microsessioni
+
+Approfondire il principio di Epoch-based Context Assembly, emerso dalle consultazioni indipendenti.
+
+Il contesto dell'esecutore può essere organizzato in blocchi stabili per una determinata fase dell'elaborazione, con aggiornamenti incrementali e ricomposizione selettiva quando cambia l'oggetto dell'attività.
+
+Distinguere:
+
+A. Ricezione e comprensione di ogni richiesta dell'avvocato.
+
+B. Aggiornamento dello stato corrente dell'elaborazione.
+
+C. Ricomposizione del contesto esecutivo.
+
+D. Eventuale apertura di una nuova sessione.
+
+Tali operazioni non devono necessariamente coincidere.
+
+Il passaggio universale attraverso il Context Manager non implica la rigenerazione integrale del contesto a ogni iterazione.
+
+Studiare:
+
+- prefissi contestuali stabili;
+- aggiornamenti incrementali;
+- assemblaggio per epoche;
+- microsessioni;
+- interventi asincroni;
+- soglie qualitative di ricomposizione;
+- hook di handoff;
+- hook PreCompact;
+- meccanismi di ripresa degli harness esistenti;
+- eventuali componenti Plannotator.
+
+Non fissare arbitrariamente la durata delle epoche, la dimensione delle finestre contestuali o la frequenza degli aggiornamenti.
+
+### M45. Stato esterno alle sessioni
+
+La continuità dell'elaborazione deve appartenere a R33, non alla finestra contestuale, alla memoria interna o alla sessione di uno specifico fornitore.
+
+Lo stato necessario alla prosecuzione del lavoro deve essere accessibile, verificabile e ricostruibile indipendentemente dall'esecutore utilizzato.
+
+Valutare un Working Context Package portabile, contenente o richiamando:
+
+- obiettivo corrente;
+- stato dell'elaborato;
+- testo vigente;
+- parti approvate;
+- istruzioni ancora applicabili;
+- questioni aperte;
+- fonti e locator;
+- competenze pertinenti;
+- risultati specialistici già acquisiti.
+
+Non affidare la conservazione del testo approvato o delle correzioni vincolanti alla sola memoria sintetica di un LLM.
+
+### M46. Integrità delle parti approvate
+
+Acquisire meccanismi deterministici idonei a impedire modifiche arbitrarie del testo approvato dall'avvocato.
+
+Valutare:
+
+- identificativi strutturali delle sezioni;
+- hash delle parti approvate;
+- confronto chirurgico delle versioni;
+- verifica delle modifiche circoscritte;
+- invalidazione selettiva dei locator;
+- controllo delle regressioni.
+
+Coordinare tali funzioni con le acquisizioni ArtCraft.
+
+Non imporre necessariamente la suddivisione fisica dell'atto in numerosi file Markdown qualora le primitive documentali consentano di ottenere il medesimo risultato operando direttamente sul documento vigente.
+
+### M47. Cambio dell'esecutore
+
+Consentire la prosecuzione del medesimo lavoro attraverso sessioni, modelli e fornitori differenti, senza imporre all'avvocato la ricostruzione manuale del contesto.
+
+Considerare il cambio dell'esecutore:
+
+- per differenti competenze;
+- per maggiore qualità del ragionamento;
+- per migliore qualità redazionale;
+- per verifica antagonista;
+- per esaurimento delle quote di un abbonamento;
+- per indisponibilità temporanea del fornitore.
+
+Non presumere la portabilità integrale delle cache, della storia interna o degli stati di ragionamento proprietari.
+
+La portabilità deve essere assicurata mediante lo stato professionale esterno.
+
+### M48. Limiti della funzione di memoria
+
+La conservazione delle informazioni necessarie alla prosecuzione del lavoro non deve essere trasformata in un sistema generalizzato di registrazione delle decisioni degli avvocati.
+
+Il committente ha espressamente escluso la gestione proprietaria delle autorizzazioni e la conservazione generalizzata della storia delle proprie decisioni dalle esigenze di R33.
+
+È invece pertinente la conservazione selettiva:
+
+- dello stato corrente dell'elaborazione;
+- delle istruzioni ancora vigenti;
+- del testo approvato;
+- delle determinazioni agentiche utili alla continuità;
+- delle informazioni necessarie a evitare regressioni.
+
+Non reintrodurre sotto altre denominazioni funzionalità già espressamente escluse.
 
 ## 6. Decision Tool e contraddittorio giuridico
 
@@ -174,9 +908,9 @@ L-MAD https://arxiv.org/abs/2607.09099 : miglioramenti fino a 8% riportati su le
 Prove comparative: stesso modello generativo con e senza tool, quesiti formulati autonomamente, batch, calibrazione, errori correlati, qualità finale e costo. Piste di ricerca: verificatori, reward models, discriminativi, active retrieval, composizione adattiva delle competenze. Nessuna equivalenza di qualità presunta.
 
 
-## 7. Inferenza locale e hardware
+## 7. Postazioni, server cognitivo, archiviazione e inferenza eventuale
 
-Il finanziamento e l'acquisto del Mac Studio non sono dati acquisiti. Se sarà disponibile la configurazione prevista con 64 GB di memoria unificata, il Mac Studio sarà un acceleratore cognitivo quotidiano, non soltanto un computer di emergenza. Può assorbire elaborazioni ripetitive, ridurre consumi cloud, offrire trattamento locale e sostenere attività notturne. Non attendere il finanziamento per il kickstart Google.
+Il finanziamento e l'acquisto del Mac Studio non sono dati acquisiti. Se sarà disponibile la configurazione prevista con 64 GB di memoria unificata, il Mac Studio potrà essere un acceleratore cognitivo quotidiano se giustificato dalle misure, non soltanto un computer di emergenza. Può assorbire elaborazioni ripetitive, ridurre consumi cloud, offrire trattamento locale e sostenere attività notturne. Non attendere il finanziamento per il kickstart Google.
 
 | Livello | Funzione |
 |---|---|
@@ -192,14 +926,160 @@ Gembassy https://github.com/google-gemma/gembassy ; README blob a1043ca706f63441
 
 Interfaccia professionale orientata all'ecosistema Apple. Valutare MCP Apps e interfaccia Antigravity prima di dimensionare SwiftUI/AppKit; HTML interattivo per viste strutturate. Scrivania Studio (pratiche, comunicazioni, agenda, attività), scrivania pratica (Frame, fonti, conversazioni, questioni), area cognitiva (modelli, specialisti, incarichi, confronto). Mostrare le complessità tecniche solo quando servono. L'avvocato deve avere risultati e decisioni da assumere, non amministrare i runtime. Non obbligare alla replica di tutte le applicazioni Google o Craft.
 
-Hardware progettuale, subordinato a finanziamento/acquisto: Mac Studio M5 Max (configurazione considerata 18 CPU/40 GPU, 64 GB memoria unificata, SSD 512 GB); due MacBook Air M5 (10 CPU/10 GPU, 32 GB, SSD 1 TB, 13,6 pollici); due monitor Philips 439P1/00 42,5 pollici 4K; UPS Eaton 5P1150IG2; due iPhone. Non assumere disponibilità commerciale o acquisto già verificati. Il Mac Studio ospita servizi e calcolo locale, le postazioni Apple sono interfacce professionali. Nessun requisito di offline permanente prolungato; continuità degradata e copie indipendenti restano importanti. Nessun NAS aggiuntivo deliberato.
+Configurazioni di riferimento per il confronto economico, senza vincolo di acquisto dei singoli modelli: Mac Studio M5 Max (configurazione considerata 18 CPU/40 GPU, 64 GB memoria unificata, SSD 512 GB); due MacBook Air M5 (10 CPU/10 GPU, 32 GB, SSD 1 TB, 13,6 pollici); due monitor Philips 439P1/00 42,5 pollici 4K; UPS Eaton 5P1150IG2; due iPhone. Non assumere disponibilità commerciale o acquisto già verificati. Le due postazioni sono confermate indipendentemente dal finanziamento. Il server cognitivo resta autonomo. L'eventuale acceleratore è sostituibile e separato dal deposito. Nessun requisito di offline permanente prolungato; continuità degradata e copie indipendenti restano importanti. Nessun NAS aggiuntivo deliberato.
 
-Sviluppo: GitHub, CI/GitHub Actions nei limiti disponibili, Codex Cloud, DOT Direttore CANTIERE, Drive documentazione. Solo dati sintetici o pubblici nel repository, che risulta pubblico. CHUWI è il Celeron J4100 con 8 GB RAM, distinto dal MiniPC N100; sviluppo in cloud. CHUWI non deve essere reinstallato o configurato ora. Eventuali login personali su postazioni correnti, solo quando indispensabili. Sviluppo cloud e ambiente professionale definitivo sono due questioni distinte.
+Sviluppo: GitHub, CI/GitHub Actions nei limiti disponibili, Codex Cloud, R33 · EXECUTOR, Drive documentazione. Solo dati sintetici o pubblici nel repository, che risulta pubblico. CHUWI è il Celeron J4100 con 8 GB RAM, distinto dal MiniPC N100; sviluppo in cloud. CHUWI non deve essere reinstallato o configurato ora. Eventuali login personali su postazioni correnti, solo quando indispensabili. Sviluppo cloud e ambiente professionale definitivo sono due questioni distinte.
 
+### M01. Postazioni professionali
+
+È confermata l'adozione di due MacBook quali postazioni professionali dei due avvocati, indipendentemente dalle ulteriori scelte infrastrutturali.
+
+L'ambiente operativo deve privilegiare la qualità dell'esperienza d'uso, la semplicità, l'integrazione con l'ecosistema Apple e la continuità fra postazione fissa, lavoro in mobilità e smartphone.
+
+Resta ferma la preferenza per un'interfaccia professionale nativa, ove lo sviluppo della stessa risulti effettivamente necessario.
+
+### M02. Separazione delle funzioni infrastrutturali
+
+Devono essere considerate indipendentemente tre funzioni:
+
+- esecuzione dei servizi cognitivi e agentici;
+- archiviazione locale dei documenti;
+- inferenza locale dei modelli linguistici.
+
+Non sussiste alcuna necessità di concentrare tali funzioni nel medesimo dispositivo.
+
+### M03. Server cognitivo
+
+Prevedere un nodo indipendente dalle postazioni professionali, destinato a ospitare i servizi cognitivi, gli eventuali runtime, gli indici, i connettori, la memoria operativa e le automazioni.
+
+Il mini-PC Intel N100 con 32 GB di RAM già disponibile costituisce una possibile piattaforma di sperimentazione, senza che ciò comporti necessariamente la sua individuazione quale macchina definitiva.
+
+Dimensionare l'infrastruttura sulla base delle esigenze effettive dei servizi selezionati.
+
+### M04. NAS eventuale
+
+Il NAS non costituisce più un presupposto necessario della configurazione iniziale.
+
+Google Drive rimane il deposito documentale canonico.
+
+L'introduzione di un NAS sarà valutata autonomamente qualora emergano esigenze concrete di archiviazione locale, capacità, prestazioni, disponibilità offline o protezione dei dati.
+
+Deve comunque essere assicurata una strategia indipendente di backup e ripristino delle informazioni essenziali, senza presumere che questa richieda necessariamente un NAS.
+
+### M05. Inferenza locale eventuale
+
+L'inferenza locale non costituisce un requisito della configurazione iniziale.
+
+L'acquisizione di un Mac Studio deve essere subordinata alla dimostrazione della sua effettiva utilità per R33.
+
+Qualora emergano esigenze di inferenza locale, confrontare autonomamente:
+
+- Mac Studio e architetture Apple Silicon;
+- sistemi NVIDIA;
+- piattaforme AMD Ryzen AI Max;
+- mini-PC ad alta capacità di memoria condivisa;
+- eventuali soluzioni dedicate all'inferenza.
+
+Valutare prestazioni effettive, capacità di memoria, qualità dei modelli utilizzabili, consumi, semplicità operativa, costi e risparmio rispetto all'inferenza cloud.
+
+Non assumere l'inferenza locale quale obiettivo in sé.
+
+### M10. Candidati infrastrutturali
+
+Consolidare la ricognizione relativa a:
+
+- Debian;
+- Ubuntu Server;
+- NixOS;
+- Fedora bootc e uCore;
+- openSUSE MicroOS;
+- Kairos;
+- Proxmox;
+- UmbrelOS;
+- TrueNAS;
+- ZimaOS e CasaOS;
+- GEAK OS;
+- FygoOS;
+- BuckyOS;
+- ulteriori piattaforme già individuate.
+
+Il confronto deve essere condotto tenendo conto del mutato perimetro infrastrutturale: il server cognitivo non è necessariamente un NAS e non deve necessariamente eseguire inferenza locale.
+
+### M11. NixOS e infrastruttura dichiarativa
+
+Approfondire:
+
+- configurazione dichiarativa;
+- Flakes;
+- Disko;
+- immagini riproducibili;
+- aggiornamenti atomici;
+- rollback;
+- systemd-repart e systemd-sysupdate;
+- MicroVM;
+- Thymis;
+- ricostruzione dell'infrastruttura su hardware sostitutivo.
+
+Considerare la particolare utilità della configurazione dichiarativa qualora l'amministrazione tecnica venga prevalentemente affidata agli agenti.
+
+Confrontare tale impostazione con una distribuzione Debian minimale, Docker Compose e servizi systemd, evitando di introdurre complessità non giustificate.
+
+La scelta deve essere fondata anche su prove effettive di installazione, aggiornamento, ripristino e manutenzione.
+
+### M12. UmbrelOS 2.1
+
+Qualificare UmbrelOS non soltanto come sistema NAS, ma quale possibile piattaforma cognitiva integrata.
+
+Approfondire:
+
+- MCP nativo;
+- collegamento di agenti locali e remoti;
+- App Center;
+- applicazioni containerizzate;
+- macchine virtuali;
+- ricerca universale;
+- OCR;
+- ricerca semantica multimodale;
+- indicizzazione delle registrazioni audio;
+- ricerca nei filmati;
+- riferimenti temporali ai contenuti audiovisivi;
+- editing documentale;
+- backup e Rewind;
+- accesso desktop e mobile;
+- possibilità di ospitare componenti R33 indipendenti.
+
+Verificare se le funzioni di ricerca e indicizzazione siano accessibili programmaticamente, e non soltanto attraverso l'interfaccia grafica.
+
+La trascrizione della dimostrazione di UmbrelOS 2.1 Beta 2 costituisce materiale di ricognizione, non prova indipendente del funzionamento delle singole funzionalità.
+
+La licenza PolyForm Noncommercial costituisce una criticità sostanziale per l'utilizzazione professionale. Non adottare la piattaforma in produzione in assenza di condizioni che consentano tale utilizzazione.
+
+Qualificare separatamente l'acquisibilità delle eventuali componenti soggette a licenze differenti.
+
+### M13. GEAK OS e UGREEN UGOS
+
+Considerare GEAK OS quale termine di confronto per la semplicità della gestione documentale intelligente e delle applicazioni self-hosted.
+
+Esaminare l'evoluzione agentica di UGOS, con particolare riferimento a:
+
+- Uliya;
+- Expert Agents;
+- Model Manager;
+- SkillHub;
+- Skill Creation Tool;
+- interfacce CLI;
+- integrazione di Google Drive;
+- integrazione di OpenClaw e Hermes;
+- applicazioni Docker;
+- componenti Rust e MCP del progetto ugos-cli.
+
+Distinguere le funzionalità già disponibili dalle funzionalità annunciate.
+
+Non presumere l'acquisizione dell'intero ecosistema proprietario né l'acquisto del relativo hardware.
 
 ## 8. Abbonamenti, API, G0 e riservatezza
 
-Le sette responsabilità logiche (Agent, Task, Context, Memory, Workspace, Model Router, Policy) non implicano sette motori proprietari. Un solo coordinatore operativo deterministico, planner cognitivo su richiesta, Case Director professionale temporaneo, organico permanente indipendente dal modello; nessun Act Director separato. Antigravity è primo candidato operativo, non vincolo architetturale. Principio: quality-first, deterministic coordination, hybrid cognition, subscription-aware, runtime-agnostic. Confrontare Antigravity SDK dominante, Strands AI Functions dominante, kernel derivato da Orkestra e LangGraph con deleghe. Non sovrapporre tutti gli orchestratori.
+Le sette responsabilità logiche (Agent, Task, Context, Memory, Workspace, Model Router, Policy) non implicano sette motori proprietari. Un solo coordinatore operativo deterministico, Context Manager frontier per ogni richiesta dell’avvocato e pianificazione articolata solo quando occorre, Case Director professionale temporaneo, organico permanente indipendente dal modello; nessun Act Director separato. Antigravity è primo candidato operativo, non vincolo architetturale. Principio: quality-first, deterministic coordination, hybrid cognition, subscription-aware, runtime-agnostic. Confrontare Antigravity SDK dominante, Strands AI Functions dominante, kernel derivato da Orkestra e LangGraph con deleghe. Non sovrapporre tutti gli orchestratori.
 
 Abbonamenti qualificati preferiti per lavoro professionale ad alto consumo; API ammesse per orchestrazione e dove convenienti, locale ove qualificato, codice deterministico per attività non cognitive. Ordine di grandezza infrastrutturale 10–20 EUR/USD mensili accettabile, 100 EUR da valutare, non tetti né autorizzazione di spesa. La simulazione di 2500 interventi, 6,7M input e 1,28M output è ipotetica e da ricalcolare sulle singole righe e sulla fatturazione effettiva; non duplicare lettura dei fascicoli nel coordinatore. Qualità inderogabile e no downgrade silenzioso per quote. DPA per specifico servizio, non per marchio; ZDR e residenza UE non preclusioni assolute, pseudonimizzazione non anonimizzazione. Gateway Enterprise a consumo, non quota abbonamento; SDK cloud API/Cloud, non OAuth personale; CLI/ACP ufficiali per deleghe conformi, mai proxy inferenziale o riuso improprio OAuth. Workspace Standard e Expanded Access distinti da AI Pro/Ultra personali. Test sintetici/pubblici, dati professionali solo dopo qualificazione. Nessuna spesa senza autorizzazione. Impegno Matteini non superiore a R30, preferibilmente inferiore, salvi vincoli amministrativi e contrattuali.
 
@@ -212,7 +1092,7 @@ Obiettivo: qualificare l'utilizzazione ufficiale delle quote comprese negli abbo
 | Anthropic | Claude Code CLI, Agent SDK, Team/crediti inclusi secondo condizioni |
 | xAI | Grok Build, ove utile e consentito |
 | Altri | OpenCodeGo, eventuali adapter API autorizzati; GLM business/DPA da verificare |
-| Locali | Runtime Mac Studio, dopo disponibilità |
+| Locali | Runtime su acceleratore eventuale, previa prova di convenienza |
 
 Procedura per ogni provider: verificare documentazione ufficiale e condizioni d'uso, binario e protocollo effettivi, login ufficiale personale, piano, modello realmente servito, prompt sintetico minimo, streaming, cancel, ripresa, quota T0/T1 ove visibile, eventuale addebito separato e restrizioni. Durante una prova specificamente dedicata alla quota di abbonamento, escludere fallback a consumo; rimuovere variabili API dall'ambiente di prova e controllare anche la configurazione reale di billing. Quota invariata dopo un prompt non prova zero addebiti (granularità e ritardi). Registrare NON OSSERVABILE quando necessario. Mai segreti in repository o log, mai estrazione token o condivisione credenziali, mai bypass di limiti o termini. Richiedere all'avvocato solo login o acquisto indispensabile, con passaggi minimi, non comandi di compilazione o amministrazione di macchine.
 
@@ -238,6 +1118,42 @@ La ricerca ha segnalato che le normali Data Regions Workspace non si applicano a
 
 Per la simulazione infrastrutturale, le otto righe di attività del prospetto fornito sommano 2.500 interventi, 6,7 milioni di token input e 1,28 milioni output. I costi riportati sono ipotetici e vanno verificati su prezzi, thinking, caching, strumenti, cronologia e retry. Non usare il costo del coordinatore come stima del lavoro professionale. Separare le fatture e le misure; API infrastrutturali 10–20 EUR/USD mensili ordine accettabile, 100 da valutare. Nessuna autorizzazione automatica di spesa.
 
+### M08. Provider e abbonamenti
+
+Approfondire l'utilizzazione coordinata delle capacità disponibili attraverso:
+
+- Google AI Pro e Google Workspace;
+- ChatGPT e Codex;
+- Claude e Claude Code;
+- Antigravity;
+- OpenCode e OpenCodeGo;
+- ulteriori provider frontier già oggetto di qualificazione.
+
+Considerare la possibilità di differenziare i modelli in relazione alla natura dell'incarico, alla qualità delle risposte, alle competenze richieste e alle capacità disponibili negli abbonamenti.
+
+Non identificare rigidamente un agente con uno specifico modello.
+
+### M09. Qualificazione G0
+
+Verificare, per ogni fornitore e piano:
+
+- capacità effettivamente comprese nell'abbonamento;
+- limiti di utilizzo;
+- modalità ufficiali di invocazione;
+- disponibilità di CLI, SDK, API e protocolli di integrazione;
+- ammissibilità della delegazione automatizzata;
+- ammissibilità delle sessioni non presidiate;
+- condizioni applicabili al trattamento dei dati;
+- disponibilità e perimetro del Data Processing Agreement;
+- eventuali costi aggiuntivi.
+
+Distinguere rigorosamente la possibilità tecnica di invocare un esecutore dalla liceità contrattuale della relativa modalità di utilizzo.
+
+Non presumere che un wrapper di una CLI ufficiale possa automaticamente utilizzare un abbonamento senza ulteriori limitazioni.
+
+La localizzazione europea dei dati non costituisce, di per sé, un requisito inderogabile. Devono essere verificati gli obblighi applicabili in materia di trattamento, riservatezza, trasferimento dei dati e segreto professionale.
+
+Non assumere impegni economici senza autorizzazione del committente.
 
 ## 9. Frame, Archive e Workspace della pratica
 
@@ -286,6 +1202,89 @@ Simpliciter Business e MCP, Normattiva, EUR-Lex; candidati LawMCP (https://lawmc
 
 WhatsApp come ingresso clienti (gateway da qualificare), centralino Zadarma con agente Elena, numero verde, trasferimenti ai due avvocati, riepiloghi e appuntamenti ove consentiti. Integrazioni Apple: Continuity Camera, scansione iPhone tramite VNDocumentCamera, OCR locale, QuickLook Preview Extensions, Handoff, Universal Clipboard, App Intents, Shortcuts, WidgetKit/Live Activities per scadenze con riservatezza. Voce/dettatura e trascrizione locale. Nessun tablet necessario; Android non prioritario nel regime Apple.
 
+### M49. Preservazione delle acquisizioni precedenti
+
+Le recenti consultazioni hanno dimostrato che alcuni interlocutori non disponevano di una conoscenza adeguata delle acquisizioni già effettuate dal Cantiere in relazione ad ArtCraft.
+
+La direzione deve pertanto preservare e integrare integralmente il precedente lavoro di ricognizione, estrazione e qualificazione.
+
+Non considerare ArtCraft una semplice raccolta di applicazioni grafiche o di accessori delle postazioni professionali.
+
+### M50. Grammatica operativa canonica
+
+Preservare l'indirizzo relativo all'acquisizione del Catalogo Comandi ArtCraft quale possibile grammatica operativa canonica del livello deterministico.
+
+Valutare la sua utilizzabilità headless attraverso:
+
+- interfaccia professionale;
+- CLI;
+- MCP;
+- agenti;
+- strumenti di automazione.
+
+Le operazioni devono essere rappresentabili mediante intenti e comandi tipizzati, con effetti deterministici e verificabili.
+
+### M51. Locator Engine
+
+Preservare la ricognizione relativa a WordCraft, PdfCraft e alle primitive di localizzazione strutturale.
+
+Approfondire i locator canonici fondati su:
+
+- identificativo del documento;
+- archive_sha256 o impronta equivalente;
+- percorso strutturale;
+- estratto verbatim;
+- hash del contenuto;
+- invalidazione selettiva.
+
+Distinguere rigorosamente citazione letterale, parafrasi e inferenza.
+
+Il Context Manager e gli esecutori devono poter recuperare puntualmente il testo pertinente dall'originale senza dover caricare necessariamente l'intero documento.
+
+### M52. Librerie Craft
+
+Preservare l'esame delle librerie e delle componenti relative a:
+
+- S/MIME;
+- BER;
+- XML;
+- OPC;
+- SQLite;
+- integrità documentale;
+- prove informatiche;
+- WordCraft MCP;
+- PdfCraft;
+- ulteriori crate individuate.
+
+Verificare le licenze effettive, le dipendenze, la compilazione e la possibilità di estrarre le singole funzioni.
+
+### M53. PEC e dominio professionale italiano
+
+Preservare le acquisizioni relative alla pipeline PEC:
+
+- acquisizione IMAP;
+- verifica S/MIME;
+- daticert.xml;
+- correlazione delle ricevute;
+- accettazione e consegna;
+- RdAC;
+- deduplicazione;
+- hash;
+- conservazione degli originali;
+- proiezione delle informazioni nella pratica;
+- predisposizione degli invii soggetti al necessario intervento dell'avvocato.
+
+Mantenere inoltre nel perimetro di valutazione:
+
+- PCT;
+- eSAW;
+- firma digitale;
+- scadenze processuali;
+- fatturazione elettronica;
+- automazioni professionali;
+- integrazioni macOS e iPhone già individuate.
+
+Non ricostruire da zero componenti già disponibili in strumenti professionali o nelle librerie acquisite.
 
 ## 11. Acquisizione e ricomposizione tecnologica
 
@@ -324,6 +1323,97 @@ Fonti ulteriori da conservare: https://arxiv.org/abs/2612.15688 (AgentsOS, dato 
 
 P0 comprende anche Company Brain, G0, Decision Tool e PCR-LAB. P1 e P2 sono priorità relative di acquisizione, non rinunce. I risultati sperimentali e i blocchi operativi sono in Current State.
 
+### M19. Laboratorio sperimentale
+
+Utilizzare, ove opportuno, l'hardware già disponibile, comprese eventuali macchine di laboratorio.
+
+Le prove bare-metal o in macchina virtuale devono essere condotte in ambiente isolato, senza modifiche non autorizzate ai dischi o ai sistemi produttivi.
+
+Non confondere l'esistenza di un repository, la disponibilità di un'immagine o la predisposizione di un protocollo sperimentale con l'avvenuta compilazione e il superamento dei test.
+
+### M55. Prima consultazione
+
+Sono stati acquisiti tre pareri indipendenti relativi alla configurazione architetturale complessiva.
+
+Le convergenze principali riguardano:
+
+- Google Drive quale fonte canonica;
+- Agent Skills;
+- ICM Architect;
+- acquisizione selettiva delle convenzioni Infinite Brain OS;
+- riduzione delle duplicazioni fra runtime e harness;
+- ricerca deterministica;
+- portabilità del patrimonio metodologico;
+- necessità di qualificare gli abbonamenti.
+
+Permangono divergenze significative.
+
+Il primo parere propone un'architettura modulare composta prevalentemente da NixOS, Restate, Rig, Paperclip, Hindsight e Freehand.
+
+Il secondo propone una configurazione radicalmente minimale, basata su Linux, harness esistenti, ICM, Agent Skills, convenzioni Infinite Brain OS e primitive deterministiche, rinviando l'introduzione di ulteriori runtime e motori di memoria.
+
+Il terzo propone NixOS, GBrain, ICM, Agent Skills, esecutori ufficiali e Paperclip in una fase successiva, mantenendo Restate, Hindsight e Freehand quali alternative.
+
+Tali differenze costituiscono materiale utile per elaborare configurazioni realmente alternative.
+
+### M56. Seconda consultazione
+
+A seguito della precisazione del committente sulla natura multi-iterativa del lavoro forense, tutti e tre i consulenti hanno modificato sostanzialmente il proprio giudizio sul Context Manager.
+
+Le precedenti conclusioni contrarie alla sua funzione permanente sono state ritirate o significativamente riformulate.
+
+I nuovi pareri convergono su:
+
+- necessità della manutenzione attiva del contesto;
+- stato esterno alle sessioni;
+- preservazione deterministica delle parti approvate;
+- superamento della dipendenza dalle compattazioni generiche;
+- possibilità di cambiare esecutore;
+- aggiornamenti selettivi;
+- epoche cognitive o microsessioni;
+- utilizzazione combinata di strumenti deterministici e cognitivi.
+
+Permangono divergenze sulla frequenza di intervento del Context Manager, sull'obbligatorietà di una sua invocazione a ogni iterazione e sulle tecnologie necessarie per implementarlo.
+
+La direttiva del committente sull'ingresso cognitivo universale resta vigente, distinguendola dalla ricomposizione integrale del contesto.
+
+### M58. Attendibilità delle risultanze
+
+Distinguere in tutti i rapporti:
+
+- funzionalità dichiarate;
+- documentazione consultata;
+- codice effettivamente presente;
+- codice compilato;
+- componenti realmente acquisibili;
+- risultati sperimentali;
+- ipotesi architetturali;
+- condizioni contrattuali da verificare.
+
+Le consultazioni costituiscono materiale di orientamento e confronto, non certificazione delle prestazioni o delle licenze dichiarate.
+
+### M59. Matrice funzionale unitaria
+
+Ricondurre tutti i candidati, precedenti e sopravvenuti, a una matrice funzionale unitaria.
+
+Per ciascuna tecnologia indicare:
+
+- funzione effettiva;
+- livello architetturale;
+- componenti acquisibili;
+- repository e commit qualificato;
+- licenza;
+- dipendenze;
+- maturità;
+- interoperabilità;
+- sovrapposizioni;
+- alternative;
+- costo di integrazione;
+- costo operativo;
+- prove effettuate;
+- criticità residue.
+
+Non assegnare priorità a una tecnologia per la sola novità.
 
 ## 12. Legal Performance Lab e qualificazione
 
@@ -371,6 +1461,95 @@ Licenze preliminari dichiarate: Harvey LAB, Meta-Harness, Stirrup, l0cka Legal S
 
 Proposta iniziale di circa 30 fixture curate, 20 famiglie: PCR-01 issue spotting; 02 normativa vigente; 03 applicabilità temporale; 04 ricerca giurisprudenza; 05 citazioni letterali; 06 autorità contrarie; 07 cronologia; 08 contraddizioni; 09 fatti/allegazioni/inferenze; 10 alternative processuali; 11 redazione atto; 12 domande e conclusioni; 13 tenuta difensiva; 14 migliore tesi avversaria; 15 stile senza perdita; 16 impaginazione PCR; 17 allegati/produzioni; 18 sopravvenienze; 19 scadenze candidate; 20 coordinamento multidisciplinare. Non assumere 30 fixture già realizzate. Esempio fondamentale: correggere esclusivamente errore indicato, preservare testo approvato, ripetizioni intenzionali, conclusioni e formattazione, verificare citazioni, consegnare file effettivo. Controlli deterministici di diff/struttura/DOCX/locator e giudizi semantici indipendenti. Errori giuridici materiali, fonte inventata, alterazione testo approvato, mancata consegna sono fallimenti non compensabili. Quattro dimensioni: qualità giuridica, fedeltà, robustezza, efficienza. Usare soltanto dati sintetici o pubblici nel CANTIERE.
 
+### M61. Prototipo cognitivo fondamentale
+
+Realizzare un primo ciclo cognitivo completo comprendente:
+
+1. Acquisizione di una richiesta naturale.
+2. Elaborazione preliminare del Context Manager.
+3. Individuazione della pratica.
+4. Recupero delle risorse pertinenti.
+5. Selezione delle skill.
+6. Composizione del contesto.
+7. Affidamento a un esecutore distinto.
+8. Richiesta autonoma di integrazioni.
+9. Recupero selettivo delle informazioni mancanti.
+10. Elaborazione professionale.
+11. Aggiornamento dello stato operativo.
+12. Prosecuzione del lavoro in una nuova sessione o con un differente esecutore.
+
+Utilizzare inizialmente dati sintetici.
+
+Non sviluppare preventivamente componenti già disponibili in tecnologie acquisibili.
+
+### M62. Prototipo dell'organico
+
+Collaudare un organico minimo composto da specialisti distinti e da un Case Director temporaneo.
+
+Verificare:
+
+- permanenza dell'identità;
+- separazione fra identità e istanza esecutiva;
+- assegnazione degli incarichi;
+- delegazione;
+- consultazione delle risorse comuni;
+- cooperazione;
+- sospensione;
+- riattivazione;
+- ripresa dopo interruzione;
+- sostituzione del modello;
+- indipendenza del verificatore delle fonti e del revisore antagonista.
+
+Confrontare runtime propri, runtime acquisiti e delegazione agli harness esistenti.
+
+### M63. Collaudo della continuità cognitiva
+
+Predisporre elaborazioni professionali prolungate, con prove da cento, duecento e cinquecento iterazioni.
+
+Confrontare almeno:
+
+A. Chat tradizionale con compattazione nativa.
+
+B. Esecutore autonomo con navigazione ICM e ricerca deterministica.
+
+C. Context Manager ed esecutore distinti.
+
+D. Context Manager con manutenzione incrementale, epoche cognitive e memoria esterna.
+
+E. Eventuali implementazioni acquisite, quali Letta o componenti equivalenti.
+
+Le prove devono comprendere:
+
+- introduzione di nuovi documenti;
+- correzioni progressive;
+- modifiche circoscritte;
+- approvazione di sezioni;
+- esclusione di argomentazioni superate;
+- passaggi fra questioni differenti;
+- interruzioni e riprese;
+- sostituzione dell'esecutore;
+- verifica indipendente;
+- recupero delle fonti originali.
+
+La qualità costituisce il criterio prioritario.
+
+Soltanto a parità di qualità assumono rilievo comparativo i consumi, i costi e i tempi di elaborazione.
+
+### M64. Collaudi tecnologici differenziali
+
+Organizzare prove specifiche relativamente a:
+
+- Hindsight, GBrain e ricerca deterministica;
+- ICM e convenzioni Infinite Brain OS;
+- Restate e meccanismi nativi di ripresa;
+- Rig e harness esistenti;
+- Paperclip e sistemi alternativi di coordinamento;
+- Freehand e harness convenzionali;
+- Letta e gestione esterna dello stato;
+- NixOS e Debian;
+- primitive ArtCraft e strumenti documentali alternativi.
+
+Utilizzare, ove possibile, fixture comuni e misurazioni riproducibili.
 
 ## 13. Vincoli amministrativi ed economici
 
@@ -380,6 +1559,24 @@ Quadro B26 da verificare sugli originali: hardware 8.044,16 EUR; sviluppo 18.060
 
 Il valore residuo dello sviluppo va stimato sulla base delle componenti qualificate, senza attribuire risparmi a mere scoperte documentali. Non modificare unilateralmente il corrispettivo.
 
+### M57. Stime economiche
+
+Le consultazioni hanno prodotto simulazioni economiche sensibilmente differenti.
+
+Sono state prospettate, per elaborazioni di 500 iterazioni:
+
+- conversazioni lineari con oltre 200 milioni di token cumulativi;
+- conversazioni con compattazioni fra circa 50 e 113 milioni;
+- configurazioni con Context Manager fra circa 16,5 e 61 milioni;
+- configurazioni con ricomposizione reiterata intorno a 74 milioni.
+
+Tali valori derivano da ipotesi differenti e non costituiscono risultati sperimentali omogenei.
+
+Alcune stime economiche presentano inoltre incongruenze rispetto alle tariffe e alle percentuali di caching ipotizzate.
+
+La direzione non deve ricavare medie o conclusioni definitive da tali simulazioni.
+
+Predisporre invece un modello economico comune, seguito da collaudi riproducibili.
 
 ## 14. Esclusioni motivate e decisioni negative
 
@@ -416,8 +1613,27 @@ Le tecnologie differite o candidate non sono scartate. Non riaprire un'esclusion
 
 ## 15. CANTIERE, responsabilità e documentazione
 
-Repository https://github.com/avvpignata-git/R32-Cantiere ; mandato permanente https://github.com/avvpignata-git/R32-Cantiere/issues/3 ; T17 https://github.com/avvpignata-git/R32-Cantiere/issues/4 . Cartella Drive R33 https://drive.google.com/drive/folders/1znVhuMF_LxgBBlz9A8rajs1wbwgTy4Z2 . Direttore CANTIERE coordina acquisizione, prove, evidenze e allineamento documenti; GPT direzione architetturale, Gemini/Antigravity implementazione Google, Codex sviluppo e verifiche. Tre soli documenti canonici, aggiornati organicamente: R33_CONTEXT_MASTER.md, R33_ARCHITECTURE.md, R33_CURRENT_STATE.md. Nessuna appendice cronologica o note redazionali. GitHub e Drive devono contenere la stessa versione, verificata. Conservare evidenze tecniche e allegati amministrativi separatamente; non mantenere dossier superati come specifiche concorrenti.
+Repository https://github.com/avvpignata-git/R32-Cantiere ; mandato permanente https://github.com/avvpignata-git/R32-Cantiere/issues/3 ; coda della Direzione Cantiere Workspace https://github.com/avvpignata-git/R32-Cantiere/issues/4 . Cartella Drive R33 https://drive.google.com/drive/folders/1znVhuMF_LxgBBlz9A8rajs1wbwgTy4Z2 . DELIRI esplora. DIREZIONE ARCHITETTONICA definisce requisiti e valuta le alternative. DIREZIONE CANTIERE WORKSPACE governa #4, assegna, verifica e riferisce. EXECUTOR realizza e deposita le prove. La funzione di direzione è distinta dagli strumenti e dai modelli incaricati dell’esecuzione. Tre soli documenti canonici, aggiornati organicamente: R33_CONTEXT_MASTER.md, R33_ARCHITECTURE.md, R33_CURRENT_STATE.md. Nessuna appendice cronologica o note redazionali. GitHub e Drive devono contenere la stessa versione, verificata. Conservare evidenze tecniche e allegati amministrativi separatamente; non mantenere dossier superati come specifiche concorrenti.
 
 Metodo permanente: a ogni attivazione leggere issue, branch, PR, test, riprendere dal punto comprovato, realizzare e collaudare un segmento, depositare SHA/output, registrare prossimo passo e avviarlo se possibile. Se bloccato, continuare altro filone autorizzato. Il rapporto non conclude l'incarico. Segnalare quanto fatto e solo gli ostacoli che richiedono intervento del titolare, senza chiedere conferme ridondanti. Judge indipendente. Nessuna promessa di lavori non eseguiti. Dati sintetici/pubblici, no main, no merge, no spesa, rispetto finanziamento. Il CANTIERE non deve confondersi con il patrimonio professionale dello Studio.
 
 T01 Frame; T02 Core Rust durevole; T03 ArtCraft documenti/posta/PEC; T04 agenti/harness; T05 catalogo azioni e MITL; T06 UX Apple/FigCraft; T07 banche dati; T08 PCT/eSAW; T09 firma; T10 fatturazione; T11 primitive ArtCraft trasversali; T12 automazione macOS; T13 continuità e mobilità; T14 Company Brain/Skill Factory; T15 hardware opportunistico; T16 discovery ArtCraft/REA; T17 discovery e ricomposizione harness, G0 e ICM. T16: acquisizione ArtCraft/REA, build isolate e test differenziali; T17: harness, G0 e ICM; T18 Legal Evaluation; T19 Harness Evolution; T20 Legal Intelligence Acquisition.
+
+### M65. Risultati da consegnare
+
+La direzione deve produrre:
+
+1. Aggiornamento integrativo del documento architetturale master.
+2. Matrice consolidata dei candidati.
+3. Elenco delle acquisizioni confermate.
+4. Elenco delle componenti effettivamente estraibili.
+5. Individuazione delle ridondanze.
+6. Configurazioni architetturali alternative.
+7. Proposta ibrida preferenziale.
+8. Piano di qualificazione G0 degli abbonamenti.
+9. Programma di prototipazione.
+10. Programma di collaudo.
+11. Stima motivata dello sviluppo proprietario residuo.
+12. Stima dei costi infrastrutturali e ricorrenti.
+13. Individuazione delle decisioni che richiedono l'intervento del committente.
+
