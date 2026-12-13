@@ -3,6 +3,11 @@
 Documenti canonici: Context Master, Architecture, Current State, nel branch r33/documentation. Cartella Drive R33 contiene evidenze (ZIP ruoli, fixture, preflight, DPA, interfacce, export Notebook, C1). Verificare contenuto e risultati, non soltanto presenza. La proposta architetturale di riferimento è descritta in R33_ARCHITECTURE.md.
 
 ## Priorità operative
+
+Prima prova G0 su Antigravity con sessione singola, Orchestrator e Swarm separati. La documentazione include i piani Pro idonei per Orchestrator e indica Swarm in anteprima. La sessione Google One osservata riguarda un profilo diverso da quello di prova. Il relativo piano non può essere attribuito al profilo R33. Nessun client Antigravity disponibile nel banco locale. Abilitazione, quota, applicazione delle skill e separazione effettiva dei verificatori restano aperte. Nessuna modifica degli account.
+
+In parallelo confrontare la coda nativa con Desktop Inbox e misurare la delega su eventi prima di introdurre un servizio ulteriore. Applicare la stessa prova a First Mate nel Cantiere e a un esecutore professionale su materiale sintetico. La matrice dei candidati è nel Master M22, M26, M35, M36, M50 e M59. Il laboratorio non modifica i flussi in esercizio.
+
 P0: recupero skill PCR e costituzione primi sei specialisti, qualificazione Hydrogen/Neon e Workspace; Antigravity SDK/ACP/CLI/PyModel; confronto kernel Strands AI Functions, Orkestra, LangGraph; Maestro Brain Compiler; Gembassy modello condiviso; LegalQuants/L-MARS/L-MAD; ArtCraft; PCR-LAB. 
 P1: Hybrid Orchestrator, CodMate, MCPMate, OpenViking, ICM, Claude Mem, Hermes, OpenHarness, AGY MCP, GEPA/Meta-Harness. Decision Tool Gemini Decisions/Jev e locali: P0 trasversale, come strumenti cognitivi e router. 
 P2: Basis, Octos, AgentsOS. Frame differito; interfaccia SwiftUI da dimensionare dopo MCP Apps. 
@@ -13,6 +18,19 @@ Non attendere scelta runtime per recupero Brain o acquisizioni documentali. No s
 Confrontare la delega diretta e la ripresa locale sul medesimo elaborato sintetico. Il secondo avvocato subentra quando il primo esecutore ha scritto ma non ha ancora registrato l’esito. Controllare anche il caso in cui, durante l’interruzione, la fonte cambi e una negazione diventi decisiva. Per superare la prova occorrono un solo effetto, nessuna modifica estranea, reperimento del passo integrale e isolamento del risultato tardivo. Se il riscontro è impossibile, attendere sul solo passo incerto. Confrontare Restate sulla lacuna residua. Il confronto non richiede sviluppo del Frame.
 
 ## Evidenze osservate
+
+**R33 Lab.** [Banco di prova](../discovery/evidence/r33-lab/banco.py) e [controlli](../discovery/evidence/r33-lab/test_banco.py), Python 3, SQLite temporaneo e dati sintetici. Eseguire nella stessa cartella python banco.py e python -m unittest -v test_banco. Nessun modello o servizio remoto. La verifica di subentro dopo scrittura è stata ripetuta con gli stessi tre esiti attesi.
+
+| Problema e ipotesi | Osservazione riproducibile | Limite |
+|---|---|---|
+| Due scrittori partono dalla stessa revisione. Una sola modifica deve prevalere | Due connessioni concorrenti, un solo aggiornamento accettato. Seguono 500 aggiornamenti e 500 tentativi tardivi respinti, con riapertura a 100, 200 e 500 e testo protetto invariato | Una sola serie deterministica. La protezione è strutturale su colonna separata. Non misura modifiche interne a un documento né le 500 iterazioni cognitive di M63 |
+| I verificatori devono formare il primo giudizio separatamente | Vista iniziale priva di tesi altrui per entrambi, poi tre contributi visibili. Evento duplicato assorbito, contenuto divergente segnalato | Simulazione di visibilità, senza distribuzione reale né giudizio giuridico |
+| Una rettifica non deve eliminare una prova contraria | Quattro controlli superati su alterazione di una negazione, 500 elementi estranei, scelta fra 503 strumenti e contrasto con rettifica | Oracoli programmati, senza valutazione indipendente del merito. Nessuna prova del comportamento di un modello |
+| Un indice compatto dovrebbe ridurre il trasferimento in ricerca selettiva | Per 20 elementi, 2.139 byte JSON di indice, 2.227 con un dettaglio, 3.899 con tutti. Risposta integrale fra 2.841 e 2.961 byte. Indice tabellare TOON limitato a scalari semplici, 1.570 byte | Cinque serie con etichette WordCraft, PdfCraft, Drive, ricerca e PEC sullo stesso schema. Misurati solo corpi di risposta UTF-8. Nessun adattatore reale né confronto di token, costo o qualità |
+
+Il trasferimento progressivo penalizza la lettura esaustiva nel campione. Conservare entrambe le modalità e ripetere su contenuti di lunghezza variabile con spese di trasporto e paginazione. Le 425 esecuzioni GitHub di AXI e il confronto browser non sono stati replicati. Manca nel banco la CLI Claude necessaria al protocollo pubblicato. I risultati promozionali dei servizi di memoria e di acquisizione web restano esclusi dal punteggio.
+
+**Protocolli.** Il [controllo T16](https://github.com/avvpignata-git/R32-Cantiere/blob/3a0dfadaae6b47951e84b1fafb0f36b6033ebf45/discovery/evidence/2026-12-13/protocols/REPORT.md) separa il risolutore del passo dalla rappresentazione MCP. L’esercizio locale su schema e riferimenti non ha avviato un server. Confrontare ora i riferimenti Word e PDF in presenza dello stesso testo in due posizioni. ACP resta pertinente alle sessioni e A2A è rinviato finché non emerga un’esigenza di delega fra esecutori separati.
 
 **Strumenti.** I quattro controlli su [IronClaw](https://github.com/avvpignata-git/R32-Cantiere/blob/a466ba16bfbfbdbd85ed465f848c40c9c3b84542/discovery/evidence/2026-12-13/ironclaw/REPORT.md) riguardano strutture isolate con tipi sostitutivi. Mostrano come distinguere il catalogo dalle selezioni per incarico. Da verificare sull’adattatore effettivo la distinzione tra nessuno strumento, insieme esplicito e profilo, anche dopo un cambio di modello. L’isolamento in esercizio resta da dimostrare.
 

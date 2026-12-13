@@ -7,7 +7,7 @@ Qualità professionale inderogabile; coordinamento deterministico; cognizione ib
 
 ### Configurazione di riferimento
 
-La prima configurazione da mettere alla prova è l’ibrida D nella sua forma minima. Le due postazioni condividono su Drive i documenti e le risorse professionali. Sul nodo dello Studio risiedono lo stato dell’incarico e i riferimenti necessari per riprenderlo. Un solo coordinatore governa il passo corrente. Si parte dalla delega diretta a un esecutore qualificato e si usa Durare con SQLite come termine di confronto per la ripresa locale. La scelta del coordinatore resta aperta.
+La configurazione preferenziale è l’ibrida D nella sua forma minima. R33 conserva le identità, il metodo, i riferimenti alle prove, lo stato portabile e i controlli forensi. La prima prova affida ad Antigravity la formazione del gruppo quando l’incarico lo richiede. Per le attività semplici basta la delega diretta. Il coordinatore deterministico può ridursi alle verifiche e alla ripresa che l’ambiente scelto non garantisce. Non si presume necessario sviluppare un orchestratore autonomo. Le due postazioni condividono su Drive i documenti e le risorse professionali. Sul nodo dello Studio risiedono lo stato dell’incarico e i riferimenti necessari per riprenderlo. Un solo coordinatore governa il passo corrente. Si parte dalla delega diretta a un esecutore qualificato e si usa Durare con SQLite come termine di confronto per la ripresa locale. La scelta del coordinatore resta aperta.
 
 Il punto di continuità fra due esecutori è il lavoro in corso. Per ogni elaborato si deve poter rispondere a quattro domande. Qual è la versione sulla quale posso intervenire? Quali istruzioni restano vincolanti? Quali prove sorreggono o contraddicono il passo in esame? Quale operazione potrebbe essere già stata eseguita? Le prime tre risposte consentono di ricostruire il lavoro professionale. La quarta impedisce che una ripresa produca due volte lo stesso effetto.
 
@@ -58,6 +58,30 @@ Prima ipotesi Debian minimale con systemd e, per i soli servizi che lo richiedon
 Accettare la configurazione iniziale soltanto se il lavoro può essere ripreso da una postazione diversa, anche in assenza di NAS e di acceleratore. Il recupero del server si verifica senza copiare la cache privata del modello.
 
 ## 2. Componenti e contratti
+
+### Un incarico, tre viste dello stesso lavoro
+
+L’avvocato vede gli elaborati disponibili, le attività pendenti e le domande che richiedono il suo intervento. Gli specialisti vedono la bacheca della lavorazione corrente nei limiti del ruolo e della fase. Il coordinatore vede dipendenze, tempi ed esiti. Tutte le viste si ricostruiscono dallo stesso incarico. Chiudere una notifica modifica soltanto la sua presentazione.
+
+Una produzione sopravvenuta illustra il funzionamento. Il Case Assistant individua le questioni incise dalla fonte. Lo Skill Assistant predispone gli strumenti di confronto. L’analista e il redattore possono lavorare in parallelo su copie logiche della stessa revisione. I due verificatori esaminano autonomamente gli originali prima di vedere le rispettive conclusioni e la tesi suggerita. La bacheca riunisce poi gli esiti senza cancellare i contrasti. All’avvocato arriva il passo interessato con i rinvii alle due prove e la questione ancora aperta.
+
+Il coordinamento tecnico attende eventi senza interpellare modelli. Una notifica duplicata non avvia un secondo incarico. Un esito tardivo resta separato finché non se ne verifica la base. La conclusione tecnica attiva, quando necessaria, la valutazione professionale del risultato. Il Case Director conserva la responsabilità dell’unità del lavoro complesso.
+
+### Procedure professionali condivise
+
+Le Professional Factories sono famiglie di procedure del Company Brain. Ogni procedura combina dati identificati, competenze, incarichi, strumenti, controlli e un risultato riscontrabile.
+
+| Procedura | Lavorazione e controllo | Esito |
+|---|---|---|
+| Acquisizione documentale | Identificare originale e revisione, estrarre, controllare impronta e posizione | Fonte reperibile e questioni collegate |
+| Ricerca giuridica | Delimitare il quesito, reperire anche precedenti contrari, verificare gli originali | Risposta motivata con limiti e rinvii |
+| Redazione | Applicare metodo e istruzioni alla revisione autorizzata, confrontare le parti protette | Proposta circoscritta sull’elaborato |
+| Revisione e contraddittorio | Formare i pareri indipendenti, confrontare le obiezioni e riaprire i soli punti incisi | Testo verificato e dissensi ancora rilevanti |
+| PEC | Correlare originale e ricevute, verificare esiti e ambiguità | Stato documentato, eventuale intervento dell’avvocato prima dell’invio |
+| Skill Factory | Riprodurre un errore in laboratorio, confrontare varianti con casi separati | Competenza candidata da sottoporre ad approvazione |
+
+Le procedure si combinano senza applicazioni separate. I riferimenti collegano questioni e fonti nei due sensi. La ricerca offre dapprima i soli riferimenti quando è selettiva e consegna direttamente il lotto completo quando il controllo riguarda tutti gli elementi. Le attività differibili aggiornano viste derivate soltanto se la base è ancora valida.
+
 | Responsabilità | Candidati | Residuo R33 |
 |---|---|---|
 | Agent | Antigravity SDK, Strands, Gembassy | identità canoniche, qualificazione |
@@ -88,6 +112,12 @@ Un nuovo tentativo è ammissibile soltanto quando il destinatario garantisce la 
 | D · Ibrida preferenziale | Workspace e harness esistenti, richiesta originale in parallelo alle tre funzioni, risorse ICM, stato corrente esterno, primitive documentali selettive | Inserire un solo componente ulteriore per volta, a fronte di una lacuna riprodotta in A. Togliere il componente se non migliora la prova. |
 
 La preferenza per D riguarda il disegno. A stabilisce quanto poco sia necessario installare. La continuità documentale e il controllo del perimetro di modifica devono funzionare già nella configurazione minima.
+
+### Confronto delle alternative a parità di incarico
+
+Antigravity Orchestrator separa la pianificazione dall’esecuzione. Swarm è candidato a sostituire distribuzione del lavoro e bacheca quando la condivisione è compatibile con l’indipendenza dei giudizi. Se la visibilità è indiscriminata, tenere i verificatori fuori dal gruppo fino alla consegna del primo parere. La separazione dei modelli non garantisce quella dei ruoli.
+
+First Mate offre un’alternativa per distribuire incarichi mediante convenzioni ed eventi. Hermes è il confronto per l’intera scrivania, Desktop Inbox per la sola coda delle pendenze. Deep Agents compete come ambiente di esecuzione sostitutivo. Paperclip si giustifica solo se l’assegnazione concorrente resta insufficiente. Restate deve dimostrare un vantaggio nella ripresa. Questi prodotti non formano un elenco di servizi da installare insieme.
 
 ### Possibili implementazioni del coordinatore
 
@@ -158,6 +188,10 @@ Il Working Context Package è una vista ricostruibile di questi oggetti. Se un r
 
 Entrambi gli assistenti ripartono dallo stato esterno. Le loro conversazioni sono sostituibili. Il Case Assistant ricostruisce anche perché un’opzione è stata esclusa, quando serve a evitare di riproporla. Lo Skill Assistant distingue una correzione della pratica da un criterio generale proponibile alla Skill Factory. Nessuna promozione senza approvazione. Il nucleo determina quali byte sono stati letti, se la revisione è attuale, se un passo coincide e se una modifica oltrepassa il perimetro. Il Context Engine può quindi ridursi a primitive condivise. Il grado di riduzione dell’intero harness dipende soprattutto da ripresa affidabile, portabilità e integrità documentale.
 
+### Quando serve un servizio di memoria
+
+Provare prima lettura diretta, mappa ICM, censimento delle risorse e relazioni esplicite. Se manca un legame fra prove, confrontare Cognee e GBrain. Se manca l’ordine temporale, confrontare Hindsight. Se si confondono interlocutori o preferenze, valutare Honcho. Per la manutenzione nelle pause confrontare Letta con una transazione condizionata alla revisione. Il servizio che supera la prova deve consentire la ricostruzione delle viste dopo la sua rimozione.
+
 ### Metodi e donatori da confrontare
 ICM RinDig contratti di fase, gerarchia di pertinenza R33 distinta da profondità OpenViking L0/L1/L2. Selezione deterministica obbligatori, grafo dipendenze, lessicale/semantica, rerank, decision models, scoperta autonoma e sufficiency gate. Catalogo MCP trasversale e proiezioni per ruolo; confrontare lazy tools SDK con MCPMate. No omissioni per budget. Separare memoria conversazionale nativa, osservazioni derivate, checkpoint cognitivo (questioni, acquisizioni ancorate, ipotesi, dissenso, prossimi passi), stato operativo durevole, patrimonio professionale futuro Frame. Originali autorevoli. CodMate, Hermes, Claude Mem e OpenViking donatori selettivi, non archivi concorrenti.
 
@@ -191,6 +225,13 @@ Il repertorio tecnico del Master conserva i riferimenti puntuali ai file, alle r
 | Memoria | Hindsight, Letta/MemGPT, Hermes, CodMate, Claude Mem | Confrontare recupero temporale e gestione dei blocchi. Scartare l’uso probatorio di una ricostruzione priva di riscontro. Misurare anche scrittura e consolidamento. |
 | Integrità | ArtCraft, WordCraft, PdfCraft, craft-libs, strumenti nativi | Privilegiare locator, estrazione e confronto circoscritto. Qualificare separatamente motori documentali, verifica PEC ed effetti esterni. |
 | Revisione | Source Validator, Devil’s Advocate, L-MARS, L-MAD, Legal Performance Lab | Conservare accesso autonomo, verifica della pertinenza e dissenso. Nessuna media assorbe una regressione critica. |
+| Cooperazione | Swarm, Blackboard, First Mate, Paperclip | Usare la delega più semplice che conservi contributi autonomi e ripresa |
+| Scrivania | Hermes, Desktop Inbox, MCP Apps | Misurare il passaggio da pendenza a fonte e da elaborato a ripresa su altro dispositivo prima di commissionare SwiftUI |
+| Interfacce agentiche | AXI e TOON su MCP, gh-axi | Confrontare il trasferimento complessivo fino alla risposta verificata |
+| Memoria derivata | Infinite Brain Harness, Honcho, Cognee | Una sola mappa delle risorse. Aggiungere solo ciò che recupera evidenze altrimenti perdute |
+| Esecuzione | Deep Agents e ambienti nativi | Un solo ciclo di esecuzione per incarico, con esportazione dello stato |
+| Miglioramento | Harness², SIM, GEPA, Meta-Harness, RRSI, LangSmith Engine | R33 Lab riproduce gli errori, PCR-LAB verifica i casi indipendenti. In esercizio restano le regole approvate |
+| Web | Context.dev, Firecrawl, Playwright, Chrome DevTools AXI | Confrontare estrazione e interazione sul costo per fonte completa e verificabile |
 
 ### Sviluppo residuo e modello economico
 
@@ -206,7 +247,7 @@ Stima preliminare per un prototipo sintetico D con due esecutori accessibili e u
 | Ripresa, verifica indipendente ed esportazione | 3–6 | Effetti ambigui e disponibilità degli strumenti |
 | Totale indicativo | 13–25 | Esclusi esercizio, tempi di attesa, campagne lunghe, integrazioni PEC/PCT, UI nativa e Frame |
 
-Ogni funzione già qualificata riduce il corrispondente lavoro. Se occorre costruire un editor, un runtime o una via di accesso non disponibile, la stima decade e va rivalutata l’alternativa. Non dedurre ore residue del fornitore o conformità al finanziamento da questa forchetta.
+La forchetta riguarda il prototipo di base. Non comprende l’adozione integrale di Hermes, la gestione di servizi di memoria o una piattaforma di ottimizzazione. Se la delega nativa è sufficiente, riesaminare anzitutto le 3–6 giornate per distribuzione e adattatori, mantenendo la verifica di portabilità e indipendenza. Nessun risparmio è ancora dimostrato. Ogni funzione già qualificata riduce il corrispondente lavoro. Se occorre costruire un editor, un runtime o una via di accesso non disponibile, la stima decade e va rivalutata l’alternativa. Non dedurre ore residue del fornitore o conformità al finanziamento da questa forchetta.
 
 Nel quadro B26 del Master, da verificare sugli originali, le due postazioni valgono complessivamente 2.987,28 euro. Escludendo dal solo confronto tecnico l’acceleratore di 3.311,87 euro rimangono 4.732,29 euro di hardware inclusi monitor e UPS. Nessuna variazione al preventivo. Il riuso del nodo disponibile comporta zero acquisti per la prova. Per NAS e acceleratore l’esborso iniziale proposto è zero. Restano da dimensionare backup, energia e manutenzione.
 

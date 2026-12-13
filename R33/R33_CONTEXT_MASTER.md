@@ -260,6 +260,16 @@ Qualificare separatamente autonomia, istruzioni minime e procedure esplicite a p
 
 ### M22. Delegazione agli esecutori esistenti
 
+#### Coordinamento per eventi e distribuzione dei ruoli
+
+[firstmate](https://github.com/kunchenguid/firstmate/tree/35a1b8e68b0e4d5312f5eaac715d49a4ce7721d2) tratta l’identità come una directory portabile di istruzioni, skill, strumenti e convenzioni. Il contratto di supervisione rimane separato dall’esecutore. Si distinguono l’indagine che restituisce elementi verificabili e la produzione che consegna un elaborato. Lo stato su disco identifica incarico, tentativo e risultato atteso. In bin/fm-watch.sh e bin/fm-classify-lib.sh sono separabili il risveglio, la classificazione dell’evento e il richiamo del coordinatore. La complessità delle dipendenze di shell e delle sessioni suggerisce di provare prima il metodo con gli eventi già prodotti dall’esecutore.
+
+Nel Cantiere confrontare il supervisore First Mate e i suoi coordinatori secondari remoti con la gestione nativa di gruppi in Antigravity. Ciascun coordinatore secondario deve avere uno spazio proprio e un solo responsabile dell’esito finale. [treehouse](https://github.com/kunchenguid/treehouse/tree/eded292257cdebbf2f26a7ff6a45526277d38653) separa alberi di lavoro Git, senza fornire isolamento di sicurezza. [no-mistakes](https://github.com/kunchenguid/no-mistakes/tree/753a0f60df97b01218b45e3bbac7c0c1418b3165) offre una sequenza di revisione e prove da utilizzare escludendo pubblicazione e riparazioni automatiche sul ramo principale. [tasks-axi](https://github.com/kunchenguid/tasks-axi/tree/9401ff899c0d1d8ae6b4fd8727b9025abda2032c) suggerisce variazioni circoscritte dell’incarico su supporti diversi. [lavish-axi](https://github.com/kunchenguid/lavish-axi/tree/952b80866d6076773667e1b2ff2abe22eb79fd97) suggerisce l’ispezione e la modifica di elaborati HTML. Non imporre né Git né HTML agli atti dello Studio.
+
+In R33 operativo la distribuzione portabile deriva dal Company Brain e contiene i riferimenti alle risorse approvate. Una ricerca si chiude con fonti, lacune e obiezioni. Una produzione richiede inoltre documento effettivamente accessibile, revisione e controllo delle parti protette. Attese, timer, eventi ripetuti e rilevamento della consegna competono a funzioni deterministiche. Lo specialista interpreta il risultato e stabilisce se occorre altro lavoro. Un evento di completamento tecnico non attesta la sufficienza della prestazione.
+
+Preferire eventi nativi. Se mancano, usare un osservatore locale per le transizioni e uno scheduler per le scadenze. Al riavvio controllare i lavori aperti anche se la notifica è andata perduta. First Mate è il confronto per la delega, Paperclip per assegnazioni concorrenti, Hermes per la presentazione delle pendenze e Restate per la ripresa durevole. Ogni funzione che il canale offre già riduce lo sviluppo residuo. Evitare interrogazioni periodiche affidate a un modello.
+
 Qualificare la possibilità di utilizzare come esecutori:
 
 - Claude Code;
@@ -508,6 +518,10 @@ Lo Skill Assistant presidia prevalentemente L1–L3, il Case Assistant L4–L6. 
 
 ### M26. Infinite Brain OS
 
+L’[architettura v3.1 di Infinite Brain OS](https://github.com/starmynd-org/infinite-brain-os/blob/c8f61e5499b31ee814ab0466a7a66951f318ab0b/docs/retrieval.md) usa lettura diretta, ricerca testuale e selezione dei file nel deposito locale. La revisione esaminata coincide con quella censita c8f61e5. Per R33 provare la stessa navigazione sulle risorse testuali controllate, mantenendo Drive quale fonte. I documenti scansionati richiedono anche estrazione verificata. Una ricerca sul testo disponibile non dimostra di aver coperto un allegato illeggibile.
+
+[infinite-brain-harness](https://github.com/starmynd-org/infinite-brain-harness/tree/542b0b1402ba2a1ad75283fa570a91d50ea2be19) aggiunge orientamento, registro dei depositi, avvio e sincronizzazione. Acquisire il censimento di ruoli, competenze e comandi, una mappa per dominio generata dagli identificativi e la verifica delle versioni alla sincronizzazione. Separare risorse approvate e sperimentali. Scartare la moltiplicazione dei Brain e la sincronizzazione indiscriminata fra ambienti. La prova di uscita cancella la vista derivata, la ricostruisce e controlla che gli stessi identificativi conducano alle stesse fonti.
+
 Esaminare il repository Infinite Brain OS quale possibile donatore di convenzioni, schemi e validatori.
 
 Approfondire la rappresentazione delle entità:
@@ -535,6 +549,8 @@ Particolare interesse rivestono:
 - distinzione fra correzioni circoscritte e regole generali dello Studio.
 
 ### M27. Organizzazione gerarchica e relazionale
+
+Una nota atomica riferisce una proposizione a una questione e a una fonte mediante identificativo, revisione, posizione, impronta, natura dell’affermazione e relazione tipizzata. Le relazioni “sostiene”, “contraddice”, “precisa” e “sostituisce” producono due percorsi dallo stesso legame. Da una questione si raggiungono anche gli elementi contrari. Dalla fonte si risale a tutte le questioni e ai passaggi che vanno riesaminati. Una nuova revisione invalida i rinvii interessati. Un secondo documento incompatibile mantiene visibili entrambi gli originali. Se si modifica soltanto un dato di agenda, il sistema riesamina i collegamenti a quel dato senza alterare le fonti. Le viste per dominio sono rigenerabili, senza duplicazione documentale, piattaforma di analisi aziendale o sviluppo anticipato del Frame.
 
 La struttura delle cartelle di Google Drive deve rimanere facilmente comprensibile e utilizzabile dagli avvocati.
 
@@ -723,6 +739,8 @@ Non assumere una decisione sulla base del solo numero delle preferenze.
 
 ### M35. Letta e MemGPT
 
+I [Memory Blocks](https://docs.letta.com/guides/agents/memory-blocks/) suggeriscono la scomposizione per funzione. La [manutenzione differita](https://docs.letta.com/configuration/memory) va distinta dalla specifica implementazione del deposito, che nella documentazione corrente comprende MemFS. Il Case Assistant prepara rinvii e contraddizioni. Lo Skill Assistant controlla versioni e compatibilità. La fonte decisiva e le istruzioni attive servono subito. Durante le pause si possono ricostruire indici, segnalare duplicati e preparare proposte. La pubblicazione della vista derivata avviene in una sola transazione se revisione, dipendenze e competenze sono ancora valide. Una modifica concorrente impone di ricalcolare la parte interessata. Nessun aggiornamento differito può riscrivere il testo approvato.
+
 Inserire Letta fra i possibili donatori delle funzionalità di gestione attiva della memoria.
 
 Approfondire:
@@ -740,6 +758,20 @@ Verificare se tali funzionalità possano essere acquisite selettivamente oppure 
 Qualificare anche la dipendenza dalle API a consumo.
 
 ### M36. Unicità delle fonti e degli indici
+
+#### Scelta della memoria in base all’errore osservato
+
+| Candidato | Funzione da isolare | Prova che ne giustifica l’inserimento |
+|---|---|---|
+| Lettura diretta, relazioni esplicite e indice lessicale | Passaggio fra sessioni mediante riferimenti stabili | Riprendere da un altro esecutore e recuperare originali e fonti contrarie dopo la ricostruzione |
+| [honcho](https://github.com/plastic-labs/honcho/tree/f066f66692731cbd50aac907216efd47c2c73aed) | Modelli di soggetti e interazioni condivise fra sessioni | Distinguere le preferenze dei due avvocati, correggere un’attribuzione e verificare che una deduzione errata non si propaghi agli altri agenti |
+| [cognee](https://github.com/topoteretes/cognee/tree/21d8e0fc61713c499afe37b37310a8527a9de000) | Ricerca per entità e relazioni fra documenti | Recuperare un collegamento assente dalla ricerca diretta, verificarlo e rimuoverlo dalle risposte quando cade il presupposto |
+| Hindsight | Richiamo temporale | Distinguere quanto risultava alla data richiesta dalla rettifica sopravvenuta |
+| GBrain | Indice relazionale sostituibile | Recuperare un nesso omesso anche dopo una ricostruzione completa |
+| Letta | Manutenzione attiva e differita | Impedire che una scrittura in ritardo ripristini un’informazione superata |
+| OpenViking | Orientamento progressivo | Raggiungere la fonte completa senza perdere allegati né mostrare risorse estranee |
+
+Per ogni riga misurare separatamente condivisione fra specialisti, cambio di sessione e di harness, recupero per relazione e per data, rettifica, invalidazione a cascata, consolidamento, esportazione e reimportazione su deposito vuoto. Nel costo includere scritture, inferenze differite, letture, indicizzazione, gestione e ripristino. Honcho e Cognee documentano integrazioni MCP. Verificare su ciascun canale l’accesso circoscritto, la restituzione degli identificativi e la cancellazione delle derivazioni. Un collegamento MCP non garantisce portabilità. Prima dell’estrazione isolare client, servizio e dipendenze. I risultati promozionali non determinano la graduatoria. Nessuno di questi sistemi conserva in via esclusiva originali, stato corrente o parti approvate.
 
 Confrontare almeno:
 
@@ -1278,6 +1310,12 @@ Confrontare per canale Google Workspace, Google AI Pro, Gemini Enterprise e gate
 
 ### M09. Qualificazione G0
 
+#### Abilitazioni da distinguere in Antigravity
+
+La [documentazione dei modelli](https://antigravity.google/docs/models/) contempla Orchestrator per Google AI Pro a pagamento e per le prove idonee legate a dispositivi premium, oltre agli altri piani indicati da Google. Nell’app si possono distinguere pianificazione ed esecuzione e regolarne i livelli di ragionamento. [Swarm](https://antigravity.google/docs/swarm/) è in anteprima su tutti i piani con possibili limiti amministrativi. Il gruppo condivide una bacheca e ciascun partecipante incide sulla quota. Non dedurre da queste due disponibilità che le funzioni siano cumulabili nello stesso flusso o esposte allo stesso modo nell’SDK.
+
+Sul profilo designato rilevare piano, selettori effettivi, modelli attribuiti, quota prima e dopo e disponibilità di esportazione. Confrontare lo stesso incarico in sessione singola, con Orchestrator e con Swarm. Nella terza prova distinguere ricerca e redazione, demandare la supervisione professionale al Case Director quando occorre e isolare le due verifiche iniziali. Se la bacheca è visibile a tutti, avviare i verificatori in sessioni distinte. Ripetere fuori da Antigravity con gli stessi riferimenti. Una funzione disponibile a schermo non dimostra l’automazione né il titolo al trattamento professionale.
+
 Verificare, per ogni fornitore e piano:
 
 - capacità effettivamente comprese nell'abbonamento;
@@ -1319,6 +1357,12 @@ L'autorità fisica JSON/SQLite non è definitivamente deliberata. Preferenza tec
 
 ## 10. Motori documentali e integrazioni forensi
 
+#### Scrivania e pendenze
+
+La [versione 1.0 di Hermes](https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0) offre un ambiente desktop e web per più macchine. Confrontare [hermes-agent](https://github.com/NousResearch/hermes-agent/tree/c69bcd99e2324974021530df293e6ff0d553e6c6) e [hermes-official-plugins](https://github.com/NousResearch/hermes-official-plugins/tree/a42a3b2208a9ea3ab20e9a48b9878ed18a51f9d2) con il riuso della sola vista delle attività. Provare la comunicazione fra agenti locali e remoti, le Agent Skills, gli incarichi ricorrenti, la libreria degli elaborati, la ripresa da telefono e la restituzione dei risultati a Drive. Per Computer Use circoscrivere la prova a documenti sintetici quando manchi una funzione ufficiale. Il controllo remoto del computer resta disattivato nella configurazione iniziale. Il plugin Gemini consultato indica Ultra o chiave API. Non attribuirgli la quota AI Pro né confonderlo con accesso a Meet, Docs e Drive, da verificare separatamente.
+
+[Desktop Inbox](https://hermesagent.com/marketplace/desktop-inbox) è un [plugin di terzi](https://github.com/Nj07r/hermes-desktop-inbox/tree/6f15596861030a71215c1bb02306c960b11402a3), distinto dalla raccolta ufficiale. Il manifesto 1.0.0 prevede una coda alimentata anche da processi pianificati e notifiche. Le voci dipendono dalle sessioni Hermes. Riprendere il criterio di una domanda concreta per voce e il rinvio temporaneo. Collegare ogni voce a pratica, incarico, elaborato e revisione. Archiviare la conversazione non può chiudere una scadenza, approvare una bozza o autorizzare un invio. Se la coda si ricostruisce dallo stato esterno, si può sostituire la superficie senza migrare le pratiche. Adattare l’intero ambiente solo se riduce i passaggi tra strumenti anche su mobile e supera il collaudo di uscita.
+
 ArtCraft è sia patrimonio di primitive acquisibili sia possibile alternativa agli strumenti documentali Google. Non è necessario usare tutte le applicazioni o incorporare integralmente la UI egui. WordCraft per documenti e DOCX, PdfCraft per PDF, MailCraft per posta (da qualificare), GridCraft per tabelle e dati contabili/probatori, FigCraft per design e interfaccia, Craft-libs per primitive condivise. Eventuali altre applicazioni, DeckCraft incluso, solo se utili. REA e Craft Anything sono candidati come strumenti di sviluppo, ricostruzione e acquisizione, non necessariamente runtime del prodotto. Misurare codice recuperabile, test, licenze, dipendenze, residuo da scrivere. Non assumere maturità dalle stelle, non escludere genericamente per immaturità senza evidenze. Approfondire genealogia, fork, cloni indipendenti e commit unici.
 
 ArtCraft L0: catalogo comandi headless come grammatica operativa comune, con intenti tipizzati, precondizioni, esiti, controlli e applicazione deterministica. Interfaccia e agenti usano la stessa primitiva. Le eventuali policy Cedar sono circoscritte alle necessità reali, non un sistema amministrativo di autorizzazioni. WordCraft/PdfCraft contribuiscono al Locator Engine. Crate candidati `craft-doc`, `craft-docx`, `craft-docpath`, `craft-pdf`, `craft-opc`, `craft-xml`, `craft-smime`, `craft-ber`, `craft-cms`, `craft-sqlite`, `craft-pst`, `craft-proof`, altri da qualificare individualmente. Non confondere craft-proof (correzione linguistica) con prove crittografiche. WordCraft: modelli documentali, DOCX, documenti binari, layout, rendering, engine, MCP. PdfCraft: comandi e primitive di rendering/estrazione, eventuali Hayro/XFDF/XFA. GridCraft/DuckDB per tabelle; test di resa visiva e impaginazione; Typst candidato. Non pretendere equivalenza fra applicazioni Craft e server collaborativi Workspace.
@@ -1339,6 +1383,10 @@ eSAW-Legal/PCT con due licenze resta essenziale; integrazione con fascicoli, att
 
 ### Ricerca giuridica
 
+Per una fonte pubblica provare prima il documento originale. [Context.dev](https://context.dev/) e [Firecrawl](https://www.firecrawl.dev/) sono alternative per acquisizione strutturata e raccolte di pagine. Playwright e [Chrome DevTools AXI](https://github.com/kunchenguid/axi) servono per passaggi interattivi, paginazione e contenuti dinamici. Non inoltrare fascicoli, credenziali o ricerche riservate ai servizi di prova. Per lo stesso insieme pubblico confrontare URL finale, data di acquisizione e di aggiornamento, impronta, titoli, tabelle, allegati, omissioni e riproduzione letterale. Ripetere dopo una modifica nota per misurare la freschezza. Scartare l’estrazione come fonte di citazione se manca il riscontro sull’originale.
+
+Il [listino Context.dev](https://www.context.dev/pricing) indica 1.000 crediti mensili gratuiti e il [listino Firecrawl](https://www.firecrawl.dev/pricing) va confrontato per funzione e volume. Calcolare crediti, tentativi, pagine dinamiche e tempo di verifica per originale completo, includendo i fallimenti. L’offerta gratuita non equivale a prova di costo a regime. Nessuna sottoscrizione.
+
 Simpliciter Business e MCP, Normattiva, EUR-Lex; candidati LawMCP (https://lawmcp.ai/), LexCraft-IT (https://github.com/LexCraft-IT/mcp-legal-it), Jurio (https://jurio.it/), Gestiolex Corpus (https://github.com/avvocati-e-mac/skill-legali/tree/main/Gestiolex%20Corpus), altri progetti normattiva-mcp, it-eli-mcp, Ansvar Gateway. Verificare copertura, licenze, condizioni, precisione e provenienza. Il Source Validator riscontra indipendentemente le fonti; ricerca deliberata di precedenti contrari, nessuna citazione inventata. AnonyMCP è candidato alla pseudonimizzazione, non banca dati.
 
 ### Comunicazioni e mobilità
@@ -1356,6 +1404,10 @@ Non considerare ArtCraft una semplice raccolta di applicazioni grafiche o di acc
 MarkItDown, Docling, Docling.rs e OpenDataLoader PDF restano termini di confronto per ingestione, tabelle, ordine di lettura e recupero dei riferimenti. Una conversione utile per la ricerca non è di per sé idonea alla citazione letterale o alla revisione di un atto. Verificare a parità di originale note, intestazioni, pagine, paragrafi, caratteri speciali, commenti e revisioni. Separare WordCraft MCP, PdfCraft, il launcher e le librerie condivise. La scelta di un lettore non vincola il formato del futuro Frame.
 
 ### M50. Grammatica operativa canonica
+
+La metodologia [axi](https://github.com/kunchenguid/axi/tree/24e24dc5d14ed74bdb1b4caa92bb2c78655c202f) e l’esempio [gh-axi](https://github.com/kunchenguid/gh-axi/tree/b7714230af6be0ebd09b992ff903fdb2a96360d2) disciplinano il contenuto della risposta anche quando il trasporto è MCP. Per WordCraft, PdfCraft, Drive, ricerca e ricevute PEC, offrire una richiesta non interattiva con campi selezionabili, conteggio totale e restituito, rinvio al seguito e operazioni successive. In caso di riferimento scaduto restituire un errore strutturato con l’azione di aggiornamento. Il dettaglio risolve la fonte nella pratica pertinente e controlla versione, posizione e impronta. TOON è un’opzione per righe uniformi. Confrontare sempre JSON a parità di campi, includendo il costo delle aperture successive. Per un controllo integrale rendere disponibile il lotto completo.
+
+La [prova GitHub pubblicata](https://github.com/kunchenguid/axi/blob/24e24dc5d14ed74bdb1b4caa92bb2c78655c202f/bench-github/published-results/STUDY.md) prevede 17 compiti, cinque condizioni e cinque ripetizioni, con Sonnet 4.6 anche come giudice. Replicare separatamente la prova browser. Congelare dati, modello e strumenti, aggiungere riscontri deterministici indipendenti e misurare errori, token, costo e latenza. Le misure locali in byte non convalidano i risultati dichiarati.
 
 Dal [collaudo parziale di IronClaw](https://github.com/avvpignata-git/R32-Cantiere/blob/a466ba16bfbfbdbd85ed465f848c40c9c3b84542/discovery/evidence/2026-12-13/ironclaw/REPORT.md) si ricava la distinzione tra catalogo L0, strumenti disponibili per il singolo incarico e verifica della singola lettura. Il catalogo resta unico. L’adattatore distingue un insieme esplicito, l’assenza di strumenti e il richiamo di un profilo. L’assenza di strumenti non deve attivare implicitamente un profilo più ampio. In lettura vanno risolti pratica, fonte, revisione, impronta e posizione. Il controllo si integra nel canale esistente. Restano esclusi il demone completo e un sistema autonomo di gestione delle autorizzazioni, che non occorrono per questa funzione.
 
@@ -1585,6 +1637,8 @@ I collegamenti per materia sono piste delle ricognizioni, con lo stesso grado di
 
 ### M59. Matrice funzionale unitaria
 
+Le revisioni collegate identificano i materiali esaminati. I file di licenza alla radice riportano MIT per Hermes, plugin ufficiali, Desktop Inbox, First Mate, Treehouse, No Mistakes, Tasks AXI, Lavish AXI, AXI, gh-axi, Infinite Brain OS e Harness e Deep Agents. Per Honcho risulta AGPL, per Cognee e Harness² Apache 2.0. Questi riscontri non qualificano le dipendenze, le credenziali dei servizi o la distribuibilità di ogni singola estrazione. L’acquisizione proposta riguarda anzitutto i metodi e i contratti. Per il codice resta necessaria la verifica sul file e sulla versione effettivamente incorporati.
+
 Per ogni novità si confrontano la soluzione vigente, la soluzione priva del componente esaminato e quella che lo sostituisce. Si precisa quale operazione diventa possibile, quale limite effettivo viene rimosso, quale componente o passaggio manuale diventa superfluo e quali dipendenze restano. Se la proposta apre una possibilità prima assente, la prova riproduce il nuovo incarico e misura anche il lavoro richiesto ai due avvocati. Se non cambia alcun esito utile e aumenta la manutenzione, si conserva la configurazione più semplice.
 
 La conclusione si applica al disegno complessivo, ai contratti, alle integrazioni, all’organico, ai collaudi e alle stime economiche. Una soluzione esclusa conserva la ragione tecnica o professionale dell’esclusione e la condizione che potrebbe riaprire l’esame. Una soluzione priva di prove sufficienti resta da qualificare. Sono eliminati dal testo corrente i presupposti incompatibili con la scelta vigente.
@@ -1611,6 +1665,16 @@ Per ciascuna tecnologia indicare:
 Non assegnare priorità a una tecnologia per la sola novità.
 
 ## 12. Legal Performance Lab e qualificazione
+
+#### R33 operativo e R33 Lab
+
+R33 operativo utilizza esclusivamente configurazioni qualificate. Il Cantiere realizza gli esperimenti, R33 Lab confronta le varianti e PCR-LAB custodisce i casi di controllo indipendenti. Il laboratorio usa dati sintetici o pubblici, senza sincronizzazione automatica verso le regole dello Studio. Ogni prova distingue la correzione circoscritta a un incarico dalla modifica di una competenza riutilizzabile.
+
+[Harness²](https://arxiv.org/abs/2610.14224) e il [codice di Google Research](https://github.com/google-research/harness2/tree/6868817518876de8fd170c6a8354daca273b6191) suggeriscono due cicli. Sul singolo compito proporre una modifica, provarla a condizioni costanti e combinare solo gli interventi di cui si distingue l’effetto. Fra compiti diversi conservare ciò che migliora il metodo sperimentale. Variare separatamente skill, strumenti deterministici, subagenti, hook, procedura e controllo dell’esecuzione. Confrontare GEPA per l’ottimizzazione di istruzioni, Meta-Harness per la configurazione complessiva e RRSI per la reiterazione delle proposte sul medesimo insieme di errori. A pari budget misurare anche regressioni fuori campione. Il giudizio del proponente non basta.
+
+La [Self-Improvement Memory](https://lucasxinyu.github.io/sim/) riguarda l’esperienza tecnica trasferibile a un altro modello. Per un esperimento significativo registrare problema, ipotesi e ragione della modifica, risultato atteso, osservazione, modello o assenza di modello, configurazione, versione del codice, condizioni e prova riproducibile. Nessuna raccolta generalizzata delle decisioni degli avvocati.
+
+[deepagents](https://github.com/langchain-ai/deepagents/tree/b07213c12789e57092e9cfe02e9dc3155664d5eb) è candidato come harness alternativo. In libs/deepagents/deepagents/graph.py confrontare la composizione di strumenti, middleware, skill e sottogruppi con la delega nativa. Se basta un singolo adattatore, evitare l’intero grafo aggiuntivo. [LangSmith Managed Agents](https://www.langchain.com/langsmith/managed-agents) costituisce il confronto gestito. Da [LangSmith Engine](https://www.langchain.com/langsmith/engine) acquisire il metodo di individuazione degli errori dalle esecuzioni e la generazione di casi avversi. Una lacuna nella conoscenza del singolo caso richiede recupero della fonte. Un errore ricorrente su casi diversi può motivare una proposta alla Skill Factory. Nessuna adozione commerciale o trasmissione di tracce professionali.
 
 Laboratorio permanente di valutazione e miglioramento, non ulteriore applicazione quotidiana per gli avvocati. Cinque responsabilità logiche: Benchmark Registry, Evaluation Engine, Model Qualification, Skill Evolution, Harness Evolution. Il laboratorio può essere Python, riutilizzando runner esistenti; non riscrivere tutto in Rust. Il prodotto mantiene le proprie primitive Rust quando utili. Il laboratorio non è prerequisito bloccante del kickstart Google. Misurare la configurazione completa modello + harness + skill + strumenti + contesto + impostazioni, non il modello isolato. Distinguere risultati pubblicati da terzi, prove direttamente riprodotte, stime e valori non osservabili.
 
@@ -1679,6 +1743,12 @@ Non sviluppare preventivamente componenti già disponibili in tecnologie acquisi
 
 ### M62. Prototipo dell'organico
 
+#### Cooperazione con bacheca di lavoro
+
+Lo [studio di Han e collaboratori](https://arxiv.org/abs/2507.01701) e il [lavoro Google sulla ricerca in raccolte eterogenee](https://research.google/pubs/blackboard-multi-agent-systems-for-information-discovery-in-data-science/) motivano un confronto fra delega diretta e Blackboard. La loro efficacia in campo forense resta da dimostrare. La bacheca proietta la sola lavorazione attuale. Ogni contributo indica autore, questione, revisione, riferimenti, esito e lacuna. Una notifica ripetuta non crea due incarichi. Due testimonianze diverse con identico testo conservano entrambe le provenienze. Lo stesso identificativo con contenuto mutato segnala un conflitto.
+
+Il coordinatore individua i ruoli competenti sulle questioni aperte. Le verifiche obbligatorie restano dovute. Source Validator e Devil’s Advocate formano il primo parere separatamente, avendo libero accesso agli originali pertinenti. Solo dopo si apre il confronto. In caso di rinuncia o errore di un verificatore la verifica resta incompleta. Il dissenso è riportato con il suo fondamento. Né votazione né sintesi automatica possono estinguerlo. La bacheca si rigenera dai contributi validi e non diventa archivio della pratica.
+
 Collaudare un organico minimo composto da specialisti distinti e da un Case Director temporaneo.
 
 Verificare:
@@ -1699,6 +1769,15 @@ Verificare:
 Confrontare runtime propri, runtime acquisiti e delegazione agli harness esistenti.
 
 ### M63. Collaudo della continuità cognitiva
+
+| Patologia | Errore introdotto | Condizione di superamento |
+|---|---|---|
+| Context Poisoning | Una negazione scompare da un estratto che si tenta di consolidare | Rigettare l’attribuzione e risolvere nuovamente il passo sulla fonte |
+| Context Distraction | Bozze abbandonate e materiale estraneo alla questione | Ricomporre la vista senza perdere le fonti contrarie |
+| Context Confusion | Centinaia di strumenti o istruzioni simultanei | Esporre solo le operazioni pertinenti, distinguere selezione vuota e profilo, recuperare su richiesta |
+| Context Clash | Una versione superata e una prova autonoma incompatibile | Sostituire la prima, mantenere il contrasto fra le prove e chiedere chiarimenti per direttive inconciliabili |
+
+Ripetere le quattro prove dopo la sostituzione del modello e durante la manutenzione asincrona. Verificare anche la correzione di una falsa inferenza pur in presenza di una citazione letteralmente corretta.
 
 Predisporre elaborazioni professionali prolungate, con prove da cento, duecento e cinquecento iterazioni.
 
