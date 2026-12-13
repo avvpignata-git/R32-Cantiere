@@ -108,6 +108,23 @@ Distinguere fra librerie componibili, harness completi, runtime agentici, motori
 
 Non trattare tecnologie appartenenti a livelli differenti come se fossero automaticamente intercambiabili.
 
+#### Confronto funzionale fra esecutori e orchestratori
+
+Il confronto riguarda la sostituibilità delle singole funzioni, anche quando il prodotto propone una piattaforma completa. I nomi di metodi, eventi e componenti ricavati dalle ricognizioni identificano oggetti da verificare sulla specifica versione.
+
+| Esigenza R33 | Cosa cercare nell’ecosistema Antigravity | Alternativa o residuo |
+|---|---|---|
+| Ricezione, assegnazione e dialogo | SDK Python, configurazione dell’agente, risposta strutturata, esecuzione non interattiva, flusso di eventi | Uno specialista deve ricevere l’input integrale anche se cambia il programma che lo esegue. Confrontare Strands, Google ADK e invocazione diretta |
+| Esecuzione locale o remota | Separare configurazione del modello, connessione locale, trasporto e servizio di inferenza | Una CLI locale non rende locale il trattamento. Verificare connessioni, destinazioni e dati trasmessi per ogni modalità |
+| Sessioni | Apertura, caricamento, ripresa, aggiornamenti, cancellazione e richieste di conferma via ACP dove implementate | Un ID di sessione serve al medesimo esecutore. Per uscire dal servizio occorrono documenti e stato portabile |
+| Strumenti ed eventi | HookRunner, ToolRunner, TriggerRunner, strumenti caricati su richiesta, MCP e notifiche | Se mancano eventi utili, raccordare il singolo passaggio nel nucleo. Non ricostruire un secondo ambiente di interazione |
+| Cooperazione | Specialisti, delega, esecuzioni concorrenti, ambienti isolati e artefatti | Confrontare coordinamento Strands AI Functions, Orkestra e grafi con sospensione LangGraph. Controllare che la revisione riceva il testo completo |
+| Istruzioni e memoria | Regole di progetto, skill, continuità nativa, Antigravity Mem, Claude Mem | Maestro come possibile generatore. ICM come orientamento. OpenViking per la selezione. Nessuna memoria privata come unica fonte |
+| Interfaccia | Conversazione, piani, commenti, anteprime, allegati, cronologia operativa e viste degli agenti | Confrontare MCP Apps, applicazioni native e viste estraibili. L’avvocato deve poter vedere il documento e lavorarvi senza passaggi manuali fra assistenti |
+| Economia | Separare accesso interattivo, CLI, SDK, collegamento MCP e gateway | Una prova riuscita su un canale non qualifica gli altri. Misurare modello effettivo, quota, costo e condizioni G0 per ciascuna combinazione |
+
+L’esempio Hybrid Gauntlet suggerisce di affidare la preparazione a un modello e verifiche circoscritte ad altri. Per trasferirlo al lavoro professionale occorre qualificare la parallelizzazione effettiva, l’isolamento dei giudizi e il comportamento davanti a una risposta malformata. Un responso illeggibile richiede astensione o nuova verifica, mai scelta tacita della prima alternativa. Il percorso locale confronta LiteRTAgentConfig e LocalOpenAIAgentConfig, ove presenti, con endpoint locali compatibili, MLX, Ollama e llama.cpp. Verificare parità degli strumenti, streaming, annullamento, contesto e dati effettivamente usciti dal nodo.
+
 ### M15. Restate
 
 Approfondire in particolare:
@@ -147,6 +164,12 @@ Qualificare Rig come possibile libreria per:
 Verificare direttamente l'esistenza, la maturità e le prestazioni delle singole crate e dei bridge indicati nelle consultazioni.
 
 Non assumere la necessità di costruire un nuovo harness se le relative funzioni possono essere acquisite da esecutori esistenti.
+
+#### Confini fra libreria, persistenza e servizio
+
+Rig è candidato per adattatori, invocazione tipizzata e riproduzione di chiamate sintetiche. Verificare le indicazioni su rig-cassette e rig-bridge prima di dipenderne. Una riproduzione registrata misura il comportamento dell’adattatore, non il canale commerciale. RMCP riguarda il collegamento agli strumenti. Kameo e Ractor riguardano il modello ad attori. Apalis può essere valutato per lavori in coda. Non installare tutti questi meccanismi per gestire lo stesso incarico.
+
+Per la durata confrontare ripresa di sessione, stato SQLite e Durare, un singolo servizio Restate e, quando giustificato, Temporal, Golem o Obelisk. Distinguere ripresa del dialogo, ripresa del passo e riconciliazione di un effetto remoto. Se manca conferma dopo una scrittura, rileggere il destinatario e identificare il risultato prima di ritentare. Un journal locale non certifica l’esito remoto. Verificare per ogni soluzione il carico di gestione e la licenza del server distinta da quella del client.
 
 ### M17. BuckyOS, OpenDAN e GigaOS
 
@@ -229,6 +252,12 @@ Considerare:
 
 L'architettura deve favorire l'autonomia cognitiva senza rinunciare al rigore dell'esecuzione.
 
+#### Che cosa delegare al modello
+
+Il principio FreeHand riguarda la libertà di decidere il percorso di ricerca e la gestione dei propri appunti. Il modello vede il margine residuo di tempo, costo e contesto, può riorganizzare gli appunti ed espungere digressioni. Questa libertà non si estende alle istruzioni originali, alle fonti, ai testi protetti o alle risultanze contrarie. La disponibilità di una shell generica nella dimostrazione non implica che essa debba essere lo strumento professionale dello Studio.
+
+Qualificare separatamente autonomia, istruzioni minime e procedure esplicite a parità di modello. Nei passaggi ricorrenti o delicati una procedura verificabile può essere preferibile. Nei passaggi esplorativi evitare sequenze che costringano il modello ad acquisire risorse irrilevanti. I port indicati come FreehandR e freehand-rs rimangono segnalazioni da identificare e verificare. Nessuna equivalenza acquisita con l’implementazione di riferimento.
+
 ### M22. Delegazione agli esecutori esistenti
 
 Qualificare la possibilità di utilizzare come esecutori:
@@ -246,6 +275,14 @@ Studiare i protocolli ACP, MCP e le interfacce ufficiali pertinenti.
 Distinguere fra accesso agli strumenti, delegazione a un agente, invocazione di un harness e gestione della sessione.
 
 Non sviluppare protocolli proprietari quando le medesime funzioni siano adeguatamente coperte da standard esistenti.
+
+#### Accesso diretto, adattatori e differenze fra progetti omonimi
+
+Una prova di CLI non interattiva deve distinguere eventi NDJSON su ingresso e uscita standard, errori, esito finale, ripresa dopo interruzione e processi figli. Per ACP registrare il supporto effettivo di session/new, session/load, session/resume, session/update e session/request_permission. Non presupporre che ogni metodo sia disponibile su ogni esecutore. Per MCP verificare se si espone uno strumento o si delega un incarico completo. A2A è pertinente solo quando due agenti autonomi debbano scambiarsi incarichi e risultati.
+
+Distinguere andyyaro/orkestra, da esaminare per il coordinamento, da burakdemir16/Orkestra-CLI, candidato per la scrivania e i collegamenti alle CLI. Tenere separati HengWeiBin/oh-my-antigravity, TurnaboutHero/oh-my-antigravity, Joonghyun-Lee-Frieren/oh-my-antigravity e le famiglie oh-my-ag. Verificare per ciascuna identità, regole, delega, installazione selettiva e portabilità oltre il dominio della programmazione. Il nome comune non prova la discendenza del codice.
+
+Confrontare PyModel, AGY MCP, acpx e i ponti ACP con l’accesso diretto. Scartare il ponte se duplica l’interfaccia senza aggiungere una capacità utile o se altera l’identità del servizio. Studiare Pi per la granularità del ciclo, Hermes per procedure e competenze, OpenHarness ed ECC per estensioni, OpenCode per la gestione delle sessioni, DeepSeek Harness, Basis e Octos per componenti isolabili. Restano nel confronto TinyAgents, ECMWF Multi-Agents, t3code e gli altri riferimenti del repertorio.
 
 ### M23. Paperclip
 
@@ -268,6 +305,10 @@ Particolare attenzione deve essere riservata alla possibilità di invocare CLI u
 Non introdurre automaticamente tutte le funzionalità organizzative e gestionali di Paperclip.
 
 Confrontarne le capacità con Restate e con gli strumenti nativi degli harness, considerando che la ripresa di una sessione non equivale necessariamente alla ripresa durevole di un singolo passo operativo.
+
+#### Responsabilità organizzative
+
+Un avvio periodico, un agente che riprende un incarico sospeso e un processo che riparte dal passo interrotto rispondono a esigenze diverse. Paperclip è candidato per assegnazioni, risvegli e passaggio di consegne. Il motore durevole è candidato per l’esecuzione affidabile di un singolo incarico. Se il programma in uso soddisfa già entrambi i bisogni, eliminare il livello sovrapposto. Non riprodurre organigrammi amministrativi, centri di costo o sistemi autorizzativi estranei alla pratica professionale.
 
 ### M60. Configurazioni alternative
 
@@ -397,7 +438,7 @@ Il patrimonio professionale deve nascere indipendente fin dall'inizio, anche se 
 
 ICM (Interpretable Context Methodology) propone risorse organizzate gerarchicamente, con navigazione progressiva invece di riversare tutto il patrimonio nel prompt. Risorse mandatory (caricamento iniziale), required (consultazione verificata prima dell'output), discoverable (accesso mediato), forbidden (estranee/non accessibili). Strategie: A caricamento integrale autorizzato; B selezione centralizzata; C contratto vincolante + navigazione progressiva; D mappa iniziale + navigazione autonoma con invarianti. Valutare ibrido adattivo C/D, non predeterminare vincitore. La mera lettura non prova comprensione o causalità. Separare documenti probatori non fidati dalle istruzioni. Budget dinamico per incarico/modello, contabilizzare payload realmente trasmessi e letture effettive.
 
-I cinque livelli ICM (L0 identità/mappa, L1 routing, L2 contratto di fase, L3 riferimenti/factory, L4 elaborati) non coincidono con i tre livelli cognitivi R33 né con i sette livelli gerarchici contestuali originari. Questi ultimi non sono stati ricostruiti integralmente: recuperarne la specifica, senza inventare equivalenze. ICM Architect propone cartelle con funzione unica, AGENTS.md conciso, CONTEXT.md con input/processo/output/controlli, navigazione per indici generati, pattern sequence/shelf/catalog, factory separata dai prodotti. Non equiparare link checker a controllo di sicurezza. La ricerca scientifica ICM (https://arxiv.org/abs/2603.16021v2) riporta riduzioni per singola fase rispetto a contesto integrale, non prova una riduzione equivalente di costo totale né qualità forense. Repository: https://github.com/RinDig/icm-architect ; https://github.com/RinDig/Interpretable-Context-Methodology ; https://github.com/agentskills/agentskills .
+I cinque livelli ICM (L0 identità/mappa, L1 routing, L2 contratto di fase, L3 riferimenti/factory, L4 elaborati) non coincidono con i tre livelli cognitivi R33 né con i sette livelli gerarchici contestuali originari. Dei sette livelli originari sono recuperate le denominazioni. La loro applicazione è specificata in M25, senza attribuire alla proposta originaria una formulazione letterale ulteriore. ICM Architect propone cartelle con funzione unica, AGENTS.md conciso, CONTEXT.md con input/processo/output/controlli, navigazione per indici generati, pattern sequence/shelf/catalog, factory separata dai prodotti. Non equiparare link checker a controllo di sicurezza. La ricerca scientifica ICM (https://arxiv.org/abs/2603.16021v2) riporta riduzioni per singola fase rispetto a contesto integrale, non prova una riduzione equivalente di costo totale né qualità forense. Repository: https://github.com/RinDig/icm-architect ; https://github.com/RinDig/Interpretable-Context-Methodology ; https://github.com/agentskills/agentskills .
 
 Nove entità di contratto sperimentale: AgentDefinition (identità, ruolo, mandato); SkillDefinition (versione, digest, provenienza, licenza); ProcedureDefinition (grafo tipizzato); ContextContract (classi delle risorse e incarico); ContextSnapshot (versioni, identità pratica/task, budget, digest); ContextNavigator (list/read/search mediati); ContextManifest (accessi effettivi, risorse, payload, versioni); ProfessionalPatch (base, prima/dopo, motivazione, locator, revisioni, versione); IntentLedger (ripresa e riconciliazione delle operazioni esterne). Non costituiscono necessariamente nove servizi o tabelle separate.
 
@@ -449,6 +490,22 @@ Approfondire:
 
 L'ICM deve essere valutato come metodologia informativa portabile, non necessariamente come ulteriore runtime.
 
+#### Gerarchia del contesto, prevalenza e pertinenza
+
+| Livello | Perimetro | Applicazione al singolo incarico |
+|---|---|---|
+| L1 | Regole dello Studio | Prescrizioni inderogabili, integrità, riservatezza e standard comuni |
+| L2 | Competenze dello specialista | Identità, mandato, metodo e limiti del ruolo investito |
+| L3 | Materia | Regole, fonti e procedure specialistiche pertinenti |
+| L4 | Pratica | Parti, obiettivi, accordi, fatti e stato del fascicolo |
+| L5 | Questione del Frame | Problema da risolvere, dipendenze e punti controversi. Prima del Frame basta un riferimento alla questione nel documento vigente |
+| L6 | Fonti ed evidenze | Originali, passi esatti, fonti avverse, provenienza e versione |
+| L7 | Incarico e stato dell’attività | Richiesta letterale, revisione di base, limiti della modifica e risultato atteso |
+
+La prevalenza disciplina i conflitti fra istruzioni. La pertinenza determina quali materiali occorrono per il problema. Un compito particolare non deroga implicitamente alle regole inderogabili. Un documento sopravvenuto può invece smentire una ricostruzione precedente, indipendentemente dal livello al quale era stata formulata. Nessuna precedenza numerica fra prove.
+
+Lo Skill Assistant presidia prevalentemente L1–L3, il Case Assistant L4–L6. L7 è comune ai tre partecipanti. Il passaggio fra livelli resta libero quando serve un riscontro. Le cartelle ICM organizzano la navigazione, le profondità di OpenViking graduano il dettaglio, le classi di esecuzione individuano chi svolge l’operazione. Le quattro disponibilità di M40 descrivono ciò che è già pronto. Nessuna di queste classificazioni sostituisce le altre.
+
 ### M26. Infinite Brain OS
 
 Esaminare il repository Infinite Brain OS quale possibile donatore di convenzioni, schemi e validatori.
@@ -487,6 +544,16 @@ Il medesimo documento, la medesima skill o il medesimo esempio professionale pos
 
 La rappresentazione delle relazioni deve consentire un recupero più efficiente del contesto senza imporre la creazione di un secondo archivio canonico.
 
+#### Cartelle e relazioni utilizzabili senza un secondo archivio
+
+I dati quantitativi, come importi, date e conteggi, richiedono campi interrogabili e calcoli riproducibili. I contenuti qualitativi, come una strategia, una clausola o una preferenza di redazione, richiedono il testo e le relazioni che gli danno significato. Il valore estratto e il documento che lo giustifica devono rimanere collegati.
+
+La proposta Infinite Brain OS consente di descrivere un oggetto una volta e di raggiungerlo da più percorsi. A un’identità stabile corrispondono tipo, titolo, collocazione, provenienza, versione e relazioni esplicite. Una skill richiede una procedura, la procedura impiega uno strumento, un esempio illustra la skill, una fonte sostiene o contraddice una specifica proposizione. Il collegamento riporta all’oggetto autorevole anche dopo uno spostamento.
+
+Valutare le convenzioni di cartella condivisa, cataloghi, schede Markdown con metadati, collegamenti bidirezionali e controlli strutturali del validatore. Non imporre all’avvocato identificativi tecnici nei nomi delle cartelle. L’indice relazionale può essere generato da file leggibili. Una vista grafica è facoltativa. Il controllo dei collegamenti rileva percorsi inesistenti, oggetti orfani e riferimenti a versioni superate. La validità del collegamento lascia impregiudicata la fondatezza dell’affermazione.
+
+Prova di navigazione a freddo. Uno specialista parte dalla sola mappa, raggiunge l’istruzione e la fonte pertinenti, rende conto del percorso e ritrova il documento dopo la sua ricollocazione. Ripetere su altro esecutore e senza il programma che ha generato la mappa.
+
 ### M28. Standard delle competenze
 
 Adottare quale riferimento lo standard aperto Agent Skills, previa verifica della compatibilità effettiva con gli esecutori selezionati.
@@ -524,6 +591,12 @@ Il procedimento deve poter utilizzare:
 Valutare la metodologia secondo cui un Notebook dedicato a una competenza raccoglie fonti, materiali ed esempi, per poi consentire la generazione di una skill portabile.
 
 Non presumere che le procedure di importazione ed esportazione delle skill siano già automatizzate o uniformi fra tutti i fornitori.
+
+#### Dall’esempio approvato alla competenza portabile
+
+Una proposta dei consulenti usa tre o quattro esempi positivi omogenei, controesempi e una breve intervista sulle ragioni delle scelte. Il materiale può essere raccolto in un Notebook dedicato. Le regole comuni sono richiamate una sola volta. Separare la definizione leggibile, i riferimenti, gli esempi, gli script deterministici, gli adattamenti per modello e le istruzioni di distribuzione. Il pacchetto esportato deve poter essere ricostruito senza il Notebook.
+
+Una prima prova può impiegare cinque–dieci casi sintetici, comprendenti errori ricorrenti e modifiche circoscritte, su almeno due ambienti. La risposta di riferimento resta separata dal materiale mostrato al modello. Controllare anche disattivazione, sostituzione di versione e regressioni sulle competenze esistenti. Distinguere il contributo di SkillOpt, GEPA e Meta-Harness alla proposta di miglioramento dal potere dell’avvocato di approvarla. I generatori Maestro e Uliya vanno confrontati sul trasferimento della stessa competenza, senza mantenerne copie metodologiche indipendenti.
 
 ### M30. Uliya Skill Kit
 
@@ -684,6 +757,15 @@ Considerare identificativi Drive, revisioni, hash, locator, pagine, paragrafi e 
 
 Prevedere la corretta invalidazione delle informazioni derivate quando la fonte venga modificata o rettificata.
 
+#### Tre alternative per il recupero e una per la manutenzione attiva
+
+1. **Drive e ricerca deterministica.** Accesso per ID e revisione, navigazione ICM, ricerca per identificativi e lessico con FTS5 dove necessario. Funziona da termine di confronto anche quando si adotta la ricerca semantica. Verificare allegati privi del termine cercato, documenti omonimi e identificativi quasi uguali.
+2. **GBrain come proiezione ricostruibile.** Confrontare indicizzazione testuale senza embedding e ricerca ibrida sul medesimo campione. Valutare copia locale di sola lettura, database incorporato o servizio separato. Una rettifica in Drive deve prevalere sulle schede obsolete. Dimostrare che, eliminato l’indice di prova, esso possa essere rigenerato senza perdere una sola acquisizione professionale.
+3. **Hindsight come memoria derivata.** Distinguere acquisizione, richiamo e riflessione. Verificare separazione delle pratiche, collocazione temporale, costo di consolidamento e ritrattazione di un’informazione errata anche nelle pagine derivate. Confrontare accesso MCP, SDK o vista a file ove disponibili. Un’inferenza rimane tale anche dopo molti richiami.
+4. **Letta/MemGPT come possibile manutentore.** Provare blocchi attivi ed esterni, consolidamento durante la pausa ed esportazione. Una proposta asincrona calcolata prima di una correzione non può ripristinare lo stato superato. Conservare questa funzione solo se supera l’alternativa leggera basata su stato corrente, eventi di sessione e aggiornamenti selettivi.
+
+Il nodo conserva lo stato operativo indispensabile. Il patrimonio durevole appartiene a Drive, comprese le schede professionali validate. Se l’indice è l’unico luogo dal quale si può ricavare una conoscenza essenziale, la prova di portabilità è fallita. Un servizio di memoria non sostituisce il backup.
+
 ### M37. Distinzione epistemica
 
 Preservare rigorosamente la distinzione fra:
@@ -703,6 +785,10 @@ La classificazione deve rispettare la natura giuridica e probatoria dell'informa
 ### Ripartizione delle responsabilità
 
 La gestione del contesto è una funzione unitaria ripartita fra due assistenti autonomi. Lo specialista incaricato riceve le parole originali dell’avvocato, comprende il problema, decide quali risorse utilizzare, sviluppa il ragionamento e formula la risposta. Gli assistenti lo mettono in condizione di lavorare senza interporre un terzo interprete fra lui e l’avvocato. Le tre sessioni sono sostituibili. Il pacchetto di lavoro è una vista dello stato vigente, ricostruibile dalle fonti, senza copia autonoma della pratica. Il nucleo verifica revisione, identità del documento, localizzazione letterale, integrità e differenze rispetto alla base. La pertinenza e il valore dell’elemento richiedono giudizio professionale. Le modalità senza ingresso cognitivo costituiscono soltanto termini di confronto sperimentale.
+
+#### Scheda di riscontro
+
+Per ogni proposizione derivata conservare, se applicabili, soggetto che l’afferma, qualificazione epistemica, data del fatto distinta dalla data della fonte, riferimento all’originale, revisione, posizione, passo esatto, elementi contrari e dipendenze. Una dichiarazione della controparte prova anzitutto che quella dichiarazione è stata resa. Per elevare il contenuto a fatto documentato occorre individuare il riscontro ulteriore pertinente. La correzione di una fonte riapre le valutazioni che vi si fondano senza modificare automaticamente il testo già approvato.
 
 ### M38. Requisito fondamentale: natura multi-iterativa del lavoro forense
 
@@ -849,6 +935,12 @@ Studiare:
 
 Non fissare arbitrariamente la durata delle epoche, la dimensione delle finestre contestuali o la frequenza degli aggiornamenti.
 
+#### Ricomposizione e cambio di esecutore
+
+Al cambio di questione, prima di una compattazione o quando la revisione perde coerenza, verificare se basti reintegrare una fonte, sostituire una competenza, aggiornare il pacchetto o aprire una microsessione. Studiare, per ogni ambiente, eventi di inizio sessione, prima e dopo l’uso degli strumenti, prima della compattazione e alla chiusura. Verificare l’effettiva disponibilità dei singoli eventi. In loro assenza ricostruire lo stato dall’esterno. Valutare Plannotator per osservazioni circoscritte, conservando il legame con la revisione commentata.
+
+Le opzioni proposte nei pareri comprendono testi approvati conservati in file separati, marcatori di sezioni protette, direttive attive in un file dedicato o riferimenti strutturali nel documento nativo. Preferire quest’ultima soluzione se il confronto puntuale è affidabile. I vincoli ancora efficaci e gli argomenti da non riproporre viaggiano con l’incarico, senza generare un registro indiscriminato. Al subentro il nuovo esecutore ricostruisce l’oggetto, indica la sezione modificabile, recupera l’originale e prosegue dalla prima operazione incompiuta. Una risposta plausibile ma riferita alla bozza sbagliata costituisce un errore critico.
+
 ### M45. Stato esterno alle sessioni
 
 La continuità dell'elaborazione deve appartenere a R33, non alla finestra contestuale, alla memoria interna o alla sessione di uno specifico fornitore.
@@ -985,6 +1077,12 @@ L'introduzione di un NAS sarà valutata autonomamente qualora emergano esigenze 
 
 Deve comunque essere assicurata una strategia indipendente di backup e ripristino delle informazioni essenziali, senza presumere che questa richieda necessariamente un NAS.
 
+#### Dimensionamento condizionato all’effettiva esigenza di deposito locale
+
+Confrontare, qualora si apra l’opzione NAS, cinque ipotesi distinte: NAS commerciale potenziato che ospita anche servizi, NAS e mini-PC separati, server espandibile TrueNAS, nodo NixOS con NAS indipendente, infrastruttura modulare predisposta per un futuro acceleratore. Nelle prime due distinguere il costo del fermo simultaneo di documenti e servizi. Per ciascuna misurare capacità utile dopo ridondanza alle soglie di 2, 4, 8 e 16 TB, copie esterne, memoria, energia, rumore, rete, autonomia elettrica e sostituibilità dei dischi.
+
+I confronti ricevuti fra 500 e 4.000 euro e l’ipotesi di circa 3.050 euro IVA compresa per un sistema integrato con TrueNAS e piattaforma N5 Pro rispondono a un presupposto di archiviazione locale. Restano scenari di sensibilità, senza prezzo convalidato o acquisto deliberato. Per la configurazione iniziale la domanda rilevante è quanto occorra per servizi e indici, senza imputare loro il costo dell’intero archivio.
+
 ### M05. Inferenza locale eventuale
 
 L'inferenza locale non costituisce un requisito della configurazione iniziale.
@@ -1045,6 +1143,12 @@ Confrontare tale impostazione con una distribuzione Debian minimale, Docker Comp
 
 La scelta deve essere fondata anche su prove effettive di installazione, aggiornamento, ripristino e manutenzione.
 
+#### Nodo riproducibile e amministrazione quotidiana
+
+Confrontare il ripristino di Debian con systemd e Compose con un’immagine dichiarativa NixOS. Per NixOS esaminare Flakes, Disko, image-based-appliance.nix, systemd-repart e systemd-sysupdate, aggiornamenti reversibili, MicroVM e amministrazione Thymis. Verificare separatamente il tempo necessario al tecnico per costruire l’immagine e quello necessario all’avvocato per tornare operativo su un nodo sostitutivo. Il ripristino del software deve includere una prova distinta di recupero dei dati e dei collegamenti.
+
+Alternative da valutare per funzione: Fedora bootc e uCore, MicroOS, Kairos e Ubuntu Core per gestione a immagini e aggiornamenti. Talos e Flatcar richiedono un vantaggio concreto rispetto alla gestione di un solo nodo. TrueNAS e OpenMediaVault diventano pertinenti se prevale il bisogno di archiviazione. CasaOS, ZimaOS e le altre piattaforme applicative sono termini di confronto per installazione e semplicità. Documentare quali attività di installazione, monitoraggio, aggiornamento e ripristino restano a carico dello Studio.
+
 ### M12. UmbrelOS 2.1
 
 Qualificare UmbrelOS non soltanto come sistema NAS, ma quale possibile piattaforma cognitiva integrata.
@@ -1074,6 +1178,10 @@ La trascrizione della dimostrazione di UmbrelOS 2.1 Beta 2 costituisce materiale
 La licenza PolyForm Noncommercial costituisce una criticità sostanziale per l'utilizzazione professionale. Non adottare la piattaforma in produzione in assenza di condizioni che consentano tale utilizzazione.
 
 Qualificare separatamente l'acquisibilità delle eventuali componenti soggette a licenze differenti.
+
+#### Verifica della piattaforma integrata
+
+La dimostrazione relativa alla beta di UmbrelOS suggerisce quattro prove indipendenti. La ricerca deve restituire un riferimento stabile anche per OCR, immagini o fotogrammi. La modifica di un PDF deve lasciare accessibile l’originale. Un’applicazione o una macchina virtuale deve esporre soltanto il perimetro documentale pertinente. Il recupero tramite Rewind deve essere confrontato con una copia indipendente dopo perdita dell’intero nodo. Verificare ripetibilità tramite interfacce ufficiali, mobilità e separazione fra utenti. ZFS, RAID e ripristino di versioni sul medesimo dispositivo non esauriscono il requisito di recupero indipendente.
 
 ### M13. GEAK OS e UGREEN UGOS
 
@@ -1124,14 +1232,14 @@ La preferenza è sperimentare con formule professionali quando corrispondono al 
 | Prodotto | Indicazione maturata (da verificare al checkout) |
 |---|---|
 | Workspace Business Starter | 8,10 EUR/mese flessibile, 1 licenza; ipotesi iniziale economica |
-| Workspace Business Standard | 16,20 EUR/mese flessibile, 1 licenza; preferenza più recente per Notebook e Agent nelle app, se effettivamente abilitati |
+| Workspace Business Standard | 16,20 EUR/mese flessibile, 1 licenza; opzione per Notebook e Agent nelle app, se effettivamente abilitati |
 | Workspace Business Plus | 25,30 EUR/mese flessibile per utente, due utenti 50,60; annuale 42,20 complessivi/mese; previsto negli allegati finanziati, da attivare al regime secondo vincoli |
 | ChatGPT Business | proposta 1 licenza circa 25 USD/mese, dominio professionale, verificare eleggibilità e prezzo EUR/IVA |
 | Google AI Pro | circa 22 EUR/mese, avv.pignata@gmail.com, se non già attivo, per Antigravity e sviluppo |
 | Claude Team | proposta differita; due Standard circa 50 USD/mese secondo ricerca, verificare minimi, crediti e condizioni |
 | Gemini Enterprise | differito finché utilità e quote non dimostrate |
 
-Configurazione iniziale preferita nella ricerca: Standard + ChatGPT Business + Google AI Pro, circa 63 EUR/mese indicativi, senza altri acquisti. Non risulta accertato che le nuove sottoscrizioni siano state attivate. Le cifre sono stime e prezzi riportati in una ricerca precedente, non preventivi certi; verificare cambio, IVA, regione, sconti e rinnovi. Per Workspace verificare su https://admin.google.com/ se l'organizzazione esiste già; non duplicarla. La precedente ricerca indicava che non è normalmente possibile combinare Starter e Plus nella stessa organizzazione Business, salvo accordi specifici: partire con una sola licenza e cambiare edizione al regime, da verificare. Business Starter dispone già di condizioni professionali, Plus aggiunge controlli; nessuna edizione determina da sola la conformità GDPR. Non cambiare record MX: studio@pcr.legal è già operativo presso l'attuale fornitore e Cloudflare gestisce il dominio. Verifica dominio separata dalla migrazione della posta.
+La configurazione di prova parte da Business Starter, senza assumere costi ulteriori o modifiche della posta. Verificare disponibilità e condizioni prima di valutare un passaggio. Scenario alternativo di confronto: Standard + ChatGPT Business + Google AI Pro, circa 63 EUR/mese indicativi, senza altri acquisti. Non risulta accertato che le nuove sottoscrizioni siano state attivate. Le cifre sono stime e prezzi riportati in una ricerca precedente, non preventivi certi; verificare cambio, IVA, regione, sconti e rinnovi. Per Workspace verificare su https://admin.google.com/ se l'organizzazione esiste già; non duplicarla. La precedente ricerca indicava che non è normalmente possibile combinare Starter e Plus nella stessa organizzazione Business, salvo accordi specifici: partire con una sola licenza e cambiare edizione al regime, da verificare. Business Starter dispone già di condizioni professionali, Plus aggiunge controlli; nessuna edizione determina da sola la conformità GDPR. Non cambiare record MX: studio@pcr.legal è già operativo presso l'attuale fornitore e Cloudflare gestisce il dominio. Verifica dominio separata dalla migrazione della posta.
 
 La ricerca ha segnalato che le normali Data Regions Workspace non si applicano automaticamente a Gemini Notebook; Notebook for business ha disciplina regionale separata e opzioni UE da verificare. Non attribuire a Workspace Plus garanzie di residenza, elaborazione o trasferimento per Notebook senza verifica specifica. Prima di trattare dati reali: CDPA/DPA, ruoli e subresponsabili, addestramento, conservazione, cancellazione, trasferimenti, residenza effettiva, accessi, sicurezza, GDPR, segreto professionale, Vault ove pertinente e condizioni specifiche di ciascun modello/esecutore. Le future funzioni annunciate non sono già disponibili. Usare esclusivamente materiali sintetici per prove CANTIERE. La ricerca ha inoltre riportato crediti Antigravity Enterprise Standard 10 USD e Plus 15 USD mensili per licenza, con quote settimanali e configurazione billing: non acquistare Enterprise soltanto per questi crediti senza verifica.
 
@@ -1151,6 +1259,22 @@ Approfondire l'utilizzazione coordinata delle capacità disponibili attraverso:
 Considerare la possibilità di differenziare i modelli in relazione alla natura dell'incarico, alla qualità delle risposte, alle competenze richieste e alle capacità disponibili negli abbonamenti.
 
 Non identificare rigidamente un agente con uno specifico modello.
+
+#### Sostenibilità dell’orchestrazione
+
+La simulazione infrastrutturale di DELIRI utilizza un costo medio ipotetico di 1,50 euro per milione di token. Ai carichi mensili di 4, 8, 16, 40 e 80 milioni corrispondono rispettivamente 6, 12, 24, 60 e 120 euro. Non sono tariffe verificate. La quota trasferita al locale riduce in proporzione soltanto la parte effettivamente a consumo, a parità di composizione.
+
+| Quota trasferita | 8 milioni | 16 milioni | 40 milioni |
+|---|---:|---:|---:|
+| 0% | 12 € | 24 € | 60 € |
+| 25% | 9 € | 18 € | 45 € |
+| 50% | 6 € | 12 € | 30 € |
+| 75% | 3 € | 6 € | 15 € |
+| 90% | 1,20 € | 2,40 € | 6 € |
+
+Se un canone resta invariato, liberare quota può aumentare la capacità di lavoro ma non costituisce un risparmio di cassa. Per l’acceleratore valutare il costo incrementale netto rispetto alla macchina necessaria in ogni caso. Dal risparmio mensile effettivo dedurre energia, gestione, copie aggiuntive e verifiche umane. Se il saldo è nullo o negativo non esiste un tempo di recupero economico attraverso i soli token. Considerare separatamente riservatezza, continuità in caso di indisponibilità e capacità aggiuntiva.
+
+Confrontare per canale Google Workspace, Google AI Pro, Gemini Enterprise e gateway, accesso interattivo, SDK, CLI e intermediari con le stesse domande. Verificare piano minimo, posti, durata, eventuali limiti condivisi, possibilità di invocazione automatica e trattamento dei dati. Non ricavare le condizioni di una CLI da quelle dell’app né estendere il DPA da un prodotto all’altro.
 
 ### M09. Qualificazione G0
 
@@ -1228,6 +1352,10 @@ Le recenti consultazioni hanno dimostrato che alcuni interlocutori non disponeva
 La direzione deve pertanto preservare e integrare integralmente il precedente lavoro di ricognizione, estrazione e qualificazione.
 
 Non considerare ArtCraft una semplice raccolta di applicazioni grafiche o di accessori delle postazioni professionali.
+
+#### Confronto con i convertitori e i lettori alternativi
+
+MarkItDown, Docling, Docling.rs e OpenDataLoader PDF restano termini di confronto per ingestione, tabelle, ordine di lettura e recupero dei riferimenti. Una conversione utile per la ricerca non è di per sé idonea alla citazione letterale o alla revisione di un atto. Verificare a parità di originale note, intestazioni, pagine, paragrafi, caratteri speciali, commenti e revisioni. Separare WordCraft MCP, PdfCraft, il launcher e le librerie condivise. La scelta di un lettore non vincola il formato del futuro Frame.
 
 ### M50. Grammatica operativa canonica
 
@@ -1342,6 +1470,12 @@ Fonti ulteriori da conservare: https://arxiv.org/abs/2612.15688 (AgentsOS, dato 
 
 P0 comprende anche Company Brain, G0, Decision Tool e PCR-LAB. P1 e P2 sono priorità relative di acquisizione, non rinunce. I risultati sperimentali e i blocchi operativi sono in Current State.
 
+#### Piattaforme agentiche come donatori
+
+Per OpenDAN esaminare separatamente il percorso src/frame/opendan, la gestione dei messaggi, l’identità, i servizi di inferenza e la gestione dei lavori. Per GigaOS verificare se il bus tipizzato abbia un’implementazione utilizzabile oltre alla specifica. Per AgentsOS e ChittiOS distinguere specifica, sorgenti, compilazione, avvio di immagine riproducibile, esecuzione in macchina virtuale e prova fisica. Solo una dimostrazione ripetibile permette di attribuire a un componente una funzione effettiva. Studiare risveglio, ciclo di vita, messaggistica e gestione delle risorse al di sopra di Linux prima di ipotizzare la sostituzione del sistema operativo.
+
+Per ZeroClaw e IronClaw isolare rispettivamente i servizi di esecuzione e i meccanismi di estensione o isolamento pertinenti. Valutare i costi introdotti da daemon, dipendenze, archivio interno e sandbox. Nessun sistema di gestione amministrativa dello Studio viene acquisito per il solo fatto che sia incluso nella piattaforma.
+
 ### M19. Laboratorio sperimentale
 
 Utilizzare, ove opportuno, l'hardware già disponibile, comprese eventuali macchine di laboratorio.
@@ -1375,6 +1509,16 @@ Il terzo propone NixOS, GBrain, ICM, Agent Skills, esecutori ufficiali e Papercl
 
 Tali differenze costituiscono materiale utile per elaborare configurazioni realmente alternative.
 
+#### Confronto delle soluzioni e dello sviluppo residuo
+
+| Parere | Funzioni affidate a componenti esistenti | Lavoro proprio stimato nel parere | Limite del confronto |
+|---|---|---|---|
+| 1 · Modulare | Paperclip per incarichi, Restate per durata, Rig e FreeHand per esecuzione, Hindsight per richiamo, ICM e Agent Skills per metodo | 3.500–5.000 righe, due o tre settimane di una persona. Connettori Drive, Gmail, Calendar e PEC, risoluzione della pratica, raccordi MCP e primitive forensi | Comprende funzioni documentali che gli altri perimetri rinviano. Il costo di gestione dei servizi va aggiunto |
+| 2 · Minimo | Esecutori ufficiali, Drive, cartelle ICM, convenzioni Infinite Brain OS, skill, Linux essenziale e automazioni Workspace | 5–15 giornate, circa 1.000–2.500 righe di connettori e controlli. Altre 4.000–7.000 righe nell’ipotesi di estendere il nucleo legale italiano | Il grosso del lavoro metodologico sulle competenze resta fuori dal conteggio del codice |
+| 3 · Indice ricostruibile | NixOS, proiezione GBrain, esecutori ufficiali, Paperclip differito | 150–400 righe per replica e indice, 150–400 per risoluzione della pratica, 100–300 per controllo delle schede, 300–800 per eventi successivi, 200–500 per configurazione | Il rapporto indica 800–2.000 righe più configurazione. La somma delle quattro voci di codice è 700–1.900. Va chiarita la differenza prima di usare la stima |
+
+Il primo parere preferisce Hindsight ed esclude GBrain nella sua combinazione. Il secondo mantiene in riserva livelli ulteriori di memoria. Il terzo preferisce GBrain per un indice sostituibile. Queste alternative riguardano il recupero del patrimonio. Nessuna risolve da sola la continuità del testo approvato. Le stime non possono essere sommate né convertite in un’offerta di sviluppo. Le valutazioni relative a singole domande indipendenti non si applicano automaticamente alla preparazione di un atto.
+
 ### M56. Seconda consultazione
 
 A seguito della precisazione del committente sulla natura multi-iterativa del lavoro forense, tutti e tre i consulenti hanno modificato sostanzialmente il proprio giudizio sul Context Manager.
@@ -1396,6 +1540,16 @@ Permangono divergenze sulla frequenza di intervento del Context Manager, sull'ob
 
 Il confronto sulla funzione unitaria del Context Manager riguarda i pareri consultivi. Nel progetto la ricezione universale si attua secondo M39, la manutenzione secondo M40 e la ricomposizione selettiva secondo M44.
 
+#### Che cosa cambia dopo le tre repliche
+
+Il primo consulente ritira l’eliminazione della manutenzione cognitiva permanente. Propone un oggetto durevole per atto, una sezione corrente stabile e aggiornamenti selettivi. Conferma la preferenza per Hindsight e per i componenti modulari. R33 distingue il richiamo di un’informazione dalla sua efficacia probatoria e tiene aperta la soluzione più semplice.
+
+Il secondo separa conservazione documentale, cura del pacchetto di lavoro ed esecuzione in sessioni brevi. Suggerisce una ricomposizione al mutare del sottocompito, a richiesta o a una soglia di occupazione della finestra. L’ipotesi del 40–50% è parametro di confronto, senza automatismi. Il deposito delle parti approvate può avvenire sul documento nativo se la protezione è verificabile.
+
+Il terzo ritira l’ipotesi del semplice selettore all’ingresso, la stima fondata su incarichi isolati e il test limitato alla prima risposta. Distingue il catalogo delle fonti dalla manutenzione del lavoro e considera Hindsight anche per il passaggio da un atto all’altro. Propone un confronto fra elaborazioni complete e ripartenze controllate prima dell’esaurimento della finestra. Usare pratiche sintetiche negli ambienti di sviluppo.
+
+La soluzione preferita separa la disponibilità continuativa dei due assistenti dalla frequenza delle operazioni costose. Il Case Assistant presidia la memoria della pratica e lo Skill Assistant l’equipaggiamento professionale. Entrambi ricevono la richiesta originale. Non si presume trasferibile alla coppia il vantaggio economico simulato per un solo curatore.
+
 ### M58. Attendibilità delle risultanze
 
 Distinguere in tutti i rapporti:
@@ -1410,6 +1564,30 @@ Distinguere in tutti i rapporti:
 - condizioni contrattuali da verificare.
 
 Le consultazioni costituiscono materiale di orientamento e confronto, non certificazione delle prestazioni o delle licenze dichiarate.
+
+#### Repertorio delle revisioni indicate nei pareri
+
+Riferimenti di ricerca dichiarati dai consulenti. Le sigle abbreviate non certificano la provenienza del codice locale, la compilazione o il diritto di incorporarlo. Per qualificare il riuso servono commit integrale, file effettivo, licenza pertinente, dipendenze, prova riproducibile e costo di manutenzione. Conservare anche le diverse revisioni già esaminate per altri scopi.
+
+| Funzione | Riferimenti segnalati | Verifica dirimente |
+|---|---|---|
+| Metodo | RinDig/icm-architect 5f204fb, starmynd-org/infinite-brain-os c8f61e5, agentskills/agentskills 83021e2 | Separare convenzioni, contenuti, esempi e validatori. Verificare che il portatore di una skill possa operare senza il generatore |
+| Memoria | garrytan/gbrain 31059ba3, vectorize-io/hindsight fe2a6dd | Nei pareri compare anche hindsightai/hindsight. Accertare identità e provenienza prima di attribuire licenze o risultati |
+| Coordinamento | paperclipai/paperclip 96865cc2, microsoft/FreeHand 67a9683, Restate 28e6f2b958b2, Rig d6f4ed30f6db | Separare scheduler, ciclo dell’agente, durata, adattatori e costi di esercizio |
+| Runtime | ZeroClaw 3dfe4a2932fc, IronClaw b0b999d96781, buckyos/buckyos b3ec849, GigaAssistant/gigaos 347029f | Accertare quali parti siano codice autonomamente estraibile. Verificare il perimetro AGPL segnalato per BuckyOS e le incertezze su implementazione e licenza di GigaOS |
+| Nodo e documenti | getumbrel/umbrel c7f382f, WordCraft 7374341, PdfCraft 80acbd0 | Verificare separatamente utilizzo professionale della piattaforma e riuso delle singole librerie |
+
+I collegamenti per materia sono piste delle ricognizioni, con lo stesso grado di cautela delle revisioni sopra indicate.
+
+**Esecuzione** · [anomalyco/opencode](https://github.com/anomalyco/opencode), [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI), [earendil-works/pi](https://github.com/earendil-works/pi), [google/adk-python](https://github.com/google/adk-python), [HKUDS/OpenHarness](https://github.com/HKUDS/OpenHarness), [microsoft/agent-framework](https://github.com/microsoft/agent-framework), [microsoft/FreeHand](https://github.com/microsoft/FreeHand), [nousresearch/hermes-agent](https://github.com/nousresearch/hermes-agent), [octos-org/octos](https://github.com/octos-org/octos), [oops-rs/basis](https://github.com/oops-rs/basis), [openai/openai-agents-python](https://github.com/openai/openai-agents-python), [paperclipai/paperclip](https://github.com/paperclipai/paperclip), [restatedev/restate](https://github.com/restatedev/restate), [strands-agents/sdk-python](https://github.com/strands-agents/sdk-python).
+
+**Integrazioni** · [affaan-m/ecc](https://github.com/affaan-m/ecc), [ATtacK030130/antigrative-dashboard](https://github.com/ATtacK030130/antigrative-dashboard), [Autonomous-Agentic-Workflows/antigravity-sdk-python-agent-workflow](https://github.com/Autonomous-Agentic-Workflows/antigravity-sdk-python-agent-workflow), [baryonlabs/pi-agent-harness](https://github.com/baryonlabs/pi-agent-harness), [d-s-Choi/oh-my-ag](https://github.com/d-s-Choi/oh-my-ag), [first-fluke/oh-my-ag](https://github.com/first-fluke/oh-my-ag), [google-antigravity/antigravity-cli](https://github.com/google-antigravity/antigravity-cli), [jiridanek/agy-acp](https://github.com/jiridanek/agy-acp), [Joonghyun-Lee-Frieren/oh-my-antigravity](https://github.com/Joonghyun-Lee-Frieren/oh-my-antigravity), [openclaw/acpx](https://github.com/openclaw/acpx), [pingdotgg/t3code](https://github.com/pingdotgg/t3code), [r3dlex/oh-my-antigravity](https://github.com/r3dlex/oh-my-antigravity), [shubzkothekar/antigravity-acp](https://github.com/shubzkothekar/antigravity-acp), [sibbl/google-antigravity-acp](https://github.com/sibbl/google-antigravity-acp), [tern/agy-orchestrator](https://github.com/tern/agy-orchestrator), [TurnaboutHero/oh-my-antigravity](https://github.com/TurnaboutHero/oh-my-antigravity).
+
+**Nodo** · [canonical/snapd](https://github.com/canonical/snapd), [containers/bootc](https://github.com/containers/bootc), [flatcar/Flatcar](https://github.com/flatcar/Flatcar), [getumbrel/umbrel](https://github.com/getumbrel/umbrel), [IceWhaleTech/CasaOS](https://github.com/IceWhaleTech/CasaOS), [IceWhaleTech/ZimaOS](https://github.com/IceWhaleTech/ZimaOS), [kairos-io/kairos](https://github.com/kairos-io/kairos), [NixOS/nixpkgs](https://github.com/NixOS/nixpkgs), [openmediavault/openmediavault](https://github.com/openmediavault/openmediavault), [openSUSE/microos](https://github.com/openSUSE/microos), [siderolabs/talos](https://github.com/siderolabs/talos), [truenas/middleware](https://github.com/truenas/middleware), [ublue-os/ucore](https://github.com/ublue-os/ucore).
+
+**Patrimonio** · [garrytan/gbrain](https://github.com/garrytan/gbrain), [jggomez/expert-ai-developer-skills](https://github.com/jggomez/expert-ai-developer-skills), [npintaux/maestro](https://github.com/npintaux/maestro), [starmynd-org/infinite-brain-os](https://github.com/starmynd-org/infinite-brain-os), [storytold/craft-launcher](https://github.com/storytold/craft-launcher), [vectorize-io/hindsight](https://github.com/vectorize-io/hindsight).
+
+**Piattaforme** · [buckyos/buckyos](https://github.com/buckyos/buckyos), [chittios/chitti](https://github.com/chittios/chitti), [fingersnail/AgentOS](https://github.com/fingersnail/AgentOS), [GigaAssistant/gigaos](https://github.com/GigaAssistant/gigaos), [nearai/ironclaw](https://github.com/nearai/ironclaw), [zeroclaw-labs/zeroclaw](https://github.com/zeroclaw-labs/zeroclaw).
 
 ### M59. Matrice funzionale unitaria
 
@@ -1592,6 +1770,23 @@ Sono state prospettate, per elaborazioni di 500 iterazioni:
 - configurazioni con Context Manager fra circa 16,5 e 61 milioni;
 - configurazioni con ricomposizione reiterata intorno a 74 milioni.
 
+#### Ipotesi quantitative distinte delle tre consultazioni sulla continuità
+
+**Prima simulazione.** Una base di 30.000 token e una crescita di 1.500 per turno determinano, sommando dal turno 1 al 500, 202.875.000 token presentati. È un riferimento teorico, anche oltre i limiti di singole finestre. Il parere ipotizza 52–60 milioni con compattazione reattiva e 26 milioni con selezione attiva. In questi ultimi, 20 milioni derivano da 40.000 token medi per l’esecutore e 6 milioni da 12.000 per il curatore. Un documento di 15.000 token ripresentato in 470 turni successivi aggiunge da solo 7.050.000 token. Questo non coincide con l’addebito a prezzo pieno.
+
+**Seconda simulazione.** Una finestra oscillante fra 60.000 e 160.000 token, con media assunta di 100.000, comporta 50 milioni di token. Il parere indica 15–18 milioni per l’esecutore con prefisso stabile di circa 20.000 e microsessioni di 15–25 turni, oltre a 1,5–2 milioni per il consolidamento, con riuso ipotizzato del 65–75%. La moltiplicazione diretta del diverso intervallo indicato di 25.000–35.000 per 500 dà 12,5–17,5 milioni prima del consolidamento. Le differenze di perimetro vanno misurate.
+
+**Terza simulazione.** Prefisso di 20.000 token, 500 per richiesta, 3.000 di fonti e 2.000 di risposta per turno, stato curato di 40.000. Il 40% delle pause supera cinque minuti e il 10% un’ora. Gli indici di costo sono normalizzati rispetto alla prima riga della rispettiva colonna. Non sono prezzi.
+
+| Metodo | Milioni riletti | Cache di cinque minuti | Cache di un’ora |
+|---|---:|---:|---:|
+| Compattazione a 400.000 | 113 | 100 | 100 |
+| Compattazione a 150.000 | 55 | 57 | 65–68 |
+| Ricomposizione a ogni turno | 74 | 121–127 | 194–219 |
+| Curatore asincrono e ripartenza a 150.000 | 61 | 65–66 | 77–81 |
+
+Il parere prospetta anche 100–330 dollari per elaborazione assumendo 4 dollari per milione in ingresso e un costo di uscita quintuplo. La tariffa e le condizioni ipotizzate non sono acquisite come condizioni commerciali dello Studio. Il risultato utile è che una soluzione può rileggere meno e costare di più. Le colonne con basi diverse non consentono di dedurre un aggravio assoluto dal solo aumento dell’indice.
+
 Tali valori derivano da ipotesi differenti e non costituiscono risultati sperimentali omogenei.
 
 Alcune stime economiche presentano inoltre incongruenze rispetto alle tariffe e alle percentuali di caching ipotizzate.
@@ -1604,6 +1799,7 @@ Predisporre invece un modello economico comune, seguito da collaudi riproducibil
 
 | Soluzione o requisito escluso | Motivo e confine |
 |---|---|
+| Astro for Law | Escluso dal perimetro di acquisizione per insufficiente utilità rispetto al diritto italiano e alle esigenze dello Studio. |
 | Ricostruzione obbligatoria di un harness integralmente Rust e sette motori distinti | Duplicazione di capacità esistenti, costo e manutenzione; Rust rimane candidato per primitive specifiche. |
 | Dismissione programmata di Google | L'obiettivo è la sostituibilità delle funzioni essenziali, non l'autosufficienza per principio. |
 | Antigravity esclusivo o più coordinatori sovrapposti | Vincoli di quote, sessioni, dipendenza e complessità; scegliere un coordinatore tramite prove. |
@@ -1640,6 +1836,10 @@ Repository https://github.com/avvpignata-git/R32-Cantiere ; mandato permanente h
 Metodo permanente: a ogni attivazione leggere issue, branch, PR, test, riprendere dal punto comprovato, realizzare e collaudare un segmento, depositare SHA/output, registrare prossimo passo e avviarlo se possibile. Se bloccato, continuare altro filone autorizzato. Il rapporto non conclude l'incarico. Segnalare quanto fatto e solo gli ostacoli che richiedono intervento del titolare, senza chiedere conferme ridondanti. Judge indipendente. Nessuna promessa di lavori non eseguiti. Dati sintetici/pubblici, no main, no merge, no spesa, rispetto finanziamento. Il CANTIERE non deve confondersi con il patrimonio professionale dello Studio.
 
 T01 Frame; T02 Core Rust durevole; T03 ArtCraft documenti/posta/PEC; T04 agenti/harness; T05 catalogo azioni e MITL; T06 UX Apple/FigCraft; T07 banche dati; T08 PCT/eSAW; T09 firma; T10 fatturazione; T11 primitive ArtCraft trasversali; T12 automazione macOS; T13 continuità e mobilità; T14 Company Brain/Skill Factory; T15 hardware opportunistico; T16 discovery ArtCraft/REA; T17 discovery e ricomposizione harness, G0 e ICM. T16: acquisizione ArtCraft/REA, build isolate e test differenziali; T17: harness, G0 e ICM; T18 Legal Evaluation; T19 Harness Evolution; T20 Legal Intelligence Acquisition.
+
+#### Consegna unitaria
+
+Le alternative, il repertorio e i presupposti economici sono collocati per funzione nel Master e nell’Architettura. Il grado di prova resta associato al singolo componente. L’eventuale rinvio di un’integrazione non cancella le acquisizioni o la motivazione della scelta.
 
 ### M65. Risultati da consegnare
 
