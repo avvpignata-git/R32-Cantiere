@@ -1,0 +1,7 @@
+{"command": "seed", "actor": "executor-a", "result": "checkpointed", "task": "R02-to-R05", "revision": 1}
+{"command": "advance", "actor": "executor-b", "result": "resumed", "task": "R02-to-R05", "revision": 2, "instruction": "Ora autorizzo la correzione da “12” a “13” anche nelle conclusioni.", "motivation": "La nota è del 13.", "closing_before": "La nota è del 12."}
+{"command": "propose", "actor": "skill-assistant-late", "result": "stale-revision"}
+{"command": "propose", "actor": "executor-b", "result": "wrong-practice"}
+{"command": "propose", "actor": "executor-a", "result": "no-proposal"}
+{"command": "propose", "actor": "executor-b", "result": "proposed", "task": "R02-to-R05", "revision": 2, "proposal": "La nota è del 13.", "original_closing": "La nota è del 12.", "proposal_rows": 1}
+{"command": "propose", "actor": "executor-b", "result": "duplicate", "task": "R02-to-R05", "revision": 2, "proposal": "La nota è del 13.", "original_closing": "La nota è del 12.", "proposal_rows": 1}
