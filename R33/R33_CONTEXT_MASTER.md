@@ -23,7 +23,7 @@ La numerazione M01–M66 identifica le disposizioni per materia. Per il patrimon
 
 La qualità professionale è sempre al primissimo posto, inderogabile. Correttezza giuridica, esistenza e pertinenza delle fonti, completezza, profondità, precisione, fedeltà alle istruzioni e integrità documentale sono requisiti di ammissibilità. Riservatezza, affidabilità e continuità non possono essere sacrificate. Velocità, costi, consumi e quote devono essere ottimizzati soltanto fra configurazioni professionalmente idonee. Il risparmio non compensa un errore critico. Non degradare silenziosamente la qualità in caso di esaurimento delle quote; segnalare l'insufficienza e ricorrere a esecutore qualificato o all'avvocato, senza spesa autonoma. Applicare il principio a Google-first, esecutori locali, acquisizioni, skill, router e sperimentazioni. Non imporre riscritture né accorciamenti dei testi approvati. Nessuna promozione di modifiche sperimentali sulla sola base del punteggio aggregato.
 
-Quality-first, deterministic coordination, hybrid cognition, subscription-aware, runtime-agnostic. Google può rimanere stabilmente ambiente principale ove qualificato. Avviare Workspace e Company Brain immediatamente, in parallelo con acquisizioni e G0. Nessuna fase obbligatoria di dismissione. Antigravity primo candidato operativo, non vincolo. Sette responsabilità funzionali: Agent, Task, Context, Memory, Workspace, Model Router, Policy. Un solo coordinatore operativo deterministico, Context Manager frontier per ogni richiesta dell’avvocato e pianificazione articolata solo quando occorre. Il Company Brain è indipendente dai runtime. La scrivania, Archive/Workspace, il futuro Frame e i motori documentali svolgono responsabilità distinte. Scegliere il minimo sviluppo originale necessario.
+Quality-first, deterministic coordination, hybrid cognition, subscription-aware, runtime-agnostic. Google può rimanere stabilmente ambiente principale ove qualificato. Avviare Workspace e Company Brain immediatamente, in parallelo con acquisizioni e G0. Nessuna fase obbligatoria di dismissione. Antigravity primo candidato operativo, non vincolo. Sette responsabilità funzionali: Agent, Task, Context, Memory, Workspace, Model Router, Policy. Un solo coordinatore operativo deterministico, richiesta originale simultaneamente disponibile allo specialista esecutore, al Case Assistant e allo Skill Assistant e pianificazione articolata solo quando occorre. Il Company Brain è indipendente dai runtime. La scrivania, Archive/Workspace, il futuro Frame e i motori documentali svolgono responsabilità distinte. Scegliere il minimo sviluppo originale necessario.
 
 L'harness conserva la responsabilità professionale e l'indipendenza dell'organizzazione del lavoro, anche quando delega l'esecuzione a servizi esterni. Non deve replicare integralmente ChatGPT, Claude, Antigravity o un ambiente generalista. Interfaccia stabile e specializzata; niente menu per immagini, siti o funzioni estranee alla professione salvo utilità concreta. Funzioni iniziali: progetto permanente per pratica; conversazioni persistenti e ricercabili; cambio modello senza copia-incolla; secondo parere; risorse documentali; incarichi persistenti; organico specialistico; Company Brain utilizzabile; accesso dalle due postazioni. Il lavoro già svolto in Google non deve andare perduto quando vengono introdotte componenti proprietarie.
 
@@ -63,7 +63,7 @@ La direzione deve acquisire quanto più possibile da implementazioni esistenti, 
 
 ## 2. Coordinamento, runtime e interoperabilità
 
-La configurazione preferenziale è l’ibrida D del documento Architecture. La scelta tra coordinatori tecnici resta distinta dalla scelta della configurazione. Il Context Manager cura l’ingresso e la continuità, il Case Director la direzione professionale della pratica, il coordinatore tecnico l’esecuzione affidabile. La gestione del contesto non richiede un secondo orchestratore.
+La configurazione preferenziale è l’ibrida D del documento Architecture. La scelta tra coordinatori tecnici resta distinta dalla scelta della configurazione. Lo specialista incaricato elabora la risposta. Il Case Assistant cura la continuità informativa, lo Skill Assistant predispone gli strumenti, il Case Director la direzione professionale della pratica, il coordinatore tecnico l’esecuzione affidabile. La gestione del contesto non richiede un secondo orchestratore.
 
 Antigravity SDK: https://github.com/google-antigravity/antigravity-sdk-python ; types.py blob 64d9204e6a7879d7bbe4fca8a84c734d1f494b83 esaminato: SubagentConfig, InlineSkill, ereditarietà/override skill, CapabilitiesConfig, CompactionConfig, BudgetConfig, UsageMetadata, Step, WorkflowProgress, ToolCall/Result, HookResult, SessionContinuationMode. LocalOpenAIAgentConfig e LiteRTAgentConfig documentati; test parità cloud/locale, endpoint dei subagent, schema, strumenti, concorrenza. SDK aperto Apache 2.0, runtime proprietario. ACP sessioni non automaticamente interscambiabili con desktop/IDE. Fonti https://antigravity.google/docs/sdk/ ; https://antigravity.google/terms ; https://antigravity.google/docs/dynamic-workflows/ ; https://antigravity.google/docs/sdk/local-models/ ; https://docs.cloud.google.com/gemini/enterprise/docs/ai-developer-tools/connect-enterprise-gateway . Goal/Swarm/Teamwork/Learn/hooks/MCP Apps candidati, non equivalenza durevole dimostrata.
 
@@ -367,7 +367,7 @@ Preservare tuttavia la portabilità del patrimonio cognitivo e metodologico dell
 
 ## 4. Organico professionale e Company Brain
 
-Quattordici identità permanenti. Il Context Manager presidia ogni richiesta dell’avvocato. Gli altri tredici specialisti si attivano secondo l’incarico. Nessun obbligo di processi sempre accesi. Case Director temporaneo per ogni pratica, responsabile della continuità complessiva, compresi gli atti; nessun Act Director separato.
+Quindici identità permanenti. Ai tredici ruoli professionali si affiancano il Case Assistant e lo Skill Assistant. L’esecutore è lo specialista che assume la responsabilità intellettuale del singolo incarico. È una funzione, senza ulteriore posto in organico. Il termine esecutore professionale va distinto sia dal software che ospita la sessione sia dal Dot R33 · EXECUTOR addetto allo sviluppo. Nessun obbligo di processi sempre accesi. Case Director temporaneo per ogni pratica, responsabile della continuità complessiva, compresi gli atti. Nessun Act Director separato.
 
 | Ruolo | Responsabilità |
 |---|---|
@@ -384,7 +384,12 @@ Quattordici identità permanenti. Il Context Manager presidia ogni richiesta del
 | Style Editor | Conformità linguistica e stilistica |
 | Document Formatter | Impaginazione |
 | Document Controller | Completezza e integrità documentale |
-| Context Manager | Ingresso universale, manutenzione del contesto, raccordo tra sessioni ed esecutori distinti |
+| Case Assistant | Memoria professionale della singola pratica, dossier informativo e assistenza documentale continuativa |
+| Skill Assistant | Conoscenza trasversale dello strumentario dello Studio, selezione e disponibilità tempestiva di competenze, procedure e strumenti |
+
+Il Case Director definisce gli obiettivi della pratica, assegna gli incarichi complessi e coordina gli interventi. Quando svolge personalmente un’elaborazione, beneficia dei due assistenti come ogni specialista. Nessun passaggio obbligatorio per il Case Director durante un normale scambio fra l’esecutore e i suoi assistenti.
+
+Il Case Assistant ha un’identità metodologica comune allo Studio e una continuità distinta per ogni pratica, anche fra sessioni e avvocati diversi. Lo Skill Assistant conosce il patrimonio comune e lavora con una selezione separata per ogni incarico. Il materiale riservato di una pratica non entra automaticamente nelle competenze condivise.
 
 Le identità e le competenze devono essere rappresentate esternamente al codice, portabili fra Minis, harness proprietario, Claude, GPT, Gemini e modelli locali. La delegazione non trasferisce l'autorità sulla pratica. Council, lavoro parallelo, dissenso indipendente e Night Shift sono capacità utilizzabili quando utili, non obblighi per ogni task. Source Validator e Devil's Advocate devono mantenere indipendenza; il Defence Reviewer ha responsabilità distinta. Le decisioni, i contributi e i dissensi degli agenti possono essere conservati nella misura utile a lavoro, ripresa e verifica; non costruire uno storico sistematico delle decisioni degli avvocati.
 
@@ -546,6 +551,7 @@ Soltanto previa approvazione del committente una correzione specifica può esser
 Restano confermati:
 
 - organico permanente degli specialisti;
+- assistenza informativa per pratica e assistenza strumentale trasversale, entrambe disponibili a ogni specialista investito di un incarico;
 - identità indipendenti dal modello;
 - attivazione dinamica delle istanze;
 - Case Director temporaneo per pratica;
@@ -556,7 +562,7 @@ Restano confermati:
 
 La semplicità dell'infrastruttura non deve essere ottenuta rinunciando surrettiziamente alle funzioni distintive dell'organico R33.
 
-## 5. Context Manager, primitive del Context Engine e continuità cognitiva
+## 5. Assistenza informativa e strumentale, primitive del Context Engine e continuità cognitiva
 
 CodMate https://github.com/loocor/codmate : SwiftUI/AppKit Swift 6, Apache 2.0 dichiarata, Ghostty MIT ma embedding derivato Aizen GPL3 (THIRD-PARTY-NOTICES blob 146d26aa35f7622b775f41228660473fae868d36), progetto verso archiviazione. SessionIndexer blob 31f6c2abda66c4b8c8f6f5eed1be75e4db1cd00b, SessionTimelineLoader f72c87d4e440137f78facd14faa355167cabb119 (JSON non decodificabile ignorato), SessionActions cd09ad6fd427aa8da7303ccde54deb81916668c4, CodexConfigService 95daf79a68cea9ce2bc751a4fa2530a746fcd347 (scrittura TOML), SessionsDiagnosticsService c31c38488d0a2fad222748439f1691a756b35113, SessionIndexSQLiteStore f8379db23ab656868feb37434959248bb813f752 (cache ricostruibile), SessionCacheStore e722c89fbea7f2ae0de8a55aeaabfb72d37b44f5 (JSON, errori ignorati). Recuperare normalizzazione sessioni, timeline, diagnostica e viste; preferire API ufficiali; non prova continuità operativa. Antigravity adapter e fork non verificati.
 MCPMate https://github.com/loocor/mcpmate : AGPL-3.0-only anche capability-store e llm; Cargo blob dd13ba1100b78a8efef86a5d56397cb8eec91671 Rust2024, rmcp=3.0.1, SQLx, Tokio; identity.rs f7d7d9603718511c4800595ee17746dc9e9bab3a SHA256 JSON canonico CapabilityRefId/CapabilityId/SurfaceManifestId; cache.rs 246022dd79042d9bdfd83dc6a3d30df46dccdbf6 raw/projection LRU, invalidazione, single-flight; bridge.rs fb77935684ae30ecd0b7ee0a258eec0c5fb26d1c stdio/HTTP, notifiche. Transparent/Hosted/Unify dichiarati. Priorità catalogo trasversale e proiezioni per ruolo, progressive discovery, confronto con SDK lazy tools. AGPL da qualificare, servizio separato non esenzione automatica; no import indiscriminato. Riduzione token da misurare, non inferire dalla cache.
@@ -696,7 +702,7 @@ La classificazione deve rispettare la natura giuridica e probatoria dell'informa
 
 ### Ripartizione delle responsabilità
 
-Il Context Manager tratta la richiesta originale senza sostituirla con una propria parafrasi. Anche la sua sessione è sostituibile. Il pacchetto di lavoro è una vista dello stato vigente, ricostruibile dalle fonti, senza copia autonoma della pratica. Il nucleo verifica revisione, identità del documento, localizzazione letterale, integrità e differenze rispetto alla base. La pertinenza e il valore dell’elemento richiedono giudizio professionale. Le modalità senza ingresso cognitivo costituiscono soltanto termini di confronto sperimentale.
+La gestione del contesto è una funzione unitaria ripartita fra due assistenti autonomi. Lo specialista incaricato riceve le parole originali dell’avvocato, comprende il problema, decide quali risorse utilizzare, sviluppa il ragionamento e formula la risposta. Gli assistenti lo mettono in condizione di lavorare senza interporre un terzo interprete fra lui e l’avvocato. Le tre sessioni sono sostituibili. Il pacchetto di lavoro è una vista dello stato vigente, ricostruibile dalle fonti, senza copia autonoma della pratica. Il nucleo verifica revisione, identità del documento, localizzazione letterale, integrità e differenze rispetto alla base. La pertinenza e il valore dell’elemento richiedono giudizio professionale. Le modalità senza ingresso cognitivo costituiscono soltanto termini di confronto sperimentale.
 
 ### M38. Requisito fondamentale: natura multi-iterativa del lavoro forense
 
@@ -710,25 +716,29 @@ Ne conseguono compattazioni automatiche, apertura di nuove conversazioni, ricost
 
 Questa caratteristica deve assumere il rango di requisito architetturale fondamentale e informare l'intera progettazione di R33.
 
-### M39. Ingresso cognitivo universale
+### M39. Ingresso cognitivo universale e lavoro in parallelo
 
-È confermato il principio secondo cui ogni richiesta dell'avvocato, scritta o dettata, anche estremamente breve, è preliminarmente elaborata da un Context Manager affidato a un modello frontier.
+Ogni richiesta dell’avvocato, scritta o dettata, anche brevissima, raggiunge in parallelo l’esecutore, il Case Assistant e lo Skill Assistant. I tre ricevono il medesimo testo originale. Ciascuno consulta poi le sole risorse pertinenti alla sua funzione. Per un incarico già avviato resta centrale lo specialista che lo sta svolgendo.
 
-Il Context Manager individua l'intento, la pratica, lo stato dell'elaborazione, le competenze, le fonti e gli strumenti pertinenti.
+L’esecutore può iniziare a ragionare subito. Nel frattempo il Case Assistant individua la pratica, ricostruisce lo stato del lavoro e prepara le fonti. Lo Skill Assistant identifica l’operazione, i metodi, le skill e gli strumenti utilizzabili. Nessuno dei due deve terminare il proprio lavoro prima che l’altro inizi.
 
-Predispone il contesto iniziale e affida l'incarico a un LLM esecutore distinto oppure, per attività complesse, a un organico di specialisti coordinato dal Case Director.
+Per un incarico complesso il Case Director può investire più specialisti. Ciascuno dispone di un’assistenza commisurata alla propria funzione. Il redattore e il revisore antagonista possono avere bisogno di materiali e strumenti differenti davanti al medesimo mandato.
 
-Il passaggio iniziale può essere estremamente leggero quando l'incarico non richieda ulteriori elaborazioni contestuali.
+La distribuzione universale della richiesta non impone tre elaborazioni estese. Se quanto già predisposto è sufficiente, l’assistente può confermarne la validità senza ricaricarlo. L’esecutore attende soltanto gli elementi che condizionano la conclusione interessata. Se la pratica è incerta, nessun fascicolo viene aperto per tentativi mescolandone i dati.
 
-### M40. Manutenzione permanente del contesto
+### M40. Manutenzione permanente del contesto e preparazione anticipata
 
-Il Context Manager non costituisce semplicemente un intermediario incaricato di selezionare i documenti pertinenti all'inizio di un'attività.
+Il Case Assistant conosce storia, obiettivi e problemi della pratica. Presidia agenda, scadenze, interlocuzioni, accordi, fatti, allegazioni, prove, orientamenti del cliente, strategie tentate o escluse con le ragioni ancora utili, documenti sopravvenuti, ricerche normative e giurisprudenziali, elaborati e revisioni. Prepara in anticipo gli originali, i passi e i precedenti pertinenti. Per una nuova ricerca specialistica può richiedere il contributo del Legal Researcher e per l’esame di una produzione quello dell’Evidence Analyst. Segnala spontaneamente un fatto trascurato, un vincolo concordato o una circostanza contraria che potrebbe mutare il ragionamento.
 
-La sua funzione primaria consiste nella manutenzione permanente della qualità del contesto cognitivo durante l'intero processo di elaborazione professionale.
+Distingue versioni obsolete e duplicazioni dalle contraddizioni autentiche tra fonti. Rimuove dal contesto attivo le prime quando superate. Espone le seconde con entrambi i riferimenti, senza appianarle. La memoria storica utile alla pratica rispetta i limiti di M48.
 
-Deve predisporre, aggiornare, ordinare e integrare dinamicamente il contesto dell'esecutore, evitando che quest'ultimo sia costretto a elaborare ripetutamente l'intera storia della conversazione, comprese informazioni superate, bozze abbandonate, argomentazioni respinte, digressioni e istruzioni non più pertinenti.
+Lo Skill Assistant svolge la funzione della strumentista. Conosce Company Brain, skill e compatibilità, regole redazionali, preferenze dell’avvocato, procedure, banche dati, modelli di atto, esempi approvati, strumenti, specialisti disponibili e peculiarità di ciascun esecutore. Segue lo svolgimento del lavoro e anticipa lo strumento successivo. Porge quello pertinente, nella versione approvata e nella forma utilizzabile dal destinatario, senza trasferire l’intero catalogo, impartire lezioni superflue o dirigere il merito dell’elaborazione. La disponibilità di uno strumento non ne autorizza l’impiego con effetti esterni.
 
-Deve conoscere:
+Una sentenza pertinente alla questione e il suo passo letterale competono al Case Assistant. La scelta della banca dati, della procedura di ricerca e del metodo per verificarla compete allo Skill Assistant. La valutazione della sua portata spetta allo specialista incaricato.
+
+I due assistenti devono predisporre, aggiornare, ordinare e integrare dinamicamente il contesto dell'esecutore, evitando che quest'ultimo sia costretto a elaborare ripetutamente l'intera storia della conversazione, comprese informazioni superate, bozze abbandonate, argomentazioni respinte, digressioni e istruzioni non più pertinenti.
+
+Per ripartire correttamente il lavoro, ciascun assistente deve conoscere, nella misura pertinente al proprio compito:
 
 - stato effettivo dell'elaborazione;
 - parti approvate;
@@ -737,11 +747,20 @@ Deve conoscere:
 - risorse disponibili;
 - esigenze cognitive dello specifico esecutore.
 
-Il compito del Context Manager consiste nel fornire all'esecutore il miglior contesto possibile per ciascuna iterazione, preservando la possibilità di accedere integralmente alle fonti e alle informazioni ulteriori.
+Il contesto disponibile è più ampio di quello trasmesso. I due assistenti mantengono quattro livelli di disponibilità, distinti dai livelli di navigazione ICM e dalla gerarchia di pertinenza.
+
+| Livello | Contenuto | Uso |
+|---|---|---|
+| Scrivania | Istruzioni, passi, strumenti e porzioni dell’elaborato necessari ora | Già nel contesto attivo dell’esecutore |
+| Riserva pronta | Documenti, ricerche e skill individuati e verificati per la fase imminente | Accesso immediato per riferimento, senza caricamento anticipato dell’intero contenuto |
+| Fascicolo | Patrimonio integrale della singola pratica, compresi gli originali e le risultanze contrarie | Consultazione selettiva e autonoma |
+| Biblioteca | Conoscenze, fonti esterne, precedenti professionali utilizzabili e metodi dello Studio | Approfondimento e acquisizione mirata |
+
+La preparazione anticipata rende la risorsa reperibile. Prima di porgerla si verifica che sia ancora pertinente e aggiornata. L’esecutore può sempre tornare alle fonti integrali.
 
 ### M41. Dialogo cognitivo bidirezionale
 
-L'esecutore deve poter interrogare autonomamente il Context Manager per ottenere:
+L’esecutore interroga direttamente il Case Assistant per dati e fonti della pratica e lo Skill Assistant per metodi e strumenti. Può ottenere:
 
 - documenti ulteriori;
 - estratti letterali;
@@ -752,9 +771,9 @@ L'esecutore deve poter interrogare autonomamente il Context Manager per ottenere
 - chiarimenti;
 - ulteriori competenze.
 
-Il Context Manager deve fornire le integrazioni pertinenti senza ritrasmettere inutilmente il materiale già disponibile.
+Ciascun assistente fornisce le integrazioni pertinenti senza ritrasmettere il materiale già disponibile. Una correzione riferita all’atto resta nella pratica. Se può esprimere un criterio generale, lo Skill Assistant può proporlo alla Skill Factory nei limiti di M31. Solo l’avvocato decide se generalizzarlo.
 
-L'esecutore deve poter accedere direttamente alle fonti e agli strumenti di ricerca, evitando che il Context Manager divenga l'unico interprete del patrimonio documentale.
+L’esecutore conserva accesso diretto alle fonti e agli strumenti di ricerca. Il Source Validator e il Devil’s Advocate dispongono dell’inventario completo, possono ripartire dagli originali e formulano una prima valutazione indipendente dalla selezione e dalle conclusioni del redattore.
 
 Non introdurre meccanismi di reiterazione improduttiva delle richieste.
 
@@ -774,7 +793,7 @@ La dimensione ottimale del contesto non è predeterminata: può essere estremame
 
 ### M43. Economia dell'intero ciclo professionale
 
-L'efficienza del Context Manager non può essere valutata attraverso il costo della singola richiesta.
+L'efficienza dell’assistenza informativa e strumentale non può essere valutata attraverso il costo della singola richiesta.
 
 Deve essere misurata sull'intero ciclo di elaborazione, considerando:
 
@@ -789,11 +808,11 @@ Deve essere misurata sull'intero ciclo di elaborazione, considerando:
 - durata e condizioni di utilizzazione della cache;
 - consumo delle quote degli abbonamenti.
 
-Il costo del Context Manager deve essere confrontato con il costo cognitivo ed economico complessivo che la sua attività consente di evitare.
+Confrontare il costo separato e congiunto dei due assistenti con il lavoro cognitivo ed economico che consentono di evitare. Includere la preparazione anticipata rimasta inutilizzata, il tempo di attesa effettivo e le ricerche che l’esecutore ha dovuto ripetere personalmente.
 
 In una conversazione append-only, il volume cumulativo del contesto ripresentato al modello cresce più che proporzionalmente al numero delle interazioni.
 
-La gestione attiva e selettiva del contesto può ridurre tale fenomeno. L'entità del beneficio deve essere dimostrata sperimentalmente, considerando anche caching, compattazioni native, costi degli output e consumo del Context Manager stesso.
+La gestione attiva e selettiva del contesto può ridurre tale fenomeno. L'entità del beneficio deve essere dimostrata sperimentalmente, considerando anche caching, compattazioni native, costi degli output e consumo di entrambi gli assistenti.
 
 ### M44. Epoche cognitive e microsessioni
 
@@ -813,7 +832,7 @@ D. Eventuale apertura di una nuova sessione.
 
 Tali operazioni non devono necessariamente coincidere.
 
-Il passaggio universale attraverso il Context Manager non implica la rigenerazione integrale del contesto a ogni iterazione.
+Il ricevimento parallelo di ogni richiesta non implica la rigenerazione integrale del contesto. Un cambio di fonte può richiedere il solo Case Assistant, mentre un cambio di formato o procedura può richiedere il solo Skill Assistant.
 
 Studiare:
 
@@ -1079,7 +1098,7 @@ Non presumere l'acquisizione dell'intero ecosistema proprietario né l'acquisto 
 
 ## 8. Abbonamenti, API, G0 e riservatezza
 
-Le sette responsabilità logiche (Agent, Task, Context, Memory, Workspace, Model Router, Policy) non implicano sette motori proprietari. Un solo coordinatore operativo deterministico, Context Manager frontier per ogni richiesta dell’avvocato e pianificazione articolata solo quando occorre, Case Director professionale temporaneo, organico permanente indipendente dal modello; nessun Act Director separato. Antigravity è primo candidato operativo, non vincolo architetturale. Principio: quality-first, deterministic coordination, hybrid cognition, subscription-aware, runtime-agnostic. Confrontare Antigravity SDK dominante, Strands AI Functions dominante, kernel derivato da Orkestra e LangGraph con deleghe. Non sovrapporre tutti gli orchestratori.
+Le sette responsabilità logiche (Agent, Task, Context, Memory, Workspace, Model Router, Policy) non implicano sette motori proprietari. Un solo coordinatore operativo deterministico, richiesta originale simultaneamente disponibile allo specialista esecutore, al Case Assistant e allo Skill Assistant e pianificazione articolata solo quando occorre, Case Director professionale temporaneo, organico permanente indipendente dal modello; nessun Act Director separato. Antigravity è primo candidato operativo, non vincolo architetturale. Principio: quality-first, deterministic coordination, hybrid cognition, subscription-aware, runtime-agnostic. Confrontare Antigravity SDK dominante, Strands AI Functions dominante, kernel derivato da Orkestra e LangGraph con deleghe. Non sovrapporre tutti gli orchestratori.
 
 Abbonamenti qualificati preferiti per lavoro professionale ad alto consumo; API ammesse per orchestrazione e dove convenienti, locale ove qualificato, codice deterministico per attività non cognitive. Ordine di grandezza infrastrutturale 10–20 EUR/USD mensili accettabile, 100 EUR da valutare, non tetti né autorizzazione di spesa. La simulazione di 2500 interventi, 6,7M input e 1,28M output è ipotetica e da ricalcolare sulle singole righe e sulla fatturazione effettiva; non duplicare lettura dei fascicoli nel coordinatore. Qualità inderogabile e no downgrade silenzioso per quote. DPA per specifico servizio, non per marchio; ZDR e residenza UE non preclusioni assolute, pseudonimizzazione non anonimizzazione. Gateway Enterprise a consumo, non quota abbonamento; SDK cloud API/Cloud, non OAuth personale; CLI/ACP ufficiali per deleghe conformi, mai proxy inferenziale o riuso improprio OAuth. Workspace Standard e Expanded Access distinti da AI Pro/Ultra personali. Test sintetici/pubblici, dati professionali solo dopo qualificazione. Nessuna spesa senza autorizzazione. Impegno Matteini non superiore a R30, preferibilmente inferiore, salvi vincoli amministrativi e contrattuali.
 
@@ -1239,7 +1258,7 @@ Approfondire i locator canonici fondati su:
 
 Distinguere rigorosamente citazione letterale, parafrasi e inferenza.
 
-Il Context Manager e gli esecutori devono poter recuperare puntualmente il testo pertinente dall'originale senza dover caricare necessariamente l'intero documento.
+Il Case Assistant e gli esecutori devono poter recuperare puntualmente il testo pertinente dall'originale senza dover caricare necessariamente l'intero documento.
 
 ### M52. Librerie Craft
 
@@ -1375,7 +1394,7 @@ I nuovi pareri convergono su:
 
 Permangono divergenze sulla frequenza di intervento del Context Manager, sull'obbligatorietà di una sua invocazione a ogni iterazione e sulle tecnologie necessarie per implementarlo.
 
-La direttiva del committente sull'ingresso cognitivo universale resta vigente, distinguendola dalla ricomposizione integrale del contesto.
+Il confronto sulla funzione unitaria del Context Manager riguarda i pareri consultivi. Nel progetto la ricezione universale si attua secondo M39, la manutenzione secondo M40 e la ricomposizione selettiva secondo M44.
 
 ### M58. Attendibilità delle risultanze
 
@@ -1463,15 +1482,15 @@ Proposta iniziale di circa 30 fixture curate, 20 famiglie: PCR-01 issue spotting
 
 ### M61. Prototipo cognitivo fondamentale
 
-Realizzare un primo ciclo cognitivo completo comprendente:
+Realizzare un primo ciclo cognitivo completo. I punti 2–7 descrivono funzioni concorrenti, con attesa soltanto delle rispettive dipendenze:
 
 1. Acquisizione di una richiesta naturale.
-2. Elaborazione preliminare del Context Manager.
-3. Individuazione della pratica.
-4. Recupero delle risorse pertinenti.
-5. Selezione delle skill.
-6. Composizione del contesto.
-7. Affidamento a un esecutore distinto.
+2. Distribuzione simultanea della richiesta originale all’esecutore e ai due assistenti.
+3. Individuazione della pratica e della revisione da parte del Case Assistant.
+4. Preparazione delle fonti e delle informazioni pertinenti da parte del Case Assistant.
+5. Selezione delle skill e predisposizione degli strumenti da parte dello Skill Assistant.
+6. Distinzione tra contesto attivo e risorse pronte da porgere.
+7. Elaborazione autonoma del problema da parte dello specialista incaricato, con integrazione progressiva degli apporti.
 8. Richiesta autonoma di integrazioni.
 9. Recupero selettivo delle informazioni mancanti.
 10. Elaborazione professionale.
@@ -1498,6 +1517,7 @@ Verificare:
 - riattivazione;
 - ripresa dopo interruzione;
 - sostituzione del modello;
+- capacità dei due assistenti di preparare risorse in parallelo e riadattarle al passaggio di incarico senza trasferire la tesi del precedente esecutore;
 - indipendenza del verificatore delle fonti e del revisore antagonista.
 
 Confrontare runtime propri, runtime acquisiti e delegazione agli harness esistenti.
@@ -1512,11 +1532,13 @@ A. Chat tradizionale con compattazione nativa.
 
 B. Esecutore autonomo con navigazione ICM e ricerca deterministica.
 
-C. Context Manager ed esecutore distinti.
+C. Context Manager unitario ed esecutore distinti, come controllo sperimentale.
 
-D. Context Manager con manutenzione incrementale, epoche cognitive e memoria esterna.
+D. Case Assistant, esecutore e Skill Assistant in parallelo, con manutenzione incrementale, epoche cognitive e memoria esterna.
 
 E. Eventuali implementazioni acquisite, quali Letta o componenti equivalenti.
+
+Isolare il contributo della separazione ripetendo C e D con il medesimo stato esterno, le medesime risorse e la medesima politica di aggiornamento. Ripetere D con il solo assistente informativo e con il solo assistente strumentale. Misurare omissioni, risorse inutilmente preparate, pertinenza dello strumento, tempo fino alla disponibilità della fonte, duplicazioni e riprese evitabili.
 
 Le prove devono comprendere:
 
@@ -1594,7 +1616,7 @@ Predisporre invece un modello economico comune, seguito da collaudi riproducibil
 | Memorie autorevoli concorrenti, log indiscriminato e duplicazione dei fascicoli | Dispersione, incoerenza e riservatezza; originali e futuro Frame autorevoli. |
 | Frame autonomo come prerequisito | Differito, per anticipare Brain e operatività; non abbandonato. |
 | SwiftUI completa come prerequisito | Prima collaudare MCP Apps e interfacce esistenti. |
-| Tredici processi o modelli permanentemente residenti | Identità distinte possono condividere inferenza e attivarsi su domanda. |
+| Un processo o un modello permanentemente residente per ciascuna delle quindici identità | Identità distinte possono condividere inferenza e attivarsi su domanda. |
 | Consultazione di tutto l'organico su ogni incarico e consenso forzato | Spreco e correlazione degli errori; indipendenza, dissenso e revisione mirata. |
 | CodMate cache JSON come archivio autorevole | Cache ricostruibile, scritture fallibili; recuperare parser e diagnostica. |
 | Hybrid Orchestrator o Gembassy come kernel professionale completo | Demo sequenziali e limiti di persistenza, strumenti e verifica. |
