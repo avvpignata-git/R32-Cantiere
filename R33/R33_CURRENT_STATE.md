@@ -9,6 +9,10 @@ P2: Basis, Octos, AgentsOS. Frame differito; interfaccia SwiftUI da dimensionare
 Non attendere scelta runtime per recupero Brain o acquisizioni documentali. No spesa autonoma, no main, no dati professionali in CANTIERE pubblico.
 
 ## Evidenze osservate
+
+**Contesto A–F.** Integrità verificata per F1–F3: 24 fonti, input distinti dalle risposte attese. [Evidenza tecnica](https://github.com/avvpignata-git/R32-Cantiere/blob/824de9f2d6d85006ef6cd97518bf18318d0ca327/discovery/evidence/2026-12-13/context-af/PREFLIGHT.md). Il confronto tra modelli non è iniziato, e i 54 slot di misura non sono risultati. La Direzione Cantiere definisce disegno e criteri; al modello arriva solo il perimetro di fascicolo, modalità e fase autorizzato.
+
+**PR #6.** Il [controllo indipendente](https://github.com/avvpignata-git/R32-Cantiere/blob/824de9f2d6d85006ef6cd97518bf18318d0ca327/discovery/evidence/2026-12-13/pr6-ci/REPORT.md) ha riprodotto il rosso del vecchio job A1 prima delle asserzioni: il modulo appartiene a un altro ramo. Sul checkout candidato passano 15 test Python con fixture; non è una qualifica live, Rust o complessiva della PR. La proposta di separare i controlli resta da valutare; il workflow non è stato modificato.
 Audit statici: SDK types.py, Hybrid Orchestrator e checkpoint.py, Strands manifest/docs, Orkestra manifest, PyModel manifest/entrypoint, Maestro README/generator, Gembassy README, CodMate servizi e MCPMate crate come Context Master §§2, 4, 5, 7. Limiti rilevati: lock seriale demo Google, verdetto malformato fallback prima alternativa, checkpoint pesi non stato; CodMate cache ricostruibile e errori ignorati, MCPMate AGPL, PyModel chiusura pipe arresta figli, Strands InMemory non prova durata. L-MAD/L-MARS risultati pubblicati da qualificare per diritto italiano. Nessuna compilazione o benchmark autenticato effettuato in questa ricognizione; nessuna prova Mac Studio. Non confondere sorgenti letti con codice acquisito e qualificato.
 
 ## Prossimi risultati verificabili
