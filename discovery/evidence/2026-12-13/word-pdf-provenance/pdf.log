@@ -1,0 +1,5 @@
+PAGE | same phrase and span on two pages; wrong page cannot substitute
+DIGEST | valid same-word revision still requires fresh byte identity
+SCOPE | mismatched project, revision, document, extractor and span rejected
+AMBIGUITY | repeated matches require an explicit occurrence
+INCOMPLETE | synthetic partial-text flag blocks matching and resolution
