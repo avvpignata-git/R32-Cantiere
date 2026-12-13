@@ -1,0 +1,1123 @@
+package,version,source,license,manifest_dir_or_sha256,locks,isolated
+ab_glyph,0.2.32,registry,Apache-2.0,01c0457472c38ea5bd1c3b5ada5e368271cb550be7a4ca4a0b4634e9913f6cc2,R,0
+ab_glyph_rasterizer,0.1.10,registry,Apache-2.0,366ffbaa4442f4684d91e2cd7c5ea7c4ed8add41959a31447066e279e432b618,R,0
+accesskit,0.25.2,registry,MIT OR Apache-2.0,4e883d1d28c5fd5568c79ed2d2bd48d9f2fd3945c8974ed0f53690ceddb051be,AR,0
+accesskit_android,0.9.1,registry,MIT OR Apache-2.0,039f2421a22320d0c3ceee3f388a3bd01fe7aeb528b996c3ae34da8ad40a45d5,AR,0
+accesskit_consumer,0.39.2,registry,MIT OR Apache-2.0,f3da8f27636015191b2264ee1df681503170a632cafd832fdc1edfdd4e3a2fd3,AR,0
+adler2,2.0.1,registry,0BSD OR MIT OR Apache-2.0,320119579fcad9c21884f5c4861d16174d0e06250625266f50fe6898340abefa,AOBR,0
+ahash,0.8.12,registry,MIT OR Apache-2.0,5a15f179cd60c4584b8a8c596927aadc462e27f2ca70c04e0071964a73ba7a75,AR,0
+aho-corasick,1.1.5,registry,Unlicense OR MIT,c982642fa9e8606056828ee9a8505737230110bb1099153c79efe865c59d12ba,B,0
+alloc-no-stdlib,2.0.4,registry,BSD-3-Clause,cc7bb162ec39d46ab1ca8c77bf72e890535becd1751bb45f64c597edb4c8c6b3,AOR,0
+alloc-stdlib,0.2.4,registry,BSD-3-Clause,0e76a019e91224d279006ff972f1e984179a6e9feb050adba6ce8274aef23195,AR,0
+allocator-api2,0.2.21,registry,MIT OR Apache-2.0,683d7910e743518b0e34f1186f92494becacb047c7b6bf616c96772180fef923,AR,0
+allocator-api2,0.2.22,registry,MIT OR Apache-2.0,57b212daf2e827b1ccdd778b7eb48ba433e58cb0e4f27b43cd6b7a608425a014,O,0
+alsa,0.11.0,registry,Apache-2.0/MIT,812947049edcd670a82cd5c73c3661d2e58468577ba8489de58e1a73c04cbd5d,A,0
+alsa-sys,0.4.0,registry,MIT,ad7569085a265dd3f607ebecce7458eaab2132a84393534c95b18dcbc3f31e04,A,0
+android-activity,0.6.1,registry,MIT OR Apache-2.0,0f2a1bb052857d5dd49572219344a7332b31b76405648eabac5bc68978251bcd,AR,0
+android-gallery,0.0.1,rune-head,MIT,examples/android-gallery,R,0
+android-hello,0.0.1,rune-head,MIT,examples/android-hello,R,0
+android-properties,0.2.2,registry,MIT,fc7eb209b1518d6bb87b283c20095f5228ecda460da70b44f0802523dea6da04,AR,0
+android_system_properties,0.1.6,registry,MIT OR Apache-2.0,ae221649c9976a6f6c56ae1facf410f3ddb33cc661c4b7b61020a912d4237fbc,AOR,0
+anstream,1.0.0,registry,MIT OR Apache-2.0,824a212faf96e9acacdbd09febd34438f8f711fb84e09a8916013cd7815ca28d,B,0
+anstyle,1.0.14,registry,MIT OR Apache-2.0,940b3a0ca603d1eade50a4846a2afffd5ef57a9feac2c0e2ec2e14f9ead76000,B,0
+anstyle-parse,1.0.0,registry,MIT OR Apache-2.0,52ce7f38b242319f7cabaa6813055467063ecdc9d355bbb4ce0c68908cd8130e,B,0
+anstyle-query,1.1.5,registry,MIT OR Apache-2.0,40c48f72fd53cd289104fc64099abca73db4166ad86ea0b4341abe65af83dadc,B,0
+anstyle-wincon,3.0.11,registry,MIT OR Apache-2.0,291e6a250ff86cd4a820112fb8898808a366d8f9f58ce16d1f538353ad55747d,B,0
+anyhow,1.0.104,registry,MIT OR Apache-2.0,330a5ed07fa54e4702c9d6c4174f74427fc0ef6e214bbd677ae50a5099946470,BR,0
+anyhow,1.0.105,registry,MIT OR Apache-2.0,2cb931c189b85683d69a5cfad41d4d418671e1ac413dd209f3f2fc31e3cfd902,O,0
+ar_archive_writer,0.5.5,registry,Apache-2.0 WITH LLVM-exception,523e5e187fff36fcb8d1d19ccf0ca4ca43ec3d158316057f66dc6f72716bc5ec,AR,0
+arboard,3.7.0,registry,MIT OR Apache-2.0,aeb9553e62312c8756a5979254fc6d7da8bbeb5986a1e17037fab932f7037917,AR,0
+arc-swap,1.9.5,registry,MIT OR Apache-2.0,84a22b5d51209f6de83d37a0b33d320acb8da88823e42a94c075140708f032a5,O,0
+arrayref,0.3.9,registry,BSD-2-Clause,76a2e8124351fda1ef8aaaa3bbd7ebbcb486bbcd4225aca0aa0d84bb2db8fecb,AOR,0
+arrayvec,0.7.8,registry,MIT OR Apache-2.0,d3fb67a6e08acf24fdeccbac2cb6ac4305825bd1f117462e0e6f2f193345ad56,AR,0
+arrayvec,0.7.9,registry,MIT OR Apache-2.0,47a64a0fd06e123e9e3cf3ad01432af17dcab8185e8023edcf184fe696f9675d,O,0
+as-raw-xcb-connection,1.0.1,registry,MIT OR Apache-2.0,175571dd1d178ced59193a6fc02dde1b972eb0bc56c892cde9beeceac5bf0f6b,AR,0
+ash,0.38.0+1.3.281,registry,MIT OR Apache-2.0,0bb44936d800fea8f016d7f2311c6a4f97aebd5dc86f09906139ec848cf3a46f,AOR,0
+assert_matches,1.5.0,registry,MIT/Apache-2.0,9b34d609dfbaf33d6889b2b7106d3ca345eacad44200913df5ba02bfd31d2ba9,AR,0
+async-broadcast,0.7.2,registry,MIT OR Apache-2.0,435a87a52755b8f27fcf321ac4f04b2802e337c8c4872923137471ec39c37532,AR,0
+async-channel,2.5.0,registry,Apache-2.0 OR MIT,924ed96dd52d1b75e9c1a3e6275715fd320f5f9439fb5a4a11fa51f4221158d2,AR,0
+async-executor,1.14.1,registry,Apache-2.0 OR MIT,f426a31126c735126297bc5ea7a521263c9faff4f63ca415267ee625651c4f37,AR,0
+async-io,2.6.0,registry,Apache-2.0 OR MIT,456b8a8feb6f42d237746d4b3e9a178494627745c3c56c6ea55d92ba50d026fc,AR,0
+async-lock,3.5.0,registry,Apache-2.0 OR MIT,0876700b0d007ad25d5508865a4259c3af9af6d296bf663a0d586d0bc3369f6f,AOR,0
+async-process,2.5.0,registry,Apache-2.0 OR MIT,fc50921ec0055cdd8a16de48773bfeec5c972598674347252c0399676be7da75,AR,0
+async-recursion,1.2.0,registry,MIT OR Apache-2.0,4f8abc12baad266b1c8cec146854c195b5864b4221d4b2ca7296a7ae82d9e451,AR,0
+async-signal,0.2.14,registry,Apache-2.0 OR MIT,52b5aaafa020cf5053a01f2a60e8ff5dccf550f0f77ec54a4e47285ac2bab485,AR,0
+async-task,4.7.1,registry,Apache-2.0 OR MIT,8b75356056920673b02621b35afd0f7dda9306d03c79a30f5c56c44cf256e3de,AR,0
+async-trait,0.1.92,registry,MIT OR Apache-2.0,82f6aeea286b8eb4dd3431a1be1b59d290ace00f5bfd8e2a159bc2a05e2c1667,AOR,0
+atomic-waker,1.1.2,registry,Apache-2.0 OR MIT,1505bd5d3d116872e7271a6d4e16d81d0c8570876c8de68093a09ac269d8aac0,AR,0
+atomig,0.4.3,registry,MIT/Apache-2.0,cd0f41f4bb89f5c6450325e283fb78c4a3d042181b54f3855ee2f872919f9863,AR,0
+atomig-macro,0.4.0,registry,MIT/Apache-2.0,49c98dba06b920588de7d63f6acc23f1e6a9fade5fd6198e564506334fb5a4f5,AR,0
+atspi,0.29.0,registry,Apache-2.0 OR MIT,c77886257be21c9cd89a4ae7e64860c6f0eefca799bb79127913052bd0eefb3d,AR,0
+atspi-common,0.13.0,registry,Apache-2.0 OR MIT,20c5617155740c98003016429ad13fe43ce7a77b007479350a9f8bf95a29f63d,AR,0
+atspi-proxies,0.13.0,registry,Apache-2.0 OR MIT,2230e48787ed3eb4088996eab66a32ca20c0b67bbd4fd6cdfe79f04f1f04c9fc,AR,0
+authenticode,0.0.1,opencode-rune,MIT,crates/authenticode,A,0
+autocfg,1.5.1,registry,Apache-2.0 OR MIT,f2032f911046de80f0a198e0901378627c33f59ea0ac00e363d481118bd70a53,AOBR,0
+avif-parse,2.1.0,registry,MPL-2.0,048e72663e14be27bfd8a9e01e8a0bf27610511ffd5f74c7955f4e4847ce2530,AR,0
+background,0.0.1,rune-head,MIT,examples/background,R,0
+base64,0.22.1,registry,MIT OR Apache-2.0,72b3254f16251a8381aa12e40e3c4d2f0199f8c6508fbecb9d91f575e0fbb8c6,AOB,0
+base64,0.23.1,registry,MIT OR Apache-2.0,ac07cdecf99051d9a5238b80f35af32cdeba5b336e55d957b318b50137e18da5,AOBR,0
+base64ct,1.8.3,registry,Apache-2.0 OR MIT,2af50177e190e07a26ab74f8b1efbfe2ef87da2116221318cb1c2e82baf7de06,R,0
+betteroffice-base-latin,0.5.1,betteroffice,Apache-2.0,crates/base-latin,O,0
+betteroffice-docx-edit,0.5.1,betteroffice,Apache-2.0,crates/docx-edit,O,0
+betteroffice-docx-layout,0.5.1,betteroffice,Apache-2.0,crates/docx-layout,O,0
+betteroffice-docx-parse,0.5.1,betteroffice,Apache-2.0,crates/docx-parse,O,0
+betteroffice-docx-raster,0.5.1,betteroffice,Apache-2.0,crates/docx-raster,O,0
+betteroffice-drawingml,0.5.1,betteroffice,Apache-2.0,crates/ooxml-drawingml,O,0
+betteroffice-fonts,0.5.1,betteroffice,Apache-2.0 AND BSD-3-Clause,crates/betteroffice-fonts,O,0
+betteroffice-fonts-intl,0.5.1,betteroffice,Apache-2.0 AND OFL-1.1,crates/betteroffice-fonts-intl,O,0
+betteroffice-fonts-latin,0.5.1,betteroffice,Apache-2.0 AND OFL-1.1,crates/betteroffice-fonts-latin,O,0
+betteroffice-metafile,0.5.1,betteroffice,Apache-2.0,crates/ooxml-metafile,O,0
+betteroffice-ooxml-diff,0.5.1,betteroffice,Apache-2.0,crates/ooxml-diff,O,0
+betteroffice-ooxml-raster,0.5.1,betteroffice,Apache-2.0,crates/ooxml-raster,O,0
+betteroffice-ooxml-text,0.5.1,betteroffice,Apache-2.0,crates/ooxml-text,O,0
+betteroffice-opc,0.5.1,betteroffice,Apache-2.0,crates/ooxml-opc,O,0
+betteroffice-pptx,0.5.1,betteroffice,Apache-2.0,crates/betteroffice-pptx,O,0
+betteroffice-pptx-edit,0.5.1,betteroffice,Apache-2.0,crates/pptx-edit,O,0
+betteroffice-pptx-parse,0.5.1,betteroffice,Apache-2.0,crates/pptx-parse,O,0
+betteroffice-pptx-raster,0.5.1,betteroffice,Apache-2.0,crates/pptx-raster,O,0
+betteroffice-pptx-render,0.5.1,betteroffice,Apache-2.0,crates/pptx-render,O,0
+betteroffice-xlsx,0.5.1,betteroffice,Apache-2.0,crates/betteroffice-xlsx,O,0
+betteroffice-xlsx-calc,0.5.1,betteroffice,Apache-2.0,crates/xlsx-calc,O,0
+betteroffice-xlsx-model,0.5.1,betteroffice,Apache-2.0,crates/xlsx-model,O,0
+betteroffice-xlsx-ops,0.5.1,betteroffice,Apache-2.0,crates/xlsx-ops,O,0
+betteroffice-xlsx-parse,0.5.1,betteroffice,Apache-2.0,crates/xlsx-parse,O,0
+betteroffice-xlsx-raster,0.5.1,betteroffice,Apache-2.0,crates/xlsx-raster,O,0
+betteroffice-xlsx-render,0.5.1,betteroffice,Apache-2.0,crates/xlsx-render,O,0
+bidiff,1.0.0,registry,Apache-2.0 OR MIT,ae58bd32799998ad11ed44ebd9f440a129352883ca082a836d073d8e15d8a9be,AR,0
+bincode-next,3.1.1,registry,MIT or Apache-2.0,1d6626829353ae29293be5c86f42de5f0468bc758af074b0c7d08f07e538ccbc,R,0
+bipatch,1.0.0,registry,Apache-2.0 OR MIT,2f9d63c1d134f28c2ca5f677dddf1a2254ae443f01238eeb960ee5b8b9352257,AR,0
+bit-set,0.10.0,registry,Apache-2.0 OR MIT,09ec2f926cc3060f09db9ebc5b52823d85268d24bb917e472c0c4bea35780a7d,AOR,0
+bit-set,0.11.1,registry,Apache-2.0 OR MIT,56d87354e4229f54a44f7bf2435906a4656dba36026ab6eaca629a2c436a691c,R,0
+bit-vec,0.10.1,registry,Apache-2.0 OR MIT,5727b15fa97d4f4fee0a3b7c3d550ed0269f54329207b86388de918604e31269,R,0
+bit-vec,0.9.1,registry,Apache-2.0 OR MIT,b71798fca2c1fe1086445a7258a4bc81e6e49dcd24c8d0dd9a1e57395b603f51,AOR,0
+bit_field,0.10.4,registry,MIT OR Apache-2.0,cb2907cc03d08cdb1c6724ad0670ce67c4a71e1c45a6d7635224011714cfc4b1,R,0
+bitflags,1.3.2,registry,MIT/Apache-2.0,bef38d45163c2f1dde094a7dfd33ccf595c92905c8f8f4fdc18d06fb1037718a,AR,0
+bitflags,2.13.2,registry,MIT OR Apache-2.0,3ded4057c258ba199e2d26386d3af3780957ecaee6c4ef4041c6b4b8b97c0b06,AOBR,0
+bitreader,0.3.11,registry,MIT OR Apache-2.0,886559b1e163d56c765bc3a985febb4eee8009f625244511d8ee3c432e08c066,AR,0
+blake3,1.8.7,registry,CC0-1.0 OR Apache-2.0 OR Apache-2.0 WITH LLVM-exception,6d9e454fc11f76977dc803893aff6304ed33d6a26efae8696573bea74baa27ae,AR,0
+block-buffer,0.10.4,registry,MIT OR Apache-2.0,3078c7629b62d3f0439517fa394996acacc5cbc91c5a20d8c658e77abd503a71,AOBR,0
+block2,0.5.1,registry,MIT,2c132eebf10f5cad5289222520a4a058514204aed6d791f1cf4fe8088b82d15f,AR,0
+block2,0.6.2,registry,MIT,cdeb9d870516001442e364c5220d3574d2da8dc765554b4a617230d33fa58ef5,AOBR,0
+blocking,1.6.2,registry,Apache-2.0 OR MIT,e83f8d02be6967315521be875afa792a316e28d57b5a2d401897e2a7921b7f21,R,0
+blocking,1.7.0,registry,Apache-2.0 OR MIT,a70e4329df6cb94385eed412ec92375c3cdd8a6e502493d1229b6414e4036dfa,A,0
+borsh,1.8.1,registry,MIT OR Apache-2.0,553c5d846a6ba5150c65e3b1b8ec073bcf1abc20f9b7220de384a4443ea4e20a,R,0
+borsh-derive,1.8.1,registry,Apache-2.0,12cdfe656708a01f89b451a7d36466e6fe6c414de0aa18fc54f864f6f9ca9f56,R,0
+brotli-decompressor,5.0.3,registry,BSD-3-Clause/MIT,3a32acac15fe1967bc3986b2a6347dffc965602354ea6f450ad07e8bfd253583,AOR,0
+browser-extensions,0.0.1,opencode-rune,MIT,crates/browser-extensions,A,0
+browser-pane,0.0.1,opencode-rune,MIT,crates/browser-pane,A,0
+browser-policy,0.0.1,opencode-rune,MIT,crates/browser-policy,AB,0
+bumpalo,3.20.3,registry,MIT OR Apache-2.0,72f5acc6cb2ba439de613abc23857ec3d78374d8ed5ac84e9d11336e87da8649,ABR,0
+bumpalo,3.20.4,registry,MIT OR Apache-2.0,87a0cf66fd1eb2fb7b822cb78370d82303750809bc6ba855f3f58e517d3238db,O,0
+bytecount,0.6.9,registry,Apache-2.0/MIT,175812e0be2bccb6abe50bb8d566126198344f707e304f45c648fd8f2cc0365e,AR,0
+bytemuck,1.25.2,registry,Zlib OR Apache-2.0 OR MIT,95832e849adfb21180ccb6826a99da14e5d266ae5c2e668e1602cf234f153797,AOR,0
+bytemuck_derive,1.12.1,registry,Zlib OR Apache-2.0 OR MIT,6a1f896587b6f2c069c73d2f0913e2d590c3990285cd2f0b6aa02b786b4c679c,AOR,0
+byteorder,1.5.0,registry,Unlicense OR MIT,1fd0f2584146f6f2ef48085050886acf353beff7305ebd1ae69500e27c67f64b,AR,0
+byteorder-lite,0.1.0,registry,Unlicense OR MIT,8f1fe948ff07f4bd06c30984e69f5b4899c516a3ef74f34df92a2df2ab535495,AOR,0
+bytes,1.12.1,registry,MIT,fc652a48c352aef3ea3aed32080501cf3ef6ed5da78602a020c991775b0aff04,ABR,0
+bytes,1.12.2,registry,MIT,776dfebd015e2d8732c684a2c71003674ccb49457b539b9e82151ba38e96dd7c,O,0
+bzip2,0.6.1,registry,MIT OR Apache-2.0,f3a53fac24f34a81bc9954b5d6cfce0c21e18ec6959f44f56e8e90e4bb7c346c,B,0
+calloop,0.13.0,registry,MIT,b99da2f8558ca23c71f4fd15dc57c906239752dd27ff3c00a1d56b685b7cbfec,AR,0
+calloop-wayland-source,0.3.0,registry,MIT,95a66a987056935f7efce4ab5668920b5d0dac4a7c99991a67395f13702ddd20,AR,0
+castaway,0.2.4,registry,MIT,dec551ab6e7578819132c713a93c022a05d60159dc86e7a7050223577484c55a,AR,0
+cc,1.10.0,registry,MIT OR Apache-2.0,86e055fa6e3e40ad6187ba25b6855eeb635d5271f8e0f0e1e9a5826b8d75bea0,A,0
+cc,1.11.1,registry,MIT OR Apache-2.0,4ff2a8126fff0f8c839080d619675a585e61720bb12d2baceae45769fd66f155,B,0
+cc,1.12.0,registry,MIT OR Apache-2.0,95e45cf2980b2d467be49a9ed942c9179b701063a7ca3d037de7ee9bd67f8d66,O,0
+cc,1.9.0,registry,MIT OR Apache-2.0,877bf67ac8e52449eb2f9e98a344ea163beb70dd1f9eebe3cc5357dcfeaee4df,R,0
+cef,158.1.0+158.0.7,registry,Apache-2.0 OR MIT,a3b51d945d25a84637b352200f9f328059f8567f39911f650738b62958415ecb,B,0
+cef-dll-sys,158.1.0+158.0.7,registry,Apache-2.0 OR MIT,e96183c69b273e0ac70c5db529f1933ff97d79cfffea71248859f0dab8f46662,B,0
+cesu8,1.1.0,registry,Apache-2.0/MIT,6d43a04d8753f35258c91f8ec639f792891f748a1edbd759cf1dcea3382ad83c,AR,0
+cfg-if,1.0.5,registry,MIT OR Apache-2.0,4e7648175b45a9a48536d676f68d918270699102aa8dab5496df06904c914600,AOBR,0
+cfg_aliases,0.2.2,registry,MIT,f079e83a288787bcd14a6aea84cee5c87a67c5a3e660c30f557a3d24761b3527,AOR,0
+chacha20,0.10.2,registry,MIT OR Apache-2.0,65c35e4b699c7e15ccbe7ee35c005e4fc0a278d22238a2857e6ce2dadeda1b06,R,0
+clap,4.6.7,registry,MIT OR Apache-2.0,aa8876b300ab35ba921adea3dfd70157a46249b33f95c9084ae5709785478946,B,0
+clap_builder,4.6.7,registry,MIT OR Apache-2.0,ec0797fb7aeb1406c84efac526901f7ec3ead2124f946b494e72879d4b54704d,B,0
+clap_derive,4.6.7,registry,MIT OR Apache-2.0,f9c751b79415d4e559e3d1fcf128e09e720eb673a06d26cf6f392d37d75b66e0,B,0
+clap_lex,1.1.1,registry,MIT OR Apache-2.0,1c133bc6a41be0d194c306b5506d15e6feeea7b1d6604bd3f8310dfb2ca96486,B,0
+clipboard-win,5.4.1,registry,BSL-1.0,bde03770d3df201d4fb868f2c9c59e66a3e4e2bd06692a0fe701e7103c7e84d4,R,0
+clipboard-win,5.4.3,registry,BSL-1.0,052af7878466feccda12ba7a6a67d019d712f296809559b47c12c8cc196d3a9a,A,0
+cmake,0.1.58,registry,MIT OR Apache-2.0,c0f78a02292a74a88ac736019ab962ece0bc380e3f977bf72e376c5d78ff0678,B,0
+codespan-reporting,0.13.1,registry,Apache-2.0,af491d569909a7e4dee0ad7db7f5341fef5c614d5b8ec8cf765732aba3cff681,AOR,0
+color,0.3.3,registry,Apache-2.0 OR MIT,2ec7c5eb7a16992b1904d76c517d170ab353b0e0b3d5a0c81a8a0cd1037893cf,O,0
+color_quant,1.1.0,registry,MIT,3d7b894f5411737b7867f4827955924d7c254fc9f4d91a6aad6b097804b1018b,AOR,0
+colorchoice,1.0.5,registry,MIT OR Apache-2.0,1d07550c9036bf2ae0c684c4297d503f838287c83c53686d05370d0e139ae570,B,0
+combine,4.6.9,registry,MIT,4356eba6976435498d05a311ee9fc486da3bc81c200d3f0d7dd9703b41913f92,AR,0
+compact_str,0.10.0,registry,MIT,79fcda08c33bb58b97008b2cdada6622500e949e060f5913361763121abd2416,AR,0
+concurrent-queue,2.5.0,registry,Apache-2.0 OR MIT,4ca0197aee26d1ae37445ee532fefce43251d24cc7c166799f4d46817f1d3973,AR,0
+console,0.16.6,registry,MIT,e96a4956774c13c126a8b5af4daa79384f4d826534c95a02d76afb39e2ab64e3,B,0
+console_error_panic_hook,0.1.7,registry,Apache-2.0/MIT,a06aeb73f470f66dcdbf7223caeebb85984942f22f1adb2a088cf9668146bbbc,AR,0
+const-oid,0.9.6,registry,Apache-2.0 OR MIT,c2459377285ad874054d797f3ccebf984978aa39129f6eafde5cdc8315b612f8,R,0
+const_format,0.2.36,registry,Zlib,4481a617ad9a412be3b97c5d403fef8ed023103368908b9c50af598ff467cc1e,R,0
+const_format_proc_macros,0.2.34,registry,Zlib,1d57c2eccfb16dbac1f4e61e206105db5820c9d26c3c472bc17c774259ef7744,R,0
+constant_time_eq,0.4.2,registry,CC0-1.0 OR MIT-0 OR Apache-2.0,3d52eff69cd5e647efe296129160853a42795992097e8af39800e1060caeea9b,AR,0
+constant_time_eq,0.6.2,registry,CC0-1.0 OR MIT-0 OR Apache-2.0,144e7f1de087984240b7816d47f698b414979faa6f40839c5b86d6bd47db57b7,O,0
+cookie,0.18.2,registry,MIT OR Apache-2.0,1a373e3602691c3cdea496d2f0ee5935151e6168fe87739483c463db1b2f2f87,B,0
+cookie_store,0.22.1,registry,MIT OR Apache-2.0,15b2c103cf610ec6cae3da84a766285b42fd16aad564758459e6ecf128c75206,B,0
+core-foundation,0.10.1,registry,MIT OR Apache-2.0,b2a6cd9ae233e7f62ba4e9353e81a88df7fc8a5987b8d445b4d90c879bd156f6,AR,0
+core-foundation,0.9.4,registry,MIT OR Apache-2.0,91e195e091a93c46f7102ec7818a2aa394e1e1771c3ab4825963fa03e45afb8f,AR,0
+core-foundation-sys,0.8.7,registry,MIT OR Apache-2.0,773648b94d0e5d620f64f280777445740e61fe701025087ec8b57f45c791888b,AR,0
+core-graphics,0.23.2,registry,MIT OR Apache-2.0,c07782be35f9e1140080c6b96f0d44b739e2278479f64e02fdab4e32dfd8b081,AR,0
+core-graphics-types,0.1.3,registry,MIT OR Apache-2.0,45390e6114f68f718cc7a830514a96f903cccd70d02a8f6d9f643ac4ba45afaf,AR,0
+core_detect,1.0.0,registry,MIT/Apache-2.0,7f8f80099a98041a3d1622845c271458a2d73e688351bf3cb999266764b81d48,AOR,0
+core_maths,0.1.1,registry,MIT,77745e017f5edba1a9c1d854f6f3a52dac8a12dd5af5d2f54aecf61e43d80d30,O,0
+coreaudio-rs,0.14.2,registry,MIT/Apache-2.0,7d5d7dca3ebcf65a035582c9ad4385371a9d9ee6537474d2a278f4e1e475bb58,A,0
+cow-utils,0.1.3,registry,MIT,417bef24afe1460300965a25ff4a24b8b45ad011948302ec221e8a0a81eb2c79,AR,0
+cpal,0.18.2,registry,Apache-2.0,6f02e8d0327b42d3e2e4ab2119af397344eb9fc54a34bf0ddeaa1277af8681f1,A,0
+cpufeatures,0.2.17,registry,MIT OR Apache-2.0,59ed5838eebb26a2bb2e58f6d5b5316989ae9d08bab10e0e6d103e656d1b0280,AOBR,0
+cpufeatures,0.3.1,registry,MIT OR Apache-2.0,5ca28b0ae3115b884660db4118d803791fd6756b6e88f39c0f3f7859060d7566,AR,0
+crc32c,0.6.9,registry,MIT OR Apache-2.0,7f132a176423ee852e8f0a35d43088d1850966b50745be818a88b76f64b1c6cb,A,0
+crc32fast,1.5.3,registry,MIT OR Apache-2.0,0ba106e844045ddc02c20768ac4b0b7cb45f2cc2ecbd833ac9f5dacb183c2055,AR,0
+crc32fast,1.5.5,registry,MIT OR Apache-2.0,2b929dd2a135771f40afabd1073f85eed59c800b7c61901e5c254270497dad64,B,0
+crc32fast,1.5.6,registry,MIT OR Apache-2.0,fd9ae8fcb3ea71b0b26338b4ffb13006bb175de8fd07921089a906ce7e5e6945,O,0
+crossbeam-deque,0.8.8,registry,MIT OR Apache-2.0,622f3fc73690be383c7214310406f28a90e6edeadc3cea882f9d71e495b9711a,AR,0
+crossbeam-epoch,0.9.21,registry,MIT OR Apache-2.0,dc74980687109a3b14c72fd458107bf0baa1da1a1a805e178d15501ba9b86d9d,AR,0
+crossbeam-utils,0.8.23,registry,MIT OR Apache-2.0,a31eee39dddec8330830986fcd7625edb5a24ec90ea038215273bbc3adb08ac6,AOR,0
+crunchy,0.2.4,registry,MIT,460fbee9c2c2f33933d720630a6a0bac33ba7053db5344fac858d4b8952d77d5,AOR,0
+crypto-common,0.1.7,registry,MIT OR Apache-2.0,78c8292055d1c1df0cce5d180393dc8cce0abec0a7102adb6c7b1eef6016d60a,AOBR,0
+cssparser,0.35.0,registry,MPL-2.0,4e901edd733a1472f944a45116df3f846f54d37e67e68640ac8bb69689aca2aa,A,0
+cssparser-macros,0.6.1,registry,MPL-2.0,13b588ba4ac1a99f7f2964d24b3d896ddc6bf847ee3855dbd4366f058cfcd331,A,0
+cursed-settings,0.0.1,rune-head,MIT,examples/cursed-settings,R,0
+cursor-icon,1.2.0,registry,MIT OR Apache-2.0 OR Zlib,f27ae1dd37df86211c42e150270f82743308803d90a6f6e6651cd730d5e1732f,AR,0
+curve25519-dalek,4.1.3,registry,BSD-3-Clause,97fb8b7c4503de7d6ae7b42ab72a5a59857b4c937ec27a3d4539dba95b5ab2be,R,0
+curve25519-dalek-derive,0.1.1,registry,MIT/Apache-2.0,f46882e17999c6cc590af592290432be3bce0428cb0d5f8b6715e4dc7b383eb3,R,0
+dashmap,6.2.1,registry,MIT,e6361d5c062261c78a176addb82d4c821ae42bed6089de0e12603cd25de2059c,O,0
+dasp_sample,0.11.0,registry,MIT OR Apache-2.0,0c87e182de0887fd5361989c677c4e8f5000cd9491d6d563161a8f3a5519fc7f,A,0
+data-encoding,2.11.1,registry,MIT,4583a4551df46e2792f82ceeac45e850d2e2d5debba0b91f102385cda5b11f06,AR,0
+data-url,0.3.2,registry,MIT OR Apache-2.0,be1e0bca6c3637f992fc1cc7cbc52a78c1ef6db076dbf1059c4323d6a2048376,AOR,0
+der,0.7.10,registry,Apache-2.0 OR MIT,e7c1832837b905bbfb5101e07cc24c8deddf52f93225eee6ead5f4d63d53ddcb,R,0
+deranged,0.5.9,registry,MIT OR Apache-2.0,9e9de72ce2ad1f90dc62fa25f0f430ef85eb4b0d8fa0be4f30373bc40a21d28e,B,0
+derive_more,2.1.1,registry,MIT,d751e9e49156b02b44f9c1815bcb94b984cdcc4396ecc32521c739452808b134,AR,0
+derive_more-impl,2.1.1,registry,MIT,799a97264921d8623a957f6c3b9011f3b5492f557bbb7a5a19b7fa6d06ba8dcb,AR,0
+digest,0.10.7,registry,MIT OR Apache-2.0,9ed9a281f7bc9b7576e61468ba615a66a5c8cfdff42420a70aa82701a3b1e292,AOBR,0
+dioxus-cli-config,0.7.10,registry,MIT OR Apache-2.0,322d10f47effebd85ee0662a2cb083ff920d40dd6295a4afd8cfa4f9bc2e05c6,R,0
+dioxus-core,0.7.10,registry,MIT OR Apache-2.0,1b232228ada232c0adc151e41ebd9ef70cc04683db097fa0dc6015979fa01722,R,0
+dioxus-core-types,0.7.10,registry,MIT OR Apache-2.0,96007ed6cbad951dfed82d83c581aabd95bc591f351f5666d454ddbe7845b324,R,0
+dioxus-devtools,0.7.10,registry,MIT OR Apache-2.0,434cebb282b3f820a341582ebfd37dab907d5a25c3eeafd87802468afcd2a959,R,0
+dioxus-devtools-types,0.7.10,registry,MIT OR Apache-2.0,dfd6f3475e38c93be245a664a9ce11679a8f2b99832620705cf7837f42aa39ce,R,0
+dioxus-signals,0.7.10,registry,MIT OR Apache-2.0,95d85e36fcaf7abdc986836801bf248776da7d5961f5fac65fdbf5ed491afb4f,R,0
+dispatch,0.2.0,registry,MIT,bd0c93bb4b0c6d9b77f4435b0ae98c24d17f1c45b2ff844c6151a07256ca923b,AR,0
+dispatch2,0.3.1,registry,Zlib OR Apache-2.0 OR MIT,1e0e367e4e7da84520dedcac1901e4da967309406d1e51017ae1abfb97adbd38,AOBR,0
+displaydoc,0.2.7,registry,MIT OR Apache-2.0,c6232dd377dcc64799954cbd3a9bb882e9cdc1308ccd87b1c098f1fb2eaf82a8,ABR,1
+divsufsort,2.0.0,registry,MIT,4e57e36c45fe0b4ef9bc690e53cce2f46dc193f7be3bc93bb7d23ca6dc1be820,AR,0
+dlib,0.5.3,registry,MIT,ab8ecd87370524b461f8557c119c405552c396ed91fc0a8eec68679eab26f94a,AOR,0
+document-features,0.2.12,registry,MIT OR Apache-2.0,d4b8a88685455ed29a21542a33abd9cb6510b6b129abadabdcef0f4c55bc8f61,AOBR,0
+downcast-rs,1.2.1,registry,MIT/Apache-2.0,75b325c5dbd37f80359721ad39aca5a29fb04c89279657cffdda8736d0c0b9d2,AR,0
+download-cef,3.0.1,registry,Apache-2.0 OR MIT,734444ee6a26f89cc9f883e9de0ced6b2afef7d4c561d7c949aeb13119f8f98d,B,0
+dpi,0.1.2,registry,Apache-2.0 AND MIT,d8b14ccef22fc6f5a8f4d7d768562a182c04ce9a3b3157b91390b52ddfdf1a76,AR,0
+drag-out,0.0.1,rune-head,MIT,examples/drag-out,R,0
+drop-files,0.0.1,rune-head,MIT,examples/drop-files,R,0
+dtoa,1.0.11,registry,MIT OR Apache-2.0,4c3cf4824e2d5f025c7b531afcb2325364084a16806f6d47fbc1f5fbd9960590,A,0
+dtoa-short,0.3.5,registry,MPL-2.0,cd1511a7b6a56299bd043a9c167a6d2bfb37bf84a6dfceaba651168adfb43c87,A,0
+ed25519,2.2.3,registry,Apache-2.0 OR MIT,115531babc129696a58c64a4fef0a8bf9e9698629fb97e9e40767d235cfbcd53,R,0
+ed25519-dalek,2.2.0,registry,BSD-3-Clause,70e796c081cee67dc755e1a36a0a172b897fab85fc3f6bc48307991f64e4eca9,R,0
+ego-tree,0.10.0,registry,ISC,b2972feb8dffe7bc8c5463b1dacda1b0dfbed3710e50f977d965429692d74cd8,A,0
+either,1.19.0,registry,MIT OR Apache-2.0,0e9c71c2167ca323c882b99918929403426e2373ea17242ff5653e0d5e1058be,AR,0
+either-or-both,0.3.1,registry,Apache-2.0 OR MIT,6717164c227120ba9ddf3e2b32305fc0122741d3ee41a54968eae7573ee01933,R,0
+electron-port,0.0.1,rune-head,MIT,examples/electron-port,R,0
+encode_unicode,1.0.0,registry,Apache-2.0 OR MIT,34aa73646ffb006b8f5147f3dc182bd4bcb190227ce861fc4a4844bf8e3cb2c0,B,0
+encoding_rs,0.8.42,registry,(Apache-2.0 OR MIT) AND BSD-3-Clause,8e985e0451871ad22fb8d2b6b076e2028a502a0d3950998c2c5c0a4f9b5d9679,AR,0
+encoding_rs,0.8.44,registry,(Apache-2.0 OR MIT) AND BSD-3-Clause,89253175e704ab869b04f9db224d38630e0211a53841a79181deae0889e169f5,O,0
+endi,1.1.1,registry,MIT,66b7e2430c6dff6a955451e2cfc438f09cea1965a9d6f87f7e3b90decc014099,AR,0
+enumflags2,0.7.12,registry,MIT OR Apache-2.0,1027f7680c853e056ebcec683615fb6fbbc07dbaa13b4d5d9442b146ded4ecef,AR,0
+enumflags2_derive,0.7.12,registry,MIT OR Apache-2.0,67c78a4d8fdf9953a5c9d458f9efe940fd97a0cab0941c075a813ac594733827,AR,0
+equivalent,1.0.3,registry,Apache-2.0 OR MIT,00d174d5400e5e8fd687ad1049e2f578285fa914201b1af7e8b112a4546bd826,AOBR,0
+errno,0.2.8,registry,MIT/Apache-2.0,f639046355ee4f37944e44f60642c6f3a7efa3cf6b78c78a0d989a8ce6c396a1,A,0
+errno,0.3.14,registry,MIT OR Apache-2.0,39cab71617ae0d63f51a36d69f866391735b51691dbda63cf6f96d042b63efeb,ABR,0
+errno-dragonfly,0.1.2,registry,MIT,aa68f1b12764fab894d2755d2518754e71b4fd80ecfb822714a1206c2aab39bf,A,0
+error-code,3.4.0,registry,BSL-1.0,0b5343afd4a8365a643ac588dab4cf234a190c7f6c88c9f6dd6ffe00837661b7,AR,0
+euclid,0.22.14,registry,MIT OR Apache-2.0,f1a05365e3b1c6d1650318537c7460c6923f1abdd272ad6842baa2b509957a06,AOR,0
+event-listener,5.4.2,registry,Apache-2.0 OR MIT,5a23add41df1562121a9393cb065eab5146a1242410f23a644851e90cfd669d2,AOR,0
+event-listener-strategy,0.5.4,registry,Apache-2.0 OR MIT,8be9f3dfaaffdae2972880079a491a1a8bb7cbed0b8dd7a347f668b4150a3b93,AOR,0
+exr,1.74.3,registry,BSD-3-Clause,cb29d0be702adf92c645d9b2f93472906ba83d400e59f98adb3770ce5c18c2f6,R,0
+extended,0.1.0,registry,MIT,af9673d8203fcb076b19dfd17e38b3d4ae9f44959416ea532ce72415a6020365,R,0
+fallible-iterator,0.3.0,registry,MIT/Apache-2.0,2acce4a10f12dc2fb14a218589d4f1f62ef011b2d0cc4b3cb1bba8e94da14649,A,0
+fallible-streaming-iterator,0.1.9,registry,MIT/Apache-2.0,7360491ce676a36bf9bb3c56c1aa791658183a54d2744120f27285738d90465a,A,0
+fallible_collections,0.5.2,registry,MIT OR Apache-2.0,dab93c7205280c4785c44517fe84d99751b81f6deb8450cb196da6be88e332bb,AR,0
+fastrand,2.5.0,registry,Apache-2.0 OR MIT,da7c62ceae207dd37ea5b845da6a0696c799f85e97da1ab5b7910be3c1c80223,AOBR,0
+fax,0.2.7,registry,MIT,caf1079563223d5d59d83c85886a56e586cfd5c1a26292e971a0fa266531ac5a,AOR,0
+fdeflate,0.3.7,registry,MIT OR Apache-2.0,1e6853b52649d4ac5c0bd02320cddc5ba956bdb407c4b75a2c6b75bf51500f8c,AOR,0
+fetch,0.0.1,rune-head,MIT,examples/fetch,R,0
+fiat-crypto,0.2.9,registry,MIT OR Apache-2.0 OR BSD-1-Clause,28dea519a9695b9977216879a3ebfddf92f1c08c05d984f8996aecd6ecdc811d,R,0
+filetime,0.2.29,registry,MIT/Apache-2.0,5c287a33c7f0a620c38e641e7f60827713987b3c0f26e8ddc9462cc69cf75759,B,0
+find-msvc-tools,0.1.15,registry,MIT OR Apache-2.0,1c66915cc5391097de7a2b0b972e8505aa33c0df401fd3a6811dbdb32881ba48,ABR,0
+find-msvc-tools,0.1.16,registry,MIT OR Apache-2.0,3e44f110d1777dc6559a51e7d45083945ded4f1bf3305494350f693b6d20b9c8,O,0
+fixed_decimal,0.7.3,registry,Unicode-3.0,2214fb00f669ee96bee5bb29dfb1ddabe058b2bc426817efc79afa03c9bc55ae,AR,0
+fixedbitset,0.5.7,registry,MIT OR Apache-2.0,1d674e81391d1e1ab681a28d99df07927c6d4aa5b027d7da16ba32d1d21ecd99,AR,0
+flate2,1.1.10,registry,MIT OR Apache-2.0,6e634e2e0ebac1ee034020da1ca582e17ffe4e0f5e985823721e168928136dcb,AR,0
+flate2,1.1.11,registry,MIT OR Apache-2.0,626d4928326b646e70f65ed36fc7cf9f206bdb68a0019ee7c6b4709da4e084c4,OB,0
+float-cmp,0.9.0,registry,MIT,98de4bbd547a563b716d8dfa9aad1cb19bfab00f4fa09a6a4ed21dbcf44ce9c4,AOR,0
+fnv,1.0.7,registry,Apache-2.0 / MIT,3f9eec918d3f24069decb9af1554cad7c880e2da24a9afd88aca000531ab82c1,R,0
+foldhash,0.1.5,registry,Zlib,d9c4f5dac5e15c24eb999c26181a6ca40b39fe946cbe4c263c7209467bc83af2,AR,0
+foldhash,0.2.0,registry,Zlib,77ce24cb58228fbb8aa041425bb1050850ac19177686ea6e0f41a70416f56fdb,AOR,0
+font-types,0.12.7,registry,MIT OR Apache-2.0,835ae9d781464a79026cde387f9cbc650c9a4909d7cf7e658b127e3c35d2f35d,AOR,0
+fontdb,0.24.0,registry,MIT,2660c5e9157bf76d2db1294e4a9feba604ef610819a3b591088d0d8392a3290f,O,0
+fontique,0.12.0,registry,Apache-2.0 OR MIT,bbf1df16263783918b7da396077521f92b729ef7c429444dfcf03581f1448b77,AR,0
+foreign-types,0.5.0,registry,MIT/Apache-2.0,d737d9aa519fb7b749cbc3b962edcf310a8dd1f4b67c91c4f83975dbdd17d965,AR,0
+foreign-types-macros,0.2.4,registry,MIT/Apache-2.0,ea5190182e6915eb873ddbc16e23b711b6eb1f9c00a0d0a3a91b5f6228475225,AR,0
+foreign-types-shared,0.3.1,registry,MIT/Apache-2.0,aa9a19cbb55df58761df49b23516a86d432839add4af60fc256da840f66ed35b,AR,0
+form_urlencoded,1.2.2,registry,MIT OR Apache-2.0,cb4cb245038516f5f85277875cdaa4f7d2c9a0fa0468de06ed190163b1581fcf,AB,0
+form_urlencoded,1.2.3,registry,MIT OR Apache-2.0,afa489199eaffb1211795df1c6236ce1ad0d41a6fa45250add73e3b02420f06e,R,0
+frosted-bar,0.0.1,rune-head,MIT,examples/frosted-bar,R,0
+fs-err,3.3.2,registry,MIT OR Apache-2.0,b5c95b673b8f6f7235229ae11c5642d81b04c2e64c1e2fb417bc0cf73ca45f29,B,0
+fs2,0.4.3,registry,MIT/Apache-2.0,9564fc758e15025b46aa6643b1b77d047d1a56a1aea6e01002ac0c7026876213,A,0
+futf,0.1.5,registry,MIT / Apache-2.0,df420e2e84819663797d1ec6544b13c5be84629e7bb00dc960d6917db2987843,A,0
+futures-channel,0.3.34,registry,MIT OR Apache-2.0,b1f9e3d69d39e4862ffed03ed071a76f9a13ba1d9109d355b0f0aa6b15e393c4,R,0
+futures-core,0.3.34,registry,MIT OR Apache-2.0,92d699e522242e69e3003b94ecc1f960f3a5e015aa7c5d7486e65ad01dd94f5e,AOBR,0
+futures-intrusive,0.5.0,registry,MIT OR Apache-2.0,1d930c203dd0b6ff06e0201a4a2fe9149b43c684fd4420555b26d21b1a02956f,O,0
+futures-io,0.3.34,registry,MIT OR Apache-2.0,53c0fa8157de1303bfffdaa1cc2a673bfffb60102f76b0ef4441659124373fed,AR,0
+futures-lite,2.6.1,registry,Apache-2.0 OR MIT,f78e10609fe0e0b3f4157ffab1876319b5b0db102a2c60dc4626306dc46b44ad,AR,0
+futures-macro,0.3.34,registry,MIT OR Apache-2.0,9fb9654ba8355388abeb8dcb4fc62f511300867002afc858860463bdd9fe0c44,AR,0
+futures-task,0.3.34,registry,MIT OR Apache-2.0,cd417de3d1d015fc3bfd2b1ea46dfc7bab72ef86f1cc7cc9c78e728b34a6d1fd,AOBR,0
+futures-util,0.3.34,registry,MIT OR Apache-2.0,0d50a92467f8ba5dd6e3ee5d4bd04d73ab2e4e1c44474a0674821dfce14b79bc,AOBR,0
+fxhash,0.2.1,registry,Apache-2.0/MIT,c31b6d751ae2c7f11320402d34e41349dd1016f8d5d45e48c4312bc8625af50c,A,0
+generational-box,0.7.10,registry,MIT OR Apache-2.0,b8b2dc9b873cd1a8adb80aa5dcef9a8205f781a8a313d5ffb867248cb3bcb764,R,0
+generic-array,0.14.7,registry,MIT,85649ca51fd72272d7821adaf274ad91c288277713d9c18820d8499a7ff69e9a,AOBR,0
+gethostname,1.1.0,registry,Apache-2.0,1bd49230192a3797a9a4d6abe9b3eed6f7fa4c8a8a4947977c6f80025f92cbd8,AR,0
+getrandom,0.2.17,registry,MIT OR Apache-2.0,ff2abc00be7fca6ebc474524697ae276ad847ad0a6b3faa4bcb027e9a4614ad0,ABR,0
+getrandom,0.3.4,registry,MIT OR Apache-2.0,899def5c37c4fd7b2664648c28120ecec138e4d395b459e5ca34f9cce2dd77fd,AR,0
+getrandom,0.4.3,registry,MIT OR Apache-2.0,300e883d756b2e4ec94e02791f39b04b522276138852cfc41d9fb7e904106099,AOBR,0
+gif,0.14.2,registry,MIT OR Apache-2.0,ee8cfcc411d9adbbaba82fb72661cc1bcca13e8bba98b364e62b2dba8f960159,AOR,0
+gl_generator,0.14.0,registry,Apache-2.0,1a95dfc23a2b4a9a2f5ab41d194f8bfda3cabec42af4e39f08c339eb2a0c124d,AOR,0
+glass-card,0.0.1,rune-head,MIT,examples/glass-card,R,0
+glass-panel,0.0.1,rune-head,MIT,examples/glass-panel,R,0
+glow,0.17.0,registry,MIT OR Apache-2.0 OR Zlib,29038e1c483364cc6bb3cf78feee1816002e127c331a1eec55a4d202b9e1adb5,AOR,0
+glutin_wgl_sys,0.6.1,registry,Apache-2.0,2c4ee00b289aba7a9e5306d57c2d05499b2e5dc427f84ac708bd2c090212cf3e,AOR,0
+gpu-allocator,0.28.0,registry,MIT OR Apache-2.0,51255ea7cfaadb6c5f1528d43e92a82acb2b96c43365989a28b2d44ee38f8795,AOR,0
+gpu-compute,0.0.1,rune-head,MIT,examples/gpu-compute,R,0
+guillotiere,0.7.0,registry,MIT/Apache-2.0,6b17e70c989c36bad147b27a58d148c0741c51448aa5653436547323e524d0ab,O,0
+gungraun,0.20.0,registry,Apache-2.0 OR MIT,c041375e48b8ef7cd2d0e70715598154af627c1a551e41c35fdb4a2b3910831a,R,0
+gungraun-common,0.1.0,registry,Apache-2.0 OR MIT,bc270ba55639babb5806b62d4bfbc35e15ca15791e3ec00c7b92b39c62a9d8eb,R,0
+gungraun-macros,0.10.0,registry,Apache-2.0 OR MIT,08472a9e996a98a5b4274dd342fb32ebe1a5cfeb2662b6578d0c7bf1dd203129,R,0
+gungraun-runner,0.20.0,registry,Apache-2.0 OR MIT,1e1460377fe936c3efbe8e27c422b745fa54ebaea81ffe4a53a6f17c7a478683,R,0
+half,2.7.1,registry,MIT OR Apache-2.0,6ea2d84b969582b4b1864a92dc5d27cd2b77b622a8d79306834f1be5ba20d84b,AOR,0
+harfrust,0.12.0,registry,MIT,c03d949a14aa089bbb282f7dd76a498a7f684428e4257202efc119ec010376f9,AOR,0
+harness-log,0.0.1,opencode-rune,MIT,crates/harness-log,A,0
+hashbrown,0.14.5,registry,MIT OR Apache-2.0,e5274423e17b7c9fc20b6e7e208532f9b19825d82dfd615708b70edd83df41f1,O,0
+hashbrown,0.15.5,registry,MIT OR Apache-2.0,9229cfe53dfd69f0609a49f65461bd93001ea1ef889cd5529dd176593f5338a1,AR,0
+hashbrown,0.16.1,registry,MIT OR Apache-2.0,841d1cc9bed7f9236f321df977030373f4a4163ae1a7dbfe1a51a2c1a51d9100,AOR,0
+hashbrown,0.17.1,registry,MIT OR Apache-2.0,ed5909b6e89a2db4456e54cd5f673791d7eca6732202bbf2a9cc504fe2f9b84a,ABR,0
+hashbrown,0.17.2,registry,MIT OR Apache-2.0,735eaa21a6a5ffb2e84362faaeb90c05ba8e19797ca30428478cb6ea3a4921bc,O,0
+hashlink,0.12.2,registry,MIT OR Apache-2.0,a596f1b20ed2cc5ecac41a164aaebc7258057060f06c0cf7a2ba3991ee7990fb,A,0
+heck,0.5.0,registry,MIT OR Apache-2.0,2304e00983f87ffb38b55b444b5e3b60a884b5d30c0fca7d82fe33449bbe55ea,ABR,0
+hello,0.0.1,rune-head,MIT,examples/hello,R,0
+hello-floor,0.0.1,rune-head,MIT,examples/hello-floor,R,0
+hermit-abi,0.5.3,registry,MIT OR Apache-2.0,e17592d60ebacc7d5e169f4663c5f84f9161cc90328abcfe8456f41e4dfcb284,AR,0
+hex,0.4.3,registry,MIT OR Apache-2.0,7f24254aa9a54b5c858eaee2f5bccdb46aaf0e486a595ed5fd8f86ba55232a70,AR,0
+hex-client,0.0.1,opencode-rune,MIT,crates/hex-client,A,0
+html5ever,0.35.0,registry,MIT OR Apache-2.0,55d958c2f74b664487a2035fe1dadb032c48718a03b63f3ab0b8537db8549ed4,A,0
+http,1.5.0,registry,MIT OR Apache-2.0,918d3568bebf352712bc2ef3d46a8bcf1a75b373be6539de198e9105cbbf9ce0,ABR,0
+httparse,1.10.1,registry,MIT OR Apache-2.0,6dbf3de79e51f3d586ab4cb9d5c3e2c14aa28ed23d180cf89b4df0454a69cc87,ABR,0
+icu_collections,2.3.0,registry,Unicode-3.0,fa68d21081c4a05d5a901a1c62add574c77048b6a1c67be3b50ce0b60d4ca513,R,0
+icu_collections,2.4.0,registry,Unicode-3.0,fe090a42a0d3140fed8c63263ed1fecc02422cb2f4bfe55cd8de2de1b8e105dd,AB,1
+icu_decimal,2.3.0,registry,Unicode-3.0,9eb8f655bba2d0c0459e43a5b0e6cd3cd388109898fb3d85d048165e8b0abd08,R,0
+icu_decimal,2.4.0,registry,Unicode-3.0,1150ad5e272740670464934ee76facda43ef2e11f85c27b7ba76ccb33edf2d05,A,0
+icu_decimal_data,2.3.0,registry,Unicode-3.0,e4c887fc7d4c297cf3f9436864af9e3dba7f8be9415a6c2a7f392f3b1636298c,R,0
+icu_decimal_data,2.4.0,registry,Unicode-3.0,5595ab78370d48abd24a062f3db115d5108dd0b65634352036cae532aebb0df8,A,0
+icu_list,2.3.0,registry,Unicode-3.0,5a5c625125085fac4bf9ad111888a90c6ab9dc7bcaec392ca79cab417f46e3fb,R,0
+icu_list,2.4.0,registry,Unicode-3.0,61b7401916042e00e2ff603d4a1dd4767772ec361d341a03e549ed2879b56591,A,0
+icu_list_data,2.3.0,registry,Unicode-3.0,4ffef91ee351bd195a803115615a034dfb9f02bb48850980548c31cb78568a91,R,0
+icu_list_data,2.4.0,registry,Unicode-3.0,22b55746bcc43fb7397bc6590980c78a4981d62c04bd7a0db1e3cbc1d2d63457,A,0
+icu_locale,2.3.1,registry,Unicode-3.0,785f595c61ef57169a467eeed7b4b6936a66f6cacbb116a96ee86da983251bf4,R,0
+icu_locale,2.4.0,registry,Unicode-3.0,fe8fa57bcddc15cb921582ee5259c5b77da39f946f188ca5213fad24d9241236,A,0
+icu_locale_core,2.4.0,registry,Unicode-3.0,25d29b57c17c6528d0dc4c2141cfa2d08200465acb537a3909c8b9b8a4a984c0,ABR,1
+icu_locale_data,2.3.0,registry,Unicode-3.0,d37d91460e362a5cf58907cd7ce871411775ee6294e49a5cc8e6cec16dfa75ea,R,0
+icu_locale_data,2.4.0,registry,Unicode-3.0,a64014dac577a11d8d2cee48517c73c1984bd72ab11031e934269bd3cefb2ad9,A,0
+icu_locale_fallback,2.3.0,registry,Unicode-3.0,251af8e57c9400e3eb58242fe5b8b1152b2a64fdf4cf632f923c38ccee6f2fa9,R,0
+icu_locale_fallback,2.4.0,registry,Unicode-3.0,406e9ae5b95d8aa37db6293405931b766a6172d1848daee22d70eb44aa78a43c,A,0
+icu_locale_fallback_data,2.3.0,registry,Unicode-3.0,decf2a22ec8fa68f1a0c1129a3f8583f8f8bc24e8b9ccbe98ead99f62a4dc3a8,R,0
+icu_locale_fallback_data,2.4.0,registry,Unicode-3.0,3632ebbd0c5c3637ba1a40bdf8288f2cb9d2268e73441a69d5fc73d7cfbaa87c,A,0
+icu_normalizer,2.3.0,registry,Unicode-3.0,12f9cf5f235641ed274641dd81c3f28d870e276763d0797aeeab72317b1c646f,R,0
+icu_normalizer,2.4.0,registry,Unicode-3.0,404a3b8c486f205c87fe7f23ab6894d84a4ad76d6e4671ae1981ba7def87c599,AB,1
+icu_normalizer_data,2.3.0,registry,Unicode-3.0,1563da1ed3e0b3bf3d74c9b85917ac9c56464d2f57242270c09c9e752f8021a0,R,0
+icu_normalizer_data,2.4.0,registry,Unicode-3.0,20f0088bfb7441f7a37fa0c9e20cb1e9cba1cac6b9ce8cd2a6dc44294f8e8cbc,AB,1
+icu_plurals,2.3.0,registry,Unicode-3.0,e475e6766ef87b1d3c1f97be6363995b0bfaeddbc789671615df598a97ff0593,R,0
+icu_plurals,2.4.0,registry,Unicode-3.0,2ef046647b445acf95ce0f8083fa292467d3df649959fa9a20f3f8abfd957c5d,A,0
+icu_plurals_data,2.3.0,registry,Unicode-3.0,1251aa39a95e1333888e499b1263e1c196447a28948acf5bdabd82c046f153bf,R,0
+icu_plurals_data,2.4.0,registry,Unicode-3.0,d43ff7df2c1a1d41588a6ddcba354d513d4a3e10eec22c06fe56d13c12a848ea,A,0
+icu_properties,2.3.0,registry,Unicode-3.0,7e7ca276ad3145661a65914e6daf131ca5120cd3dcee8f8f3214b8875184a148,R,0
+icu_properties,2.4.0,registry,Unicode-3.0,2ea83d991c56158f7cf898bf86436c1dfe7c07ee82fe88951f2695c9f37a379f,AB,1
+icu_properties_data,2.3.0,registry,Unicode-3.0,e590f038c1464a96894fd6d10127e90a8be4509f56ff7ecef851b15cee0b7caa,R,0
+icu_properties_data,2.4.0,registry,Unicode-3.0,b98f29af82d02b163fe50161388350e743bb3107cc8e8c2f7314cb505faddfcf,AB,1
+icu_provider,2.4.0,registry,Unicode-3.0,413099315636c588ee8f011190b329b971a09a8fae9d157e01dcae8379468514,ABR,1
+icu_segmenter,2.3.0,registry,Unicode-3.0,82d07aafccd67af15d02512a6adf5896fbc5ed00f2e99b471d2efa14016db3db,R,0
+icu_segmenter,2.4.0,registry,Unicode-3.0,61b195dc605f81aa181bec9b3bd14e26cc71b903e4644f6af578ca9772c7a710,A,0
+icu_segmenter_data,2.3.0,registry,Unicode-3.0,ae293c039020f9ec10710af98d29ce6aa2051486638b49c9a6409f3b4a9e98ad,R,0
+icu_segmenter_data,2.4.0,registry,Unicode-3.0,913a7d294ad056474749152107309fdee3ec17d2482d1ab70fdc61a81c64b9a3,A,0
+idna,1.1.0,registry,MIT OR Apache-2.0,3b0875f23caa03898994f6ddc501886a45c7d3d62d04d2d90788d47be1b1e4de,ABR,0
+idna_adapter,1.2.2,registry,Apache-2.0 OR MIT,cb68373c0d6620ef8105e855e7745e18b0d00d3bdb07fb532e434244cdb9a714,ABR,0
+image,0.25.10,registry,MIT OR Apache-2.0,85ab80394333c02fe689eaf900ab500fbd0c2213da414687ebf995a65d5a6104,AOR,0
+image-webp,0.2.4,registry,MIT OR Apache-2.0,525e9ff3e1a4be2fbea1fdf0e98686a6d98b4d8f937e1bf7402245af1909e8c3,AOR,0
+imagesize,0.15.0,registry,MIT,65b27460c2c92b037f3f94c538ed9a3342f3fdf923606781629ccb35f82d042a,AOR,0
+indexmap,2.14.2,registry,Apache-2.0 OR MIT,cc4e190f5d26ca7051642629da2c52fc03bde85a03197c99408dcd291734c855,AOBR,0
+indicatif,0.18.6,registry,MIT,9433806cd6b4ec1aba79c021c7e4c58fb4c3b9977c085062e611ac929998fb0c,B,0
+inotify,0.11.5,registry,ISC,4cc00ea907cab49550b7da656f80ebb97be1b997d931fbcd28d39734e17ce592,AR,0
+inotify-sys,0.1.8,registry,ISC,c033f80b2c113cdf91ab7a33faa9cbc014726dcad99880c8609af2a370edf37d,AR,0
+integer-encoding,2.1.3,registry,MIT,c27df786dcc3a75ccd134f83ece166af0a1e5785d52b12b7375d0d063e1d5c47,AR,0
+integer-encoding,3.0.4,registry,MIT,8bb03732005da905c88227371639bf1ad885cc712789c011c31c5fb3ab3ccf02,A,0
+ios-hello,0.0.1,rune-head,MIT,examples/ios-hello,R,0
+is_terminal_polyfill,1.70.2,registry,MIT OR Apache-2.0,a6cb138bb79a146c1bd460005623e142ef0181e3d0219cb493e02f7d08a35695,B,0
+itertools,0.15.0,registry,MIT OR Apache-2.0,8b4baf93f58d4425749ca49a51c50ebab072c5df6994d08fed93541c331481dc,AR,0
+itoa,1.0.18,registry,MIT OR Apache-2.0,8f42a60cbdf9a97f5d2305f08a87dc4e09308d1276d28c869c684d7777685682,AR,1
+itoa,1.0.19,registry,MIT OR Apache-2.0,3bd1574e617a9a6c1f8f8181bd7e841e1f20e4277607ef28945765188d6284d4,OB,0
+jni,0.21.1,registry,MIT/Apache-2.0,1a87aa2bb7d2af34197c04845522473242e1aa17c12f4935d5856491a7fb8c97,AR,0
+jni,0.22.4,registry,MIT OR Apache-2.0,5efd9a482cf3a427f00d6b35f14332adc7902ce91efb778580e180ff90fa3498,AR,0
+jni-macros,0.22.4,registry,MIT OR Apache-2.0,a00109accc170f0bdb141fed3e393c565b6f5e072365c3bd58f5b062591560a3,AR,0
+jni-sys,0.3.1,registry,MIT OR Apache-2.0,41a652e1f9b6e0275df1f15b32661cf0d4b78d4d87ddec5e0c3c20f097433258,AOR,0
+jni-sys,0.4.1,registry,MIT OR Apache-2.0,c6377a88cb3910bee9b0fa88d4f42e1d2da8e79915598f65fb0c7ee14c878af2,AOR,0
+jni-sys-macros,0.4.1,registry,MIT OR Apache-2.0,38c0b942f458fe50cdac086d2f946512305e5631e720728f2a61aabcd47a6264,AOR,0
+jobserver,0.1.35,registry,MIT OR Apache-2.0,1c00acbd29eabad4a2392fa0e921c874934dbbf4194312ad20f04a0ed67a3cb3,AR,0
+jpeg-decoder,0.3.2,registry,MIT OR Apache-2.0,00810f1d8b74be64b13dbf3db89ac67740615d6c891f0e7b6179326533011a07,AOR,0
+js-sys,0.3.106,registry,MIT OR Apache-2.0,7883d941dae510fb2d978fc3fe018c71c9e2892fd38854de3e8b92c2e5ad9cc5,AR,0
+js-sys,0.3.107,registry,MIT OR Apache-2.0,8dc09d2154098bbf4ef54eab6b117a3c24cbbffe94046b16ee6d6d4510584d3a,OB,0
+jxl-bitstream,1.1.0,registry,MIT OR Apache-2.0,b480e752277e29eb4054f69546887a9b84656fe78c08f54ba5850ced98a378fe,R,0
+jxl-coding,1.0.1,registry,MIT OR Apache-2.0,cd972bcd125e776f1eb241ac50e39f956095a1c2770c64736c968f8946bd9a3c,R,0
+jxl-color,0.11.0,registry,MIT OR Apache-2.0,f316b1358c1711755b3ee8e8cb5c4a1dad12e796233088a7a513440782de80b2,R,0
+jxl-frame,0.13.3,registry,MIT OR Apache-2.0,2d967c6fd669c7c01060b5022d8835fa82fd46b06ffc98b549f17600a097c2b3,R,0
+jxl-grid,0.6.2,registry,MIT OR Apache-2.0,01671307879a033bfa52e6e8784b941aca770b3f3a7d33830b455b6844f793fb,R,0
+jxl-image,0.13.0,registry,MIT OR Apache-2.0,c5f752d62577c702a94dbbce4045caf08cb58639e8a4d56464b40ecf33ffe565,R,0
+jxl-jbr,0.2.1,registry,MIT OR Apache-2.0,e35d032bcec660647828527ff42c6f5776d2fd44b8357f9f6d9ac6dc07218e46,R,0
+jxl-modular,0.11.3,registry,MIT OR Apache-2.0,2a2f045b24c738dd91d482be385512b512721ae08a671bd4b27bf1c47f215235,R,0
+jxl-oxide,0.12.6,registry,MIT OR Apache-2.0,d36c662923f47586880211f3bc7c0d83fb3a9b410d278c7bde93450748abeef3,R,0
+jxl-oxide-common,1.0.0,registry,MIT OR Apache-2.0,b62394c5021b3a9e7e0dbb2d639d555d019090c9946c39f6d3b09d390db4157b,R,0
+jxl-render,0.12.4,registry,MIT OR Apache-2.0,d34386bfdb6a19b5a30cc9beb4d475d537422c31ae8c39bb69640fcce3fcaf19,R,0
+jxl-threadpool,1.0.0,registry,MIT OR Apache-2.0,25f15eb830aa77a7f21148d72e153562a26bfe570139bd4922eab1908dd499d3,R,0
+jxl-vardct,0.11.1,registry,MIT OR Apache-2.0,ce72a18c6d3a47172ab6c479be2bdb56f22066b5d7092663f03b4490820b4511,R,0
+khronos-egl,6.0.0,registry,MIT/Apache-2.0,6aae1df220ece3c0ada96b8153459b67eebe9ae9212258bb0134ae60416fdf76,AOR,0
+khronos_api,3.1.0,registry,Apache-2.0,e2db585e1d738fc771bf08a151420d3ed193d9d895a36df7f6f8a9456b911ddc,AOR,0
+kit-gallery,0.0.1,rune-head,MIT,examples/kit-gallery,R,0
+knobs,0.0.1,rune-head,MIT,examples/knobs,R,0
+konst,0.2.20,registry,Zlib,128133ed7824fcd73d6e7b17957c5eb7bacb885649bd8c69708b2331a10bcefb,R,0
+konst_macro_rules,0.2.19,registry,Zlib,a4933f3f57a8e9d9da04db23fb153356ecaf00cbd14aee46279c33dc80925c37,R,0
+kqueue,1.2.1,registry,MIT,8d763e5b24120b4ddf50de6c92308156765aabfbbccebf401da7cff2d70a41ea,AR,0
+kqueue-sys,1.1.2,registry,MIT,07293a4e297ac234359b510362495713f75ea345d5307140414f20c69ffeb087,AR,0
+kurbo,0.13.1,registry,Apache-2.0 OR MIT,4b60dfc32f652b926df6192e55525b16d186c69d47876c3ead4da5cc9f8450e2,AOR,0
+lab,0.0.1,rune-head,MIT,examples/lab,R,0
+launch-floor,0.0.1,rune-head,MIT,examples/launch-floor,R,0
+launcher,0.0.1,rune-head,MIT,examples/launcher,R,0
+lazy_static,1.5.1,registry,MIT OR Apache-2.0,20870f649af7073d53e38067b2a84312175d56ea15217e1b15bc83506ec50afb,AR,0
+leb128,0.2.7,registry,MIT OR Apache-2.0,c83bff1d572d6b9aeef67ddfc8448e4a3737909cb28e81f97c791b9018703e52,AR,0
+lebe,0.5.3,registry,BSD-3-Clause,7a79a3332a6609480d7d0c9eab957bca6b455b91bb84e66d19f5ff66294b85b8,R,0
+libbz2-rs-sys,0.2.6,registry,bzip2-1.0.6,32f454fd6831a29c0e827ed075bca2a15be201bd57f4168f0fd1041124eab17e,B,0
+libc,0.2.191,registry,MIT OR Apache-2.0,65cd87c9a6d60536580b316ad985726104730a5151c99845f2490428ef91240a,AOBR,0
+libloading,0.8.9,registry,ISC,d7c4b02199fee7c5d21a5ae7d8cfa79a6ef5bb2fc834d6e9058e89c825efdc55,AOR,0
+libloading,0.9.0,registry,ISC,754ca22de805bb5744484a5b151a9e1a8e837d5dc232c2d7d8c2e3492edc8b60,B,0
+libm,0.2.15,registry,MIT,f9fbbcab51052fe104eb5e5d351cf728d30a5be1fe14d9be8a3b097481fb97de,AO,0
+libm,0.2.16,registry,MIT,b6d2cec3eae94f9f509c767b45932f1ada8350c4bdb85af2fcab4a3c14807981,R,0
+libmimalloc-sys,0.1.49,opencode-rune,MIT,vendor/libmimalloc-sys,A,0
+libredox,0.1.25,registry,MIT,61ff90caf6077a803a240f62fdbe88645a890bbca49ef8174c3cb0404362171d,AR,0
+libsqlite3-sys,0.39.1,registry,MIT,14a5f01b87b92705d07b433c06f96cbc764637d81a0bffb5734ce17cf0f9a2b3,A,0
+linebender_resource_handle,0.1.1,registry,Apache-2.0 OR MIT,d4a5ff6bcca6c4867b1c4fd4ef63e4db7436ef363e0ad7531d1558856bae64f4,AOR,0
+linkme,0.3.37,registry,MIT OR Apache-2.0,3045e122bd98aef8ec3ad58ce84f0791f64e70163d1a02710af4aa11a4d54cc5,AR,0
+linkme-impl,0.3.37,registry,MIT OR Apache-2.0,77060ebe535362c3da75682cd17b0431017b6e7c5661e714fc69a7ad017d1301,AR,0
+linux-raw-sys,0.12.1,registry,Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT,32a66949e030da00e8c7d4434b251670a91556f4144941d37452769c25d58a53,ABR,0
+linux-raw-sys,0.4.15,registry,Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT,d26c52dbd32dccf2d10cac7725f8eae5296885fb5703b261f7d0a0739ec807ab,AR,0
+litemap,0.8.3,registry,Unicode-3.0,47d9d19d1d6efa0109d2f65ff4c85cddd50bd572e5a00127ab10987290bcefae,ABR,1
+litrs,1.0.1,registry,MIT OR Apache-2.0,4744e383959f0db86ede514b809b1c53251889093803c05267acc7d4e7030d70,ABR,0
+litrs,1.1.0,registry,MIT OR Apache-2.0,02b614978e47ce529faee66579f2b2fe19c94aa96d910a6a9a8043b2b02d8175,O,0
+live-values,0.0.1,rune-head,MIT,examples/live-values,R,0
+lock_api,0.4.14,registry,MIT OR Apache-2.0,224399e74b87b5f3557511d98dff8b14089b3dadafcab6bb93eab67d3aace965,AOR,0
+log,0.4.34,registry,MIT OR Apache-2.0,f9f8bd3e56ce4dfc153cf470fffbfa98c7620958b312ca5c3a4b8d5181fd13c6,AR,0
+log,0.4.35,registry,MIT OR Apache-2.0,5d15f86d12da44cd8d4ec3c73984537eb7f4cadcb9776a575a0a8a05ca11005c,OB,0
+longest-increasing-subsequence,0.1.0,registry,MIT/Apache-2.0,b3bd0dd2cd90571056fdb71f6275fada10131182f84899f4b2a916e565d81d86,R,0
+mac,0.1.1,registry,MIT/Apache-2.0,c41e0c4fef86961ac6d6f8a82609f55f31b05e4fce149ac5710e439df7619ba4,A,0
+mach2,0.6.0,registry,BSD-2-Clause OR MIT OR Apache-2.0,dae608c151f68243f2b000364e1f7b186d9c29845f7d2d85bd31b9ad77ad552b,A,0
+markup5ever,0.35.0,registry,MIT OR Apache-2.0,311fe69c934650f8f19652b3946075f0fc41ad8757dbb68f1ca14e7900ecc1c3,A,0
+match_token,0.35.0,registry,MIT OR Apache-2.0,ac84fd3f360fcc43dc5f5d186f02a94192761a080e8bc58621ad4d12296a58cf,A,0
+matched,0.0.1,rune-head,MIT,examples/matched,R,0
+memchr,2.8.3,registry,Unlicense OR MIT,cf8baf1c55e62ffcace7a9f06f4bd9cd3f0c4beb022d3b367256b91b87513d98,AOBR,1
+memfd,0.6.6,registry,MIT OR Apache-2.0,57804b2c9b69967f1536a56f86297e367a33b19e98852ed624b84551cdbc0d90,R,0
+memmap2,0.9.12,registry,MIT OR Apache-2.0,6b0ca1155a9ecc25aa12e8313a119f32edf0255fea2f44839c4ac0a12b2ac157,AR,0
+memoffset,0.9.1,registry,MIT,488016bfae457b036d996092f6cb448677611ce4449e970ceaf42695203f218a,ABR,0
+mimalloc,0.1.52,registry,MIT,2d4139bb28d14ad1facf21d5eb8825051b326e172d216b39f6d31df53cc97862,A,0
+miniz_oxide,0.8.9,registry,MIT OR Zlib OR Apache-2.0,1fa76a2c86f704bdb222d66965fb3d63269ce38518b83cb0575fca855ebb6316,AOR,0
+miniz_oxide,0.9.1,registry,MIT OR Zlib OR Apache-2.0,b63fbc4a50860e98e7b2aa7804ded1db5cbc3aff9193adaff57a6931bf7c4b4c,AOBR,0
+mio,1.2.4,registry,MIT,1788edb87fdc09c7e26304471e2f5be8cdefb1b6930d6e3985fc02ff53bf86ee,AR,0
+motion-bento,0.0.1,rune-head,MIT,examples/motion-bento,R,0
+motion-bento-chaos,0.0.1,rune-head,MIT,examples/motion-bento/chaos,R,0
+moxcms,0.8.1,registry,BSD-3-Clause OR Apache-2.0,bb85c154ba489f01b25c0d36ae69a87e4a1c73a72631fc6c0eb6dde34a73e44b,AOR,0
+multiversion,0.8.1,registry,MIT OR Apache-2.0,eb8a68be21d0755f83bfe47e79b896cc732687cf1903f0e50585e8d6ecc53076,R,0
+multiversion-macros,0.8.1,registry,MIT OR Apache-2.0,a05e0c3c3e4edaa21d87c645852ed0b0c3663752bcc6ec43353bd6189dce35e1,R,0
+multiversion_no_op,1.0.0,registry,Apache-2.0 OR MIT,743fb55ba31b18fb1ecef6bdc9aa2743314978ac084044301a7eee33fb99a20d,AOR,0
+naga,30.0.1,rune-head,MIT OR Apache-2.0,vendor/naga,R,0
+naga,30.0.1,rune-pin,MIT OR Apache-2.0,vendor/naga,A,0
+naga,30.0.2,registry,MIT OR Apache-2.0,fd0dd362bf26c0ffdd143df6da66a25d287e196eff482f117771010b207ad163,O,0
+naga-types,30.0.1,registry,MIT OR Apache-2.0,590afbf58a6f4f62873cd5cff4468061844bafa1cdf399cc954537c22d768d49,AR,0
+naga-types,30.0.2,registry,MIT OR Apache-2.0,14474170feb673cfb18b3565111a9869797cc1d290fb9ec969c53f5e1e231c6d,O,0
+nasm-rs,0.3.2,registry,MIT OR Apache-2.0,706bf8a5e8c8ddb99128c3291d31bd21f4bcde17f0f4c20ec678d85c74faa149,AR,0
+ndk,0.9.0,registry,MIT OR Apache-2.0,c3f42e7bbe13d351b6bead8286a43aac9534b82bd3cc43e47037f012ebfd62d4,AR,0
+ndk-context,0.1.1,registry,MIT OR Apache-2.0,27b02d87554356db9e9a873add8782d4ea6e3e58ea071a9adb9a2e8ddb884a8b,AR,0
+ndk-sys,0.6.0+11769913,registry,MIT OR Apache-2.0,ee6cda3051665f1fb8d9e08fc35c96d5a244fb1be711a03b71118828afc9a873,AOR,0
+net-trust,0.0.1,opencode-rune,MIT,crates/net-trust,A,0
+new_debug_unreachable,1.0.6,registry,MIT,650eef8c711430f1a879fdd01d4745a7deea475becfb90269c06775983bbf086,A,0
+nix,0.32.0,registry,MIT,77730ed34f01f4990cb2ea67fec715ecebc6fab9a6396cf83c5529b13f581bdc,O,0
+nom,8.0.0,registry,MIT,df9761775871bdef83bee530e60050f7e54b1105350d6884eb0fb4f46c2f9405,AR,0
+nonmax,0.5.5,registry,MIT OR Apache-2.0,610a5acd306ec67f907abe5567859a3c693fb9886eb1f012ab8f2a47bef3db51,AR,0
+notify,8.2.1,registry,CC0-1.0,82f812702fbc75d35416d3f884e04925be7e9498f4eceea2e24ba34559284674,AR,0
+notify-types,2.2.0,registry,MIT OR Apache-2.0,0a437a9308232ce794b1e7fdf540d38ea37efc3c73492640c13b4c8568b8f108,AR,0
+num-bigint,0.5.1,registry,MIT OR Apache-2.0,93e7820bc0a80a0238e650327316f929ba18d5be054b647490a3a6a339f3e7c0,AR,0
+num-conv,0.2.2,registry,MIT OR Apache-2.0,521739c6d2bac4aa25192232afe6841231376b2b26d4d9fae5ecf8ca5772e441,B,0
+num-derive,0.4.2,registry,MIT OR Apache-2.0,ed3955f1a9c7c0c15e092f9c887db08b1fc683305fdf6eb6684f22555355e202,A,0
+num-integer,0.1.47,registry,MIT OR Apache-2.0,7ce2d95d4b3734dc35aa2f45e1aa22cd416814592a4f9d9205e11affd5b8e10b,AR,0
+num-traits,0.2.19,registry,MIT OR Apache-2.0,071dfc062690e90b734c0b2273ce72ad0ffa95f0c74596bc250dcfd960262841,AOR,0
+num_enum,0.7.6,registry,BSD-3-Clause OR MIT OR Apache-2.0,5d0bca838442ec211fa11de3a8b0e0e8f3a4522575b5c4c06ed722e005036f26,AR,0
+num_enum_derive,0.7.6,registry,BSD-3-Clause OR MIT OR Apache-2.0,680998035259dcfcafe653688bf2aa6d3e2dc05e98be6ab46afb089dc84f1df8,AR,0
+objc-sys,0.3.5,registry,MIT,cdb91bdd390c7ce1a8607f35f3ca7151b65afc0ff5ff3b34fa350f7d7c7e4310,AR,0
+objc2,0.5.3,registry,MIT,19d5490aaf8f1d7cf7688dfa9b0ce07900e168852c45cd2c03f534dfd27cfd0b,AR,0
+objc2,0.6.5,registry,MIT,08849bbd4767dfae9457696856ae1c84fe4e0281bbe4a7abff2d0e06fb7981f8,AOBR,0
+objc2-app-kit,0.2.2,registry,MIT,e4e89ad9e3d7d297152b17d39ed92cd50ca8063a89a9fa569046d41568891eff,AR,0
+objc2-app-kit,0.3.2,registry,Zlib OR Apache-2.0 OR MIT,d49e936b501e5c5bf01fda3a9452ff86dc3ea98ad5f283e1455153142d97518c,ABR,0
+objc2-audio-toolbox,0.3.2,registry,Zlib OR Apache-2.0 OR MIT,6948501a91121d6399b79abaa33a8aa4ea7857fe019f341b8c23ad6e81b79b08,A,0
+objc2-av-foundation,0.3.2,registry,Zlib OR Apache-2.0 OR MIT,478ae33fcac9df0a18db8302387c666b8ef08a3e2d62b510ca4fc278a384b6c0,AR,0
+objc2-avf-audio,0.3.2,registry,Zlib OR Apache-2.0 OR MIT,13a380031deed8e99db00065c45937da434ca987c034e13b87e4441f9e4090be,A,0
+objc2-cloud-kit,0.2.2,registry,MIT,74dd3b56391c7a0596a295029734d3c1c5e7e510a4cb30245f8221ccea96b009,AR,0
+objc2-contacts,0.2.2,registry,MIT,a5ff520e9c33812fd374d8deecef01d4a840e7b41862d849513de77e44aa4889,AR,0
+objc2-core-audio,0.3.2,registry,Zlib OR Apache-2.0 OR MIT,e1eebcea8b0dbff5f7c8504f3107c68fc061a3eb44932051c8cf8a68d969c3b2,AR,0
+objc2-core-audio-types,0.3.2,registry,Zlib OR Apache-2.0 OR MIT,5a89f2ec274a0cf4a32642b2991e8b351a404d290da87bb6a9a9d8632490bd1c,AR,0
+objc2-core-data,0.2.2,registry,MIT,617fbf49e071c178c0b24c080767db52958f716d9eabdf0890523aeae54773ef,AR,0
+objc2-core-foundation,0.3.2,registry,Zlib OR Apache-2.0 OR MIT,2a180dd8642fa45cdb7dd721cd4c11b1cadd4929ce112ebd8b9f5803cc79d536,AOBR,0
+objc2-core-graphics,0.3.2,registry,Zlib OR Apache-2.0 OR MIT,e022c9d066895efa1345f8e33e584b9f958da2fd4cd116792e15e07e4720a807,AOR,0
+objc2-core-image,0.2.2,registry,MIT,55260963a527c99f1819c4f8e3b47fe04f9650694ef348ffd2227e8196d34c80,AR,0
+objc2-core-location,0.2.2,registry,MIT,000cfee34e683244f284252ee206a27953279d370e309649dc3ee317b37e5781,AR,0
+objc2-core-media,0.3.2,registry,Zlib OR Apache-2.0 OR MIT,05ec576860167a15dd9fce7fbee7512beb4e31f532159d3482d1f9c6caedf31d,AR,0
+objc2-core-services,0.3.2,registry,Zlib OR Apache-2.0 OR MIT,583300ad934cba24ff5292aee751ecc070f7ca6b39a574cc21b7b5e588e06a0b,AR,0
+objc2-core-text,0.3.2,registry,Zlib OR Apache-2.0 OR MIT,0cde0dfb48d25d2b4862161a4d5fcc0e3c24367869ad306b0c9ec0073bfed92d,AR,0
+objc2-core-video,0.3.2,registry,Zlib OR Apache-2.0 OR MIT,d425caf1df73233f29fd8a5c3e5edbc30d2d4307870f802d18f00d83dc5141a6,AR,0
+objc2-encode,4.1.0,registry,MIT,ef25abbcd74fb2609453eb695bd2f860d389e457f67dc17cafc8b8cbc89d0c33,AOBR,0
+objc2-foundation,0.2.2,registry,MIT,0ee638a5da3799329310ad4cfa62fbf045d5f56e3ef5ba4149e7452dcf89d5a8,AR,0
+objc2-foundation,0.3.2,registry,MIT,e3e0adef53c21f888deb4fa59fc59f7eb17404926ee8a6f59f5df0fd7f9f3272,AOBR,0
+objc2-io-surface,0.3.2,registry,Zlib OR Apache-2.0 OR MIT,180788110936d59bab6bd83b6060ffdfffb3b922ba1396b312ae795e1de9d81d,AOR,0
+objc2-link-presentation,0.2.2,registry,MIT,a1a1ae721c5e35be65f01a03b6d2ac13a54cb4fa70d8a5da293d7b0020261398,AR,0
+objc2-metal,0.2.2,registry,MIT,dd0cba1276f6023976a406a14ffa85e1fdd19df6b0f737b063b95f6c8c7aadd6,AR,0
+objc2-metal,0.3.2,registry,Zlib OR Apache-2.0 OR MIT,a0125f776a10d00af4152d74616409f0d4a2053a6f57fa5b7d6aa2854ac04794,AOR,0
+objc2-quartz-core,0.2.2,registry,MIT,e42bee7bff906b14b167da2bac5efe6b6a07e6f7c0a21a7308d40c960242dc7a,AR,0
+objc2-quartz-core,0.3.2,registry,Zlib OR Apache-2.0 OR MIT,96c1358452b371bf9f104e21ec536d37a650eb10f7ee379fff67d2e08d537f1f,AOR,0
+objc2-symbols,0.2.2,registry,MIT,0a684efe3dec1b305badae1a28f6555f6ddd3bb2c2267896782858d5a78404dc,AR,0
+objc2-ui-kit,0.2.2,registry,MIT,b8bb46798b20cd6b91cbd113524c490f1686f4c4e8f49502431415f3512e2b6f,AR,0
+objc2-uniform-type-identifiers,0.2.2,registry,MIT,44fa5f9748dbfe1ca6c0b79ad20725a11eca7c2218bceb4b005cb1be26273bfe,AR,0
+objc2-user-notifications,0.2.2,registry,MIT,76cfcbf642358e8689af64cee815d139339f3ed8ad05103ed5eaf73db8d84cb3,AR,0
+object,0.39.1,registry,Apache-2.0 OR MIT,2e5a6c098c7a3b6547378093f5cc30bc54fd361ce711e05293a5cc589562739b,AR,0
+odometer,0.0.1,rune-head,MIT,examples/odometer,R,0
+office-preview,0.1.0,opencode-rune,MIT,crates/office-preview,O,0
+office-protocol,0.1.0,opencode-rune,MIT,crates/office-protocol,AO,1
+once_cell,1.21.4,registry,MIT OR Apache-2.0,9f7c3e4beb33f85d45ae3e3a1792185706c8e16d043238c593331cc7cd313b50,AOBR,0
+once_cell_polyfill,1.70.2,registry,MIT OR Apache-2.0,384b8ab6d37215f3c5301a95a4accb5d64aa607f1fcb26a11b5303878451b4fe,B,0
+opencode-browser-engine,0.1.0,opencode-rune,MIT,apps/browser-engine,B,0
+opencode-code-view,0.0.1,opencode-rune,MIT,crates/opencode-code-view,A,0
+opencode-desktop,0.0.1,opencode-rune,MIT,apps/desktop,A,0
+opencode-desktop-library,0.0.1,opencode-rune,MIT,apps/desktop-library,A,0
+opencode-desktop-thin,0.0.1,opencode-rune,MIT,apps/desktop-thin,A,0
+opencode-feature-annotations,0.0.1,opencode-rune,MIT,features/annotations,A,0
+opencode-feature-composer-input,0.0.1,opencode-rune,MIT,features/composer-input,A,0
+opencode-feature-connect,0.0.1,opencode-rune,MIT,features/connect,A,0
+opencode-feature-dictation,0.0.1,opencode-rune,MIT,features/dictation,A,0
+opencode-feature-egg,0.0.1,opencode-rune,MIT,features/egg,A,0
+opencode-feature-files,0.0.1,opencode-rune,MIT,features/files,A,0
+opencode-feature-find,0.0.1,opencode-rune,MIT,features/find,A,0
+opencode-feature-history,0.0.1,opencode-rune,MIT,features/history,A,0
+opencode-feature-inbox,0.0.1,opencode-rune,MIT,features/inbox,A,0
+opencode-feature-mcp,0.0.1,opencode-rune,MIT,features/mcp,A,0
+opencode-feature-mentions,0.0.1,opencode-rune,MIT,features/mentions,A,0
+opencode-feature-narrow,0.0.1,opencode-rune,MIT,features/narrow,A,0
+opencode-feature-notifications,0.0.1,opencode-rune,MIT,features/notifications,A,0
+opencode-feature-office,0.0.1,opencode-rune,MIT,features/office,A,0
+opencode-feature-open-in,0.0.1,opencode-rune,MIT,features/open-in,A,0
+opencode-feature-panels,0.0.1,opencode-rune,MIT,features/panels,A,0
+opencode-feature-projects,0.0.1,opencode-rune,MIT,features/projects,A,0
+opencode-feature-restore,0.0.1,opencode-rune,MIT,features/restore,A,0
+opencode-feature-review,0.0.1,opencode-rune,MIT,features/review,A,0
+opencode-feature-session-menu,0.0.1,opencode-rune,MIT,features/session-menu,A,0
+opencode-feature-settings,0.0.1,opencode-rune,MIT,features/settings,A,0
+opencode-feature-subagents,0.0.1,opencode-rune,MIT,features/subagents,A,0
+opencode-feature-switcher,0.0.1,opencode-rune,MIT,features/switcher,A,0
+opencode-feature-tab-groups,0.0.1,opencode-rune,MIT,features/tab-groups,A,0
+opencode-feature-terminal-surface,0.0.1,opencode-rune,MIT,features/terminal-surface,A,0
+opencode-feature-timeline-extras,0.0.1,opencode-rune,MIT,features/timeline-extras,A,0
+opencode-feature-tips,0.0.1,opencode-rune,MIT,features/tips,A,0
+opencode-feature-updater,0.0.1,opencode-rune,MIT,features/updater,A,0
+opencode-feature-workspace-tools,0.0.1,opencode-rune,MIT,features/workspace-tools,A,0
+opencode-i18n,0.0.1,opencode-rune,MIT,crates/opencode-i18n,A,0
+opencode-kernel,0.0.1,opencode-rune,MIT,crates/opencode-kernel,A,0
+opencode-kit,0.0.1,opencode-rune,MIT,crates/opencode-kit,A,0
+opencode-office-engine,0.5.1,opencode-rune,MIT,apps/office-engine,O,0
+opencode-platform,0.0.1,opencode-rune,MIT,crates/opencode-platform,A,0
+opencode-plugin-runtime,0.0.1,opencode-rune,MIT,crates/opencode-plugin-runtime,A,0
+opencode-plugin-spec,1.0.0,opencode-rune,MIT,crates/opencode-plugin-spec,A,0
+opencode-rune-setup,0.0.1,opencode-rune,MIT,apps/installer,A,0
+opencode-runtime,0.0.1,opencode-rune,MIT,crates/opencode-runtime,A,0
+opencode-search,0.0.1,opencode-rune,MIT,crates/opencode-search,A,1
+opencode-servers,0.0.1,opencode-rune,MIT,crates/opencode-servers,A,0
+opencode-storage,0.0.1,opencode-rune,MIT,crates/opencode-storage,A,0
+opencode-ui,0.0.1,opencode-rune,MIT,crates/opencode-ui,A,0
+opencode-web,0.0.1,opencode-rune,MIT,apps/web,A,0
+openssl-probe,0.2.2,registry,MIT OR Apache-2.0,7e036b411754132fd6b74e94b74e9a13c5cf606fa93d1885c35860d3060820b1,AR,0
+opuscule,0.2.2,registry,MPL-2.0,418827b94acaa183462024021324b6e733086466375604eb60e584c7acd4462c,AR,0
+orbclient,0.3.55,registry,MIT,5df339f526ea9a60e371768d50efc2f2508c7203290731565d1f7a6f71d21747,AR,0
+ordered-float,5.5.0,registry,MIT,8c7c9e0d9b23589f26070720bac724174bfec1083e82f7854cdd0267518343c0,R,0
+ordered-float,5.5.1,registry,MIT,7f59006ce1e204c30956638535b74d317bca99477b9356dfaec54c37f6f600ab,AO,0
+ordered-stream,0.2.0,registry,MIT OR Apache-2.0,9aa2b01e1d916879f73a53d01d1d6cee68adbb31d6d9177a8cfce093cced1d50,AR,0
+os_pipe,1.2.3,registry,MIT,7d8fae84b431384b68627d0f9b3b1245fcf9f46f6c0e3dc902e9dce64edd1967,AR,0
+otlp-lite,0.0.1,opencode-rune,MIT,crates/otlp-lite,A,0
+overlay,0.0.1,rune-head,MIT,examples/overlay,R,0
+overlay-lab,0.0.1,rune-head,MIT,examples/overlay-lab,R,0
+owned_ttf_parser,0.25.1,registry,Apache-2.0,36820e9051aca1014ddc75770aab4d68bc1e9e632f0f5627c4086bc216fb583b,R,0
+oxc_allocator,0.159.0,registry,MIT,aaf8c5fa53291fec5f52e179974cc58cd002e45eab0defdbdfb6b36a1809c9ef,AR,0
+oxc_ast,0.159.0,registry,MIT,bc5ac049e885e553878688ca583184cc2b8de02177914328f59616e59ffc224f,AR,0
+oxc_ast_macros,0.159.0,registry,MIT,fb36e1df5e540ebd898865ed79ffd8d8f9e06310521dc0d8e5b9cc4567fc6739,AR,0
+oxc_ast_visit,0.159.0,registry,MIT,a019293646229f79954cf7c5d022a13324c84e1b874e8ce030c8e7c0a56e5b0f,AR,0
+oxc_data_structures,0.159.0,registry,MIT,8932e4c5ad3c6973548bf2f7750b778315012ecd7086617721d23f17b43e5a55,AR,0
+oxc_diagnostics,0.159.0,registry,MIT,901588f26a8f1e7a0a8f7ebab60bf311bc9a1d22935e740a1b545c33b020f29f,AR,0
+oxc_ecmascript,0.159.0,registry,MIT,4127c1685ec3e85c34bcbe9b4055b1ce34bc0e2614c4bf5cf56c52a5424c7fc5,AR,0
+oxc_estree,0.159.0,registry,MIT,00c806bed591dc97e36678eeaaccb6e85ecc21766eaf6f8a77e7a261a4457a2c,AR,0
+oxc_index,5.0.1,registry,MIT,c448ca664753487e107221c172cb54ac55b500d6a8d7d126507a837f626c1f26,AR,0
+oxc_parser,0.159.0,registry,MIT,4fd93cb9811da8634acfd28a864889d1bf68bce2c546a52372205afabd4a63e7,AR,0
+oxc_regular_expression,0.159.0,registry,MIT,c85fe16e0f852ba1b1085f08efec7b9d611ecaba1851ca6fecb7f91b09631714,AR,0
+oxc_semantic,0.159.0,registry,MIT,c61b34d4fb57e1f91ed099708e09b7450960d34d3a706ee84be55f821da27021,AR,0
+oxc_span,0.159.0,registry,MIT,a0bb9aed024358d262b9daab20b7aa7ae89b42946e549b52ff92ddfef033d0e1,AR,0
+oxc_str,0.159.0,registry,MIT,3b51303dd938569998ad07110fff48d76da59cfe47748a39833c4652424babb4,AR,0
+oxc_syntax,0.159.0,registry,MIT,6f832591474dac1e451b6619d9e9d6187f08445d9d73c47b331dedc34439eb81,AR,0
+parking,2.2.1,registry,Apache-2.0 OR MIT,f38d5652c16fde515bb1ecef450ab0f6a219d619a7274976324d5e377f7dceba,AOR,0
+parking_lot,0.12.5,registry,MIT OR Apache-2.0,93857453250e3077bd71ff98b6a65ea6621a19bb0f559a85248955ac12c45a1a,AOR,0
+parking_lot_core,0.9.12,registry,MIT OR Apache-2.0,2621685985a2ebf1c516881c026032ac7deafcda1a2c9b7850dc81e3dfcb64c1,AOR,0
+parlance,0.1.1,registry,Apache-2.0 OR MIT,73072a9470554c8e794778acece2312661218aaabb635600957d952cf01c716e,AR,0
+parley,0.12.0,registry,Apache-2.0 OR MIT,61bd0c0c1737f0b3d3726dc06b225083af213b61913e4fbae1670613a106c6ce,AR,0
+parley_data,0.12.0,registry,Apache-2.0 OR MIT,c43b63f808f6cc8f4a3b07de0d62a977bddd2e0bb5c232bd9e93ba8ef92e5e4b,AR,0
+parley_emoji,0.12.0,registry,MIT,9c4482d912d7671a7cd2089794f90ef3bb5f5f8c738230fb0fcd50fa020f0ed3,AR,0
+parley_engine,0.12.0,rune-head,Apache-2.0 OR MIT,vendor/parley_engine,R,0
+parley_engine,0.12.0,rune-pin,Apache-2.0 OR MIT,vendor/parley_engine,A,0
+paste,1.0.15,registry,MIT OR Apache-2.0,57c0d7b74b563b49d38dae00a0c37d4d6de9b432382b2892f0574ddcae73fd0a,AR,0
+pastey,0.2.3,registry,MIT OR Apache-2.0,2ee67f1008b1ba2321834326597b8e186293b049a023cdef258527550b9935b4,R,0
+peniko,0.6.1,registry,Apache-2.0 OR MIT,839c8299360d2e998bdb106dc0a6cd71dcc5f4df51df1b620361bf50e283cca6,O,0
+percent-encoding,2.3.2,registry,MIT OR Apache-2.0,9b4f627cb1b25917193a259e49bdad08f671f8d9708acfd5fe0a8c1455d87220,ABR,0
+petgraph,0.8.3,registry,MIT OR Apache-2.0,8701b58ea97060d5e5b155d383a69952a60943f0e6dfe30b04c287beb0b27455,AR,0
+phf,0.11.3,registry,MIT,1fd6780a80ae0c52cc120a26a1a42c1ae51b247a253e4e06113d23d2c2edd078,A,0
+phf,0.14.0,registry,MIT,010378780309880b08997fae13be7834dba947d36393bd372f2b1556deb2a2f6,AR,0
+phf_codegen,0.11.3,registry,MIT,aef8048c789fa5e851558d709946d6d79a8ff88c0440c587967f8e94bfb1216a,A,0
+phf_generator,0.11.3,registry,MIT,3c80231409c20246a13fddb31776fb942c38553c51e871f8cbd687a4cfb5843d,A,0
+phf_generator,0.14.0,registry,MIT,aeb62e0959d5a1bebc965f4d15d9e2b7cea002b6b0f5ba8cde6cc26738467100,AR,0
+phf_macros,0.11.3,registry,MIT,f84ac04429c13a7ff43785d75ad27569f2951ce0ffd30a3321230db2fc727216,A,0
+phf_macros,0.14.0,registry,MIT,5fa8d0ca26d424d27630da600c6624696e7dec8bf7b3b492b383c5dc49e5e085,AR,0
+phf_shared,0.11.3,registry,MIT,67eabc2ef2a60eb7faa00097bd1ffdb5bd28e62bf39990626a582201b7a754e5,A,0
+phf_shared,0.14.0,registry,MIT,c6fd9027e2d9319be6349febd1db4e8d02aa544921200c9b777720ac34a3aa89,AR,0
+pico-args,0.5.0,registry,MIT,5be167a7af36ee22fe3115051bc51f6e6c7054c9348e28deb4f49bd6f705a315,AOR,0
+pin-project,1.1.13,registry,Apache-2.0 OR MIT,2466b2336ed02bcdca6b294417127b90ec92038d1d5c4fbeac971a922e0e0924,AR,0
+pin-project-internal,1.1.13,registry,Apache-2.0 OR MIT,c96395f0a926bc13b1c17622aaddda1ecb55d49c8f1bf9777e4d877800a43f8b,AR,0
+pin-project-lite,0.2.17,registry,Apache-2.0 OR MIT,a89322df9ebe1c1578d689c92318e070967d1042b512afbe49518723f4e6d5cd,ABR,0
+pin-project-lite,0.2.18,registry,Apache-2.0 OR MIT,c938015719552d665fd0553b90d96cd7ff58e83e4c061ca99e6bb78865a72752,O,0
+piper,0.2.5,registry,MIT OR Apache-2.0,c835479a4443ded371d6c535cbfd8d31ad92c5d23ae9770a61bc155e4992a3c1,AR,0
+pkcs8,0.10.2,registry,Apache-2.0 OR MIT,f950b2377845cebe5cf8b5165cb3cc1a5e0fa5cfa3e1f7f55707d8fd82e0a7b7,R,0
+pkg-config,0.3.34,registry,MIT OR Apache-2.0,f6b464fbc74e149a392436b17d523f769e057cb6877f6a5c4618bc6f11800548,AOR,0
+plain,0.2.3,registry,MIT/Apache-2.0,b4596b6d070b27117e987119b4dac604f3c58cfb0b191112e24771b2faeac1a6,AR,0
+playground,0.0.1,rune-head,MIT,examples/playground,R,0
+png,0.18.1,registry,MIT OR Apache-2.0,60769b8b31b2a9f263dae2776c37b1b28ae246943cf719eb6946a1db05128a61,AOR,0
+polling,3.11.0,registry,Apache-2.0 OR MIT,5d0e4f59085d47d8241c88ead0f274e8a0cb551f3625263c05eb8dd897c34218,AR,0
+pollster,0.4.0,registry,Apache-2.0/MIT,2f3a9f18d041e6d0e102a0a46750538147e5e8992d3b4873aaafee2520b00ce3,O,0
+pollster,1.0.1,registry,Apache-2.0/MIT,bc6355899e1c9462875b6757c79f3caa011a1fdae12bbb1a2e72dd1f234f8336,AR,0
+polycool,0.4.0,registry,MIT OR Apache-2.0,50596ddc09eb5ad5f75cacd40209568e66df71baf86e1499a0e99c4cff12a5a6,AOR,0
+portable-atomic,1.15.0,registry,Apache-2.0 OR MIT,05c8b63e8d9609db387f0324918f81d68fe27748f084ef092fb35954d0539a85,AOBR,0
+portable-atomic-util,0.2.8,registry,Apache-2.0 OR MIT,10ab3eb7f3becc3a1cbc4f2c6f20267996cfc1a6467a873763411b136a122715,AOR,0
+potential_utf,0.1.6,registry,Unicode-3.0,d83eb9bc6d8e5cf568e7a1101d60ee05e81ed50ea106026f3d18deeb046d7661,ABR,1
+powerfmt,0.2.1,registry,MIT OR Apache-2.0,4a6394b9e965e73d0a289ee54f589087e2c676aedf60885baf52c76b771e4958,B,0
+ppv-lite86,0.2.21,registry,MIT OR Apache-2.0,85eae3c4ed2f50dcfe72643da4befc30deadb458a9b590d720cde2f2b1e97da9,AR,0
+precomputed-hash,0.1.1,registry,MIT,925383efa346730478fb4838dbe9137d2a47675ad789c546d150a6e1dd4ab31c,A,0
+presser,0.3.1,registry,MIT OR Apache-2.0,e8cf8e6a8aa66ce33f63993ffc4ea4271eb5b0530a9002db8455ea6050c77bfa,AOR,0
+proc-macro-crate,3.5.0,registry,MIT OR Apache-2.0,e67ba7e9b2b56446f1d419b1d807906278ffa1a658a8a5d8a39dcb1f5a78614f,AR,0
+proc-macro-error-attr3,3.1.1,registry,MIT OR Apache-2.0,9e564d14133360e1ae169ffde5da25881b5fa47261665b8e5713c212c27799da,R,0
+proc-macro-error3,3.1.1,registry,MIT OR Apache-2.0,8f0d4471b3436c22106b21913b1dda531558918ae9b7ec55d58aa84b43552233,R,0
+proc-macro2,1.0.107,registry,MIT OR Apache-2.0,985e7ec9bb745e6ce6535b544d84d6cd6f7ad8bd711c398938ae983b91a766d9,AOBR,1
+procwatch,0.1.0,rune-head,MIT,crates/procwatch,R,0
+procwatch,0.1.0,rune-pin,MIT,crates/procwatch,A,0
+profiling,1.0.18,registry,MIT OR Apache-2.0,3d595e54a326bc53c1c197b32d295e14b169e3cfeaa8dc82b529f947fba6bcf5,AOR,0
+project-icon,0.0.1,opencode-rune,MIT,crates/project-icon,A,0
+proptest,1.12.0,registry,MIT OR Apache-2.0,b8530004ccb15eae51c7e40009fbe317f341f804db54dc033eec1c50be28cfa0,R,0
+psm,0.1.32,registry,MIT OR Apache-2.0,4dcd034599e63b970727f70d79e02d62390a4a84f7c6b827c27c46d5ac3fa622,AR,0
+psychoscript,0.8.0,psychoscript,MIT,LICENSE,AR,0
+psychoscript-panel,0.0.1,rune-head,MIT,examples/psychoscript-panel,R,0
+pulldown-cmark,0.13.5,registry,MIT,278e9268c93b9e498a2da46c34d90ba93a3255eb99009646398f34bc73ab36eb,AR,0
+pxfm,0.1.30,registry,BSD-3-Clause OR Apache-2.0,d55d956fa96f5ec02be2e13af0e20391a5aa83d6a074e3ad368959d0fab299ea,AOR,0
+qrcode,0.14.1,registry,MIT OR Apache-2.0,d68782463e408eb1e668cf6152704bd856c78c5b6417adaee3203d8f4c1fc9ec,A,0
+quick-error,1.2.3,registry,MIT/Apache-2.0,a1d01941d82fa2ab50be1e79e6714289dd7cde78eba4c074bc5a4374f650dfe0,R,0
+quick-error,2.0.1,registry,MIT/Apache-2.0,a993555f31e5a609f617c12db6250dedcac1b0a85076912c436e6fc9b2c8e6a3,AOR,0
+quick-xml,0.41.0,registry,MIT,e660451e55124f798a69a5af3f49ccfbefbd41910eefd25caf2393e1f3473ec1,AOR,0
+quote,1.0.47,registry,MIT OR Apache-2.0,1fbf4db142a473a8d80c26bbf18454ed458bf8d26c8219c331daecfdbd079001,AOBR,1
+r-efi,5.3.0,registry,MIT OR Apache-2.0 OR LGPL-2.1-or-later,69cdb34c158ceb288df11e18b4bd39de994f6657d83847bdffdbd7f346754b0f,AR,0
+r-efi,6.0.0,registry,MIT OR Apache-2.0 OR LGPL-2.1-or-later,f8dcc9c7d52a811697d2151c701e0d08956f92b0e24136cf4cf27b57a6a0d9bf,AOBR,0
+rand,0.10.3,registry,MIT OR Apache-2.0,65c9fb96cbc91e3478eaae79a69fcd3f1ae4ad052e471fe6732fff548984b4af,R,0
+rand,0.8.8,registry,MIT OR Apache-2.0,e058c7de0b26af77780c769414d6257830bb240f3c38477dbc2c16e5f54d6d4c,A,0
+rand,0.9.5,registry,MIT OR Apache-2.0,b9ef1d0d795eb7d84685bca4f72f3649f064e6641543d3a8c415898726a57b41,AR,0
+rand_chacha,0.3.1,registry,MIT OR Apache-2.0,e6c10a63a0fa32252be49d21e7709d4d4baf8d231c2dbce1eaa8141b9b127d88,A,0
+rand_chacha,0.9.0,registry,MIT OR Apache-2.0,d3022b5f1df60f26e1ffddd6c66e8aa15de382ae63b3a0c1bfc0e4d3e3f325cb,AR,0
+rand_core,0.10.1,registry,MIT OR Apache-2.0,63b8176103e19a2643978565ca18b50549f6101881c443590420e4dc998a3c69,R,0
+rand_core,0.6.4,registry,MIT OR Apache-2.0,ec0be4795e2f6a28069bec0b5ff3e2ac9bafc99e6a9a7dc3547996c5c816922c,AR,0
+rand_core,0.9.5,registry,MIT OR Apache-2.0,76afc826de14238e6e8c374ddcc1fa19e374fd8dd986b0d2af0d02377261d83c,AR,0
+rand_xorshift,0.5.0,registry,MIT OR Apache-2.0,60aa6af80be32871323012e02e6e65f8a7cc7890931ae421d217ad8fe0df2ccf,R,0
+range-alloc,0.1.5,registry,MIT OR Apache-2.0,ca45419789ae5a7899559e9512e58ca889e41f04f1f2445e9f4b290ceccd1d08,AOR,0
+rapidhash,4.5.1,registry,MIT OR Apache-2.0,5da7e78a036ce858e8d55b7e7dc8ba3a88b78350fd2155d3591bbd966b58589e,R,0
+rav1d,1.1.0,registry,BSD-2-Clause,1932f060d5e7bd49dc9f8b272c1dc5e9ce0ffe141c28be900265d3989b36c9ed,AR,0
+raw-cpuid,11.6.0,registry,MIT,498cd0dc59d73224351ee52a95fee0f1a617a2eae0e7d9d720cc622c73a54186,AR,0
+raw-window-handle,0.6.2,registry,MIT OR Apache-2.0 OR Zlib,20675572f6f24e9e76ef639bc5552774ed45f1c30e2951e1e99c59888861c539,AOR,0
+raw-window-metal,1.1.0,registry,MIT OR Apache-2.0,40d213455a5f1dc59214213c7330e074ddf8114c9a42411eb890c767357ce135,AOR,0
+rayon,1.12.0,registry,MIT OR Apache-2.0,fb39b166781f92d482534ef4b4b1b2568f42613b53e5b6c160e24cfbfa30926d,AR,0
+rayon-core,1.13.0,registry,MIT OR Apache-2.0,22e18b0f0062d30d4230b2e85ff77fdfe4326feb054b9783a3460d8435c8ab91,AR,0
+react-port,0.0.1,rune-head,MIT,examples/react-port,R,0
+read-fonts,0.41.0,registry,MIT OR Apache-2.0,046a7d674daf459825b32f5062056d6882db0d2f5a479fbd76ccfc870ac18709,AOR,0
+redox_syscall,0.4.1,registry,MIT,4722d768eff46b75989dd134e5c353f0d6296e5aaa3132e776cbdb56be7731aa,AR,0
+redox_syscall,0.5.18,registry,MIT,ed2bf2547551a7053d6fdfafda3f938979645c44812fbfcda098faae3f1a362d,AOR,0
+redox_syscall,0.9.5,registry,MIT,580c875845b41ecb1564ad1ae4703044cef774145e3d7a94dc2b3fa7c97868fd,AR,0
+regex,1.13.1,registry,MIT OR Apache-2.0,f020237b6c8eed93db2e2cb53c00c60a8e1bc73da7d073199a1180401450218d,B,0
+regex-automata,0.4.18,registry,MIT OR Apache-2.0,ad8553b9b26413251cbf30e620595c7a41b3887f03da04579c0e6b0d6a06b4b2,ABR,0
+regex-syntax,0.8.11,registry,MIT OR Apache-2.0,d6f6ff9a378485b298a5286656da665ba74413d36db0979633275d2e708145d4,BR,0
+regress,0.12.0,registry,MIT OR Apache-2.0,32eef8b209c3c1c15dbad02c1f30f9539f00dc7253e0cbcdaae442a50a09d7c1,AR,0
+renderdoc-sys,1.1.0,registry,MIT OR Apache-2.0,19b30a45b0cd0bcca8037f3d0dc3421eaf95327a17cad11964fb8179b4fc4832,AOR,0
+resvg,0.48.1,registry,Apache-2.0 OR MIT,67e3803f97b999e80cbf7c6ecdd07a8102204d92e1633cf48783720c521196bd,O,0
+resvg,0.50.0,registry,Apache-2.0 OR MIT,77bb4b284cf8a5c8ae721594af53387fb755d2196fddb32b2acfb4fa9251fa0c,AR,0
+rfd,0.17.2,registry,MIT,20dafead71c16a34e1ff357ddefc8afc11e7d51d6d2b9fbd07eaa48e3e540220,AR,0
+rgb,0.8.53,registry,MIT,47b34b781b31e5d73e9fbc8689c70551fd1ade9a19e3e28cfec8580a79290cc4,AOR,0
+rich-clipboard,0.0.1,rune-head,MIT,examples/rich-clipboard,R,0
+ring,0.17.14,registry,Apache-2.0 AND ISC,a4689e6c2294d81e88dc6261c768b63bc4fcdb852be6d1352498b114f61383b7,ABR,0
+roxmltree,0.21.2,registry,MIT OR Apache-2.0,9da7f59328b09405b181fee1018925fad50f157afb43c0c0f5c522c256dd5907,AOR,0
+rune,0.0.1,rune-head,MIT,crates/rune,R,0
+rune,0.0.1,rune-pin,MIT,crates/rune,A,0
+rune-accesskit-atspi-common,0.21.1,rune-head,MIT OR Apache-2.0,vendor/accesskit_atspi_common,R,0
+rune-accesskit-atspi-common,0.21.1,rune-pin,MIT OR Apache-2.0,vendor/accesskit_atspi_common,A,0
+rune-accesskit-macos,0.27.2,rune-head,MIT OR Apache-2.0,vendor/accesskit_macos,R,0
+rune-accesskit-macos,0.27.2,rune-pin,MIT OR Apache-2.0,vendor/accesskit_macos,A,0
+rune-accesskit-unix,0.24.1,rune-head,MIT OR Apache-2.0,vendor/accesskit_unix,R,0
+rune-accesskit-unix,0.24.1,rune-pin,MIT OR Apache-2.0,vendor/accesskit_unix,A,0
+rune-accesskit-windows,0.35.2,rune-head,MIT OR Apache-2.0,vendor/accesskit_windows,R,0
+rune-accesskit-windows,0.35.2,rune-pin,MIT OR Apache-2.0,vendor/accesskit_windows,A,0
+rune-cli,0.0.1,rune-head,MIT,crates/rune-cli,R,0
+rune-core,0.0.1,rune-head,MIT,crates/rune-core,R,0
+rune-core,0.0.1,rune-pin,MIT,crates/rune-core,A,0
+rune-drive,0.0.1,opencode-rune,MIT,crates/rune-drive,A,0
+rune-edit,0.0.1,rune-head,MIT,crates/rune-edit,R,0
+rune-edit,0.0.1,rune-pin,MIT,crates/rune-edit,A,0
+rune-embed,0.0.1,rune-head,MIT,crates/rune-embed,R,0
+rune-fx,0.0.1,rune-head,MIT,crates/rune-fx,R,0
+rune-gpu,0.0.1,rune-head,MIT,crates/rune-gpu,R,0
+rune-gpu,0.0.1,rune-pin,MIT,crates/rune-gpu,A,0
+rune-headless,0.0.1,rune-head,MIT,crates/rune-headless,R,0
+rune-headless,0.0.1,rune-pin,MIT,crates/rune-headless,A,0
+rune-highlights,0.0.1,rune-head,MIT AND Apache-2.0,crates/rune-highlights,R,0
+rune-highlights,0.0.1,rune-pin,MIT AND Apache-2.0,crates/rune-highlights,A,0
+rune-i18n,0.1.0,rune-head,MIT,crates/rune-i18n,R,0
+rune-i18n,0.1.0,rune-pin,MIT,crates/rune-i18n,A,0
+rune-image,0.0.1,rune-head,MIT,crates/rune-image,R,0
+rune-image,0.0.1,rune-pin,MIT,crates/rune-image,A,0
+rune-justify,0.1.0,rune-head,MIT,crates/rune-justify,R,0
+rune-justify,0.1.0,rune-pin,MIT,crates/rune-justify,A,0
+rune-kit,0.0.1,rune-head,MIT,crates/rune-kit,R,0
+rune-kit-core,0.0.1,rune-head,MIT,crates/rune-kit-core,R,0
+rune-kit-core,0.0.1,rune-pin,MIT,crates/rune-kit-core,A,0
+rune-knobs,0.0.1,rune-head,MIT,crates/rune-knobs,R,0
+rune-knobs,0.0.1,rune-pin,MIT,crates/rune-knobs,A,0
+rune-light,0.0.1,rune-head,MIT,crates/rune-light,R,0
+rune-mac,0.0.1,rune-head,MIT,crates/rune-mac,R,0
+rune-mac,0.0.1,rune-pin,MIT,crates/rune-mac,A,0
+rune-media,0.0.1,rune-head,MIT,crates/rune-media,R,0
+rune-media,0.0.1,rune-pin,MIT,crates/rune-media,A,0
+rune-mermaid,0.0.1,rune-head,MIT,crates/rune-mermaid,R,0
+rune-mermaid,0.0.1,rune-pin,MIT,crates/rune-mermaid,A,0
+rune-motion,0.1.0,rune-head,MIT,crates/rune-motion,R,0
+rune-motion,0.1.0,rune-pin,MIT,crates/rune-motion,A,0
+rune-notify,0.0.1,rune-head,MIT,crates/rune-notify,R,0
+rune-notify,0.0.1,rune-pin,MIT,crates/rune-notify,A,0
+rune-paint,0.0.1,rune-head,MIT,crates/rune-paint,R,0
+rune-paint,0.0.1,rune-pin,MIT,crates/rune-paint,A,0
+rune-parts,0.0.0,opencode-rune,MIT,crates/rune-parts,A,1
+rune-perf,0.1.0,rune-head,MIT,crates/rune-perf,R,0
+rune-perf,0.1.0,rune-pin,MIT,crates/rune-perf,A,0
+rune-perf-monitor,0.1.0,rune-head,MIT,crates/rune-perf-monitor,R,0
+rune-perf-monitor,0.1.0,rune-pin,MIT,crates/rune-perf-monitor,A,0
+rune-present,0.0.1,rune-head,MIT,crates/rune-present,R,0
+rune-present,0.0.1,rune-pin,MIT,crates/rune-present,A,0
+rune-preview,0.0.1,rune-head,MIT,crates/rune-preview,R,0
+rune-preview,0.0.1,rune-pin,MIT,crates/rune-preview,A,0
+rune-psychoscript,0.0.1,rune-head,MIT,crates/rune-psychoscript,R,0
+rune-psychoscript,0.0.1,rune-pin,MIT,crates/rune-psychoscript,A,0
+rune-ref,0.0.1,rune-head,MIT,crates/rune-ref,R,0
+rune-register,0.1.0,rune-head,MIT,crates/rune-register,R,0
+rune-register,0.1.0,rune-pin,MIT,crates/rune-register,A,0
+rune-render,0.0.1,rune-head,MIT,crates/rune-render,R,0
+rune-render,0.0.1,rune-pin,MIT,crates/rune-render,A,0
+rune-speech,0.0.1,rune-head,MIT,crates/rune-speech,R,0
+rune-spell,0.0.1,rune-head,MIT,crates/rune-spell,R,0
+rune-spell,0.0.1,rune-pin,MIT,crates/rune-spell,A,0
+rune-staging,0.0.1,rune-head,MIT,crates/rune-staging,R,0
+rune-staging,0.0.1,rune-pin,MIT,crates/rune-staging,A,0
+rune-taffy,0.0.1,rune-head,MIT,crates/rune-taffy,R,0
+rune-taffy,0.0.1,rune-pin,MIT,crates/rune-taffy,A,0
+rune-text,0.0.1,rune-head,MIT,crates/rune-text,R,0
+rune-text,0.0.1,rune-pin,MIT,crates/rune-text,A,0
+rune-theme-opencode,0.0.1,rune-head,MIT,themes/opencode,R,0
+rune-theme-opencode,0.0.1,rune-pin,MIT,themes/opencode,A,0
+rune-tiny-skia-path,0.11.4,rune-head,BSD-3-Clause,vendor/tiny-skia-path,R,0
+rune-tiny-skia-path,0.11.4,rune-pin,BSD-3-Clause,vendor/tiny-skia-path,A,0
+rune-transfer,0.0.1,rune-head,MIT,crates/rune-transfer,R,0
+rune-transfer,0.0.1,rune-pin,MIT,crates/rune-transfer,A,0
+rune-update,0.0.1,rune-head,MIT,crates/rune-update,R,0
+rune-www,0.0.1,rune-head,MIT,www/app,R,0
+rusqlite,0.41.1,registry,MIT,da9bba6f3506135e120a6586df05be18b48d18896600646a4bec8f993d91a594,A,0
+rustc-demangle,0.1.28,registry,MIT/Apache-2.0,b74b56ffa8bb2830709a538c2cbcae9aa062db0d2a42563bfb09bdaae44020eb,AR,0
+rustc-hash,1.1.0,registry,Apache-2.0/MIT,08d43f7aa6b08d49f382cde6a7982047c3426db949b1424bc4b7ec9ae12c6ce2,AOR,0
+rustc-hash,2.1.3,registry,Apache-2.0 OR MIT,6b1e7f9a428571be2dc5bc0505c13fb6bf936822b894ec87abf8a08a4e51742d,AR,0
+rustc_version,0.4.1,registry,MIT OR Apache-2.0,cfcb3a22ef46e85b45de6ee7e79d063319ebb6594faafcf1c225ea92ab6e9b92,AR,0
+rustix,0.38.44,registry,Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT,fdb5bc1ae2baa591800df16c9ca78619bf65c0488b41b96ccec5d11220d8c154,AR,0
+rustix,1.1.5,registry,Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT,891efababe418670775f199f0d233d84843c227a0949a883ce15b37c78d6629d,R,0
+rustix,1.1.6,registry,Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT,e5e76742e5294153d4dde1207dbec5bdd81eef6fabdc0d2118babadabfd858aa,AB,0
+rustls,0.23.46,registry,Apache-2.0 OR ISC OR MIT,48e13bd8c0e9365c43cfa5c9e8f9ad49d3c8444926c9aac819e0e4dc503c8fdf,AB,0
+rustls,0.23.49,registry,Apache-2.0 OR ISC OR MIT,4f50569e424c72a5b49c9f321ca3ecde65f8eb362d4e4c97d651575eb6bec11f,R,0
+rustls-native-certs,0.8.5,registry,Apache-2.0 OR ISC OR MIT,4a073f5dc7469f984c52ad2752b63b0807745133b6de880b7b64c1ac4c48aec4,AR,0
+rustls-pki-types,1.15.1,registry,MIT OR Apache-2.0,2f4925028c7eb5d1fcdaf196971378ed9d2c1c4efc7dc5d011256f76c99c0a96,A,0
+rustls-pki-types,1.16.0,registry,MIT OR Apache-2.0,102f35f7de7b06d8c61f1cff6592f5253e0dea431c74867aad5dfd70f44663fb,BR,0
+rustls-platform-verifier,0.7.1,registry,MIT OR Apache-2.0,1167586491e2b18b8bfbb293e8180ec17c201c4f076d7cb3070ca964e7598f98,A,0
+rustls-platform-verifier-android,0.2.0,registry,MIT OR Apache-2.0,eec689c0bc40ff2458a5977b6619cb718087084a18e02a131c599b62d05e1a5f,A,0
+rustls-webpki,0.103.16,registry,ISC,4443b1b6d39d7c663139942cc4558262562d2c84123bb6282ef177009ca8b281,AB,0
+rustls-webpki,0.103.17,registry,ISC,e3a0760a887c14823fca5a1c970b01d47c328c696c0c64829d1df50e8f853fd5,R,0
+rustversion,1.0.23,registry,MIT OR Apache-2.0,cf54715a573b99ac80df0bc206da022bcd442c974952c7b9720069370852e21f,AOBR,0
+rusty-fork,0.3.1,registry,MIT/Apache-2.0,cc6bf79ff24e648f6da1f8d1f011e9cac26491b619e6b9280f2b47f1774e6ee2,R,0
+rusty-leveldb,4.0.2,registry,MIT,e5cedca2c163b3a98ee5bec9025dfaa7d5b64edc1ff0b8f034bf1977fa58f4c9,A,0
+rustybuzz,0.20.1,registry,MIT,fd3c7c96f8a08ee34eff8857b11b49b07d71d1c3f4e88f8a88d4c9e9f90b1702,O,0
+ruzstd,0.9.1,registry,MIT,69e4ce4a039f42bf25920b95667e4d789e98749ab11bbb8d2c2936f788421bb5,O,0
+ryu,1.0.23,registry,Apache-2.0 OR BSL-1.0,9774ba4a74de5f7b1c1451ed6cd5285a32eddb5cccb8cc655a4e50009e06477f,AR,0
+ryu-js,1.0.4,registry,Apache-2.0 OR BSL-1.0,1f232fd0249f55adbe7f15bee58bbbd3d40708000b84e6482066d2ba599e08a9,O,0
+sacabase,2.0.0,registry,MIT,9883fc3d6ce3d78bb54d908602f8bc1f7b5f983afe601dabe083009d86267a84,AR,0
+sacapart,2.0.0,registry,MIT,35d1b03f7f300330cd30da84fea80f64c1d20558c39dc04efbcba7ce52023971,AR,0
+same-file,1.0.6,registry,Unlicense/MIT,93fc1dc3aaa9bfed95e02e6eadabb4baf7e3078b0bd1b4d7b6b0b68378900502,AR,0
+schannel,0.1.30,registry,MIT,9cb23c424d8ee841bb4d813677ca237e2a610067d594fec130f87d6093495ab5,A,0
+schannel,0.1.31,registry,MIT,9d6a5ee0111f29595ffb95fc780133e0761a4482075b081b45b35a75aa526078,R,0
+scoped-tls,1.0.1,registry,MIT/Apache-2.0,e1cf6437eb19a8f4a6cc0f7dca544973b0b78843adbfeb3683d1a94a0024a294,AR,0
+scopeguard,1.2.0,registry,MIT OR Apache-2.0,94143f37725109f92c262ed2cf5e59bce7498c01bcc1502d7b9afe439a4e9f49,AOR,0
+scraper,0.24.0,registry,ISC,e5f3a24d916e78954af99281a455168d4a9515d65eca99a18da1b813689c4ad9,A,0
+sctk-adwaita,0.10.1,rune-head,MIT,vendor/sctk-adwaita,R,0
+security-framework,3.7.0,registry,MIT OR Apache-2.0,b7f4bc775c73d9a02cde8bf7b2ec4c9d12743edf609006c7facc23998404cd1d,AR,0
+security-framework-sys,2.17.0,registry,MIT OR Apache-2.0,6ce2691df843ecc5d231c0b14ece2acc3efb62c0a398c7e1d875f3983ce020e3,AR,0
+selectors,0.31.0,registry,MPL-2.0,5685b6ae43bfcf7d2e7dfcfb5d8e8f61b46442c902531e41a32a9a8bf0ee0fb6,A,0
+self_cell,1.3.0,registry,Apache-2.0 OR GPL-2.0-only,2ab42ca02749e120097e328d91d415325bdf43b1c72c4c8badf37375fe40a813,AR,0
+semver,1.0.28,registry,MIT OR Apache-2.0,8a7852d02fc848982e0c167ef163aaff9cd91dc640ba85e263cb1ce46fae51cd,ABR,0
+seq-macro,0.3.6,registry,MIT OR Apache-2.0,1bc711410fbe7399f390ca1c3b60ad0f53f80e95c5eb935e52268a0e2cd49acc,AR,0
+serde,1.0.229,registry,MIT OR Apache-2.0,4148590afebada386688f18773da617792bf2ef03ffc1e4cbd2b1d45b023e0ba,AOBR,1
+serde_core,1.0.229,registry,MIT OR Apache-2.0,67dca2c9c51e58a4791a4b1ed58308b39c64224d349a935ab5039aa360942a48,AOBR,1
+serde_derive,1.0.229,registry,MIT OR Apache-2.0,e7a5d71263a5a7d47b41f6b3f06ba276f10cc18b0931f1799f710578e2309348,AOBR,1
+serde_json,1.0.154,registry,MIT OR Apache-2.0,e7e9cc8b1b85264074fbcc02a88680c4096b1e47df8f739dceb03bf482f04bd6,AOBR,1
+serde_repr,0.1.21,registry,MIT OR Apache-2.0,8d3b1629de253c70a0508c3899572da79ca359fdab27c7920ff00406df418906,AR,0
+serde_spanned,1.1.3,registry,MIT OR Apache-2.0,9c187e0a369471c550af028cba56d4f4fa2a489ad28151ae95a4d340a2a8b782,AR,0
+servo_arc,0.4.3,registry,MIT OR Apache-2.0,170fb83ab34de17dc69aa7c67482b22218ddb85da56546f9bd6b929e32a05930,A,0
+session-view,0.0.1,opencode-rune,MIT,crates/session-view,A,0
+settings,0.0.1,rune-head,MIT,examples/settings,R,0
+sha1,0.10.7,registry,MIT OR Apache-2.0,a978451301f4db1d02937a4ab3ccce137717b81826e79b7d49ffe3244a13c3b8,AR,0
+sha1_smol,1.0.1,registry,BSD-3-Clause,bbfa15b3dddfee50a0fff136974b3e1bde555604ba463834a7eb7deb6417705d,B,0
+sha2,0.10.9,registry,MIT OR Apache-2.0,a7507d819769d01a365ab707794a4084392c824f54a7a6a7862f8c3d0892b283,AOBR,0
+sha2-asm,0.6.4,registry,MIT,b845214d6175804686b2bd482bcffe96651bb2d1200742b712003504a2dac1ab,A,0
+shapes,0.0.1,rune-head,MIT,examples/shapes,R,0
+shlex,2.0.1,registry,MIT OR Apache-2.0,f8fadd59c855ef2080decdef8ff161eb6661b86933c9d82e5ba29dc602a55aba,AOBR,0
+showreel,0.0.1,rune-head,MIT,examples/showreel,R,0
+signal-hook-registry,1.4.8,registry,MIT OR Apache-2.0,c4db69cba1110affc0e9f7bcd48bbf87b3f4fc7c61fc9155afd4c469eb3d6c1b,AR,0
+signature,2.2.0,registry,Apache-2.0 OR MIT,77549399552de45a898a580c1b41d445bf730df867cc44e6c0233bbc4b8329de,R,0
+simd-adler32,0.3.10,registry,MIT,3a219298ac11a56ea9a6d2120044824d6f01aeb034955e7af7bc16858527deea,AOBR,0
+simd_cesu8,1.2.0,registry,Apache-2.0 OR MIT,11031e251abf8611c80f460e19dbdeb54a66db918e49c65a7065b46ac7aec520,AR,0
+simdutf8,0.1.5,registry,MIT OR Apache-2.0,e3a9fe34e3e7a50316060351f37187a3f546bce95496156754b601a5fa71b76e,AOR,0
+simplecss,0.2.2,registry,Apache-2.0 OR MIT,7a9c6883ca9c3c7c90e888de77b7a5c849c779d25d74a1269b0218b14e8b136c,AOR,0
+siphasher,1.0.4,registry,MIT OR Apache-2.0,33f4fe9184a62d842c9ef383018f3306d8ba224fd9d836f56d7288308847c256,AOR,0
+site-scenes,0.0.1,rune-head,MIT,examples/site-scenes,R,0
+sketch,0.0.1,rune-head,MIT,examples/sketch,R,0
+skrifa,0.44.0,registry,MIT OR Apache-2.0,819ab7d62b1d3e72d9d9dea5650bac30424f9111364bb94928dbf5ecad1baa68,AOR,0
+slab,0.4.12,registry,MIT,0c790de23124f9ab44544d7ac05d60440adc586479ce501c1d6d7da3cd8c9cf5,AOBR,0
+slotmap,1.1.1,registry,Zlib,bdd58c3c93c3d278ca835519292445cb4b0d4dc59ccfdf7ceadaab3f8aeb4038,AOR,0
+smallstr,0.3.1,registry,MIT OR Apache-2.0,862077b1e764f04c251fe82a2ef562fd78d7cadaeb072ca7c2bcaf7217b1ff3b,O,0
+smallvec,1.16.3,registry,MIT OR Apache-2.0,5b3dc8af474f516a851ff4bd12db780f948b9250ad37211e4eec0bccea54e01b,R,0
+smallvec,1.16.4,registry,MIT OR Apache-2.0,d0d5d4b1981b8bbbb7aed204cae5726d683d5d6ac7e74ec54122ea28f315e7c8,A,1
+smallvec,1.16.5,registry,MIT OR Apache-2.0,149309498a5f7334b12ddae0cad8aba81ce785fe91755068867e017cf98fee46,B,0
+smallvec,1.16.6,registry,MIT OR Apache-2.0,3244542535d5de959d90ec55d1b5ff0fd2bb7b1310223907d5f11932847f7b59,O,0
+smawk,0.3.3,registry,MIT,e8e2fb0f499abb4d162f2bedad68f5ef91a1682b5a03596ddb67efd37768d100,AR,0
+smithay-client-toolkit,0.19.2,registry,MIT,3457dea1f0eb631b4034d61d4d8c32074caa6cd1ab2d59f2327bd8461e2c0016,AR,0
+smol_str,0.2.2,registry,MIT OR Apache-2.0,dd538fb6910ac1099850255cf94a94df6551fbdd602454387d0adb2d1ca6dead,AR,0
+snap,1.1.2,registry,BSD-3-Clause,199905e6153d6405f9728fe44daace35f8f837bbf830bb6e85fbd5828709a886,A,0
+socket2,0.6.5,registry,MIT OR Apache-2.0,c3d1e2c7f27f8d4cb10542a02c49005dbd6e93095799d6f3be745fae9f8fedd4,A,0
+spellbook,0.4.2,registry,MPL-2.0,0d204abcbdf8e88729306a8d0ca01a79d8a49969fe1f84696909d6dbc4321c1a,AR,0
+spin,0.9.9,registry,MIT,3763264f6b73151db08c50ff20d7d8a0b8796e021cdea7ceedad07b80155fa0e,AR,0
+spirv,0.4.0+sdk-1.4.341.0,registry,Apache-2.0,d9571ea910ebd84c86af4b3ed27f9dbdc6ad06f17c5f96146b2b671e2976744f,AOR,0
+spki,0.7.3,registry,Apache-2.0 OR MIT,d91ed6c858b01f942cd56b37a94b3e0a1798290327d1236e4d9cf4eaca44d29d,R,0
+stable_deref_trait,1.2.1,registry,MIT OR Apache-2.0,6ce2be8dc25455e1f91df71bfa12ad37d7af1092ae736f3a6cd0e37bc7810596,ABR,1
+stacker,0.1.25,registry,MIT OR Apache-2.0,707f49d46706bacf8a2b00d51dace3f9de527c13eec3778f570c411f89e69967,AR,0
+static_assertions,1.1.0,registry,MIT OR Apache-2.0,a2eb9349b6444b326872e140eb1cf5e7c522154d69e7a0ffb0fb81c06b37543f,AOR,0
+strict-num,0.1.1,registry,MIT,6637bab7722d379c8b41ba849228d680cc12d0a45ba1fa2b48f2a30577a06731,AOR,0
+string_cache,0.8.9,registry,MIT OR Apache-2.0,bf776ba3fa74f83bf4b63c3dcbbf82173db2632ed8452cb2d891d33f459de70f,A,0
+string_cache_codegen,0.5.4,registry,MIT OR Apache-2.0,c711928715f1fe0fe509c53b43e993a9a557babc2d0a3567d0a3006f1ac931a0,A,0
+strsim,0.11.1,registry,MIT,7da8b5736845d9f2fcb837ea5d9e2628564b3b043a70948a3f0b778838c5fb4f,B,0
+strum,0.26.3,registry,MIT,8fec0f0aef304996cf250b31b5a10dee7980c85da9d759361292b8bca5a18f06,AR,0
+strum_macros,0.26.4,registry,MIT,4c6bee85a5a24955dc440386795aa378cd9cf82acd5f764469152d2270e581be,AR,0
+subsecond,0.7.10,registry,MIT OR Apache-2.0,d350d5788fa94d560d92269266a50efc77b036bfca6675e420b64df7b3211f37,R,0
+subsecond-types,0.7.10,registry,MIT OR Apache-2.0,dcf32d66269b5fbb8558334e8d22b657b2f7af0dd2ef56c231541099a862e464,R,0
+subtle,2.6.1,registry,BSD-3-Clause,13c2bddecc57b384dee18652358fb23172facb8a2c51ccc10d74c157bdea3292,ABR,0
+svg_fmt,0.4.5,registry,MIT/Apache-2.0,0193cc4331cfd2f3d2011ef287590868599a2f33c3e69bc22c1a3d3acf9e02fb,O,0
+svgtypes,0.16.1,registry,Apache-2.0 OR MIT,695b5790b3131dafa99b3bbfd25a216edb3d216dad9ca208d4657bfb8f2abc3d,O,0
+svgtypes,0.16.2,registry,Apache-2.0 OR MIT,9f12b12995e3638c70618c1facb1ce65302f6a6f706b675f07c58a5d7391120e,AR,0
+symphonia,0.5.5,registry,MPL-2.0,5773a4c030a19d9bfaa090f49746ff35c75dfddfa700df7a5939d5e076a57039,AR,0
+symphonia-bundle-flac,0.5.5,registry,MPL-2.0,c91565e180aea25d9b80a910c546802526ffd0072d0b8974e3ebe59b686c9976,R,0
+symphonia-bundle-mp3,0.5.5,registry,MPL-2.0,4872dd6bb56bf5eac799e3e957aa1981086c3e613b27e0ac23b176054f7c57ed,R,0
+symphonia-codec-aac,0.5.5,registry,MPL-2.0,4c263845aa86881416849c1729a54c7f55164f8b96111dba59de46849e73a790,R,0
+symphonia-codec-pcm,0.5.5,registry,MPL-2.0,4e89d716c01541ad3ebe7c91ce4c8d38a7cf266a3f7b2f090b108fb0cb031d95,R,0
+symphonia-codec-vorbis,0.5.5,registry,MPL-2.0,f025837c309cd69ffef572750b4a2257b59552c5399a5e49707cc5b1b85d1c73,AR,0
+symphonia-core,0.5.5,registry,MPL-2.0,ea00cc4f79b7f6bb7ff87eddc065a1066f3a43fe1875979056672c9ef948c2af,AR,0
+symphonia-format-isomp4,0.5.5,registry,MPL-2.0,243739585d11f81daf8dac8d9f3d18cc7898f6c09a259675fc364b382c30e0a5,R,0
+symphonia-format-mkv,0.5.5,registry,MPL-2.0,122d786d2c43a49beb6f397551b4a050d8229eaa54c7ddf9ee4b98899b8742d0,AR,0
+symphonia-format-ogg,0.5.5,registry,MPL-2.0,2b4955c67c1ed3aa8ae8428d04ca8397fbef6a19b2b051e73b5da8b1435639cb,AR,0
+symphonia-format-riff,0.5.5,registry,MPL-2.0,c2d7c3df0e7d94efb68401d81906eae73c02b40d5ec1a141962c592d0f11a96f,R,0
+symphonia-metadata,0.5.5,registry,MPL-2.0,36306ff42b9ffe6e5afc99d49e121e0bd62fe79b9db7b9681d48e29fa19e6b16,AR,0
+symphonia-utils-xiph,0.5.5,registry,MPL-2.0,ee27c85ab799a338446b68eec77abf42e1a6f1bb490656e121c6e27bfbab9f16,AR,0
+syn,2.0.119,registry,MIT OR Apache-2.0,872831b642d1a07999a962a351ed35b955ea2cfc8f3862091e2a240a84f17297,AOBR,0
+syn,3.0.10,registry,MIT OR Apache-2.0,4ae9ccbea3a7b0b09443036490c8f34a8b1b760fd345e5c0dae0aac718faea79,OB,0
+syn,3.0.9,registry,MIT OR Apache-2.0,d78c8dee4c7bf0e14673097256fed6142ce9d3b85a408189d07482442145823b,AR,1
+synstructure,0.14.0,registry,MIT,901704edd0dfe137f1987838ee4f259e4e063c31371bdb423f7ae38ec6f77f02,ABR,1
+taffy,0.15.0,registry,MIT,3c8480887e8803986d96a7173729565520d4bbb721ad6b7ad6941a22897207aa,R,0
+taffy,0.15.1,registry,MIT,31f7bd2d97198df05186f93a3a3c306845f40e8b3c22bf9279cdd7e5cf5fea7d,A,0
+tar,0.4.46,registry,MIT OR Apache-2.0,3f6221d9a6003c78398e3b239969f352578258df48c8eb051caadae0015bc840,B,0
+tar-zst,0.0.1,opencode-rune,MIT,crates/tar-zst,A,0
+target-features,0.1.6,registry,MIT OR Apache-2.0,c1bbb9f3c5c463a01705937a24fdabc5047929ac764b2d5b9cf681c1f5041ed5,R,0
+tempfile,3.27.0,registry,MIT OR Apache-2.0,32497e9a4c7b38532efcdebeef879707aa9f794296a4f0244f6f69e9bc8574bd,ABR,0
+tendril,0.4.3,registry,MIT/Apache-2.0,d24a120c5fc464a3458240ee02c299ebcb9d67b5249c8848b09d639dca8d7bb0,A,0
+termcolor,1.4.1,registry,Unlicense OR MIT,06794f8f6c5c898b3275aebefa6b8a1cb24cd2c6c79397ab15774837a0bc5755,AOR,0
+terminal,0.0.1,opencode-rune,MIT,crates/terminal,A,0
+textwrap,0.16.4,registry,MIT,6ecfad6c3abc80a577f2b91c1e412ee57e7a060d430b553c1b0c940974ebcd49,AR,0
+thiserror,1.0.69,registry,MIT OR Apache-2.0,b6aaf5339b578ea85b50e080feb250a3e8ae8cfcdff9a461c9ec2904bc923f52,AR,0
+thiserror,2.0.21,registry,MIT OR Apache-2.0,09e52cb86a36cede5cb101bf8908837b3e4c6e5e59fe7fd85c23fb56200d189e,AOBR,0
+thiserror-impl,1.0.69,registry,MIT OR Apache-2.0,4fee6c4efc90059e10f81e6d42c60a18f76588c3d74cb83a0b242a2b6c7504c1,AR,0
+thiserror-impl,2.0.21,registry,MIT OR Apache-2.0,fe5197923287db20a58125f0bc85c062f7f2c892de97b18c356f9efb14b28524,AOBR,0
+tiff,0.11.3,registry,MIT,b63feaf3343d35b6ca4d50483f94843803b0f51634937cc2ec519fc32232bc52,AOR,0
+time,0.3.55,registry,MIT OR Apache-2.0,cdb87b95ec50ddfa440816d227a17b2ccbdda963a316a727fda0fc4334f7d134,B,0
+time-core,0.1.9,registry,MIT OR Apache-2.0,9e1c906769ad99c88eaa54e728060edef082f8e358ff32030cb7c7d315e81109,B,0
+time-macros,0.2.32,registry,MIT OR Apache-2.0,7e689342a48d2ea927c87ea50cabf8594854bf940e9310208848d680d668ed85,B,0
+tiny-skia,0.11.4,registry,BSD-3-Clause,83d13394d44dae3207b52a326c0c85a8bf87f1541f23b0d143811088497b09ab,R,0
+tiny-skia,0.12.0,registry,BSD-3-Clause,47ffee5eaaf5527f630fb0e356b90ebdec84d5d18d937c5e440350f88c5a91ea,AOR,0
+tiny-skia-path,0.11.4,registry,BSD-3-Clause,9c9e7fc0c2e86a30b117d0462aa261b72b7a99b7ebd7deb3a14ceda95c5bdc93,R,0
+tiny-skia-path,0.12.0,registry,BSD-3-Clause,edca365c3faccca67d06593c5980fa6c57687de727a03131735bb85f01fdeeb9,AOR,0
+tinystr,0.8.5,registry,Unicode-3.0,abc840c238154d58f9e86b2792261edfde565a17696e1cda1a449de27979801a,ABR,1
+tinyvec,1.13.3,registry,Zlib OR Apache-2.0 OR MIT,fd3ca314f692efd6c868f8408f53fe444634a845f96c028b97d35f6a1f79f0ee,AOR,0
+to_method,1.1.0,registry,CC0-1.0,c7c4ceeeca15c8384bbc3e011dbd8fccb7f068a440b752b7d9b32ceb0ca0e2e8,AR,0
+todo,0.0.1,rune-head,MIT,examples/todo,R,0
+tokio,1.54.1,registry,MIT,b52fd3255258d26fac7264ab5a76b53c13367136dc011d3d6ad4f8ed070396a3,AOR,0
+toml,1.2.0+spec-1.1.0,registry,MIT OR Apache-2.0,c5ffcdf8f50436dbbfd675c1fe1b8e0854f42b7defea8584bdebe1aee900e561,A,0
+toml,1.2.3+spec-1.1.0,registry,MIT OR Apache-2.0,26b1f26e9485c1fa43ee89fe76e9f3fb9e2e52bb227f8594b4d687496b83d073,R,0
+toml_datetime,1.1.2+spec-1.1.0,registry,MIT OR Apache-2.0,2b86d767906c6c42421dcba507eb9d203e779497710a47782a224bb871653053,A,0
+toml_datetime,1.1.3+spec-1.1.0,registry,MIT OR Apache-2.0,173f25c883cd2176a2d8212155638c0a60d484a9d84546d270866f40f56b6e49,R,0
+toml_edit,0.25.17+spec-1.1.0,registry,MIT OR Apache-2.0,e3641d5bbb5349a79e1020a242d251efbc546ad8048d133958323ce9c40a9c9c,AR,0
+toml_parser,1.1.5+spec-1.1.0,registry,MIT OR Apache-2.0,baa693a8032d7e1cada7d0041e96126df243179ff061456783ac7f12bda4744c,A,0
+toml_parser,1.1.7+spec-1.1.0,registry,MIT OR Apache-2.0,0bb28d6e049a9766c3bd91a8326e6179f5b132dec87906bb97018ef7a2f3431a,R,0
+toml_writer,1.2.0+spec-1.1.0,registry,MIT OR Apache-2.0,009dbb7700f11c55ef83aebbe4c0e9cf1f1ac0844bd8d6f00dc38f302026e13a,AR,0
+tracing,0.1.44,registry,MIT,63e71662fa4b2a2c3a26f570f037eb95bb1f85397f3cd8076caed2f026a6d100,AR,0
+tracing-attributes,0.1.31,registry,MIT,7490cfa5ec963746568740651ac6781f701c9c5ea257c58e057f3ba8cf69e8da,AR,0
+tracing-core,0.1.36,registry,MIT,db97caf9d906fbde555dd62fa95ddba9eecfd14cb388e4f491a66d74cd5fb79a,AR,0
+tree_magic_mini,3.2.2,registry,MIT,b8765b90061cba6c22b5831f675da109ae5561588290f9fa2317adab2714d5a6,AR,0
+ttf-parser,0.25.1,registry,MIT OR Apache-2.0,d2df906b07856748fa3f6e0ad0cbaa047052d4a7dd609e231c4f72cee8c36f31,OR,0
+tungstenite,0.28.0,registry,MIT OR Apache-2.0,8628dcc84e5a09eb3d8423d6cb682965dea9133204e8fb3efee74c2a0c259442,AR,0
+twox-hash,2.1.5,registry,MIT,86a801b3cea342a06d468c8710662aa29e5e05e4f5c0d62f00bbb7f2ad7941c2,AO,0
+typed-path,0.13.0,registry,MIT OR Apache-2.0,9ce898823d8cd0f028662d2f349694b1af0a5cc9be83f1d213a00d3147445e1e,O,0
+typenum,1.20.1,registry,MIT OR Apache-2.0,b6f5e870be6c3b371b77fe0ee0bafb859fa4964b4404c27de1d380043c4dda20,AOBR,0
+tz-rs,0.7.3,registry,MIT OR Apache-2.0,4fc6c929ffa10fb34f4a3c7e9a73620a83ef2e85e47f9ec3381b8289e6762f42,AR,0
+uds_windows,1.2.1,registry,MIT,f2f6fb2847f6742cd76af783a2a2c49e9375d0a111c7bef6f71cd9e738c72d6e,ABR,0
+unarray,0.1.4,registry,MIT OR Apache-2.0,eaea85b334db583fe3274d12b4cd1880032beab409c0d774be044d4480ab9a94,R,0
+unicase,2.10.0,registry,MIT OR Apache-2.0,357cc3acc6a036009fd6c973ed009037c732d60d0b4f6c673e9041497482a28f,AR,0
+unicode-bidi,0.3.18,registry,MIT OR Apache-2.0,5c1cb5db39152898a79168971543b1cb5020dff7fe43c8dc468b0885f5e29df5,O,0
+unicode-bidi-mirroring,0.4.0,registry,MIT/Apache-2.0,5dfa6e8c60bb66d49db113e0125ee8711b7647b5579dc7f5f19c42357ed039fe,O,0
+unicode-ccc,0.4.0,registry,MIT/Apache-2.0,ce61d488bcdc9bc8b5d1772c404828b17fc481c0a582b5581e95fb233aef503e,O,0
+unicode-id-start,1.5.0,registry,(MIT OR Apache-2.0) AND Unicode-3.0,0825d2e09dcae814a4273c1e1435979d414ede25b2ee235b1545da6682483765,AR,0
+unicode-ident,1.0.27,registry,(MIT OR Apache-2.0) AND Unicode-3.0,a2c754d6c33795a1c324727428e5a7dedb5b06195f9890bdbcba760d3e246563,AOBR,1
+unicode-linebreak,0.1.5,registry,Apache-2.0,3b09c83c3c29d37506a3e260c08c03743a6bb66a9cd432c6934ab501a190571f,O,0
+unicode-normalization,0.1.26,registry,(MIT OR Apache-2.0) AND Unicode-3.0,75cd3fb03d5288b3ba9a1ee103ac7e9cbb59f0b03d64f8ddfcc04dd42758a85d,AR,0
+unicode-properties,0.1.5,registry,(MIT OR Apache-2.0) AND Unicode-3.0,993ad287eb20e8ba755312801cfe1413e0f25d604075863acaddca10b04c1833,O,0
+unicode-script,0.5.9,registry,MIT OR Apache-2.0,aa04c955db05429d464c74d495c1ee677e1866e783a4c3747f9c0cef7756cabf,O,0
+unicode-segmentation,1.13.3,registry,MIT OR Apache-2.0,c6f5d3c3b1bf09027a88a6bc961fc00497d651009560b5463668dc81b0fa87a8,AOR,1
+unicode-vo,0.1.0,registry,MIT/Apache-2.0,b1d386ff53b415b7fe27b50bb44679e2cc4660272694b7b6f3326d8480823a94,O,0
+unicode-width,0.2.2,registry,MIT OR Apache-2.0,b4ac048d71ede7ee76d585517add45da530660ef4390e49b098733c6e897f254,AR,0
+unicode-width,0.2.3,registry,MIT OR Apache-2.0,ca718471876992059f251e33aafc334346ada08042b7661dd1fe313a9bced557,OB,0
+unicode-xid,0.2.6,registry,MIT OR Apache-2.0,ebc1c04c71510c7f702b52b7c350734c9ff1295c464a03335b00bb84fc54f853,R,0
+unit-prefix,0.5.2,registry,MIT,81e544489bf3d8ef66c953931f56617f423cd4b5494be343d9b9d3dda037b9a3,B,0
+untrusted,0.9.0,registry,ISC,8ecb6da28b8a351d773b68d5825ac39017e680750f980f3a1a85cd8dd28a47c1,ABR,0
+unty-next,0.1.2,registry,MIT OR Apache-2.0,16062d030850f35054e37746427b9febb74a2f24c9c6dd6fa2d0c13c5f53221e,R,0
+update-delta,0.0.1,opencode-rune,MIT,crates/update-delta,A,0
+ureq,3.5.0,registry,MIT OR Apache-2.0,cde93ff05758a36a851a398a772b0b79a82fbe3c186a46f2696baaeaf84c966b,A,0
+ureq,3.5.1,registry,MIT OR Apache-2.0,e7be76686bdf7198002062423ca0d8cf9b75a27c8e1de804513b97e97b555d9d,B,0
+ureq,3.6.0,registry,MIT OR Apache-2.0,d14ef2a0a9a4a8ae4425f87bf7e33a29dcbb7ccfa382d5becaae62dca7e588a4,R,0
+ureq-proto,0.6.5,registry,MIT OR Apache-2.0,841583fc36089d7d59419568ae157f43a5a03a2e5a81ba87c77d1596ef46e922,A,0
+ureq-proto,0.7.1,registry,MIT OR Apache-2.0,622dce33c252115466d83f63e9744a18f12b4406aae51a01c15ad8fcf1185eb3,B,0
+ureq-proto,0.7.2,registry,MIT OR Apache-2.0,cab9375d563e483ef4fa1268fbd7c0fefc0e39598920872e1e7eff4f05210b57,R,0
+ureq-web,0.0.1,opencode-rune,MIT,crates/ureq-web,A,0
+url,2.5.8,registry,MIT OR Apache-2.0,ff67a8a4397373c3ef660812acab3268222035010ab8680ec4215f38ba3d0eed,AB,0
+url,2.5.9,registry,MIT OR Apache-2.0,f00cd2407bb42c0ef17be88d4cf020f5cceffd121665bac9b8b9493a369b3b1a,R,0
+usvg,0.48.1,registry,Apache-2.0 OR MIT,977d0a4abdef933f424a99fe09f95576e089b90aebc6f016a3bc813762493e91,O,0
+usvg,0.50.0,registry,Apache-2.0 OR MIT,bdb896f04730b97805bbc3191fc57e4bf03face0f14577dd42e783c4d8c98802,AR,0
+utf-8,0.7.6,registry,MIT OR Apache-2.0,09cc8ee72d2a9becf2f2febe0205bbed8fc6615b7cb429ad062dc7b7ddd036a9,AR,0
+utf8-zero,0.8.1,registry,MIT OR Apache-2.0,b8c0a043c9540bae7c578c88f91dda8bd82e59ae27c21baca69c8b191aaf5a6e,ABR,0
+utf8_iter,1.0.4,registry,Apache-2.0 OR MIT,b6c140620e7ffbb22c2dee59cafe6084a59b5ffc27a8859a5f0d494b5d52b6be,AR,1
+utf8_iter,1.1.0,registry,Apache-2.0 OR MIT,af3bd9d3e571c26fcce9d033b87ea5ab061b8d2ffe9b7a5675d810d68f03edf0,B,0
+utf8parse,0.2.2,registry,Apache-2.0 OR MIT,06abde3611657adf66d383f00b093d7faecc7fa57071cce2578660c9f1010821,B,0
+utf_types,1.0.0,registry,Apache-2.0 OR MIT,3a3b425286980a367278453f3b6d28cdcb134b574e5a35824a6ff5eebad50bb6,B,0
+uuid,1.28.0,registry,Apache-2.0 OR MIT,7cc1186384beb7dd8eedea376413fd654937285ea6c9cfbb928dc3043ea4b606,R,0
+uuid,1.29.0,registry,Apache-2.0 OR MIT,4a0e2d11620c50695fe12bbbfde96b3477fe606e7284c22d505c12ce51214514,A,0
+vcpkg,0.2.15,registry,MIT/Apache-2.0,accd4ea62f7bb7a82fe23066fb0957d48ef677f6eeb8215f372f52e48bb32426,A,0
+vello,0.11.0,registry,Apache-2.0 OR MIT,913abde56cab6131b62c0cc69b1a93b671d3c34b3097beb3714fd1dc93be8115,O,0
+vello_encoding,0.11.0,registry,Apache-2.0 OR MIT,b1fb9548d2b46b0f79137b5b1d208ecbd76d432f74e7a2ba838615d117f11532,O,0
+vello_shaders,0.11.0,registry,Apache-2.0 OR MIT,2e653222cee49f2571729c3e4b0fa99bc4f826c6bb9487dbb88b825d552b3a27,O,0
+version_check,0.9.5,registry,MIT/Apache-2.0,0b928f33d975fc6ad9f86c8f283853ad26bdd5b10b7f1542aa2fa15e2289105a,AOBR,0
+video-player,0.0.1,rune-head,MIT,examples/video-player,R,0
+video-tiles,0.0.1,rune-head,MIT,examples/video-tiles,R,0
+wait-timeout,0.2.1,registry,MIT/Apache-2.0,09ac3b126d3914f9849036f826e054cbabdc8519970b8998ddaf3b5bd3c65f11,R,0
+walkdir,2.5.0,registry,Unlicense/MIT,29790946404f91d9c5d06f9874efddea1dc06c5efe94541a7d6863108e3a5e4b,AR,0
+warnings,0.2.1,registry,MIT OR Apache-2.0,64f68998838dab65727c9b30465595c6f7c953313559371ca8bf31759b3680ad,R,0
+warnings-macro,0.2.0,registry,MIT OR Apache-2.0,59195a1db0e95b920366d949ba5e0d3fc0e70b67c09be15ce5abb790106b0571,R,0
+wasi,0.11.1+wasi-snapshot-preview1,registry,Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT,ccf3ec651a847eb01de73ccad15eb7d99f80485de043efb2f370cd654f4ea44b,ABR,0
+wasip2,1.0.4+wasi-0.2.12,registry,Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT,b67efb37e106e55ce722a510d6b5f9c17f083e5fc79afc2badeb12cc313d9487,AR,0
+wasm-bindgen,0.2.129,registry,MIT OR Apache-2.0,9bb54f33acc68fd454578d9820b0bde1a1a3d17aa17bb7b6595806d02886d409,AR,0
+wasm-bindgen,0.2.130,registry,MIT OR Apache-2.0,a0181c14ddd6c7b8b0b0132a5f1ea2f32be0d893cd3ea97b6e3b28886b8a3d1c,OB,0
+wasm-bindgen-futures,0.4.79,registry,MIT OR Apache-2.0,3cbab34de2d982e9b48e18d216d04c4a6f641066ff19ffb699980f591ee3610e,AR,0
+wasm-bindgen-futures,0.4.80,registry,MIT OR Apache-2.0,5e14e0327cb5368ad60ccb22d04a9827a693c95a926d8d125e9fa39e0baec501,O,0
+wasm-bindgen-macro,0.2.129,registry,MIT OR Apache-2.0,2e29d0c35b16e224a7eeb5cd2d25e3e1968fbd65604117b44d3b789d00ee8535,AR,0
+wasm-bindgen-macro,0.2.130,registry,MIT OR Apache-2.0,6e931a02a39abdbf66966fc35902b5ed58344750a70885bed4ebb3d8eaf28ed9,OB,0
+wasm-bindgen-macro-support,0.2.129,registry,MIT OR Apache-2.0,6f501a8bc3719dba86ef8ae4728879c08001bea749eb1333ac5b91e040e2a6b7,AR,0
+wasm-bindgen-macro-support,0.2.130,registry,MIT OR Apache-2.0,2ca4b54280e455bd831e33a6b8e734baf432fe63fbc35c42ac14ce67a043a53a,OB,0
+wasm-bindgen-shared,0.2.129,registry,MIT OR Apache-2.0,23f0c9c52aa7cd7d77769a4cfe2a9adb1b331f489a41d912ce14513d5ab995c6,AR,0
+wasm-bindgen-shared,0.2.130,registry,MIT OR Apache-2.0,3b1f9c3798725016c6ee5f2f57869ec0831e8bbc0ab0310a86e787e97f41389e,OB,0
+wasmi,1.1.0,registry,MIT/Apache-2.0,2300d0f78cba12f14e29e8dd157ea64050c0a688179aefdb2050105805594a0c,AR,0
+wasmi_collections,1.1.0,registry,MIT/Apache-2.0,f8a8c42a2a76148d43097b1d7cc2a5bf33d5c23bd4dd69015fc887e311767884,AR,0
+wasmi_core,1.1.0,registry,MIT/Apache-2.0,9013136083d988725953390bf668b64b7a218fabf26f8b913bbc59546b97ee27,AR,0
+wasmi_ir,1.1.0,registry,MIT/Apache-2.0,ba1fa003f79156f406d62ef0e1464dc03e11ace37170e9fa7524299a75ad8f68,AR,0
+wasmparser,0.239.0,registry,Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT,8c9d90bb93e764f6beabf1d02028c70a2156a6583e63ac4218dd07ef733368b0,AR,0
+wasmparser,0.245.1,registry,Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT,4f08c9adee0428b7bddf3890fc27e015ac4b761cc608c822667102b8bfd6995e,AR,0
+wayland-backend,0.3.17,registry,MIT,38a91b4eaddff87b1cd1074985e3713da4af2c49742d1b356b2c01670a67a078,AR,0
+wayland-client,0.31.15,registry,MIT,e3c36a0f861ad76d0901f2800b46321410d9f73f2ea88aac0650d86c32688073,AR,0
+wayland-csd-frame,0.3.0,registry,MIT,625c5029dbd43d25e6aa9615e88b829a5cad13b2819c4ae129fdbb7c31ab4c7e,AR,0
+wayland-cursor,0.31.14,registry,MIT,4a52d18780be9b1314328a3de5f930b73d2200112e3849ca6cb11822793fb34d,AR,0
+wayland-protocols,0.32.13,registry,MIT,23d0c813de3daa2ed6520af85a3bd49b0e722a3078506899aa9686fea58dc4b6,AR,0
+wayland-protocols-plasma,0.3.12,registry,MIT,2b6d8cf1eb2c1c31ed1f5643c88a6e53538129d4af80030c8cabd1f9fa884d91,AR,0
+wayland-protocols-wlr,0.3.12,registry,MIT,eb04e52f7836d7c7976c78ca0250d61e33873c34156a2a1fc9474828ec268234,AR,0
+wayland-scanner,0.31.11,registry,MIT,338e30461b3a2b67d70eb30a6d89f8e0c93a833e07d2ae89085cd070c4a00ac0,AR,0
+wayland-sys,0.31.11,registry,MIT,d8eab23fefc9e41f8e841df4a9c707e8a8c4ed26e944ef69297184de2785e3be,AOR,0
+web-hello,0.0.1,rune-head,MIT,examples/web-hello,R,0
+web-showcase,0.0.1,rune-head,MIT,examples/web-showcase,R,0
+web-sys,0.3.106,registry,MIT OR Apache-2.0,88261b9deccee56594c11a3460c462c41f58d148598fe70ad77070126a68aba4,AR,0
+web-sys,0.3.107,registry,MIT OR Apache-2.0,d7d179596ff5ec0f6de4db64d54011bde6289cc49603d3a6e4ce3f329207ab88,O,0
+web-time,1.1.0,registry,MIT OR Apache-2.0,5a6580f308b1fad9207618087a65c04e7a10bc77e02c8e84e9b00dd4b12fa0bb,ABR,0
+web_atoms,0.1.3,registry,MIT OR Apache-2.0,57ffde1dc01240bdf9992e3205668b235e59421fd085e8a317ed98da0178d414,A,0
+webpki-root-certs,1.0.11,registry,CDLA-Permissive-2.0,e49d0e65abc00c142e8f9428da991da9f1a250c39be97459901eb12b9b49f62a,A,0
+webpki-root-certs,1.0.12,registry,CDLA-Permissive-2.0,293198dcebfb821155b5092ab94b5a82ff180eddd7241df3bd6e66a4ffd1a585,R,0
+webpki-roots,0.26.11,registry,CDLA-Permissive-2.0,521bc38abb08001b01866da9f51eb7c5d647a19260e00054a8c7fd5f9e57f7a9,A,0
+webpki-roots,1.0.11,registry,CDLA-Permissive-2.0,f5f280bbb2b287bc8e7de7e3852945a0ff50d1bbcb5ed42b6c7a568c546df171,A,0
+webpki-roots,1.0.12,registry,CDLA-Permissive-2.0,7265c9301c16a8711c992c2d8da90ee77ef54b1ed51482d6dfeb00dc756b1297,B,0
+weezl,0.1.12,registry,MIT OR Apache-2.0,a28ac98ddc8b9274cb41bb4d9d4d5c425b6020c50c46f25559911905610b4a88,AOR,0
+wgpu,30.0.1,registry,MIT OR Apache-2.0,527ccdf43dd5b2e8676eed9984ce00e2bbb0a1b85b70c1969dcb6cd2eb55ab9e,AR,0
+wgpu,30.0.2,registry,MIT OR Apache-2.0,146fc3d654250e6207921a66c87534c621bc886c70df83dcf466c1d66813810e,O,0
+wgpu-core,30.0.1,registry,MIT OR Apache-2.0,14c018fce9b6270aa203c2fdd56f3cce996713534bd757e4ea58c8560b121f14,AR,0
+wgpu-core,30.0.2,registry,MIT OR Apache-2.0,ad661da2ee99f208c30090b585284b2ab5b8bf2358ddf2d2215592808ec62f1a,O,0
+wgpu-core-deps-apple,30.0.1,registry,MIT OR Apache-2.0,061f3d319a40d39d00b1ecc2c33b89fe21d4e6fe01859df3500a3a8ecccd6b68,AR,0
+wgpu-core-deps-apple,30.0.2,registry,MIT OR Apache-2.0,7d3f2f24aee039ffe9ef527300daf6b7428c58edeefdaa1700f4fa0fd754df16,O,0
+wgpu-core-deps-emscripten,30.0.2,registry,MIT OR Apache-2.0,55ccf093bd215ae9dc4f96df293e675513ac1f2569f8293a2911cc34ca3505d1,AOR,0
+wgpu-core-deps-wasm,30.0.1,registry,MIT OR Apache-2.0,d260ca2ca8adc654f513a869bf3cac0b47f5b8d3f87803d6942015f8de597aae,R,0
+wgpu-core-deps-windows-linux-android,30.0.1,registry,MIT OR Apache-2.0,7586165fd5f6d881cb9ce4bb71f40d6caab2c0f1837e3fc1d9788a197fb6004f,AR,0
+wgpu-core-deps-windows-linux-android,30.0.2,registry,MIT OR Apache-2.0,1331b08fa2362c5d454eccc4448e6e4f01eccfea569a00e310adbfc4415f2bdc,O,0
+wgpu-hal,30.0.1,rune-head,MIT OR Apache-2.0,vendor/wgpu-hal,R,0
+wgpu-hal,30.0.1,rune-pin,MIT OR Apache-2.0,vendor/wgpu-hal,A,0
+wgpu-hal,30.0.2,registry,MIT OR Apache-2.0,a57452fe453658e141aafdb09de1028afa498805fab518238ddf372a518813ff,O,0
+wgpu-naga-bridge,30.0.1,registry,MIT OR Apache-2.0,d2f62e73117bb7a62bfd9c5a5841438a823f6566c6442a808ee269d2d055c081,AR,0
+wgpu-naga-bridge,30.0.2,registry,MIT OR Apache-2.0,44a62ead68aad7cd40ac9e2cd2b8ec64f32dfbad2765f429b9fb74b8b735869f,O,0
+wgpu-types,30.0.1,registry,MIT OR Apache-2.0,99dad6f1fbdbbdb4c278a6508b059d44688f5cebddf78d005a46a31340269286,AR,0
+wgpu-types,30.0.2,registry,MIT OR Apache-2.0,a9f6ee0bd50f5ab79fb8c25e3f33afb27126f034af4ba5909c7a0967058659e6,O,0
+win-install,0.0.1,opencode-rune,MIT,crates/win-install,A,0
+winapi,0.3.9,registry,MIT/Apache-2.0,5c839a674fcd7a98952e593242ea400abe93992746761e38641405d28b00f419,A,0
+winapi-i686-pc-windows-gnu,0.4.0,registry,MIT/Apache-2.0,ac3b87c63620426dd9b991e5ce0329eff545bccbbb34f3be09ff6fb6ab51b7b6,A,0
+winapi-util,0.1.11,registry,Unlicense OR MIT,c2a7b1c03c876122aa43f3020e6c3c3ee5c05081c9a00739faf7503aeba10d22,AOR,0
+winapi-x86_64-pc-windows-gnu,0.4.0,registry,MIT/Apache-2.0,712e227841d057c1ee1cd2fb22fa7e5a5461ae8e48fa2ca79ec42cfc1931183f,A,0
+windows,0.62.2,registry,MIT OR Apache-2.0,527fadee13e0c05939a6a05d5bd6eec6cd2e3dbd648b9f8e447c6518133d8580,AOBR,0
+windows-collections,0.3.2,registry,MIT OR Apache-2.0,23b2d95af1a8a14a3c7367e1ed4fc9c20e0a26e79551b1454d72583c97cc6610,AOBR,0
+windows-core,0.62.2,registry,MIT OR Apache-2.0,b8e83a14d34d0623b51dce9581199302a221863196a1dde71a7663a4c2be9deb,AOBR,0
+windows-future,0.3.2,registry,MIT OR Apache-2.0,e1d6f90251fe18a279739e78025bd6ddc52a7e22f921070ccdc67dde84c605cb,AOBR,0
+windows-implement,0.60.2,registry,MIT OR Apache-2.0,053e2e040ab57b9dc951b72c264860db7eb3b0200ba345b4e4c3b14f67855ddf,AOBR,0
+windows-interface,0.59.3,registry,MIT OR Apache-2.0,3f316c4a2570ba26bbec722032c4099d8c8bc095efccdc15688708623367e358,AOBR,0
+windows-link,0.2.1,registry,MIT OR Apache-2.0,f0805222e57f7521d6a62e36fa9163bc891acd422f971defe97d64e70d0a4fe5,AOBR,0
+windows-numerics,0.3.1,registry,MIT OR Apache-2.0,6e2e40844ac143cdb44aead537bbf727de9b044e107a0f1220392177d15b0f26,AOBR,0
+windows-registry,0.6.1,registry,MIT OR Apache-2.0,02752bf7fbdcce7f2a27a742f798510f3e5ad88dbe84871e5168e2120c3d5720,AR,0
+windows-result,0.4.1,registry,MIT OR Apache-2.0,7781fa89eaf60850ac3d2da7af8e5242a5ea78d1a11c49bf2910bb5a73853eb5,AOBR,0
+windows-strings,0.5.1,registry,MIT OR Apache-2.0,7837d08f69c77cf6b07689544538e017c1bfcf57e34b4c0ff58e6c2cd3b37091,AOBR,0
+windows-sys,0.45.0,registry,MIT OR Apache-2.0,75283be5efb2831d37ea142365f009c02ec203cd29a3ebecbc093d52315b66d0,AR,0
+windows-sys,0.52.0,registry,MIT OR Apache-2.0,282be5f36a8ce781fad8c8ae18fa3f9beff57ec1b52cb3de0789201425d9a33d,ABR,0
+windows-sys,0.59.0,registry,MIT OR Apache-2.0,1e38bc4d79ed67fd075bcc251a1c39b32a1776bbe92e5bef1f0bf1f8c531853b,AR,0
+windows-sys,0.61.2,registry,MIT OR Apache-2.0,ae137229bcbd6cdf0f7b80a31df61766145077ddf49416a728b02cb3921ff3fc,AOBR,0
+windows-targets,0.42.2,registry,MIT OR Apache-2.0,8e5180c00cd44c9b1c88adb3693291f1cd93605ded80c250a75d472756b4d071,AR,0
+windows-targets,0.52.6,registry,MIT OR Apache-2.0,9b724f72796e036ab90c1021d4780d4d3d648aca59e491e6b98e725b84e99973,ABR,0
+windows-threading,0.2.1,registry,MIT OR Apache-2.0,3949bd5b99cafdf1c7ca86b43ca564028dfe27d66958f2470940f73d86d75b37,AOBR,0
+windows_aarch64_gnullvm,0.42.2,registry,MIT OR Apache-2.0,597a5118570b68bc08d8d59125332c54f1ba9d9adeedeef5b99b02ba2b0698f8,AR,0
+windows_aarch64_gnullvm,0.52.6,registry,MIT OR Apache-2.0,32a4622180e7a0ec044bb555404c800bc9fd9ec262ec147edd5989ccd0c02cd3,ABR,0
+windows_aarch64_msvc,0.42.2,registry,MIT OR Apache-2.0,e08e8864a60f06ef0d0ff4ba04124db8b0fb3be5776a5cd47641e942e58c4d43,AR,0
+windows_aarch64_msvc,0.52.6,registry,MIT OR Apache-2.0,09ec2a7bb152e2252b53fa7803150007879548bc709c039df7627cabbd05d469,ABR,0
+windows_i686_gnu,0.42.2,registry,MIT OR Apache-2.0,c61d927d8da41da96a81f029489353e68739737d3beca43145c8afec9a31a84f,AR,0
+windows_i686_gnu,0.52.6,registry,MIT OR Apache-2.0,8e9b5ad5ab802e97eb8e295ac6720e509ee4c243f69d781394014ebfe8bbfa0b,ABR,0
+windows_i686_gnullvm,0.52.6,registry,MIT OR Apache-2.0,0eee52d38c090b3caa76c563b86c3a4bd71ef1a819287c19d586d7334ae8ed66,ABR,0
+windows_i686_msvc,0.42.2,registry,MIT OR Apache-2.0,44d840b6ec649f480a41c8d80f9c65108b92d89345dd94027bfe06ac444d1060,AR,0
+windows_i686_msvc,0.52.6,registry,MIT OR Apache-2.0,240948bc05c5e7c6dabba28bf89d89ffce3e303022809e73deaefe4f6ec56c66,ABR,0
+windows_x86_64_gnu,0.42.2,registry,MIT OR Apache-2.0,8de912b8b8feb55c064867cf047dda097f92d51efad5b491dfb98f6bbb70cb36,AR,0
+windows_x86_64_gnu,0.52.6,registry,MIT OR Apache-2.0,147a5c80aabfbf0c7d901cb5895d1de30ef2907eb21fbbab29ca94c5b08b1a78,ABR,0
+windows_x86_64_gnullvm,0.42.2,registry,MIT OR Apache-2.0,26d41b46a36d453748aedef1486d5c7a85db22e56aff34643984ea85514e94a3,AR,0
+windows_x86_64_gnullvm,0.52.6,registry,MIT OR Apache-2.0,24d5b23dc417412679681396f2b49f3de8c1473deb516bd34410872eff51ed0d,ABR,0
+windows_x86_64_msvc,0.42.2,registry,MIT OR Apache-2.0,9aec5da331524158c6d1a4ac0ab1541149c0b9505fde06423b02f5ef0106b9f0,AR,0
+windows_x86_64_msvc,0.52.6,registry,MIT OR Apache-2.0,589f6da84c646204747d1270a2a5661ea66ed1cced2631d546fdfb155959f9ec,ABR,0
+winit,0.30.13,rune-head,Apache-2.0,vendor/winit,R,0
+winit,0.30.13,rune-pin,Apache-2.0,vendor/winit,A,0
+winnow,1.0.4,registry,MIT,23b97319f7b8343df12cc98938e5c3eb436064524c8d2b4e30a1d3a36eecdf81,AR,0
+winresource,0.1.34,registry,MIT,a2bc6d36480b829272a5bdabf08e6dca8004761c1da7e35efef800540c66221b,AR,0
+wit-bindgen,0.57.1,registry,Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT,1ebf944e87a7c253233ad6766e082e3cd714b5d03812acc24c318f549614536e,AR,0
+wl-clipboard-rs,0.9.4,registry,MIT OR Apache-2.0,4d7888ccd4896447b2d14d3a9350a85df2aeb6f181e2e7a31349d104ac46cac1,R,0
+wl-clipboard-rs,0.9.5,registry,MIT OR Apache-2.0,959c7ac3b8afde864f7a7448ac16f29b2b83350b7eccbf77fb781c3999aa6848,A,0
+writeable,0.6.4,registry,Unicode-3.0,3ad82d2a33cdc9674dc7465672f271e096168fcdbe0f799d9e6db8c5892679dc,ABR,1
+wuff,0.2.9,registry,MIT,200a7b806377b65f1ff9a985874332f15357c87e5dd7855f35f06dade95b8b3d,O,0
+x11-dl,2.21.0,registry,MIT,38735924fedd5314a6e548792904ed8c6de6636285cb9fec04d5b1db85c1516f,AR,0
+x11rb,0.13.2,registry,MIT OR Apache-2.0,9993aa5be5a26815fe2c3eacfc1fde061fc1a1f094bf1ad2a18bf9c495dd7414,AR,0
+x11rb-protocol,0.13.2,registry,MIT OR Apache-2.0,ea6fc2961e4ef194dcbfe56bb845534d0dc8098940c7e5c012a258bfec6701bd,AR,0
+xattr,1.7.0,registry,MIT OR Apache-2.0,963d6fab92d5504b971dc8bd90ca743c2575e590bc8071ea5bc571598667ae08,B,0
+xcursor,0.3.11,registry,MIT,163b33ed8786455e2fa5d72f554057ce3f3182425434f756cd39c99839d88e23,AR,0
+xkbcommon-dl,0.4.2,registry,MIT,d039de8032a9a8856a6be89cea3e5d12fdd82306ab7c94d74e6deab2460651c5,AR,0
+xkeysym,0.2.1,registry,MIT OR Apache-2.0 OR Zlib,b9cc00251562a284751c9973bace760d86c0276c471b4be569fe6b068ee97a56,AR,0
+xml-rs,0.8.29,registry,MIT,e450f9b2ed1dff33c94c12589a87338689467b9c4f5d8a5710bd09a847d2c8a7,AOR,0
+xmlwriter,0.1.0,registry,MIT,ec7a2a501ed189703dba8b08142f057e887dfc4b2cc4db2d343ac6376ba3e0b9,O,0
+yeslogic-fontconfig-sys,6.0.1,registry,MIT,1d8b8abf912b9a29ff112e1671c97c33636903d13a69712037190e6805af4f76,AR,0
+yoke,0.8.4,registry,Unicode-3.0,417ef3fcf6c300b7dbd25c85531a746931c02ad536f3cf4786ed1e88223340b3,ABR,1
+yoke-derive,0.8.4,registry,Unicode-3.0,ec8ebde2db3681e8c9980cc27822030e68752690ddfa9473e739aeb4dbde6d71,ABR,1
+yrs,0.27.3,y-crdt,MIT,yrs,O,0
+yuv,0.8.20,registry,BSD-3-Clause OR Apache-2.0,3d109d1eacc7b034329873d2d848039b365c65ab7d751b19ee84e4921c62c607,AR,0
+zbus,5.19.0,registry,MIT,5db4be7c075cb421e4b7ee645541604239bd243ba7c357511f4ff3a74b555907,AR,0
+zbus-lockstep,0.5.2,registry,MIT,6998de05217a084b7578728a9443d04ea4cd80f2a0839b8d78770b76ccd45863,AR,0
+zbus-lockstep-macros,0.5.2,registry,MIT,10da05367f3a7b7553c8cdf8fa91aee6b64afebe32b51c95177957efc47ca3a0,AR,0
+zbus_macros,5.19.0,registry,MIT,2990635d09ade6df1868f72f8cac69a876a90981e8bd3c40b1be413f8dc88f40,AR,0
+zbus_names,4.3.5,registry,MIT,812a12be4ead7a59e18ea8f047d08add0066b73bc62fc1467066a2472ae088dd,AR,0
+zbus_xml,5.2.1,registry,MIT,d1586c021a01ca0a9216dcd874e546382e156a5cbab5fab6cb5f10087e22682a,AR,0
+zcheapstr,1.1.0,registry,MIT,d1afec51604565183aeb5c54c20aeab286120d4e4460f7f76e3e8bb8c0d99473,AR,0
+zeno,0.3.3,registry,Apache-2.0 OR MIT,6df3dc4292935e51816d896edcd52aa30bc297907c26167fec31e2b0c6a32524,AR,0
+zerocopy,0.7.35,registry,BSD-2-Clause OR Apache-2.0 OR MIT,1b9b4fd18abc82b8136838da5d50bae7bdea537c574d8dc1a34ed098d6c166f0,AR,0
+zerocopy,0.8.63,registry,BSD-2-Clause OR Apache-2.0 OR MIT,e5fe1f8f1b06191a00962174c61aa5005e0bb391a6d80d07e24d115c01a92ed8,AR,0
+zerocopy,0.8.66,registry,BSD-2-Clause OR Apache-2.0 OR MIT,cba8a86aee14fc8cc6c208af60854b3d4ab7185a9a369a12c648faa2716ff42a,O,0
+zerocopy-derive,0.7.35,registry,BSD-2-Clause OR Apache-2.0 OR MIT,fa4f8080344d4671fb4e831a13ad1e68092748387dfc4f55e356242fae12ce3e,AR,0
+zerocopy-derive,0.8.63,registry,BSD-2-Clause OR Apache-2.0 OR MIT,863ad3ac83293fb4d740aedbfdc9240dd8d1a50c1099acd76ce80ce7c7230c7f,AR,0
+zerocopy-derive,0.8.66,registry,BSD-2-Clause OR Apache-2.0 OR MIT,f89bca3b96ceb3cfcb4572790402f977442270d252b9a8504ebc258760c55f94,O,0
+zerofrom,0.1.8,registry,Unicode-3.0,0ec05a11813ea801ff6d75110ad09cd0824ddba17dfe17128ea0d5f68e6c5272,ABR,1
+zerofrom-derive,0.1.8,registry,Unicode-3.0,f75b4683f6c7f45248d4d64056a24298c6281e0993356d7d1b4a1a962ef10d4a,ABR,1
+zeroize,1.9.1,registry,Apache-2.0 OR MIT,e13084392c5e4bc371903e2935a5eaeed24905a7511356b883835e18a78f6879,ABR,0
+zeroize,1.9.2,registry,Apache-2.0 OR MIT,85ccff8a4805aba1eaa4cd4afcd49f7557dd2cf5fd79ffc37f8959466effc5aa,O,0
+zeroize_derive,1.5.0,registry,Apache-2.0 OR MIT,3c50655cbb0fe3fc43170059e702f1ce5e19b84cec58dc87b037a09935c2f328,O,0
+zerotrie,0.2.5,registry,Unicode-3.0,4ea269c3bd32f0a32c321907a2ae912ba6f4649bb0fc764a15627e99a7095a3f,ABR,1
+zerovec,0.11.9,registry,Unicode-3.0,f58a2799cfe9a1670c7ea8edbd52ef8edb93cb37a7f83bf31ba9e35d9dae6a40,ABR,1
+zerovec-derive,0.11.7,registry,Unicode-3.0,c3743ddbf47738d929cd1ae2e199d40d0162979dfe31aef8ae646d2bf00bf97a,ABR,1
+zip,9.9.0,registry,MIT,07db37dec4a7c468df4723fba4cadb4822d1d0f10dbea367100b6a6881b2a9c9,O,0
+zlib-rs,0.6.8,registry,Zlib,b268e58e7c693d7c271f93ffc4ba3b380412554231c85bf61ca7af91042a4112,ABR,0
+zlib-rs,0.6.9,registry,Zlib,aa76918995d776d9dd34d371030be228d021137449771493d56e29f77e4148ac,O,0
+zmij,1.0.23,registry,MIT,29666d0abbfad1e3dc4dcf6144730dd3a3ab225bbbdac83319345b1b44ccfc1b,AOBR,1
+zmij_ecma,1.0.23,registry,MIT,458b3e7a977f14499066b6bdb63d69da30ce337d6c160f077e6c575c82a44db9,AR,0
+zstd,0.13.4,registry,BSD-3-Clause,cdb02c3132d251ab1606e9fc913a7da6c6ed08cc263df15edf082e1dc497d157,A,0
+zstd,0.13.6,registry,BSD-3-Clause,b04655dc7bf4abd8ebe23dac6bef20fceea52a29ad19e37a4101b3951d7e8b45,R,0
+zstd-safe,7.4.0,registry,BSD-3-Clause,1c8ea04668f5de8d8d51051714ba560c9536519cadcdb8829bba4fe2ad159b03,A,0
+zstd-safe,7.4.2,registry,BSD-3-Clause,df2575690b2a3eccad509fe7898cdde32a5afca06a06449ff4dcfb318c7b7281,R,0
+zstd-sys,2.1.2+zstd.1.5.7,registry,BSD-3-Clause,481ada9c543b2323cbb7bbdbb5249177fbf0188ed959ed2c15e4b22421c84ed3,A,0
+zstd-sys,2.2.0+zstd.1.6.0,registry,BSD-3-Clause AND BSD-2-Clause,c3f4089cda6dda4dc43c43dd9f8964140064fd2f752f3da46c3a483c3c175160,R,0
+zune-core,0.5.3,registry,MIT OR Apache-2.0 OR Zlib,d56377fd46368984a170bc5aac5567e52ca5da874caa60bea39fcbca78fb658b,AR,0
+zune-core,0.5.4,registry,MIT OR Apache-2.0 OR Zlib,c1a65ee146f41cb456b005bc898af3ab1495ded4ee61ac3637103f40ccacac18,O,0
+zune-inflate,0.2.54,registry,MIT OR Apache-2.0 OR Zlib,73ab332fe2f6680068f3582b16a24f90ad7096d5d39b974d1c0aff0125116f02,R,0
+zune-jpeg,0.5.15,registry,MIT OR Apache-2.0 OR Zlib,27bc9d5b815bc103f142aa054f561d9187d191692ec7c2d1e2b4737f8dbd7296,AOR,0
+zvariant,5.15.1,registry,MIT,80bf6d6cd6a4b601acb64cfb8284cdc643fcfa75ef26ae3c46ec8aa4e8a1fbb7,AR,0
+zvariant_derive,5.15.1,registry,MIT,ef2672456ba1cb54b5eaec136e63135b3c7495fb938e53b28a62e633496d486d,AR,0
+zvariant_utils,4.2.0,registry,MIT,bad0294361a320b694a328460dc73add56c306150f5cb6bfafc44446120008a3,AR,0

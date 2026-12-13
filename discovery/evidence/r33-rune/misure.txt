@@ -1,0 +1,12 @@
+provenienze 4, rank(2) 2+2, rank completo 4
+estratto "sede, ricevuto la no"
+UTF8, negazione, protocollo, tipi e schede OK
+build_us 34382 estimated_bytes 18393516
+quindici giorni p50_ns 66093 p95_ns 204678
+quindici giorni p50_ns 515473 p95_ns 954484
+è stata p50_ns 17650367 p95_ns 22323554
+è stata p50_ns 492278 p95_ns 920945
+stata p50_ns 1510973 p95_ns 2000863
+stata p50_ns 345248 p95_ns 614244
+è stata ricevuta quindici giorni p50_ns 16975460 p95_ns 19973556
+è stata ricevuta quindici giorni p50_ns 891159 p95_ns 1348804

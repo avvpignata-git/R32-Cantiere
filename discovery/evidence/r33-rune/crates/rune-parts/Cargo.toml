@@ -1,0 +1,13 @@
+[package]
+name = "rune-parts"
+version = "0.0.0"
+description = "Generative UI (```ui) outline parser, checker, and Rune element renderer"
+edition = "2024"
+license = "MIT"
+publish = false
+
+[features]
+default = []
+
+[lints.rust]
+unexpected_cfgs = { level = "warn", check-cfg = ['cfg(feature, values("view"))'] }

@@ -1,0 +1,12 @@
+[package]
+name="r33-rune"
+version="0.1.0"
+edition="2024"
+publish=false
+[dependencies]
+opencode-search={path="crates/opencode-search"}
+office-protocol={path="crates/office-protocol"}
+rune-parts={path="crates/rune-parts"}
+
+[workspace]
+resolver = "3"

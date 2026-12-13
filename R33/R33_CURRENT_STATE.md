@@ -4,13 +4,15 @@ Documenti canonici: Context Master, Architecture, Current State, nel branch r33/
 
 ## Priorità operative
 
+P0 per la scrivania. Provare la variante Rune A con un pannello di pendenze che apra una fonte tramite identificativo R33 e riprenda la stessa lavorazione fuori da OpenCode. Confrontare con Hermes Desktop Inbox sulla medesima prova. Per la variante C, misurare sul corpus sintetico ArtCraft il costo delle ricerche accentate e la copertura di note e revisioni. La variante B resta subordinata a un limite documentato delle altre superfici. Proseguono in parallelo G0 e la qualifica degli esecutori.
+
 Prima prova G0 su Antigravity con sessione singola, Orchestrator e Swarm separati. La documentazione include i piani Pro idonei per Orchestrator e indica Swarm in anteprima. La sessione Google One osservata riguarda un profilo diverso da quello di prova. Il relativo piano non può essere attribuito al profilo R33. Nessun client Antigravity disponibile nel banco locale. Abilitazione, quota, applicazione delle skill e separazione effettiva dei verificatori restano aperte. Nessuna modifica degli account.
 
 In parallelo confrontare la coda nativa con Desktop Inbox e misurare la delega su eventi prima di introdurre un servizio ulteriore. Applicare la stessa prova a First Mate nel Cantiere e a un esecutore professionale su materiale sintetico. La matrice dei candidati è nel Master M22, M26, M35, M36, M50 e M59. Il laboratorio non modifica i flussi in esercizio.
 
 P0: recupero skill PCR e costituzione primi sei specialisti, qualificazione Hydrogen/Neon e Workspace; Antigravity SDK/ACP/CLI/PyModel; confronto kernel Strands AI Functions, Orkestra, LangGraph; Maestro Brain Compiler; Gembassy modello condiviso; LegalQuants/L-MARS/L-MAD; ArtCraft; PCR-LAB. 
 P1: Hybrid Orchestrator, CodMate, MCPMate, OpenViking, ICM, Claude Mem, Hermes, OpenHarness, AGY MCP, GEPA/Meta-Harness. Decision Tool Gemini Decisions/Jev e locali: P0 trasversale, come strumenti cognitivi e router. 
-P2: Basis, Octos, AgentsOS. Frame differito; interfaccia SwiftUI da dimensionare dopo MCP Apps. 
+P2: Basis, Octos, AgentsOS. Frame differito; interfaccia SwiftUI da dimensionare dopo il confronto Rune, Hermes e MCP Apps. 
 Non attendere scelta runtime per recupero Brain o acquisizioni documentali. No spesa autonoma, no main, no dati professionali in CANTIERE pubblico.
 
 ## Prova prioritaria di integrazione
@@ -18,6 +20,29 @@ Non attendere scelta runtime per recupero Brain o acquisizioni documentali. No s
 Confrontare la delega diretta e la ripresa locale sul medesimo elaborato sintetico. Il secondo avvocato subentra quando il primo esecutore ha scritto ma non ha ancora registrato l’esito. Controllare anche il caso in cui, durante l’interruzione, la fonte cambi e una negazione diventi decisiva. Per superare la prova occorrono un solo effetto, nessuna modifica estranea, reperimento del passo integrale e isolamento del risultato tardivo. Se il riscontro è impossibile, attendere sul solo passo incerto. Confrontare Restate sulla lacuna residua. Il confronto non richiede sviluppo del Frame.
 
 ## Evidenze osservate
+
+### OpenCode Rune
+
+Nel [banco isolato](../discovery/evidence/r33-rune) sono acquisiti 22 sorgenti Rust con gli stessi identificativi Git della revisione 2f3114d433a17e55a5221431f8d2b3cc1d746713. I manifest sono adattati per l’esecuzione autonoma. rune-parts esclude il disegno grafico. Restano i file di licenza, la provenienza e la risoluzione delle dipendenze. L’indicazione del donatore di non introdurre prove automatiche è esclusa da R33. Il motore Rune ha una propria organizzazione dei test.
+
+Rust 1.100.1, Linux x86_64, compilazione ottimizzata. Tre test automatici superati con cargo test --release --locked --all-features. Controllati intervalli UTF-8, distinzione fra normalizzazione e testo letterale, negazione, separazione di righe, pratica e revisione simulate, raggruppamento, messaggio Office integro e troncato, estensioni e schede valide o sconosciute. Con cargo build --release --locked --target aarch64-apple-darwin --lib -p opencode-search -p rune-parts -p office-protocol prodotti tre archivi rlib con oggetti Mach-O arm64. Nessuna esecuzione macOS, compilazione della scrivania o misurazione di Metal, Office, CEF e Hex.
+
+**Risultati differenziali.** Con cargo run --release --locked si generano 10.000 righe italiane. Dieci passaggi di riscaldamento e cento misurati per ricerca, alternando l’ordine. Le due procedure verificano posizioni e quantità sul campione. La prima cerca su testo normalizzato con ricostruzione delle coordinate, la seconda usa match_indices sul testo originale. I rispettivi criteri di corrispondenza differiscono in generale. Tempi in millisecondi, [misure grezze](../discovery/evidence/r33-rune/misure.txt).
+
+| Ricerca | Riscontri | SlabFind mediana / p95 | Scansione letterale mediana / p95 |
+|---|---:|---:|---:|
+| quindici giorni | 100 | 0,066 / 0,205 | 0,515 / 0,954 |
+| è stata | 10.000 | 17,650 / 22,324 | 0,492 / 0,921 |
+| stata | 10.000 | 1,511 / 2,001 | 0,345 / 0,614 |
+| è stata ricevuta quindici giorni | 100 | 16,975 / 19,974 | 0,891 / 1,349 |
+
+Preparazione iniziale 34,382 ms. Stima interna di SlabFind pari a 18.393.516 byte, distinta dalla memoria del processo. Per una query con accento esplicito il codice rielabora le righe non ASCII. Il diverso costo permane anche a parità di numero di riscontri, con frasi di diversa lunghezza. Nessuna estensione dei risultati alle prestazioni complessive dell’applicazione o a Hermes.
+
+Con quattro origini di “quindici giorni” nella stessa sessione, il limite due restituisce due righe e il conteggio degli altri due risultati. Con limite quattro riappaiono tutte. Su “La parte non ha mai, in alcuna sede, ricevuto la nota.” la ricerca di “ricevuto” con larghezza 20 mostra “sede, ricevuto la no” e segnala il taglio. La vista R33 deve riaprire la fonte prima di utilizzare il contenuto. I controlli programmati sul testo non verificano il giudizio giuridico.
+
+**Dipendenze.** Nel blocco principale il desktop ha 83 riferimenti diretti e 741 nodi raggiungibili escluso il pacchetto di partenza. session-view ne raggiunge 570, opencode-runtime 547, opencode-kernel 500, opencode-plugin-runtime 628. Sono collegamenti nel blocco risolto sull’intero spazio di lavoro, con destinazioni e opzioni aggregate. Non equivalgono alle dipendenze effettivamente collegate in un singolo eseguibile. Il [manifest Hermes Desktop](https://github.com/NousResearch/hermes-agent/blob/c69bcd99e2324974021530df293e6ff0d553e6c6/apps/desktop/package.json) elenca 82 dipendenze dirette e 38 di sviluppo, incluso Electron 44.10.2. I conteggi Cargo e npm hanno perimetri diversi. Tempi di avvio, consumo dell’interfaccia, qualità d’uso e giornate di adattamento restano da misurare.
+
+**Regressioni ulteriori.** Ripetere le prove con rune-drive sulla finestra reale e dopo aggiornamento dei plugin. Verificare che un cambio di pratica non mostri la nota precedente, che la dettatura lasci la proposta in bozza e che una notifica ripetuta non produca un secondo effetto. Ripetuti anche i quattro controlli di contesto, le 500 modifiche sintetiche e i tre scenari di subentro del laboratorio, con esiti attesi.
 
 **R33 Lab.** [Banco di prova](../discovery/evidence/r33-lab/banco.py) e [controlli](../discovery/evidence/r33-lab/test_banco.py), Python 3, SQLite temporaneo e dati sintetici. Eseguire nella stessa cartella python banco.py e python -m unittest -v test_banco. Nessun modello o servizio remoto. La verifica di subentro dopo scrittura è stata ripetuta con gli stessi tre esiti attesi.
 
@@ -30,7 +55,7 @@ Confrontare la delega diretta e la ripresa locale sul medesimo elaborato sinteti
 
 Il trasferimento progressivo penalizza la lettura esaustiva nel campione. Conservare entrambe le modalità e ripetere su contenuti di lunghezza variabile con spese di trasporto e paginazione. Le 425 esecuzioni GitHub di AXI e il confronto browser non sono stati replicati. Manca nel banco la CLI Claude necessaria al protocollo pubblicato. I risultati promozionali dei servizi di memoria e di acquisizione web restano esclusi dal punteggio.
 
-**Protocolli.** Il [controllo T16](https://github.com/avvpignata-git/R32-Cantiere/blob/3a0dfadaae6b47951e84b1fafb0f36b6033ebf45/discovery/evidence/2026-12-13/protocols/REPORT.md) separa il risolutore del passo dalla rappresentazione MCP. L’esercizio locale su schema e riferimenti non ha avviato un server. Confrontare ora i riferimenti Word e PDF in presenza dello stesso testo in due posizioni. ACP resta pertinente alle sessioni e A2A è rinviato finché non emerga un’esigenza di delega fra esecutori separati.
+**Protocolli.** Il [controllo T16](https://github.com/avvpignata-git/R32-Cantiere/blob/3a0dfadaae6b47951e84b1fafb0f36b6033ebf45/discovery/evidence/2026-12-13/protocols/REPORT.md) separa il risolutore del passo dalla rappresentazione MCP. L’esercizio locale su schema e riferimenti non ha avviato un server. Il [collaudo T16 delle provenienze](https://github.com/avvpignata-git/R32-Cantiere/blob/3a70bea8da31a1b3f5fa74cdbd10031500032489/discovery/evidence/2026-12-13/word-pdf-provenance/REPORT.md) distingue corpo e nota Word e due pagine PDF a parità di testo. Il banco Rune riproduce le quattro posizioni su stringhe sintetiche. Resta da collegarlo direttamente ai due lettori. ACP resta pertinente alle sessioni e A2A è rinviato finché non emerga un’esigenza di delega fra esecutori separati.
 
 **Strumenti.** I quattro controlli su [IronClaw](https://github.com/avvpignata-git/R32-Cantiere/blob/a466ba16bfbfbdbd85ed465f848c40c9c3b84542/discovery/evidence/2026-12-13/ironclaw/REPORT.md) riguardano strutture isolate con tipi sostitutivi. Mostrano come distinguere il catalogo dalle selezioni per incarico. Da verificare sull’adattatore effettivo la distinzione tra nessuno strumento, insieme esplicito e profilo, anche dopo un cambio di modello. L’isolamento in esercizio resta da dimostrare.
 

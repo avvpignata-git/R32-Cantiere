@@ -1,0 +1,80 @@
+{
+  "repo": "anomalyco/opencode-rune",
+  "commit": "2f3114d433a17e55a5221431f8d2b3cc1d746713",
+  "blobs": {
+    "crates/rune-parts/src/lib.rs": "e03b16639f9c382786ab0c120a8d74d3084f4f4e",
+    "crates/rune-parts/src/catalog.rs": "d9cebd9d93b2b4d5b8dee58b36afc677965d9dcc",
+    "crates/rune-parts/src/check.rs": "b1762e0f7a6980652ae81c2b554a3de10b77980f",
+    "crates/rune-parts/src/note.rs": "16b5fcc9292b7cd34f76b8e29406430ddc207f10",
+    "crates/rune-parts/src/outline.rs": "7690e6220d6e04ef4e2e4dd27f0574cc9bdc538e",
+    "crates/opencode-search/src/lib.rs": "6555d35bf1701f3c642c1793046b29d6b7ceec2d",
+    "crates/opencode-search/src/arena.rs": "2c15ce65f807b9351834612057c7539b66aab2ad",
+    "crates/opencode-search/src/file_rank.rs": "db9bddea277aa80a09c6c198f1e6ea61292327de",
+    "crates/opencode-search/src/fold.rs": "c7e135024ce36d2571cbbd2dec2145d97f236566",
+    "crates/opencode-search/src/fulltext.rs": "40f50bb3cd872a92541547837b820c05600e6ac9",
+    "crates/opencode-search/src/fuzzysort.rs": "2750bb84901e47fc61880f9431a0c1b0c69d9588",
+    "crates/opencode-search/src/model_search.rs": "5efcae40ca8d769617de4491bc3258c512d8895d",
+    "crates/opencode-search/src/packed_paths.rs": "c2d9fa3c722e6f274211a6d2df326377d9bf6589",
+    "crates/opencode-search/src/path_index.rs": "23e91fab5e6fcf9984c9e33410a3f153a768a3b0",
+    "crates/opencode-search/src/query.rs": "86f3af000039707e5c63dd4d622445be3b817a60",
+    "crates/opencode-search/src/slab.rs": "d5d18df305937f1abda8392286b6a317a77f5231",
+    "crates/opencode-search/src/tokenizer.rs": "e6e5ab0b31e29fcf8e303ebe9f9946e14eb0efc4",
+    "crates/office-protocol/src/lib.rs": "139fb15dec59d2aa263da69621269a05f26731ba",
+    "crates/office-protocol/src/cjk.rs": "1b1a9de1667fa25c5f5820d78c14191ba31c5f37",
+    "crates/office-protocol/src/gpu.rs": "8a919a2d91054750fbabd4da6d5670199a4e53be",
+    "crates/office-protocol/src/links.rs": "84f63a7fbe17412c23bdd1156ce506f38744e206",
+    "crates/office-protocol/src/mach.rs": "ef72fbcb6ca09986e18b730d855788e91797c38a"
+  },
+  "sources": [
+    [
+      "anomalyco/opencode-rune",
+      "2f3114d433a17e55a5221431f8d2b3cc1d746713"
+    ],
+    [
+      "anomalyco/rune",
+      "b443c77ec957f0b401152e629067f7f82e307930"
+    ],
+    [
+      "anomalyco/rune",
+      "d1bc8097ac0fc9231a1e20c6ba032f9107046232"
+    ],
+    [
+      "anomalyco/psychoscript",
+      "4afd35dcbc47fad83a18cbe259e9de957f16a6f7"
+    ],
+    [
+      "openooxml/betteroffice",
+      "ed0a3cea5bd24119c4f2e144a978849177e06fcd"
+    ],
+    [
+      "openooxml/y-crdt",
+      "e785c00611ebce79ece115defa25295982cac165"
+    ],
+    [
+      "NousResearch/hermes-agent",
+      "c69bcd99e2324974021530df293e6ff0d553e6c6"
+    ],
+    [
+      "Nj07r/hermes-desktop-inbox",
+      "6f15596861030a71215c1bb02306c960b11402a3"
+    ]
+  ],
+  "locks": [
+    [
+      "opencode-rune",
+      "910be046b9279778193ce6bf64d25d980a98b2aa"
+    ],
+    [
+      "office-engine",
+      "a636fd393d36e0d1415273c641696a56df0564c5"
+    ],
+    [
+      "browser-engine",
+      "8687a88fbeedbb2fae93fb890b478664013e66db"
+    ],
+    [
+      "rune-head",
+      "49504a1ddda1717298733865573ca1fa35a49203"
+    ]
+  ]
+}

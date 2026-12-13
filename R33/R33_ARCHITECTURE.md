@@ -22,6 +22,8 @@ Il punto di continuità fra due esecutori è il lavoro in corso. Per ogni elabor
 
 La possibilità più utile per lo Studio è far proseguire una revisione a un altro avvocato mentre il primo verifica una prova sopravvenuta. I due lavorano sulla stessa base identificata. La proposta del secondo resta separata se la base cambia. Il Case Assistant individua i passaggi che dipendono dalla nuova prova, compresi quelli approvati da segnalare all’avvocato. Lo Skill Assistant riapre la scelta del metodo solo se cambia l’operazione. La prova decisiva consiste nel conservare le parti estranee alla rettifica e nel ritrovare anche l’obiezione rimasta senza risposta.
 
+La scrivania e il sistema di esecuzione si scelgono separatamente. OpenCode Rune è il primo candidato da provare per la scrivania documentale. Antigravity conserva la priorità per la prova dell’organico. L’integrazione fra i due richiede un passaggio verificato di incarico, fonti ed elaborati. L’acquisizione delle librerie senza interfaccia può procedere indipendentemente da questo esito.
+
 ### Unità di lavoro
 
 L’unità da preservare è l’elaborazione professionale attraverso tutte le sue revisioni. Il criterio decisivo è che il secondo avvocato, il giorno seguente e con un altro esecutore, possa intervenire sul medesimo testo, conoscendo ciò che resta da decidere e ritrovando le prove, senza ricostruire la conversazione.
@@ -200,9 +202,27 @@ LOCAL/SUB_DPA/API_DPA/SUB_CONSUMER; qualificare specifico servizio, dati e condi
 
 ## 7. Strumenti e scrivania
 
+### Scelta della superficie di lavoro
+
+La prova più informativa consiste nell’aprire una produzione sopravvenuta dall’elenco delle pendenze, mettere a confronto due passi identici di diversa provenienza, annotare quello corretto e riprendere la bozza con un altro esecutore. Lo Studio deve poter cambiare la scrivania senza perdere questa relazione. Al centro della vista occorre il documento. A lato devono restare disponibili l’incarico, gli elementi contrari e le modifiche proposte.
+
+| Variante della scrivania | Che cosa si riusa | Sviluppo residuo e criterio di scelta |
+|---|---|---|
+| Rune A, personalizzazione dell’applicazione | Schede, conversazioni, progetti, pannelli, notifiche, ricerca e anteprima | Prima prova attraverso estensioni, senza mantenere una copia divergente dell’applicazione. Costruire il pannello delle pendenze, la corrispondenza pratica e progetto, il risolutore dei passi e il collegamento agli esecutori. Scartare questa strada se le funzioni essenziali restano subordinate a un server OpenCode o richiedono modifiche invasive a ogni aggiornamento |
+| Rune B, applicazione R33 sul motore | Disegno, comandi, finestre, schede e controlli selezionati | Massimo controllo sulla disposizione professionale. Restano da costruire navigazione, ripresa, gestione delle finestre, adattatori, distribuzione e accessibilità. session-view trascina il modello di trascrizione OpenCode. Giustificata se A impedisce un flusso essenziale e le alternative esterne non lo coprono |
+| Rune C, sole librerie senza interfaccia | Ricerca nel testo estratto, controllo di schede e protocollo Office | Acquisizione concreta di laboratorio. Può servire Hermes, MCP Apps o un’interfaccia nativa. Restano il disegno completo della vista scelta e il collegamento fra risultati, originale e revisione. Mantenere solo le primitive che superano il confronto con le soluzioni disponibili |
+
+Le tre varianti riguardano la scrivania e sono compatibili con il disegno generale D. La scelta operativa è provare A prima di finanziare B e valutare C per singola libreria. L’esito favorevole di una libreria non comporta l’adozione dell’applicazione.
+
+**Confronto con Hermes.** La [vista pubblicata di OpenCode Rune](https://github.com/anomalyco/opencode-rune/blob/2f3114d433a17e55a5221431f8d2b3cc1d746713/docs/assets/app-hero-light.png) affianca conversazione, navigazione e confronto delle modifiche. È una buona base per lavorare su due testi, ma file Git e numeri di riga devono lasciare spazio a documenti, note, pagine e revisioni. [Desktop Inbox](https://github.com/Nj07r/hermes-desktop-inbox/tree/6f15596861030a71215c1bb02306c960b11402a3) è più vicina all’esigenza di distinguere una richiesta di intervento da un semplice aggiornamento. Conservare una sola coda di lavoro, costruita dallo stato R33. Antigravity è il riferimento per la delega, MCP Apps per una vista circoscritta dentro un ambiente esistente, CodMate per componenti Apple. SwiftUI resta l’alternativa se accessibilità, dettatura o continuità fra dispositivi risultano insufficienti.
+
+**Economia della ricerca.** Usare gli intervalli restituiti dal motore come indizi di posizione. Prima di mostrare una citazione controllare nel documento originale versione, estremi e testo circostante. Per un riscontro letterale su testo già disponibile confrontare prima la scansione diretta. La ricerca normalizzata serve anche a trovare grafie diverse. Un estratto tagliato o una lista accorpata per sessione non bastano per concludere che la prova sia completa.
+
+**Misurazione comparativa.** Sulle due postazioni ripetere a parità di dati apertura a freddo e a caldo, ricerca con accenti, confronto di revisioni, navigazione a una nota, dettatura con correzione, cambio di modello e ripresa dopo arresto. Per ogni superficie registrare esiti corretti, interventi manuali, errori di posizione, leggibilità, navigazione da tastiera e VoiceOver, tempi mediani e al 95° percentile, memoria fisica complessiva con processi secondari, energia e costo del successivo aggiornamento. Una citazione attribuita alla pagina sbagliata esclude la configurazione. Il confronto visivo e quello dei manifest non consentono una graduatoria prestazionale.
+
 Lo Skill Assistant consulta il catalogo comune. L’adattatore espone all’esecutore gli strumenti effettivamente utilizzabili per quella fase, distinguendo esplicitamente nessuno strumento, un insieme nominato e un profilo risolto. Nella verifica di una citazione il revisore può consultare gli originali della pratica senza ricevere alcun comando di modifica. Se cambia esecutore, si ricostruisce la selezione sul nuovo canale prima di usarlo. Un’anteprima troncata serve alla ricerca. Per citare occorrono il passo risolto sull’originale, la sua posizione e il contesto sufficiente a escludere omissioni di senso.
 
-Workspace MCP ufficiali dove sufficienti, ArtCraft/WordCraft e craft-libs per documenti, locator e PEC; PCT/eSAW, firma, FatturaPA, agenda, Tasks, Drive, mobilità Apple. MCP Apps prototipo prima di dimensionare SwiftUI; CodMate donatore viste/sessioni, non intera applicazione. Frame futuro indipendente via MCP, formato non deciso, Archive originale distinto. Nessun tablet, nessun obbligo offline permanente.
+Workspace MCP ufficiali dove sufficienti, ArtCraft/WordCraft e craft-libs per documenti, locator e PEC; PCT/eSAW, firma, FatturaPA, agenda, Tasks, Drive, mobilità Apple. Confronto fra Rune, Hermes e MCP Apps prima di dimensionare SwiftUI; CodMate donatore viste/sessioni, non intera applicazione. Frame futuro indipendente via MCP, formato non deciso, Archive originale distinto. Nessun tablet, nessun obbligo offline permanente.
 
 ## 8. Qualificazione e acquisizione
 
@@ -226,7 +246,7 @@ Il repertorio tecnico del Master conserva i riferimenti puntuali ai file, alle r
 | Integrità | ArtCraft, WordCraft, PdfCraft, craft-libs, strumenti nativi | Privilegiare locator, estrazione e confronto circoscritto. Qualificare separatamente motori documentali, verifica PEC ed effetti esterni. |
 | Revisione | Source Validator, Devil’s Advocate, L-MARS, L-MAD, Legal Performance Lab | Conservare accesso autonomo, verifica della pertinenza e dissenso. Nessuna media assorbe una regressione critica. |
 | Cooperazione | Swarm, Blackboard, First Mate, Paperclip | Usare la delega più semplice che conservi contributi autonomi e ripresa |
-| Scrivania | Hermes, Desktop Inbox, MCP Apps | Misurare il passaggio da pendenza a fonte e da elaborato a ripresa su altro dispositivo prima di commissionare SwiftUI |
+| Scrivania | OpenCode Rune, Hermes, Desktop Inbox, MCP Apps | Misurare il passaggio da pendenza a fonte e da elaborato a ripresa su altro dispositivo prima di commissionare SwiftUI |
 | Interfacce agentiche | AXI e TOON su MCP, gh-axi | Confrontare il trasferimento complessivo fino alla risposta verificata |
 | Memoria derivata | Infinite Brain Harness, Honcho, Cognee | Una sola mappa delle risorse. Aggiungere solo ciò che recupera evidenze altrimenti perdute |
 | Esecuzione | Deep Agents e ambienti nativi | Un solo ciclo di esecuzione per incarico, con esportazione dello stato |
@@ -247,7 +267,7 @@ Stima preliminare per un prototipo sintetico D con due esecutori accessibili e u
 | Ripresa, verifica indipendente ed esportazione | 3–6 | Effetti ambigui e disponibilità degli strumenti |
 | Totale indicativo | 13–25 | Esclusi esercizio, tempi di attesa, campagne lunghe, integrazioni PEC/PCT, UI nativa e Frame |
 
-La forchetta riguarda il prototipo di base. Non comprende l’adozione integrale di Hermes, la gestione di servizi di memoria o una piattaforma di ottimizzazione. Se la delega nativa è sufficiente, riesaminare anzitutto le 3–6 giornate per distribuzione e adattatori, mantenendo la verifica di portabilità e indipendenza. Nessun risparmio è ancora dimostrato. Ogni funzione già qualificata riduce il corrispondente lavoro. Se occorre costruire un editor, un runtime o una via di accesso non disponibile, la stima decade e va rivalutata l’alternativa. Non dedurre ore residue del fornitore o conformità al finanziamento da questa forchetta.
+La forchetta riguarda il prototipo di base. Non comprende la personalizzazione di OpenCode Rune, una nuova applicazione Rune, l’adozione integrale di Hermes, la gestione di servizi di memoria o una piattaforma di ottimizzazione. Se la delega nativa è sufficiente, riesaminare anzitutto le 3–6 giornate per distribuzione e adattatori, mantenendo la verifica di portabilità e indipendenza. Nessun risparmio è ancora dimostrato. Ogni funzione già qualificata riduce il corrispondente lavoro. Se occorre costruire un editor, un runtime o una via di accesso non disponibile, la stima decade e va rivalutata l’alternativa. Non dedurre ore residue del fornitore o conformità al finanziamento da questa forchetta.
 
 Nel quadro B26 del Master, da verificare sugli originali, le due postazioni valgono complessivamente 2.987,28 euro. Escludendo dal solo confronto tecnico l’acceleratore di 3.311,87 euro rimangono 4.732,29 euro di hardware inclusi monitor e UPS. Nessuna variazione al preventivo. Il riuso del nodo disponibile comporta zero acquisti per la prova. Per NAS e acceleratore l’esborso iniziale proposto è zero. Restano da dimensionare backup, energia e manutenzione.
 
