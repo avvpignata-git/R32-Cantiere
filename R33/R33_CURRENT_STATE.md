@@ -1,15 +1,15 @@
 # R33 – Stato corrente | 13 dicembre 2026
 
-Stato documentale rilevato: Context Master GitHub aggiornato con §24, commit a42b4a83479515712f89a4539c9096c8d8787a1b; prima della modifica copia Drive identica (84.095 caratteri), nuova versione GitHub 100.450 caratteri. Architecture e Current State non esistevano nel branch r33/documentation al controllo iniziale. Drive R33 ID 1znVhuMF_LxgBBlz9A8rajs1wbwgTy4Z2 contiene master e numerose evidenze del CANTIERE (ZIP ruoli, fixture, preflight, documenti DPA, interfacce, export Notebook, C1). Presenza di file non equivale a verifica dei risultati. Nessuna cancellazione. Sincronizzazione delle nuove versioni da verificare separatamente.
+Documenti canonici: Context Master, Architecture, Current State, nel branch r33/documentation. Cartella Drive R33 contiene evidenze (ZIP ruoli, fixture, preflight, DPA, interfacce, export Notebook, C1). Verificare contenuto e risultati, non soltanto presenza. Mirror Drive da allineare alla specifica vigente.
 
 ## Priorità operative
 P0: recupero skill PCR e costituzione primi sei specialisti, qualificazione Hydrogen/Neon e Workspace; Antigravity SDK/ACP/CLI/PyModel; confronto kernel Strands AI Functions, Orkestra, LangGraph; Maestro Brain Compiler; Gembassy modello condiviso; LegalQuants/L-MARS/L-MAD; ArtCraft; PCR-LAB. 
-P1: Hybrid Orchestrator, CodMate, MCPMate, OpenViking, ICM, Claude Mem, Hermes, OpenHarness, AGY MCP, GEPA/Meta-Harness. Decision Tool Gemini Decisions/Jev e locali come strumenti cognitivi e router, prova prioritaria trasversale. 
+P1: Hybrid Orchestrator, CodMate, MCPMate, OpenViking, ICM, Claude Mem, Hermes, OpenHarness, AGY MCP, GEPA/Meta-Harness. Decision Tool Gemini Decisions/Jev e locali: P0 trasversale, come strumenti cognitivi e router. 
 P2: Basis, Octos, AgentsOS. Frame differito; interfaccia SwiftUI da dimensionare dopo MCP Apps. 
 Non attendere scelta runtime per recupero Brain o acquisizioni documentali. No spesa autonoma, no main, no dati professionali in CANTIERE pubblico.
 
 ## Evidenze osservate
-Audit statici: SDK types.py, Hybrid Orchestrator e checkpoint.py, Strands manifest/docs, Orkestra manifest, PyModel manifest/entrypoint, Maestro README/generator, Gembassy README, CodMate servizi e MCPMate crate come master §24. Limiti rilevati: lock seriale demo Google, verdetto malformato fallback prima alternativa, checkpoint pesi non stato; CodMate cache ricostruibile e errori ignorati, MCPMate AGPL, PyModel chiusura pipe arresta figli, Strands InMemory non prova durata. L-MAD/L-MARS risultati pubblicati da qualificare per diritto italiano. Nessuna compilazione o benchmark autenticato effettuato in questa ricognizione; nessuna prova Mac Studio. Non confondere sorgenti letti con codice acquisito e qualificato.
+Audit statici: SDK types.py, Hybrid Orchestrator e checkpoint.py, Strands manifest/docs, Orkestra manifest, PyModel manifest/entrypoint, Maestro README/generator, Gembassy README, CodMate servizi e MCPMate crate come Context Master §§2, 4, 5, 7. Limiti rilevati: lock seriale demo Google, verdetto malformato fallback prima alternativa, checkpoint pesi non stato; CodMate cache ricostruibile e errori ignorati, MCPMate AGPL, PyModel chiusura pipe arresta figli, Strands InMemory non prova durata. L-MAD/L-MARS risultati pubblicati da qualificare per diritto italiano. Nessuna compilazione o benchmark autenticato effettuato in questa ricognizione; nessuna prova Mac Studio. Non confondere sorgenti letti con codice acquisito e qualificato.
 
 ## Prossimi risultati verificabili
 - G0: login ufficiale, servizio/piano/DPA, modello effettivo, quota, costo; no fallback non qualificato. Workspace Standard e Expanded Access distinti da AI Pro; SDK API/locale, Enterprise Gateway consumo. Stato account da verificare, non modificare MX senza scelta.
@@ -20,7 +20,13 @@ Audit statici: SDK types.py, Hybrid Orchestrator e checkpoint.py, Strands manife
 - Local: Gembassy backend e skill drafting, LiteRT/MLX/llama.cpp, memoria e concorrenza, PCR-LAB.
 - Acquisizione: REA/Craft Anything per unità isolate, pin commit/licenze, test differenziali, stima lavoro residuo.
 - Verificare tariffe e consumi reali, separare lavoro professionale e infrastruttura; ricalcolare simulazione.
-- Consolidare evidenze Drive e GitHub senza cancellare precedenti documenti fino a confronto completo; mirror identico verificato, nessuna sincronizzazione automatica presunta.
+- Mantenere soltanto le tre specifiche vigenti, aggiornate organicamente e identiche su GitHub e Drive; conservare evidenze e allegati amministrativi distinti, non dossier concorrenti. Mirror da verificare.
 
 ## Blocchi
 Accesso autenticato e quote professionali non collaudati; Mac Studio futuro; kernel Orkestra non letto nei percorsi iniziali; fork/licenze e compatibilità SDK locali da completare; notebook privato non consultato direttamente. Nessuna decisione finale sulla scelta kernel o costo Matteini. Direttore CANTIERE deve depositare risultati verificabili, non semplici report; verificare stato issue #3 e automazioni senza presumere ricezione del DOT.
+
+## Verifiche tecniche e criteri di accettazione
+Il prototipo T17 non è prodotto né prerequisito. Evidenza disponibile: 7 pass e 2 fail nella prova eseguita; mancato commit dopo gate approvato e accettazione zombie completion prima del nuovo lease. Difetti da non replicare: revisori ricevono lunghezza e non bozza, fork/join sequenziale, digest non verificato alla lettura, scadenza/owner/stato non verificati, idempotency key non vincolata al payload, metriche statiche, fonte fittizia marcata valida. Benchmark sintetico A/B/C/D: 23598/600/601/687 token input stimati, 0/0/15/23 letture, 7/7 fonti contrarie; B omette materiali probatori, qualità equivalente non dimostrata. Non dichiarare 9/9. Test negativi: cross-case, forbidden, fonti fittizie, locator falso, stale base, conflitti, invalidazione selettiva, rifiuto senza retry, cambio modello, crash prima/dopo effetto remoto, esito ambiguo e fencing. Verificare i test live prima di dichiarare risolti i difetti.
+
+## Esclusioni operative
+Non riprendere Frame autonomo, CHUWI, UI SwiftUI completa, sistema autorizzazioni o storico amministrativo delle decisioni; motivazioni e confini nel §14 del Context Master. Non riaprire le esclusioni senza nuova evidenza pertinente. Non confondere candidati non qualificati con soluzioni scartate.
