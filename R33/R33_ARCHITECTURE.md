@@ -5,6 +5,23 @@ Stato: proposta per collaudo, non decisione definitiva. Specifiche e repertorio 
 ## 1. Principi e confini
 Qualità professionale inderogabile; coordinamento deterministico; cognizione ibrida; abbonamenti valorizzati; indipendenza dei runtime. Un solo coordinatore operativo, nessuna duplicazione dei sette motori. Separare identità, modello, runtime, metodo e stato. Antigravity primo candidato operativo, non scelta esclusiva. Nessun sistema amministrativo autorizzazioni né storico indiscriminato delle decisioni; conservare contributi e dissensi agentici professionalmente utili. Frame differito, nessuna memoria concorrente.
 
+### Configurazione di riferimento
+
+La prima configurazione da mettere alla prova è l’ibrida D nella sua forma minima. Le due postazioni condividono su Drive i documenti e le risorse professionali. Sul nodo dello Studio risiedono lo stato dell’incarico e i riferimenti necessari per riprenderlo. Un solo coordinatore governa il passo corrente. Si parte dalla delega diretta a un esecutore qualificato e si usa Durare con SQLite come termine di confronto per la ripresa locale. La scelta del coordinatore resta aperta.
+
+Il punto di continuità fra due esecutori è il lavoro in corso. Per ogni elaborato si deve poter rispondere a quattro domande. Qual è la versione sulla quale posso intervenire? Quali istruzioni restano vincolanti? Quali prove sorreggono o contraddicono il passo in esame? Quale operazione potrebbe essere già stata eseguita? Le prime tre risposte consentono di ricostruire il lavoro professionale. La quarta impedisce che una ripresa produca due volte lo stesso effetto.
+
+| Esigenza | Soluzione da provare per prima | Che cosa può essere eliminato o sostituito |
+|---|---|---|
+| Continuità della pratica | Stato esterno, Case Assistant e Skill Assistant in parallelo con lo specialista | Un terzo gestore permanente del contesto duplicherebbe la selezione. La versione unitaria serve come confronto sperimentale. |
+| Orientamento fra le risorse | Una mappa ICM per fase e rinvii alle risorse approvate | Si può evitare la trasmissione integrale del catalogo. Restano obbligatori l’inventario delle fonti e la verifica dei passi decisivi. |
+| Strumenti | Un catalogo L0 comune, con una selezione per incarico realizzata dall’adattatore | Se il canale offre già questa distinzione, bastano la traduzione dei comandi e la prova di conformità. Nessun servizio IronClaw dedicato. |
+| Ripresa | Confronto tra ripresa nativa e Durare con SQLite, a parità di stato esportabile | Se il canale nativo regge anche al cambio di esecutore, si può omettere il motore aggiuntivo. Restate può prendere il posto della ripresa locale se risolve una lacuna misurata nella gestione concorrente. |
+| Ricerca | Accesso diretto e indice lessicale ricostruibile | Un indice relazionale si giustifica per nessi omessi, una memoria temporale per successioni o rettifiche mal ricostruite. Occorre isolare i due errori prima di scegliere GBrain o Hindsight. |
+| Esecuzione e collaudo | Canali ufficiali e riproduzione locale di risposte sintetiche | Rig rimane in laboratorio finché un adattatore esistente copre l’incarico. ZeroClaw offre un criterio per distinguere il nuovo tentativo dal cambio di esecutore. Si esclude il cambio automatico dopo un rifiuto definitivo. |
+
+La possibilità più utile per lo Studio è far proseguire una revisione a un altro avvocato mentre il primo verifica una prova sopravvenuta. I due lavorano sulla stessa base identificata. La proposta del secondo resta separata se la base cambia. Il Case Assistant individua i passaggi che dipendono dalla nuova prova, compresi quelli approvati da segnalare all’avvocato. Lo Skill Assistant riapre la scelta del metodo solo se cambia l’operazione. La prova decisiva consiste nel conservare le parti estranee alla rettifica e nel ritrovare anche l’obiezione rimasta senza risposta.
+
 ### Unità di lavoro
 
 L’unità da preservare è l’elaborazione professionale attraverso tutte le sue revisioni. Il criterio decisivo è che il secondo avvocato, il giorno seguente e con un altro esecutore, possa intervenire sul medesimo testo, conoscendo ciò che resta da decidere e ritrovando le prove, senza ricostruire la conversazione.
@@ -55,6 +72,12 @@ Contratto proposto executor: start/resume/status/cancel, risultati tipizzati, ri
 
 Il coordinatore associa i tre contributi alla stessa richiesta, alla pratica pertinente e alla revisione di base. La trasmissione simultanea riguarda l’input, senza duplicare il fascicolo nelle tre sessioni. Prima di applicare un contributo tardivo, verificare che la revisione e lo scopo siano ancora attuali. Un assistente privo di integrazioni utili può limitarsi a confermare la disponibilità delle risorse predisposte. Se manca un elemento decisivo, l’esecutore lo recupera direttamente o esplicita il limite prima di concludere sul punto.
 
+### Prima di ripetere una scrittura
+
+Il coordinatore associa l’operazione al destinatario, alla revisione attesa e all’impronta del contenuto. Se si interrompe dopo la richiesta, l’esecutore subentrante verifica l’esito presso il destinatario. Una corrispondenza univoca consente di chiudere il passo. Un contenuto diverso o più corrispondenze impongono di isolare il conflitto. Se il riscontro è indisponibile o ancora incompleto, l’operazione resta sospesa e il lavoro indipendente prosegue. Una risposta vuota di un indice in ritardo non dimostra l’assenza dell’effetto.
+
+Un nuovo tentativo è ammissibile soltanto quando il destinatario garantisce la deduplicazione della stessa operazione oppure quando è accertato che il primo tentativo non ha prodotto né potrà produrre effetti. Restano fermi i controlli professionali. Il coordinatore respinge il risultato tardivo di chi ha perso la titolarità del passo. Questo controllo locale da solo non impedisce una scrittura tardiva presso il destinatario.
+
 ## 3. Alternative da collaudare
 
 | Configurazione | Composizione | Prova che ne decide l’utilità |
@@ -69,6 +92,8 @@ La preferenza per D riguarda il disegno. A stabilisce quanto poco sia necessario
 ### Possibili implementazioni del coordinatore
 
 Le quattro varianti K riguardano il solo coordinatore. Ciascuna è valutabile dentro più configurazioni.
+
+K-0. Delega diretta con stato esterno e controllo deterministico del passo. Misura il valore aggiunto delle quattro varianti seguenti.
 
 K-A. SDK Antigravity dominante, Dynamic Workflows, delega ACP/MCP/CLI.
 
@@ -87,7 +112,7 @@ Non sovrapporre quattro coordinatori. Confrontare ciascuno con fixture identica;
 
 **Integrata.** Verificare che un ambiente agentico o una piattaforma per il nodo permetta accesso programmatico ai risultati, isolamento della singola pratica, esportazione e recupero dei riferimenti originali. Se un vantaggio è disponibile solo nell’interfaccia del fornitore, può essere utile all’avvocato ma non è una primitiva acquisita dagli assistenti.
 
-**Ibrida.** La prima estensione della minima è una proiezione ricostruibile delle relazioni e delle fonti. Inserire GBrain se migliora il reperimento, Hindsight se serve il recupero temporale e Letta se la manutenzione attiva supera i meccanismi di sessione. Adottare solo la parte necessaria. Se lo stesso risultato è raggiunto con una ricerca deterministica e il pacchetto di lavoro, il servizio più complesso resta in riserva.
+**Ibrida.** La prima estensione da confrontare, se la ricerca di base omette nessi decisivi, è una proiezione ricostruibile delle relazioni e delle fonti. Inserire GBrain se migliora il reperimento, Hindsight se serve il recupero temporale e Letta se la manutenzione attiva supera i meccanismi di sessione. Adottare solo la parte necessaria. Se lo stesso risultato è raggiunto con una ricerca deterministica e il pacchetto di lavoro, il servizio più complesso resta in riserva.
 
 Il confronto fra i coordinatori K-A–K-D è distinto. L’opzione Antigravity SDK con Strands AI Functions va verificata assegnando a uno solo dei due il controllo del passo corrente. Confrontare anche la delega diretta a un esecutore senza SDK aggiuntivo. Se il secondo coordinatore è eliminabile senza perdita di ripresa o qualità, eliminarlo.
 
@@ -140,6 +165,9 @@ ICM RinDig contratti di fase, gerarchia di pertinenza R33 distinta da profondit�
 LOCAL/SUB_DPA/API_DPA/SUB_CONSUMER; qualificare specifico servizio, dati e condizioni, poi capacità professionale, infine costo e quota. SDK cloud API, locale senza cloud; CLI/ACP ufficiali per abbonamenti, no proxy inferenziale né riuso OAuth. Gateway a consumo. API infrastrutturali 10–20 EUR/USD mensili ordine accettabile, 100 da valutare; non autorizzazione di spesa. Misurare consumi separati e non duplicare materiali nel planner. Inferenza locale eventuale, da confrontare su Apple Silicon, NVIDIA, AMD e altre architetture idonee. Mac Studio 64 GB, LiteRT/MLX/oMLX/llama.cpp fra le ipotesi; modello condiviso fra identità. Decision Tool decide/assess/score, quesiti dinamici dagli LLM, incertezza/astensione, verifica originale; mai probabilità di vittoria. L-MAD indipendenza iniziale, confronto mirato, fonti, dissenso; L-MARS esistenza, identificazione, fedeltà, pertinenza, supporto, applicabilità. No consenso forzato.
 
 ## 7. Strumenti e scrivania
+
+Lo Skill Assistant consulta il catalogo comune. L’adattatore espone all’esecutore gli strumenti effettivamente utilizzabili per quella fase, distinguendo esplicitamente nessuno strumento, un insieme nominato e un profilo risolto. Nella verifica di una citazione il revisore può consultare gli originali della pratica senza ricevere alcun comando di modifica. Se cambia esecutore, si ricostruisce la selezione sul nuovo canale prima di usarlo. Un’anteprima troncata serve alla ricerca. Per citare occorrono il passo risolto sull’originale, la sua posizione e il contesto sufficiente a escludere omissioni di senso.
+
 Workspace MCP ufficiali dove sufficienti, ArtCraft/WordCraft e craft-libs per documenti, locator e PEC; PCT/eSAW, firma, FatturaPA, agenda, Tasks, Drive, mobilità Apple. MCP Apps prototipo prima di dimensionare SwiftUI; CodMate donatore viste/sessioni, non intera applicazione. Frame futuro indipendente via MCP, formato non deciso, Archive originale distinto. Nessun tablet, nessun obbligo offline permanente.
 
 ## 8. Qualificazione e acquisizione

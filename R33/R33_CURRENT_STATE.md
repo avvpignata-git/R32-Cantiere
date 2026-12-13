@@ -1,6 +1,6 @@
 # R33 – Stato corrente | 13 dicembre 2026
 
-Documenti canonici: Context Master, Architecture, Current State, nel branch r33/documentation. Cartella Drive R33 contiene evidenze (ZIP ruoli, fixture, preflight, DPA, interfacce, export Notebook, C1). Verificare contenuto e risultati, non soltanto presenza. Mirror Drive da allineare alla specifica vigente.
+Documenti canonici: Context Master, Architecture, Current State, nel branch r33/documentation. Cartella Drive R33 contiene evidenze (ZIP ruoli, fixture, preflight, DPA, interfacce, export Notebook, C1). Verificare contenuto e risultati, non soltanto presenza. La proposta architetturale di riferimento è descritta in R33_ARCHITECTURE.md.
 
 ## Priorità operative
 P0: recupero skill PCR e costituzione primi sei specialisti, qualificazione Hydrogen/Neon e Workspace; Antigravity SDK/ACP/CLI/PyModel; confronto kernel Strands AI Functions, Orkestra, LangGraph; Maestro Brain Compiler; Gembassy modello condiviso; LegalQuants/L-MARS/L-MAD; ArtCraft; PCR-LAB. 
@@ -8,7 +8,15 @@ P1: Hybrid Orchestrator, CodMate, MCPMate, OpenViking, ICM, Claude Mem, Hermes, 
 P2: Basis, Octos, AgentsOS. Frame differito; interfaccia SwiftUI da dimensionare dopo MCP Apps. 
 Non attendere scelta runtime per recupero Brain o acquisizioni documentali. No spesa autonoma, no main, no dati professionali in CANTIERE pubblico.
 
+## Prova prioritaria di integrazione
+
+Confrontare la delega diretta e la ripresa locale sul medesimo elaborato sintetico. Il secondo avvocato subentra quando il primo esecutore ha scritto ma non ha ancora registrato l’esito. Controllare anche il caso in cui, durante l’interruzione, la fonte cambi e una negazione diventi decisiva. Per superare la prova occorrono un solo effetto, nessuna modifica estranea, reperimento del passo integrale e isolamento del risultato tardivo. Se il riscontro è impossibile, attendere sul solo passo incerto. Confrontare Restate sulla lacuna residua. Il confronto non richiede sviluppo del Frame.
+
 ## Evidenze osservate
+
+**Strumenti.** I quattro controlli su [IronClaw](https://github.com/avvpignata-git/R32-Cantiere/blob/a466ba16bfbfbdbd85ed465f848c40c9c3b84542/discovery/evidence/2026-12-13/ironclaw/REPORT.md) riguardano strutture isolate con tipi sostitutivi. Mostrano come distinguere il catalogo dalle selezioni per incarico. Da verificare sull’adattatore effettivo la distinzione tra nessuno strumento, insieme esplicito e profilo, anche dopo un cambio di modello. L’isolamento in esercizio resta da dimostrare.
+
+**Interruzione dopo scrittura.** [Prova sintetica riproducibile](../discovery/evidence/r33-ripresa/verifica.py) con Python 3 e due basi SQLite temporanee. Un processo termina subito dopo la scrittura nel deposito simulato. Il processo subentrante chiude il passo in caso di corrispondenza, lo sospende se manca visibilità e rileva il conflitto se il contenuto è diverso. Tre scenari superati, una sola riga nel deposito per ciascuno e aggiornamento locale tardivo respinto. La prova simula l’indisponibilità del riscontro e la titolarità scaduta. Non copre una gara simultanea tra scrittori, un servizio remoto, Durare, Restate o l’invio di una PEC.
 
 **Contesto A–F.** Integrità verificata per F1–F3: 24 fonti, input distinti dalle risposte attese. [Evidenza tecnica](https://github.com/avvpignata-git/R32-Cantiere/blob/824de9f2d6d85006ef6cd97518bf18318d0ca327/discovery/evidence/2026-12-13/context-af/PREFLIGHT.md). Il confronto tra modelli non è iniziato, e i 54 slot di misura non sono risultati. La Direzione Cantiere definisce disegno e criteri; al modello arriva solo il perimetro di fascicolo, modalità e fase autorizzato.
 
@@ -29,10 +37,10 @@ Audit statici: SDK types.py, Hybrid Orchestrator e checkpoint.py, Strands manife
 - Local: Gembassy backend e skill drafting, LiteRT/MLX/llama.cpp, memoria e concorrenza, PCR-LAB.
 - Acquisizione: REA/Craft Anything per unità isolate, pin commit/licenze, test differenziali, stima lavoro residuo.
 - Verificare tariffe e consumi reali, separare lavoro professionale e infrastruttura; ricalcolare simulazione.
-- Mantenere soltanto le tre specifiche vigenti, aggiornate organicamente e identiche su GitHub e Drive; conservare evidenze e allegati amministrativi distinti, non dossier concorrenti. Mirror da verificare.
+- Mantenere soltanto le tre specifiche vigenti, aggiornate organicamente e identiche su GitHub e Drive; conservare evidenze e allegati amministrativi distinti, non dossier concorrenti. Verificare l’identità dei contenuti dopo ogni aggiornamento.
 
 ## Blocchi
-Accesso autenticato e quote professionali non collaudati; Mac Studio futuro; kernel Orkestra non letto nei percorsi iniziali; fork/licenze e compatibilità SDK locali da completare; notebook privato non consultato direttamente. Nessuna decisione finale sulla scelta kernel o costo Matteini. Direttore CANTIERE deve depositare risultati verificabili, non semplici report; verificare stato issue #3 e automazioni senza presumere ricezione del DOT.
+Accesso autenticato e quote professionali non collaudati; inferenza locale eventuale; kernel Orkestra non letto nei percorsi iniziali; fork/licenze e compatibilità SDK locali da completare; notebook privato non consultato direttamente. Nessuna decisione finale sulla scelta kernel o costo Matteini. Direttore CANTIERE deve depositare risultati verificabili, non semplici report; verificare stato issue #3 e automazioni senza presumere ricezione del DOT.
 
 ## Verifiche tecniche e criteri di accettazione
 Il prototipo T17 non è prodotto né prerequisito. Evidenza disponibile: 7 pass e 2 fail nella prova eseguita; mancato commit dopo gate approvato e accettazione zombie completion prima del nuovo lease. Difetti da non replicare: revisori ricevono lunghezza e non bozza, fork/join sequenziale, digest non verificato alla lettura, scadenza/owner/stato non verificati, idempotency key non vincolata al payload, metriche statiche, fonte fittizia marcata valida. Benchmark sintetico A/B/C/D: 23598/600/601/687 token input stimati, 0/0/15/23 letture, 7/7 fonti contrarie; B omette materiali probatori, qualità equivalente non dimostrata. Non dichiarare 9/9. Test negativi: cross-case, forbidden, fonti fittizie, locator falso, stale base, conflitti, invalidazione selettiva, rifiuto senza retry, cambio modello, crash prima/dopo effetto remoto, esito ambiguo e fencing. Verificare i test live prima di dichiarare risolti i difetti.

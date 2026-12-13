@@ -11,13 +11,9 @@ Ambiente professionale ibrido, multimodello e a sostituibilità permanente per P
 
 ## 1. Principi e obiettivi
 
-Il presente mandato integra la documentazione architetturale vigente di R33, recependo le decisioni del committente, le acquisizioni tecnologiche, gli approfondimenti metodologici e le risultanze delle consultazioni indipendenti intervenute nel corso della giornata.
+La Direzione riesamina l’intera architettura a partire dalle attività dei due avvocati, dai vincoli del progetto e dalle evidenze disponibili. A ogni nuova acquisizione rilegge le specifiche, lo stato delle prove e i documenti interessati. Ricostruisce anzitutto la soluzione che sceglierebbe oggi se nessun componente fosse già installato. Confronta poi questa soluzione con quella in uso, tenendo conto del lavoro riutilizzabile, dei costi di passaggio, della reversibilità e delle funzioni che andrebbero perdute.
 
-Non costituisce una sostituzione del documento master, né autorizza l'abbandono delle acquisizioni precedenti per il solo fatto che siano emersi nuovi candidati tecnologici.
-
-La direzione deve ricondurre l'intero patrimonio delle acquisizioni a un disegno organico, eliminando le ridondanze, valorizzando il codice già disponibile e preservando integralmente i requisiti professionali del progetto.
-
-Il criterio generale è quello della stabilità dell'architettura e della sostituibilità delle implementazioni.
+L’Architettura espone una sola proposta di riferimento e distingue le alternative ancora da provare. Il Master conserva i requisiti e il repertorio tecnico. Lo Stato corrente documenta i risultati riproducibili e le lacune aperte. Le scelte valgono in tutte le sezioni che ne dipendono. Una novità può cambiare anche i confini fra le funzioni. La stabilità dell’architettura tutela la continuità del lavoro professionale e la sostituibilità delle implementazioni.
 
 La numerazione M01–M66 identifica le disposizioni per materia. Per il patrimonio professionale fa fede Drive. Per i tre documenti progettuali fa fede il ramo r33/documentation. Gli indici sono rigenerabili. Il server conserva lo stato operativo indispensabile alla prosecuzione del lavoro. La priorità del § M39 riguarda le richieste dell’avvocato, non le letture autonome degli specialisti.
 
@@ -125,7 +121,9 @@ Il confronto riguarda la sostituibilità delle singole funzioni, anche quando il
 
 L’esempio Hybrid Gauntlet suggerisce di affidare la preparazione a un modello e verifiche circoscritte ad altri. Per trasferirlo al lavoro professionale occorre qualificare la parallelizzazione effettiva, l’isolamento dei giudizi e il comportamento davanti a una risposta malformata. Un responso illeggibile richiede astensione o nuova verifica, mai scelta tacita della prima alternativa. Il percorso locale confronta LiteRTAgentConfig e LocalOpenAIAgentConfig, ove presenti, con endpoint locali compatibili, MLX, Ollama e llama.cpp. Verificare parità degli strumenti, streaming, annullamento, contesto e dati effettivamente usciti dal nodo.
 
-### M15. Restate
+### M15. Ripresa locale e confronto con Restate
+
+Il riferimento misurato è [Durare con SQLite](https://github.com/avvpignata-git/R32-Cantiere/blob/c31c2a85addb1ada19ed6a746cdcf8fa8d8966e2/discovery/evidence/2026-12-13/restate-durare/REPORT.md), revisione del donatore a8b3af709f1c9921871f986de4328f1ad5bb715f. Le nove prove R33, ripetute alla riapertura, coprono fra l’altro la revisione obsoleta e il passo già registrato. Il confronto con Restate riguarda il subentro concorrente e l’interruzione fra effetto e registrazione. Il riscontro del destinatario resta necessario qualunque sia il motore.
 
 Approfondire in particolare:
 
@@ -150,6 +148,8 @@ Confrontare la ripresa al singolo passo con la ripresa dell'intera sessione offe
 Qualificare puntualmente la licenza BUSL applicabile al server e le condizioni MIT degli SDK.
 
 ### M16. Rig e primitive agentiche Rust
+
+Il [riscontro su Rig](https://github.com/avvpignata-git/R32-Cantiere/blob/31c91af4910f4ecc5a17a5ee7b9c16660a9060a8/discovery/evidence/2026-12-13/rig/REPORT.md) circoscrive l’utilità immediata alla riproduzione di chiamate sintetiche in laboratorio. L’impiego nel nucleo presuppone una lacuna degli adattatori esistenti, riprodotta sullo stesso incarico.
 
 Qualificare Rig come possibile libreria per:
 
@@ -1345,11 +1345,9 @@ Simpliciter Business e MCP, Normattiva, EUR-Lex; candidati LawMCP (https://lawmc
 
 WhatsApp come ingresso clienti (gateway da qualificare), centralino Zadarma con agente Elena, numero verde, trasferimenti ai due avvocati, riepiloghi e appuntamenti ove consentiti. Integrazioni Apple: Continuity Camera, scansione iPhone tramite VNDocumentCamera, OCR locale, QuickLook Preview Extensions, Handoff, Universal Clipboard, App Intents, Shortcuts, WidgetKit/Live Activities per scadenze con riservatezza. Voce/dettatura e trascrizione locale. Nessun tablet necessario; Android non prioritario nel regime Apple.
 
-### M49. Preservazione delle acquisizioni precedenti
+### M49. Acquisizioni ArtCraft
 
-Le recenti consultazioni hanno dimostrato che alcuni interlocutori non disponevano di una conoscenza adeguata delle acquisizioni già effettuate dal Cantiere in relazione ad ArtCraft.
-
-La direzione deve pertanto preservare e integrare integralmente il precedente lavoro di ricognizione, estrazione e qualificazione.
+La valutazione di ArtCraft comprende integralmente il lavoro di ricognizione, estrazione e qualificazione del Cantiere. La comparazione fra soluzioni richiede che ciascuna sia valutata tenendo conto delle primitive già disponibili.
 
 Non considerare ArtCraft una semplice raccolta di applicazioni grafiche o di accessori delle postazioni professionali.
 
@@ -1358,6 +1356,8 @@ Non considerare ArtCraft una semplice raccolta di applicazioni grafiche o di acc
 MarkItDown, Docling, Docling.rs e OpenDataLoader PDF restano termini di confronto per ingestione, tabelle, ordine di lettura e recupero dei riferimenti. Una conversione utile per la ricerca non è di per sé idonea alla citazione letterale o alla revisione di un atto. Verificare a parità di originale note, intestazioni, pagine, paragrafi, caratteri speciali, commenti e revisioni. Separare WordCraft MCP, PdfCraft, il launcher e le librerie condivise. La scelta di un lettore non vincola il formato del futuro Frame.
 
 ### M50. Grammatica operativa canonica
+
+Dal [collaudo parziale di IronClaw](https://github.com/avvpignata-git/R32-Cantiere/blob/a466ba16bfbfbdbd85ed465f848c40c9c3b84542/discovery/evidence/2026-12-13/ironclaw/REPORT.md) si ricava la distinzione tra catalogo L0, strumenti disponibili per il singolo incarico e verifica della singola lettura. Il catalogo resta unico. L’adattatore distingue un insieme esplicito, l’assenza di strumenti e il richiamo di un profilo. L’assenza di strumenti non deve attivare implicitamente un profilo più ampio. In lettura vanno risolti pratica, fonte, revisione, impronta e posizione. Il controllo si integra nel canale esistente. Restano esclusi il demone completo e un sistema autonomo di gestione delle autorizzazioni, che non occorrono per questa funzione.
 
 Preservare l'indirizzo relativo all'acquisizione del Catalogo Comandi ArtCraft quale possibile grammatica operativa canonica del livello deterministico.
 
@@ -1484,11 +1484,9 @@ Le prove bare-metal o in macchina virtuale devono essere condotte in ambiente is
 
 Non confondere l'esistenza di un repository, la disponibilità di un'immagine o la predisposizione di un protocollo sperimentale con l'avvenuta compilazione e il superamento dei test.
 
-### M55. Prima consultazione
+### M55. Alternative di composizione del sistema
 
-Sono stati acquisiti tre pareri indipendenti relativi alla configurazione architetturale complessiva.
-
-Le convergenze principali riguardano:
+I tre pareri indipendenti sulla configurazione complessiva convergono sui punti seguenti.
 
 - Google Drive quale fonte canonica;
 - Agent Skills;
@@ -1519,13 +1517,9 @@ Tali differenze costituiscono materiale utile per elaborare configurazioni realm
 
 Il primo parere preferisce Hindsight ed esclude GBrain nella sua combinazione. Il secondo mantiene in riserva livelli ulteriori di memoria. Il terzo preferisce GBrain per un indice sostituibile. Queste alternative riguardano il recupero del patrimonio. Nessuna risolve da sola la continuità del testo approvato. Le stime non possono essere sommate né convertite in un’offerta di sviluppo. Le valutazioni relative a singole domande indipendenti non si applicano automaticamente alla preparazione di un atto.
 
-### M56. Seconda consultazione
+### M56. Continuità del lavoro su uno stesso elaborato
 
-A seguito della precisazione del committente sulla natura multi-iterativa del lavoro forense, tutti e tre i consulenti hanno modificato sostanzialmente il proprio giudizio sul Context Manager.
-
-Le precedenti conclusioni contrarie alla sua funzione permanente sono state ritirate o significativamente riformulate.
-
-I nuovi pareri convergono su:
+Per un incarico che si sviluppa attraverso centinaia di interventi, i tre pareri specialistici sulla continuità del lavoro concordano sui requisiti seguenti.
 
 - necessità della manutenzione attiva del contesto;
 - stato esterno alle sessioni;
@@ -1590,6 +1584,10 @@ I collegamenti per materia sono piste delle ricognizioni, con lo stesso grado di
 **Piattaforme** · [buckyos/buckyos](https://github.com/buckyos/buckyos), [chittios/chitti](https://github.com/chittios/chitti), [fingersnail/AgentOS](https://github.com/fingersnail/AgentOS), [GigaAssistant/gigaos](https://github.com/GigaAssistant/gigaos), [nearai/ironclaw](https://github.com/nearai/ironclaw), [zeroclaw-labs/zeroclaw](https://github.com/zeroclaw-labs/zeroclaw).
 
 ### M59. Matrice funzionale unitaria
+
+Per ogni novità si confrontano la soluzione vigente, la soluzione priva del componente esaminato e quella che lo sostituisce. Si precisa quale operazione diventa possibile, quale limite effettivo viene rimosso, quale componente o passaggio manuale diventa superfluo e quali dipendenze restano. Se la proposta apre una possibilità prima assente, la prova riproduce il nuovo incarico e misura anche il lavoro richiesto ai due avvocati. Se non cambia alcun esito utile e aumenta la manutenzione, si conserva la configurazione più semplice.
+
+La conclusione si applica al disegno complessivo, ai contratti, alle integrazioni, all’organico, ai collaudi e alle stime economiche. Una soluzione esclusa conserva la ragione tecnica o professionale dell’esclusione e la condizione che potrebbe riaprire l’esame. Una soluzione priva di prove sufficienti resta da qualificare. Sono eliminati dal testo corrente i presupposti incompatibili con la scelta vigente.
 
 Ricondurre tutti i candidati, precedenti e sopravvenuti, a una matrice funzionale unitaria.
 
@@ -1841,11 +1839,11 @@ T01 Frame; T02 Core Rust durevole; T03 ArtCraft documenti/posta/PEC; T04 agenti/
 
 Le alternative, il repertorio e i presupposti economici sono collocati per funzione nel Master e nell’Architettura. Il grado di prova resta associato al singolo componente. L’eventuale rinvio di un’integrazione non cancella le acquisizioni o la motivazione della scelta.
 
-### M65. Risultati da consegnare
+### M65. Contenuto della specifica vigente
 
-La direzione deve produrre:
+La Direzione mantiene unitariamente i seguenti elementi, ciascuno nella sezione cui appartiene.
 
-1. Aggiornamento integrativo del documento architetturale master.
+1. Disegno complessivo aggiornato e coerente con il documento master.
 2. Matrice consolidata dei candidati.
 3. Elenco delle acquisizioni confermate.
 4. Elenco delle componenti effettivamente estraibili.
