@@ -357,3 +357,6 @@ Il [test CLI riproducibile](https://github.com/avvpignata-git/R32-Cantiere/commi
 
 
 Il [workflow di sviluppo](https://github.com/avvpignata-git/R32-Cantiere/commit/18bb639ad5385627f84fa823416f46d5fa234fb3) include ora i quattro test CLI e si attiva anche sulle modifiche al caso Evidence Analyst e al file dei test. Il run push non era ancora visibile alla prima verifica. Il [Judge sul commit dei test](https://github.com/avvpignata-git/R32-Cantiere/actions/runs/49049414661) ha restituito failure. Punto di ripresa: leggere il run push del workflow di sviluppo e mantenere distinto l'esito del Judge indipendente. G0 dal vivo senza nuove evidenze nella coda.
+
+
+Il [run di sviluppo 49054726782](https://github.com/avvpignata-git/R32-Cantiere/actions/runs/49054726782) ha concluso con successo la CI dei due classificatori. Il 13 dicembre il probe Codex App Server (blob `a0bc95aa50e5854082e76903c2c95ca5200f1632`) è stato rieseguito in cloud con codex-cli 0.172.0-alpha.2 e profilo vuoto: handshake riuscito, lettura della quota rifiutata perché richiede autenticazione. Nessuna chiamata a modello. Nell'esecutore corrente i comandi `agy` e `antigravity` non risultano nel PATH. Punto di ripresa: usare sessioni cloud private predisposte con i client ufficiali, completare l'accesso e verificare la quota prima del prompt. Il riscontro degli addebiti rimane separato.
