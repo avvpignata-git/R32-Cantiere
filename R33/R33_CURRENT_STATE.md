@@ -1,27 +1,43 @@
-# R33 – Stato corrente | 13 dicembre 2026
+# R33 – Stato corrente | 14 dicembre 2026
 
 Documenti canonici: Context Master, Architecture, Current State, nel branch r33/documentation. Cartella Drive R33 contiene evidenze (ZIP ruoli, fixture, preflight, DPA, interfacce, export Notebook, C1). Verificare contenuto e risultati, non soltanto presenza. La proposta architetturale di riferimento è descritta in R33_ARCHITECTURE.md.
 
 ## Priorità operative
 
-P0 per l’integrazione cognitiva. Eseguire M61 in un’unica lavorazione con esecutore, Case Assistant, Skill Assistant e Compliance Sentinel. Prima configurazione con tre istanze specializzate dello stesso agente generalista. Le [sei prove sintetiche](../discovery/evidence/r33-assistenza/input) riguardano il perimetro della correzione, l’integrità di una negazione, la distinzione fra allegazione e fatto, una successiva estensione del mandato e la conservazione di spazi e a capo. R05 prosegue R02. Separare fisicamente le risposte attese dall’ambiente dei partecipanti. Questi casi non sostituiscono le serie A–F.
+Il programma converge su un solo incarico sintetico riprendibile dalla seconda postazione. I cinque filoni C1–C5 sono responsabilità di prova. Restano distinti dai sei livelli funzionali, dai tre cicli e dalle serie comparative A–F. P0 indica le attività da avviare subito. P1 procede in parallelo appena disponibile l’ingresso necessario. La qualifica G0 dei canali resta trasversale.
 
-Per ogni richiesta confrontare testo originale e impronta nei quattro ingressi, osservare separatamente consegna, avvio e termine di ciascun lavoro. Ritardare deliberatamente lo Skill Assistant e verificare che esecutore e altri assistenti proseguano sulle parti indipendenti. Ripetere con subentro dell’esecutore, scartando il rilievo ormai superato sulla revisione precedente. Rilevare violazioni sfuggite, falsi allarmi, interventi dell’avvocato, tempi e consumi per ruolo. L’esperimento richiede evidenze distinte per simulazione, esecuzione con modelli e utilizzo della scrivania. Stato della prova integrata da verificare sul primo deposito del Cantiere.
+| Filone | Primo risultato da verificare | Scelta che il risultato consente |
+|---|---|---|
+| C1 · P0 · Company Brain | Stessa identità, prescrizione, skill ed esempio in due ambienti, con prova di rigenerazione | Delimitare OKF, ICM, Infinite Brain e Maestro ed eliminare rappresentazioni manuali duplicate |
+| C2 · P0 · Assistenza | R02 seguito da R05 con quattro ingressi, assistente ritardato e cambio di esecutore | Valutare l’implementazione comune e in quali ruoli serva capacità ulteriore |
+| C3 · P0 · Scrivania | Una pendenza con apertura della fonte, confronto ArtCraft e ripresa su altra postazione | Confrontare le quattro varianti della scrivania e stimare lo sviluppo residuo |
+| C4 · P1 · Autonomia | PEC simulata, desktop chiuso, duplicato e riavvio con una sola pendenza | Stabilire se le funzioni native bastino e quale lacuna richieda un servizio durevole |
+| C5 · P1 · Laboratorio | Un errore riprodotto, ipotesi e criteri fissati prima della modifica, verifica su casi separati | Distinguere il miglioramento trasferibile dalla correzione locale e respingere regressioni |
 
-P0 per la scrivania. Provare la variante Rune A con un pannello di pendenze che apra una fonte tramite identificativo R33 e riprenda la stessa lavorazione fuori da OpenCode. Confrontare con Hermes Desktop Inbox sulla medesima prova. Per la variante C, misurare sul corpus sintetico ArtCraft il costo delle ricerche accentate e la copertura di note e revisioni. La variante B resta subordinata a un limite documentato delle altre superfici. Proseguono in parallelo G0 e la qualifica degli esecutori.
+Per C1 utilizzare dapprima risorse sintetiche. Confrontare definizione canonica e contenuto ricostruito nei due ambienti. La disponibilità degli originali professionali su Drive non ne consente la pubblicazione nel repository.
+
+Per C2 eseguire M61 in un’unica lavorazione con esecutore, Case Assistant, Skill Assistant e Compliance Sentinel. Prima configurazione con tre istanze specializzate dello stesso agente generalista e dello stesso modello intermedio. Le [sei prove sintetiche](../discovery/evidence/r33-assistenza/input) riguardano il perimetro della correzione, l’integrità di una negazione, la distinzione fra allegazione e fatto, una successiva estensione del mandato e la conservazione di spazi e a capo. R05 prosegue R02. Separare fisicamente le risposte attese dall’ambiente dei partecipanti. Questi casi non sostituiscono le serie A–F.
+
+Per ogni richiesta confrontare testo originale e impronta nei quattro ingressi, osservare separatamente consegna, avvio e termine di ciascun lavoro. Ritardare deliberatamente lo Skill Assistant e verificare che esecutore e altri assistenti proseguano sulle parti indipendenti. Ripetere con subentro dell’esecutore, scartando il rilievo ormai superato sulla revisione precedente. Rilevare violazioni sfuggite, falsi allarmi, interventi dell’avvocato, tempi e consumi per ruolo. L’esperimento richiede evidenze distinte per simulazione, esecuzione con modelli e utilizzo della scrivania. I sei casi sono predisposti. Il superamento va documentato con esiti distinti. Proseguire in P1 fino a 100, 200 e 500 interazioni sullo stesso elaborato secondo M63.
+
+Per C3 provare la variante Rune A con un pannello di pendenze che apra una fonte tramite identificativo R33 e riprenda la stessa lavorazione fuori da OpenCode. Confrontare con Hermes Desktop e con il plugin di terzi Desktop Inbox. Nella variante D provare la residenza Hermes con il pannello Rune e i comandi ArtCraft, poi verificare separatamente il contributo di A2UI, AG-UI e MCP Apps. Contare le duplicazioni di stato e il lavoro di raccordo. Per la variante C, misurare sul corpus sintetico ArtCraft il costo delle ricerche accentate e la copertura di note e revisioni. La variante B resta subordinata a un limite documentato delle altre superfici. Proseguono in parallelo G0 e la qualifica degli esecutori.
 
 Prima prova G0 su Antigravity con sessione singola, Orchestrator e Swarm separati. La documentazione include i piani Pro idonei per Orchestrator e indica Swarm in anteprima. La sessione Google One osservata riguarda un profilo diverso da quello di prova. Il relativo piano non può essere attribuito al profilo R33. Nessun client Antigravity disponibile nel banco locale. Abilitazione, quota, applicazione delle skill e separazione effettiva dei verificatori restano aperte. Nessuna modifica degli account.
 
-In parallelo confrontare la coda nativa con Desktop Inbox e misurare la delega su eventi prima di introdurre un servizio ulteriore. Applicare la stessa prova a First Mate nel Cantiere e a un esecutore professionale su materiale sintetico. La matrice dei candidati è nel Master M22, M26, M35, M36, M50 e M59. Il laboratorio non modifica i flussi in esercizio.
+Per C4 confrontare la coda nativa con Desktop Inbox e misurare la delega su eventi prima di introdurre un servizio ulteriore. Applicare la stessa prova a First Mate nel Cantiere e a un esecutore professionale su materiale sintetico. La matrice dei candidati è nel Master M22, M26, M35, M36, M50 e M59. Il laboratorio non modifica i flussi in esercizio.
 
-P0: recupero skill PCR e costituzione primi sei specialisti, qualificazione Hydrogen/Neon e Workspace; Antigravity SDK/ACP/CLI/PyModel; confronto kernel Strands AI Functions, Orkestra, LangGraph; Maestro Brain Compiler; Gembassy modello condiviso; LegalQuants/L-MARS/L-MAD; ArtCraft; PCR-LAB. 
-P1: Hybrid Orchestrator, CodMate, MCPMate, OpenViking, ICM, Claude Mem, Hermes, OpenHarness, AGY MCP, GEPA/Meta-Harness. Decision Tool Gemini Decisions/Jev e locali: P0 trasversale, come strumenti cognitivi e router. 
+P0: recupero skill PCR e costituzione primi sei specialisti, qualificazione Hydrogen/Neon e Workspace; Antigravity SDK/ACP/CLI/PyModel; confronto kernel Strands AI Functions, Orkestra, LangGraph; ICM, Maestro Brain Compiler, Hermes per C3; Gembassy modello condiviso; LegalQuants/L-MARS/L-MAD; ArtCraft; PCR-LAB. 
+P1: Hybrid Orchestrator, CodMate, MCPMate, OpenViking, Claude Mem, OpenHarness, AGY MCP, GEPA/Meta-Harness, SkillOpt e SkillsBench per C5. Decision Tool Gemini Decisions/Jev e locali: P0 trasversale, come strumenti cognitivi e router. 
 P2: Basis, Octos, AgentsOS. Frame differito; interfaccia SwiftUI da dimensionare dopo il confronto Rune, Hermes e MCP Apps. 
 Non attendere scelta runtime per recupero Brain o acquisizioni documentali. No spesa autonoma, no main, no dati professionali in CANTIERE pubblico.
 
 ## Prova prioritaria di integrazione
 
-Confrontare la delega diretta e la ripresa locale sul medesimo elaborato sintetico. Il secondo avvocato subentra quando il primo esecutore ha scritto ma non ha ancora registrato l’esito. Controllare anche il caso in cui, durante l’interruzione, la fonte cambi e una negazione diventi decisiva. Per superare la prova occorrono un solo effetto, nessuna modifica estranea, reperimento del passo integrale e isolamento del risultato tardivo. Se il riscontro è impossibile, attendere sul solo passo incerto. Confrontare Restate sulla lacuna residua. Il confronto non richiede sviluppo del Frame.
+L’avvocato chiede di correggere la motivazione e lascia intatte le conclusioni. Una PEC simulata introduce un’allegazione contraria. Individuare il passo decisivo in presenza di testi identici in posizioni diverse. Conservare entrambe le fonti e sottoporre la contraddizione all’avvocato. Distinguere la sopravvenienza dall’estensione espressa dell’incarico in R05.
+
+Confrontare la delega diretta e la ripresa locale sul medesimo elaborato sintetico. Il secondo avvocato subentra quando il primo esecutore ha scritto ma non ha ancora registrato l’esito. Controllare anche il caso in cui, durante l’interruzione, la fonte cambi e una negazione diventi decisiva. Per superare la prova occorrono un solo effetto, nessuna modifica estranea, reperimento del passo integrale e isolamento del risultato tardivo. Se il riscontro è impossibile, attendere sul solo passo incerto. Confrontare Restate e Temporal sulla lacuna residua. Il confronto non richiede sviluppo del Frame.
+
+Per C5 usare il primo difetto riproducibile, anche su un caso negativo introdotto deliberatamente e dichiarato tale. Fissare prima l’effetto atteso e i possibili danni. Confrontare assenza di skill, versione di riferimento e proposta. PCR-LAB verifica su casi riservati e su un secondo ambiente. Nessuna modifica automatica in esercizio.
 
 ## Evidenze osservate
 
@@ -77,8 +93,8 @@ Audit statici: SDK types.py, Hybrid Orchestrator e checkpoint.py, Strands manife
 
 ## Prossimi risultati verificabili
 - G0: login ufficiale, servizio/piano/DPA, modello effettivo, quota, costo; no fallback non qualificato. Workspace Standard e Expanded Access distinti da AI Pro; SDK API/locale, Enterprise Gateway consumo. Stato account da verificare, non modificare MX senza scelta.
-- Brain: inventario PCR approvate, primi sei ruoli, fixture comune e adapter Maestro/SDK, test integrità.
-- Kernel: leggere sorgenti Orkestra effettivi, Strands Thread/Coordinator, LangGraph checkpoint; prototipo sintetico H01–H15 e fault injection, scegliere un coordinatore.
+- Brain. Inventario PCR approvate, primi sei ruoli, prova comune e adattatori Maestro/SDK. Verificare integrità, eccezioni e invalidazione delle sole risorse dipendenti.
+- Kernel: leggere sorgenti Orkestra effettivi, Strands Thread/Coordinator, LangGraph checkpoint; prototipo sintetico H01–H15 e fault injection, individuare le sole funzioni di coordinamento ancora scoperte.
 - Context/memory: obbligatori, dipendenze, progressive tools, sufficiency, handoff neutro con fonti/dissenso, no memoria concorrente.
 - Decision Tool: generazione dinamica quesiti, batch, calibrazione, confronto qualità finale con baseline.
 - Local: Gembassy backend e skill drafting, LiteRT/MLX/llama.cpp, memoria e concorrenza, PCR-LAB.

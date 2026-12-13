@@ -1,6 +1,6 @@
 ---
 title: R33 – Resilient Professional Environment
-as_of: 2026-12-13
+as_of: 2026-12-14
 status: Specifica vigente e repertorio tecnico
 ---
 
@@ -17,11 +17,15 @@ L’Architettura espone una sola proposta di riferimento e distingue le alternat
 
 La numerazione M01–M66 identifica le disposizioni per materia. Per il patrimonio professionale fa fede Drive. Per i tre documenti progettuali fa fede il ramo r33/documentation. Gli indici sono rigenerabili. Il server conserva lo stato operativo indispensabile alla prosecuzione del lavoro. La priorità del § M39 riguarda le richieste dell’avvocato, non le letture autonome degli specialisti.
 
+R33 si articola in sei livelli funzionali. L’infrastruttura rende persistente e accessibile il lavoro (§§3 e 7). Il Company Brain custodisce identità e metodo (§4). L’autonomia operativa segue gli eventi e assicura la ripresa (§2 e M53). L’organico cognitivo svolge e verifica l’incarico (§§4–6). L’ambiente professionale presenta originali, proposte e pendenze (§§9–10). L’evoluzione permanente qualifica le modifiche (§§11–12). I vincoli di accesso, riservatezza, costo e finanziamento si applicano trasversalmente (§§8 e 13).
+
+Il ciclo operativo trasforma un evento in conseguenze individuabili. Il ciclo cognitivo professionale riceve una richiesta o un incarico preparatorio, ne riconosce l’origine e restituisce un elaborato verificabile. Il ciclo evolutivo ricava da un difetto una prova riproducibile, separata dai dati della pratica. Condividono le definizioni delle risorse e i contratti di lavoro. Nessuno dei tre richiede per principio un proprio runtime.
+
 La qualità professionale è sempre al primissimo posto, inderogabile. Correttezza giuridica, esistenza e pertinenza delle fonti, completezza, profondità, precisione, fedeltà alle istruzioni e integrità documentale sono requisiti di ammissibilità. Riservatezza, affidabilità e continuità non possono essere sacrificate. Velocità, costi, consumi e quote devono essere ottimizzati soltanto fra configurazioni professionalmente idonee. Il risparmio non compensa un errore critico. Non degradare silenziosamente la qualità in caso di esaurimento delle quote; segnalare l'insufficienza e ricorrere a esecutore qualificato o all'avvocato, senza spesa autonoma. Applicare il principio a Google-first, esecutori locali, acquisizioni, skill, router e sperimentazioni. Non imporre riscritture né accorciamenti dei testi approvati. Nessuna promozione di modifiche sperimentali sulla sola base del punteggio aggregato.
 
 Quality-first, deterministic coordination, hybrid cognition, subscription-aware, runtime-agnostic. Google può rimanere stabilmente ambiente principale ove qualificato. Avviare Workspace e Company Brain immediatamente, in parallelo con acquisizioni e G0. Nessuna fase obbligatoria di dismissione. Antigravity primo candidato operativo, non vincolo. Sette responsabilità funzionali: Agent, Task, Context, Memory, Workspace, Model Router, Policy. Un solo coordinatore operativo deterministico, richiesta originale simultaneamente disponibile allo specialista esecutore, al Case Assistant, allo Skill Assistant e al Compliance Sentinel e pianificazione articolata solo quando occorre. Il Company Brain è indipendente dai runtime. La scrivania, Archive/Workspace, il futuro Frame e i motori documentali svolgono responsabilità distinte. Scegliere il minimo sviluppo originale necessario.
 
-L'harness conserva la responsabilità professionale e l'indipendenza dell'organizzazione del lavoro, anche quando delega l'esecuzione a servizi esterni. Non deve replicare integralmente ChatGPT, Claude, Antigravity o un ambiente generalista. Interfaccia stabile e specializzata; niente menu per immagini, siti o funzioni estranee alla professione salvo utilità concreta. Funzioni iniziali: progetto permanente per pratica; conversazioni persistenti e ricercabili; cambio modello senza copia-incolla; secondo parere; risorse documentali; incarichi persistenti; organico specialistico; Company Brain utilizzabile; accesso dalle due postazioni. Il lavoro già svolto in Google non deve andare perduto quando vengono introdotte componenti proprietarie.
+La responsabilità professionale rimane all’avvocato. L’harness preserva l’indipendenza dell’organizzazione del lavoro, anche quando delega l'esecuzione a servizi esterni. Non deve replicare integralmente ChatGPT, Claude, Antigravity o un ambiente generalista. Interfaccia stabile e specializzata; niente menu per immagini, siti o funzioni estranee alla professione salvo utilità concreta. Funzioni iniziali: progetto permanente per pratica; conversazioni persistenti e ricercabili; cambio modello senza copia-incolla; secondo parere; risorse documentali; incarichi persistenti; organico specialistico; Company Brain utilizzabile; accesso dalle due postazioni. Il lavoro già svolto in Google non deve andare perduto quando vengono introdotte componenti proprietarie.
 
 Quattro modalità operative: conversazione libera senza grafo; incarico specialistico con ruolo e contratto minimo; procedura strutturata con grafo, revisione e intervento umano dove necessario; attività deterministica L0. Il router può suggerire l'escalation contestuale o procedurale, senza imporre burocrazia alle attività esplorative. Non convocare l'intero organico per ogni operazione. Preservare indipendenza delle verifiche critiche, limitare chiamate superflue e scegliere l'esecutore appropriato. Per la ripresa conservare incarico, elaborati, fonti, questioni irrisolte e stato utile, non pretendere accesso al ragionamento interno non esposto dal modello.
 
@@ -60,6 +64,20 @@ La direzione deve acquisire quanto più possibile da implementazioni esistenti, 
 ## 2. Coordinamento, runtime e interoperabilità
 
 La configurazione preferenziale è l’ibrida D del documento Architecture. La scelta tra coordinatori tecnici resta distinta dalla scelta della configurazione. Lo specialista incaricato elabora la risposta. Il Case Assistant cura la continuità informativa, lo Skill Assistant predispone gli strumenti, il Compliance Sentinel richiama i vincoli, il Case Director la direzione professionale della pratica, il coordinatore tecnico l’esecuzione affidabile. La gestione del contesto non richiede un secondo orchestratore.
+
+#### Autonomia a scrivania chiusa
+
+Applicare la sequenza OODA alla ricezione di PEC, documenti, comunicazioni e variazioni di agenda. L’evento di ingresso identifica l’origine. L’osservazione distingue ciò che il sistema ha ricevuto da ciò che una parte sostiene. La disposizione operativa (Disposition) seleziona una o più conseguenze. L’esecuzione produce un risultato controllabile anche dall’altra postazione.
+
+| Esigenza | Conseguenza ammessa | Limite |
+|---|---|---|
+| Acquisizione di un allegato | Conservare l’originale, identificarne la versione e proporre la relazione con la pratica | Con identificazione incerta sospendere l’associazione e lasciare disponibile la comunicazione |
+| Rettifica di una fonte | Individuare i passi dipendenti e predisporre un confronto | Una dichiarazione contraria rimane distinguibile da una rettifica documentata |
+| Nuova questione | Attivare lo specialista pertinente o una Professional Factory | L’evento automatico conserva la sua provenienza. Non vale come istruzione dell’avvocato |
+| Effetto su atto, termine o destinatario | Portare all’avvocato la proposta e la prova che la giustifica | Nessun invio, deposito o cambiamento definitivo per anticipazione |
+| Possibile conoscenza riusabile | Isolare una proposta per la Skill Factory o il curatore del Brain | Nessun trasferimento automatico dalla singola pratica alle regole generali |
+
+Una sola pendenza può riunire più conseguenze dello stesso evento. Una risposta tardiva riferita alla bozza superata perde efficacia sulla bozza corrente. La fonte originaria resta consultabile. Rilevare timer, duplicati e terminazione delle attività senza ricorrere a inferenza continua.
 
 Antigravity SDK: https://github.com/google-antigravity/antigravity-sdk-python ; types.py blob 64d9204e6a7879d7bbe4fca8a84c734d1f494b83 esaminato: SubagentConfig, InlineSkill, ereditarietà/override skill, CapabilitiesConfig, CompactionConfig, BudgetConfig, UsageMetadata, Step, WorkflowProgress, ToolCall/Result, HookResult, SessionContinuationMode. LocalOpenAIAgentConfig e LiteRTAgentConfig documentati; test parità cloud/locale, endpoint dei subagent, schema, strumenti, concorrenza. SDK aperto Apache 2.0, runtime proprietario. ACP sessioni non automaticamente interscambiabili con desktop/IDE. Fonti https://antigravity.google/docs/sdk/ ; https://antigravity.google/terms ; https://antigravity.google/docs/dynamic-workflows/ ; https://antigravity.google/docs/sdk/local-models/ ; https://docs.cloud.google.com/gemini/enterprise/docs/ai-developer-tools/connect-enterprise-gateway . Goal/Swarm/Teamwork/Learn/hooks/MCP Apps candidati, non equivalenza durevole dimostrata.
 
@@ -122,6 +140,8 @@ Il confronto riguarda la sostituibilità delle singole funzioni, anche quando il
 L’esempio Hybrid Gauntlet suggerisce di affidare la preparazione a un modello e verifiche circoscritte ad altri. Per trasferirlo al lavoro professionale occorre qualificare la parallelizzazione effettiva, l’isolamento dei giudizi e il comportamento davanti a una risposta malformata. Un responso illeggibile richiede astensione o nuova verifica, mai scelta tacita della prima alternativa. Il percorso locale confronta LiteRTAgentConfig e LocalOpenAIAgentConfig, ove presenti, con endpoint locali compatibili, MLX, Ollama e llama.cpp. Verificare parità degli strumenti, streaming, annullamento, contesto e dati effettivamente usciti dal nodo.
 
 ### M15. Ripresa locale e confronto con Restate
+
+Confrontare prima la ripresa nativa e il minimo stato locale. Ripetere la stessa interruzione con Hermes, First Mate per le sole funzioni di delega e supervisione pertinenti, Durare, Restate e [Temporal](https://docs.temporal.io/). Per quest’ultimo confrontare Signal per una sopravvenienza, Query per la sola osservazione, Update per una richiesta con esito, Durable Timer per l’attesa e Continue-As-New per proseguire una lavorazione lunga. Verificare anche la consegna di un evento a cavallo della ripresa. Escludere la ripetizione cieca dell’effetto remoto. Se le primitive native coprono attesa, risveglio, arresto e riconciliazione, evitare il costo permanente di un servizio dedicato.
 
 Il riferimento misurato è [Durare con SQLite](https://github.com/avvpignata-git/R32-Cantiere/blob/c31c2a85addb1ada19ed6a746cdcf8fa8d8966e2/discovery/evidence/2026-12-13/restate-durare/REPORT.md), revisione del donatore a8b3af709f1c9921871f986de4328f1ad5bb715f. Le nove prove R33, ripetute alla riapertura, coprono fra l’altro la revisione obsoleta e il passo già registrato. Il confronto con Restate riguarda il subentro concorrente e l’interruzione fra effetto e registrazione. Il riscontro del destinatario resta necessario qualunque sia il motore.
 
@@ -465,6 +485,21 @@ Priorità immediata: recuperare le skill PCR approvate, individuare originali e 
 
 ### M24. Indipendenza del patrimonio metodologico
 
+La prima unità trasferibile comprende una definizione di agente, una prescrizione, una competenza, un esempio approvato e la relativa prova. Prima di scegliere l’harness occorre poterla ricostituire in due ambienti. La configurazione generata è sostituibile. Il testo canonico e l’ambito della prescrizione sono verificati dopo ogni trasformazione.
+
+| Patrimonio | Contenuto e destinazione |
+|---|---|
+| Identità e Constitution | Principi comuni e criteri professionali dello Studio |
+| Prescrizioni | Regole vigenti, ambito, eccezioni espresse e controlli pertinenti |
+| Organico | Definizioni permanenti, competenze richieste e confini dei ruoli |
+| Skill e procedure | Metodo, prerequisiti, operazioni e condizioni di arresto |
+| Conoscenze professionali | Contenuti derivati con provenienza e validità |
+| Modelli ed esempi | Testi approvati, destinazione e parti protette |
+| Capacità | Catalogo comune, API, MCP, CLI e adattatori effettivamente disponibili |
+| Verificatori | Criteri e prove riproducibili. Risposte riservate separate dal materiale di lavoro |
+
+Il candidato per lo scambio delle conoscenze derivate è [Open Knowledge Format](https://github.com/open-knowledge-format/open-knowledge-format). Applicare la [specifica](https://github.com/open-knowledge-format/open-knowledge-format/blob/main/SPEC.md) fissando la revisione e distinguendola dalle [indicazioni sulla versione 0.3](https://cloud.google.com/blog/products/data-analytics/introducing-okf-v0-3). Provare andata e ritorno di testo, metadati YAML, indici, relazioni, provenienza e riferimenti. Una perdita di significato limita l’uso al sottoinsieme fedele. Nessuna conversione generalizzata degli atti in Markdown.
+
 Il patrimonio cognitivo e metodologico dello Studio deve appartenere allo Studio, non ai singoli agenti, ai modelli, agli harness o ai fornitori.
 
 Deve comprendere, fra l'altro:
@@ -518,6 +553,8 @@ La prevalenza disciplina i conflitti fra istruzioni. La pertinenza determina qua
 Lo Skill Assistant presidia prevalentemente L1–L3, il Case Assistant L4–L6. Il Compliance Sentinel mette in relazione i vincoli pertinenti dei diversi livelli con l’incarico corrente. L7 è comune ai quattro partecipanti. Il passaggio fra livelli resta libero quando serve un riscontro. Le cartelle ICM organizzano la navigazione, le profondità di OpenViking graduano il dettaglio, le classi di esecuzione individuano chi svolge l’operazione. Le quattro disponibilità di M40 descrivono ciò che è già pronto. Nessuna di queste classificazioni sostituisce le altre.
 
 ### M26. Infinite Brain OS
+
+Sottoporre [Infinite Brain OS](https://github.com/starmynd-org/infinite-brain-os) e [Infinite Brain Harness](https://github.com/starmynd-org/infinite-brain-harness) a una prova per sottrazione. ICM orienta la navigazione, Agent Skills contiene la competenza, OKF descrive la conoscenza derivata. Esaminare nei due progetti schemi e registri, _system/validate.sh, sync-adapters.sh, .claude/CAPABILITIES.md, separazione fra internal/, external/ e applicazioni, router delle disposizioni, feedback e docs/ooda-infinite-brain-map.html. Verificare la disponibilità alla revisione scelta prima del riuso. Confrontare la generazione degli adattatori con Maestro sullo stesso inventario. Rimuovere a turno ogni componente e misurare risorse irraggiungibili, dipendenze perdute, difformità e interventi manuali. Una seconda copia da mantenere a mano è motivo di esclusione.
 
 L’[architettura v3.1 di Infinite Brain OS](https://github.com/starmynd-org/infinite-brain-os/blob/c8f61e5499b31ee814ab0466a7a66951f318ab0b/docs/retrieval.md) usa lettura diretta, ricerca testuale e selezione dei file nel deposito locale. La revisione esaminata coincide con quella censita c8f61e5. Per R33 provare la stessa navigazione sulle risorse testuali controllate, mantenendo Drive quale fonte. I documenti scansionati richiedono anche estrazione verificata. Una ricerca sul testo disponibile non dimostra di aver coperto un allegato illeggibile.
 
@@ -625,6 +662,8 @@ Acquisire soltanto eventuali principi o componenti che offrano un vantaggio effe
 
 ### M31. Conservazione e aggiornamento della metodologia
 
+L’obsolescenza differenziata (Rot Rate) si tratta mediante provenienza, validità, dipendenze e condizione di riesame per risorsa. Una nuova versione del connettore riapre la prova di quell’adattatore. Una sopravvenienza normativa richiede di verificare le conoscenze e le procedure che ne dipendono. Una nuova produzione incide sui passi interessati della pratica. Un errore ricorrente apre una prova sulla skill. Un cambio di modello richiede la riqualificazione delle capacità interessate. Identità e prescrizioni professionali approvate conservano efficacia fino a una modifica competente. Non introdurre un ulteriore servizio di manutenzione.
+
 La creazione di nuove skill non autorizza modifiche arbitrarie delle regole professionali già approvate.
 
 Distinguere rigorosamente:
@@ -652,7 +691,7 @@ Restano confermati:
 
 La semplicità dell'infrastruttura non deve essere ottenuta rinunciando surrettiziamente alle funzioni distintive dell'organico R33.
 
-## 5. Assistenza informativa e strumentale, primitive del Context Engine e continuità cognitiva
+## 5. Assistenza informativa, metodologica e di conformità, gestione del contesto e continuità cognitiva
 
 CodMate https://github.com/loocor/codmate : SwiftUI/AppKit Swift 6, Apache 2.0 dichiarata, Ghostty MIT ma embedding derivato Aizen GPL3 (THIRD-PARTY-NOTICES blob 146d26aa35f7622b775f41228660473fae868d36), progetto verso archiviazione. SessionIndexer blob 31f6c2abda66c4b8c8f6f5eed1be75e4db1cd00b, SessionTimelineLoader f72c87d4e440137f78facd14faa355167cabb119 (JSON non decodificabile ignorato), SessionActions cd09ad6fd427aa8da7303ccde54deb81916668c4, CodexConfigService 95daf79a68cea9ce2bc751a4fa2530a746fcd347 (scrittura TOML), SessionsDiagnosticsService c31c38488d0a2fad222748439f1691a756b35113, SessionIndexSQLiteStore f8379db23ab656868feb37434959248bb813f752 (cache ricostruibile), SessionCacheStore e722c89fbea7f2ae0de8a55aeaabfb72d37b44f5 (JSON, errori ignorati). Recuperare normalizzazione sessioni, timeline, diagnostica e viste; preferire API ufficiali; non prova continuità operativa. Antigravity adapter e fork non verificati.
 MCPMate https://github.com/loocor/mcpmate : AGPL-3.0-only anche capability-store e llm; Cargo blob dd13ba1100b78a8efef86a5d56397cb8eec91671 Rust2024, rmcp=3.0.1, SQLx, Tokio; identity.rs f7d7d9603718511c4800595ee17746dc9e9bab3a SHA256 JSON canonico CapabilityRefId/CapabilityId/SurfaceManifestId; cache.rs 246022dd79042d9bdfd83dc6a3d30df46dccdbf6 raw/projection LRU, invalidazione, single-flight; bridge.rs fb77935684ae30ecd0b7ee0a258eec0c5fb26d1c stdio/HTTP, notifiche. Transparent/Hosted/Unify dichiarati. Priorità catalogo trasversale e proiezioni per ruolo, progressive discovery, confronto con SDK lazy tools. AGPL da qualificare, servizio separato non esenzione automatica; no import indiscriminato. Riduzione token da misurare, non inferire dalla cache.
@@ -801,6 +840,10 @@ Il nodo conserva lo stato operativo indispensabile. Il patrimonio durevole appar
 
 ### M37. Distinzione epistemica
 
+Per ogni affermazione distinguere quando il fatto sarebbe avvenuto, quando la relativa informazione è pervenuta allo Studio e quale fonte la sostiene. Lasciare esplicita una data incerta. In una ricostruzione riferita a una data anteriore non attribuire all’avvocato conoscenze acquisite successivamente. Una produzione più recente non è per questo più attendibile. Conservare separatamente allegazione, fatto documentato, valutazione e inferenza.
+
+Confrontare [Graphiti](https://github.com/getzep/graphiti), Cognee, Hindsight e GBrain con la ricerca diretta su due serie distinte, una rettifica della medesima fonte e due prove autonome in contrasto. Acquisire anzitutto il criterio temporale. Un nuovo database richiede un vantaggio verificato nella ricostruzione e un costo di esercizio sostenibile.
+
 Preservare rigorosamente la distinzione fra:
 
 - documento originale;
@@ -839,7 +882,13 @@ Questa caratteristica deve assumere il rango di requisito architetturale fondame
 
 Il Case Assistant fornisce all’esecutore ciò che deve conoscere. Lo Skill Assistant gli fornisce ciò che deve saper fare. Il Compliance Sentinel gli ricorda ciò che deve rispettare. Le tre identità restano distinte. La prima prova impiega una medesima implementazione agentica generalista, istanziata con competenze e istruzioni di ruolo separate. Modello, librerie e harness possono coincidere. La scelta del modello per ciascun ruolo dipende dall’adeguatezza dimostrata nella prova professionale.
 
+Prima configurazione con esecutore di elevata capacità e modello intermedio comune ai tre assistenti. Verificare selettivamente il passaggio a un modello più capace per la rilevanza giuridica di una fonte o una violazione sostanziale del mandato. Tenere costanti gli altri ruoli. La disponibilità permanente si ottiene mediante attivazione per evento, richiesta o cambiamento della fase. Il coordinatore comune cura consegna, dipendenze e scadenza degli apporti. Nessun ulteriore coordinatore della triade.
+
 Il nome Compliance Sentinel è provvisorio. La prima prova riguarda l’aderenza al mandato. Il Sentinel confronta la richiesta con le istruzioni applicabili e segnala lo scostamento indicando la regola e il passo interessato. L’ipotesi da collaudare combina il confronto deterministico di revisioni, passi e sezioni con l’esame del significato di una correzione. Il nucleo conserva i controlli di integrità, il Source Validator verifica le fonti e il Devil’s Advocate esamina le obiezioni. Restano all’avvocato le decisioni professionali. Nessun potere autonomo di modifica dei testi o di approvazione deriva dal ruolo di assistenza.
+
+Prima della stesura distinguere prescrizioni dello Studio, del singolo avvocato, della pratica, dell’elaborato e della sola modifica. Durante il lavoro richiamare il vincolo al passaggio pertinente. Alla consegna rilevare scostamenti residui, contenuti espunti o reintrodotti, citazioni parafrasate, fatti e fonti inventati, alterazioni di parti approvate, difformità stilistiche, attività dichiarate senza riscontro e lacune taciute. Il revisore finale conserva un giudizio autonomo sull’elaborato complessivo.
+
+[CLIF](https://arxiv.org/abs/2612.12404) orienta la prova di vigenza, eccezione, sostituzione e cessazione. [Role-aware Heuristic Episodic Attention](https://aclanthology.org/2026.aacl-long.183/) suggerisce di distinguere le istruzioni dalla memoria episodica. Questo riferimento è distinto dal donatore REA per lo sviluppo applicativo. Usare lo schema evento, condizione e intervento di [AgentSpec](https://arxiv.org/abs/2503.18666) nei controlli già previsti prima di valutare il [framework](https://github.com/haoyuwang99/AgentSpec). Dopo compattazione e cambio di modello si ricostituiscono le prescrizioni vigenti. Un’eccezione circoscritta non si propaga ad altri incarichi.
 
 Esempio. L’avvocato autorizza una rettifica nella motivazione lasciando ferme le conclusioni. Il Case Assistant individua l’originale e il documento contrario. Lo Skill Assistant prepara il metodo di confronto. Il Sentinel richiama il limite della rettifica e segnala se il risultato incide sulle conclusioni o presenta un’allegazione come fatto accertato. Lo specialista espone l’incompatibilità e mantiene intatto il testo protetto. Se una nuova istruzione cambia il perimetro, il rilievo va rivalutato sulla nuova base.
 
@@ -855,11 +904,15 @@ La distribuzione universale della richiesta non impone quattro elaborazioni este
 
 ### M40. Manutenzione permanente del contesto e preparazione anticipata
 
+[COMPASS](https://aclanthology.org/2026.acl-long.152/) offre un confronto per la separazione fra esecuzione, supervisione e organizzazione del contesto. La suddivisione dei compiti R33 si valuta autonomamente. Con [Proactive Agent e ProactiveBench](https://arxiv.org/abs/2410.12361) distinguere intervento utile e tempestivo, omissione, ritardo e interruzione inutile. Ispirandosi a [PASTE](https://arxiv.org/abs/2603.18897), anticipare soltanto letture e preparazioni reversibili consentite. Tenere il risultato isolato finché incarico, revisione e necessità non siano confermati. Misurare il costo delle anticipazioni inutilizzate.
+
 Il Case Assistant conosce storia, obiettivi e problemi della pratica. Presidia agenda, scadenze, interlocuzioni, accordi, fatti, allegazioni, prove, orientamenti del cliente, strategie tentate o escluse con le ragioni ancora utili, documenti sopravvenuti, ricerche normative e giurisprudenziali, elaborati e revisioni. Prepara in anticipo gli originali, i passi e i precedenti pertinenti. Per una nuova ricerca specialistica può richiedere il contributo del Legal Researcher e per l’esame di una produzione quello dell’Evidence Analyst. Segnala spontaneamente un fatto trascurato, un vincolo concordato o una circostanza contraria che potrebbe mutare il ragionamento.
 
 Distingue versioni obsolete e duplicazioni dalle contraddizioni autentiche tra fonti. Rimuove dal contesto attivo le prime quando superate. Espone le seconde con entrambi i riferimenti, senza appianarle. La memoria storica utile alla pratica rispetta i limiti di M48.
 
 Lo Skill Assistant svolge la funzione della strumentista. Conosce Company Brain, skill e compatibilità, regole redazionali, preferenze dell’avvocato, procedure, banche dati, modelli di atto, esempi approvati, strumenti, specialisti disponibili e peculiarità di ciascun esecutore. Segue lo svolgimento del lavoro e anticipa lo strumento successivo. Porge quello pertinente, nella versione approvata e nella forma utilizzabile dal destinatario, senza trasferire l’intero catalogo, impartire lezioni superflue o dirigere il merito dell’elaborazione. La disponibilità di uno strumento non ne autorizza l’impiego con effetti esterni.
+
+Per [Tool Context](https://platform.claude.com/docs/en/agents-and-tools/tool-use/manage-tool-context) e [Advanced Tool Use](https://www.anthropic.com/research/advanced-tool-use) confrontare ricerca degli strumenti, caricamento progressivo delle definizioni, chiamate programmate e riduzione delle risposte mediante AXI. Provare per ciascun canale abbonamento, applicazione ufficiale, CLI, SDK e API a consumo separatamente. Una funzione documentata per API non si presume disponibile nel piano dello Studio. Il catalogo comune resta interrogabile se la prima selezione è incompleta. Nessuna riduzione della risposta sostituisce la lettura letterale del passo decisivo.
 
 Una sentenza pertinente alla questione e il suo passo letterale competono al Case Assistant. La scelta della banca dati, della procedura di ricerca e del metodo per verificarla compete allo Skill Assistant. La valutazione della sua portata spetta allo specialista incaricato.
 
@@ -920,7 +973,7 @@ La dimensione ottimale del contesto non è predeterminata: può essere estremame
 
 ### M43. Economia dell'intero ciclo professionale
 
-L'efficienza dell’assistenza informativa e strumentale non può essere valutata attraverso il costo della singola richiesta.
+L'efficienza dell’assistenza informativa, metodologica e di conformità non può essere valutata attraverso il costo della singola richiesta.
 
 Deve essere misurata sull'intero ciclo di elaborazione, considerando:
 
@@ -977,6 +1030,8 @@ Studiare:
 Non fissare arbitrariamente la durata delle epoche, la dimensione delle finestre contestuali o la frequenza degli aggiornamenti.
 
 #### Ricomposizione e cambio di esecutore
+
+Prendere come rischio da misurare il [deterioramento nelle conversazioni prolungate](https://arxiv.org/abs/2505.06120). Confrontare [ACM](https://arxiv.org/abs/2607.23809), [Scroll](https://arxiv.org/abs/2608.21690) e [Self-Context](https://arxiv.org/abs/2612.01681) per interrogazione, sostituzione selettiva e ricostruzione delle relazioni. Queste piste bibliografiche restano da qualificare sulle prove M63. Una sintesi di orientamento può essere rigenerata. Originale, citazione, prescrizione vigente e testo approvato si riaprono sulla propria fonte.
 
 Al cambio di questione, prima di una compattazione o quando la revisione perde coerenza, verificare se basti reintegrare una fonte, sostituire una competenza, aggiornare il pacchetto o aprire una microsessione. Studiare, per ogni ambiente, eventi di inizio sessione, prima e dopo l’uso degli strumenti, prima della compattazione e alla chiusura. Verificare l’effettiva disponibilità dei singoli eventi. In loro assenza ricostruire lo stato dall’esterno. Valutare Plannotator per osservazioni circoscritte, conservando il legame con la revisione commentata.
 
@@ -1368,6 +1423,10 @@ L'autorità fisica JSON/SQLite non è definitivamente deliberata. Preferenza tec
 
 #### Scrivania OpenCode Rune e perimetro di acquisizione
 
+Le quattro varianti della scrivania sono A, personalizzazione OpenCode Rune, B, applicazione R33 sul motore Rune, C, acquisizione delle sole librerie senza interfaccia e D, composizione selettiva di Hermes, Rune, ArtCraft e viste adattive. Le lettere hanno valore locale a questo confronto. La D è l’ipotesi composita da verificare. A costituisce il primo confronto eseguibile. C procede per libreria, B resta subordinata a una lacuna documentata. Hermes Desktop da solo e le superfici già disponibili sono termini di confronto indipendenti.
+
+Nella D provare anzitutto una sola pendenza. Il servizio residente segnala l’incarico, la superficie Rune apre la fonte, ArtCraft risolve la posizione e produce il confronto. Il secondo esecutore riceve la stessa base. Eliminare a turno il servizio, il pannello e la vista generativa. Misurare quali funzioni si perdono, gli interventi manuali, i tempi, la memoria dei processi, la portabilità, l’accessibilità, le dipendenze da mantenere e lo sviluppo residuo per rilascio. Se due interfacce impongono riconciliazioni manuali, scegliere quella che copre da sola il lavoro qualificato.
+
 L’[applicazione](https://github.com/anomalyco/opencode-rune/tree/2f3114d433a17e55a5221431f8d2b3cc1d746713) e il [motore Rune](https://github.com/anomalyco/rune/tree/b443c77ec957f0b401152e629067f7f82e307930) hanno cicli di rilascio distinti. Per riprodurre le dipendenze dell’applicazione usare [la revisione del motore fissata dal manifest](https://github.com/anomalyco/rune/tree/d1bc8097ac0fc9231a1e20c6ba032f9107046232). Una prova sul ramo corrente di Rune vale come confronto di aggiornamento. Il motore fornisce disegno, testo, disposizione degli elementi e interazione. La scrivania OpenCode aggiunge un modello di lavoro pensato per progetti di sviluppo e sessioni col proprio server. Queste due scelte sono separabili.
 
 | Modulo e sorgenti | Confine accertato | Impiego in R33 e lavoro residuo |
@@ -1410,7 +1469,17 @@ Su macOS il progetto propone una distribuzione arm64. Il manifest desktop abilit
 
 La [versione 1.0 di Hermes](https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0) offre un ambiente desktop e web per più macchine. Confrontare [hermes-agent](https://github.com/NousResearch/hermes-agent/tree/c69bcd99e2324974021530df293e6ff0d553e6c6) e [hermes-official-plugins](https://github.com/NousResearch/hermes-official-plugins/tree/a42a3b2208a9ea3ab20e9a48b9878ed18a51f9d2) con il riuso della sola vista delle attività. Provare la comunicazione fra agenti locali e remoti, le Agent Skills, gli incarichi ricorrenti, la libreria degli elaborati, la ripresa da telefono e la restituzione dei risultati a Drive. Per Computer Use circoscrivere la prova a documenti sintetici quando manchi una funzione ufficiale. Il controllo remoto del computer resta disattivato nella configurazione iniziale. Il plugin Gemini consultato indica Ultra o chiave API. Non attribuirgli la quota AI Pro né confonderlo con accesso a Meet, Docs e Drive, da verificare separatamente.
 
+Trattare Hermes Peer, Bot Screen, Star Map, importazione ed esportazione degli specialisti, routines e connettori come capacità da verificare sulla distribuzione accessibile allo Studio. Provare il collegamento fra nodo e due postazioni anche con il desktop chiuso. L’esportazione di un agente deve conservare istruzioni, dipendenze e riferimenti senza incorporare credenziali. La mappa grafica deve potersi rigenerare dal Brain. Per il passaggio temporaneo del controllo fra agente e avvocato usare un ambiente dimostrativo isolato e verificare che durante l’intervento umano l’agente sospenda le proprie operazioni.
+
 [Desktop Inbox](https://hermesagent.com/marketplace/desktop-inbox) è un [plugin di terzi](https://github.com/Nj07r/hermes-desktop-inbox/tree/6f15596861030a71215c1bb02306c960b11402a3), distinto dalla raccolta ufficiale. Il manifesto 1.0.0 prevede una coda alimentata anche da processi pianificati e notifiche. Le voci dipendono dalle sessioni Hermes. Riprendere il criterio di una domanda concreta per voce e il rinvio temporaneo. Collegare ogni voce a pratica, incarico, elaborato e revisione. Archiviare la conversazione non può chiudere una scadenza, approvare una bozza o autorizzare un invio. Se la coda si ricostruisce dallo stato esterno, si può sostituire la superficie senza migrare le pratiche. Adattare l’intero ambiente solo se riduce i passaggi tra strumenti anche su mobile e supera il collaudo di uscita.
+
+#### Viste professionali adattive e collaborazione
+
+[A2UI](https://a2ui.org/) è candidato per descrivere la vista, [AG-UI](https://github.com/ag-ui-protocol/ag-ui) per trasmettere gli eventi tra esecutore e interfaccia, [MCP Apps](https://apps.extensions.modelcontextprotocol.io/api/) per l’interazione associata a uno strumento. Provarli separatamente prima di combinarli. La vista deve restare utilizzabile con i controlli nativi se il componente aggiuntivo non è disponibile. Valutare cronologia processuale, tavola delle allegazioni, precedenti a confronto, contraddizioni probatorie, esame affiancato di fonti ed elaborati, revisione circoscritta, attività degli specialisti e pendenze.
+
+Il rinvio selezionato deve riaprire identificativo, revisione e passo sull’originale. Una vista superata non applica operazioni alla revisione successiva. Le azioni della scrivania passano per M50. Il Frame autonomo resta differito.
+
+[Yjs](https://docs.yjs.dev/) si valuta su copie sintetiche, con modifica simultanea in corpo e nota, interruzione e successiva sincronizzazione. Verificare su DOCX riaperto struttura OOXML, stili, revisioni, note, testo protetto e locator M51. La convergenza di due viste testuali non basta. Se la prova fallisce, limitarsi ad annotazioni separate e proposte sulla stessa base.
 
 ArtCraft è sia patrimonio di primitive acquisibili sia possibile alternativa agli strumenti documentali Google. Non è necessario usare tutte le applicazioni o incorporare integralmente la UI egui. WordCraft per documenti e DOCX, PdfCraft per PDF, MailCraft per posta (da qualificare), GridCraft per tabelle e dati contabili/probatori, FigCraft per design e interfaccia, Craft-libs per primitive condivise. Eventuali altre applicazioni, DeckCraft incluso, solo se utili. REA e Craft Anything sono candidati come strumenti di sviluppo, ricostruzione e acquisizione, non necessariamente runtime del prodotto. Misurare codice recuperabile, test, licenze, dipendenze, residuo da scrivere. Non assumere maturità dalle stelle, non escludere genericamente per immaturità senza evidenze. Approfondire genealogia, fork, cloni indipendenti e commit unici.
 
@@ -1507,6 +1576,8 @@ Preservare l'esame delle librerie e delle componenti relative a:
 Verificare le licenze effettive, le dipendenze, la compilazione e la possibilità di estrarre le singole funzioni.
 
 ### M53. PEC e dominio professionale italiano
+
+Per la prova integrata usare una PEC sintetica durante una revisione circoscritta. Ripetere dopo la chiusura dell’interfaccia, con duplicato e interruzione del nodo. Conservare il messaggio, distinguere l’affermazione contraria dal fatto documentato e riaprire la fonte esatta. La conseguenza attesa è una pendenza con il confronto e l’indicazione delle parti interessate. Nessuna modifica dell’originale, spedizione, variazione definitiva di scadenza o assegnazione a una pratica incerta. La simulazione non qualifica il canale PEC reale.
 
 Preservare le acquisizioni relative alla pipeline PEC:
 
@@ -1721,6 +1792,12 @@ Non assegnare priorità a una tecnologia per la sola novità.
 
 R33 operativo utilizza esclusivamente configurazioni qualificate. Il Cantiere realizza gli esperimenti, R33 Lab confronta le varianti e PCR-LAB custodisce i casi di controllo indipendenti. Il laboratorio usa dati sintetici o pubblici, senza sincronizzazione automatica verso le regole dello Studio. Ogni prova distingue la correzione circoscritta a un incarico dalla modifica di una competenza riutilizzabile.
 
+Il ciclo Wager e Verdict riguarda soltanto le modifiche tecniche e metodologiche. La Skill Factory formula prima della prova il problema, l’ipotesi causale, la modifica minima, il risultato atteso, i criteri di successo e le regressioni da escludere. Per esempio, se la protezione delle conclusioni viene dimenticata dopo il cambio di esecutore, provare il recupero mirato della prescrizione. Includere il caso opposto in cui l’avvocato estende espressamente la correzione alle conclusioni. Bloccare entrambe le operazioni è un fallimento.
+
+Per la competenza confrontare [SkillOpt](https://github.com/microsoft/SkillOpt) e il [metodo proposto](https://arxiv.org/abs/2605.23904) con una correzione manuale circoscritta. Adattare [SkillsBench](https://www.skillsbench.ai/) e il relativo [studio](https://arxiv.org/abs/2602.12670) al confronto fra nessuna skill, skill vigente e candidata. A parità di incarico distinguere l’effetto dell’istruzione (GEPA), della competenza e dell’harness. Non occorre mantenere tre sistemi di ottimizzazione.
+
+PCR-LAB riserva casi non utilizzati per la modifica, ripete su un secondo ambiente e distingue guadagno locale, trasferibilità e regressioni. Il Verdict indica se mantenere la versione operativa, rinviare la candidata a correzione o proporla per l’approvazione. Una regressione critica prevale sul guadagno medio. Il Dot non approva il proprio lavoro. Nessuna modifica automatica del patrimonio professionale.
+
 [Harness²](https://arxiv.org/abs/2610.14224) e il [codice di Google Research](https://github.com/google-research/harness2/tree/6868817518876de8fd170c6a8354daca273b6191) suggeriscono due cicli. Sul singolo compito proporre una modifica, provarla a condizioni costanti e combinare solo gli interventi di cui si distingue l’effetto. Fra compiti diversi conservare ciò che migliora il metodo sperimentale. Variare separatamente skill, strumenti deterministici, subagenti, hook, procedura e controllo dell’esecuzione. Confrontare GEPA per l’ottimizzazione di istruzioni, Meta-Harness per la configurazione complessiva e RRSI per la reiterazione delle proposte sul medesimo insieme di errori. A pari budget misurare anche regressioni fuori campione. Il giudizio del proponente non basta.
 
 La [Self-Improvement Memory](https://lucasxinyu.github.io/sim/) riguarda l’esperienza tecnica trasferibile a un altro modello. Per un esperimento significativo registrare problema, ipotesi e ragione della modifica, risultato atteso, osservazione, modello o assenza di modello, configurazione, versione del codice, condizioni e prova riproducibile. Nessuna raccolta generalizzata delle decisioni degli avvocati.
@@ -1772,6 +1849,8 @@ Licenze preliminari dichiarate: Harvey LAB, Meta-Harness, Stirrup, l0cka Legal S
 Proposta iniziale di circa 30 fixture curate, 20 famiglie: PCR-01 issue spotting; 02 normativa vigente; 03 applicabilità temporale; 04 ricerca giurisprudenza; 05 citazioni letterali; 06 autorità contrarie; 07 cronologia; 08 contraddizioni; 09 fatti/allegazioni/inferenze; 10 alternative processuali; 11 redazione atto; 12 domande e conclusioni; 13 tenuta difensiva; 14 migliore tesi avversaria; 15 stile senza perdita; 16 impaginazione PCR; 17 allegati/produzioni; 18 sopravvenienze; 19 scadenze candidate; 20 coordinamento multidisciplinare. Non assumere 30 fixture già realizzate. Esempio fondamentale: correggere esclusivamente errore indicato, preservare testo approvato, ripetizioni intenzionali, conclusioni e formattazione, verificare citazioni, consegnare file effettivo. Controlli deterministici di diff/struttura/DOCX/locator e giudizi semantici indipendenti. Errori giuridici materiali, fonte inventata, alterazione testo approvato, mancata consegna sono fallimenti non compensabili. Quattro dimensioni: qualità giuridica, fedeltà, robustezza, efficienza. Usare soltanto dati sintetici o pubblici nel CANTIERE.
 
 ### M61. Prototipo cognitivo fondamentale
+
+Usare i [sei casi sintetici](../discovery/evidence/r33-assistenza/input) senza rendere accessibili ai partecipanti le risposte attese. R01 e R02 distinguono sconfinamento e correzione consentita. R03 riguarda una negazione, R04 la natura di un’allegazione, R05 estende il mandato di R02 e R06 conserva i caratteri originali. Confrontare gli ingressi prima di ogni normalizzazione. Ritardare deliberatamente lo Skill Assistant. Per ogni ruolo rilevare ricezione, avvio, primo apporto, eventuale invalidazione e termine. Dimostrare che l’esecutore prosegue sul lavoro indipendente e attende soltanto la risorsa indispensabile. Separare prova simulata, uso effettivo dei modelli e prova nella scrivania.
 
 Realizzare un primo ciclo cognitivo completo. I punti 2–7 descrivono funzioni concorrenti, con attesa soltanto delle rispettive dipendenze:
 
@@ -1831,6 +1910,8 @@ Confrontare runtime propri, runtime acquisiti e delegazione agli harness esisten
 Ripetere le quattro prove dopo la sostituzione del modello e durante la manutenzione asincrona. Verificare anche la correzione di una falsa inferenza pur in presenza di una citazione letteralmente corretta.
 
 Predisporre elaborazioni professionali prolungate, con prove da cento, duecento e cinquecento iterazioni.
+
+Usare lo stesso elaborato e osservare i tre traguardi. Introdurre parti approvate, citazioni letterali, esclusioni espresse, eccezioni locali, fonti sopravvenute e contraddizioni. Intervallare compattazione, ripresa di sessione, cambio di modello e subentro dell’esecutore. Misurare per ruolo il primo errore, la persistenza della correzione, gli avvisi superflui e i vincoli omessi. Una ripetizione di aggiornamenti del solo archivio non dimostra continuità cognitiva.
 
 Confrontare almeno:
 
@@ -1924,6 +2005,8 @@ La direzione non deve ricavare medie o conclusioni definitive da tali simulazion
 Predisporre invece un modello economico comune, seguito da collaudi riproducibili.
 
 ## 14. Esclusioni motivate e decisioni negative
+
+Nella configurazione di riferimento si escludono un coordinatore aggiuntivo dei tre assistenti e l’inferenza continua durante l’inattività. La consegna e la riattivazione competono all’infrastruttura comune. Resta subordinata a una lacuna provata la costruzione integrale di harness, orchestratore, motore di memoria, formato proprietario delle conoscenze e scrivania. Lo stesso criterio vale per un database Graphiti, un servizio Temporal o un runtime AgentSpec separati. La ragione è il costo di mantenere un secondo componente quando la funzione è già coperta. Gli adattatori manuali sono limitati alle differenze che il generatore non sa rappresentare. I sistemi sperimentali non ottengono una propria memoria professionale.
 
 | Soluzione o requisito escluso | Motivo e confine |
 |---|---|
