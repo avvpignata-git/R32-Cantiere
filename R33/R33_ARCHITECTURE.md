@@ -29,6 +29,17 @@ Due MacBook indipendenti dal finanziamento, Drive per originali, documenti corre
 
 Prima ipotesi Debian minimale con systemd e, per i soli servizi che lo richiedono, Compose. Preferire NixOS se la ricostruzione verificata su un nodo pulito e il ritorno alla versione precedente riducono la manutenzione complessiva. Confrontare anche le alternative M10–M13. Il ripristino della macchina e il recupero dei dati sono prove diverse. Conservare una copia indipendente di fonti, testi, competenze e stato corrente. Ripristinare una pratica a campione senza accesso al deposito primario e verificare testi approvati e riferimenti. Nessun NAS o acceleratore quale prerequisito.
 
+### Decisioni infrastrutturali indipendenti
+
+| Decisione | Punto di partenza | Quando cambiare |
+|---|---|---|
+| Postazioni e mobilità | Due MacBook, accesso mobile e continuità del lavoro su Drive | Dimensionare l’interfaccia nativa sulla base dei limiti documentati delle applicazioni disponibili |
+| Servizi permanenti | Nodo separato con stato operativo, connettori e indici ricostruibili | Sostituire il sistema operativo se aggiornamento, recupero o manutenzione lo giustificano. Confrontare anche le alternative applicative di M10–M13 |
+| Deposito e copie | Drive con ripristino indipendente | Introdurre un deposito locale se capacità, indisponibilità o requisiti di recupero lo richiedono. Non vincolare questo passaggio all’inferenza |
+| Calcolo | Modelli cloud qualificati per ruolo | Confrontare Apple Silicon, NVIDIA, AMD Ryzen AI Max e sistemi a memoria condivisa dopo aver misurato i carichi trasferibili. Nessun marchio imposto al nodo di inferenza |
+
+Accettare la configurazione iniziale soltanto se il lavoro può essere ripreso da una postazione diversa, anche in assenza di NAS e di acceleratore. Il recupero del server si verifica senza copiare la cache privata del modello.
+
 ## 2. Componenti e contratti
 | Responsabilità | Candidati | Residuo R33 |
 |---|---|---|
@@ -68,6 +79,18 @@ K-C. kernel Orkestra estratto da dominio coding, SQLite e runtime delegati.
 K-D. LangGraph con checkpoint e runtime delegati.
 Non sovrapporre quattro coordinatori. Confrontare ciascuno con fixture identica; preferire soluzione minima che superi requisiti inderogabili. Rust per primitive documentali e componenti che lo giustifichino, non obbligo universale; Python per SDK/workflow/lab, TS per bridge, SwiftUI eventuale, MD/YAML canonici.
 
+### Combinazioni che rendono confrontabili le proposte dei consulenti
+
+**Minima.** Lo specialista usa i canali ufficiali disponibili. I due assistenti leggono gli stessi riferimenti professionali attraverso ICM e Agent Skills. La ricerca diretta, un piccolo risolutore di pratica e i controlli documentali costituiscono il termine di confronto. L’assenza di un runtime ulteriore non esonera dal recupero dopo interruzione.
+
+**Modulare.** Provare singolarmente l’oggetto durevole per elaborato, il riproduttore degli effetti, il servizio di assegnazione e la memoria temporale. Restate, Rig, Paperclip e Hindsight rispondono a quattro domande diverse. Non installarli in blocco per poi attribuire al singolo prodotto il risultato complessivo.
+
+**Integrata.** Verificare che un ambiente agentico o una piattaforma per il nodo permetta accesso programmatico ai risultati, isolamento della singola pratica, esportazione e recupero dei riferimenti originali. Se un vantaggio è disponibile solo nell’interfaccia del fornitore, può essere utile all’avvocato ma non è una primitiva acquisita dagli assistenti.
+
+**Ibrida.** La prima estensione della minima è una proiezione ricostruibile delle relazioni e delle fonti. Inserire GBrain se migliora il reperimento, Hindsight se serve il recupero temporale e Letta se la manutenzione attiva supera i meccanismi di sessione. Adottare solo la parte necessaria. Se lo stesso risultato è raggiunto con una ricerca deterministica e il pacchetto di lavoro, il servizio più complesso resta in riserva.
+
+Il confronto fra i coordinatori K-A–K-D è distinto. L’opzione Antigravity SDK con Strands AI Functions va verificata assegnando a uno solo dei due il controllo del passo corrente. Confrontare anche la delega diretta a un esecutore senza SDK aggiuntivo. Se il secondo coordinatore è eliminabile senza perdita di ripresa o qualità, eliminarlo.
+
 ## 4. Organico e Brain
 Quindici identità permanenti, il Case Assistant, lo Skill Assistant e i tredici ruoli professionali: Chief of Staff, Secretary, Evidence Analyst, Legal Researcher, Legal Strategist, Act Writer, Act Reviewer, Defence Reviewer, Devil’s Advocate, Source Validator, Style Editor, Document Formatter, Document Controller; Case Director temporaneo. Definizioni indipendenti da modello e runtime, risorse comuni e specifiche. Gembassy dimostra modello condiviso e ruoli sequenziali, non qualità legale; PASS solo consultazioni facoltative. Maestro candidato generatore multi-runtime; adattatore SDK da provare.
 Constitution, Agent Library, Skill Library, Procedure Library, Decision Library, Knowledge Library, Template Library, Evaluation Library, Skill Factory, Runtime Adapters. Recuperare PCR approvate integralmente, preferenze Pignata/Cau distinte. Manifest, schema, dipendenze acicliche, risorse obbligatorie, progressive discovery, test. Hydrogen/Neon prima destinazione Google, poi altri. Learn, Hermes, Gembassy per proposte; LegalQuants e L-MARS per metodo; GEPA/Meta-Harness/RRSI per ottimizzazione; PCR-LAB holdout indipendente, approvazione prima della promozione.
@@ -75,6 +98,14 @@ Constitution, Agent Library, Skill Library, Procedure Library, Decision Library,
 Le regole approvate e gli esempi restano risorse esterne. Drive presenta cartelle comprensibili agli avvocati. Le relazioni fra skill, modelli di atto, fasi e documenti puntano agli stessi oggetti per ID. ICM espone mappa e istruzioni di fase. Infinite Brain OS è candidato per le convenzioni relazionali. Un Notebook dedicato può raccogliere materiali per una competenza. La Skill Factory propone una skill portabile, la confronta con esempi positivi e negativi e la sottopone ad approvazione. Una correzione locale resta circoscritta al suo incarico.
 
 ## 5. Contesto e memoria
+
+### Dalla conoscenza comune alla singola operazione
+
+Le regole comuni, la competenza del ruolo e la materia orientano lo Skill Assistant. Pratica, questione, fonti ed evidenze orientano il Case Assistant. L’incarico corrente vincola entrambi e l’esecutore. L’ordine di consultazione dipende dall’esigenza del momento. Una nuova prova può cambiare l’interpretazione della vicenda, senza per ciò stesso modificare le regole professionali.
+
+Esempio di applicazione. Alla richiesta di replicare a una produzione sopravvenuta, il Case Assistant identifica versione, data, dichiarazioni incompatibili e richieste già formulate. Lo Skill Assistant predispone il metodo di confronto, la competenza processuale e le istruzioni redazionali. Il redattore consulta gli originali, determina il significato della produzione e sviluppa la replica. Il revisore antagonista riceve le medesime fonti e strumenti di confutazione, senza ereditare come premessa la tesi del redattore.
+
+Quando cambia soltanto la modalità di consegna, una nuova skill di impaginazione può bastare. Quando cambia una fonte, vanno riesaminati i passi e le conclusioni dipendenti. Quando cambia il modello, vanno trasferiti stato e riferimenti, controllando la diversa compatibilità degli strumenti. Nessuno di questi eventi richiede di ricostruire automaticamente l’intera pratica.
 
 ### Il ciclo della revisione
 
@@ -166,6 +197,14 @@ Selezionare per ruolo sulla medesima pratica. Per il Case Assistant prevalgono r
 Misurare anche il tempo effettivo fino alla risposta utilizzabile, distinguendolo dalla somma dei tempi dei tre attori che lavorano in parallelo. Confrontare, a parità di compito e di stato portabile, assistenza unitaria, sola assistenza informativa, sola assistenza strumentale e coppia completa. Verificare che un cambio dell’esecutore lasci intatta la memoria della pratica e comporti la sola rivalutazione degli strumenti dipendenti dal destinatario.
 
 Restano al committente la promozione di regole generali, l’uso di dati professionali su un nuovo canale, gli acquisti, le spese ricorrenti ulteriori e le eventuali modifiche del perimetro finanziato. Nessun nuovo acquisto è necessario per decidere fra le prime ipotesi.
+
+### Criteri di scelta economica e professionale
+
+Gli scenari di M57 pongono tre ipotesi distinte. La stabilità del prefisso può ridurre le riletture. La manutenzione periodica può preservare la continuità con finestre più brevi. Una ricomposizione costosa a ogni turno può invece cancellare il vantaggio della cache. Nella configurazione a tre funzioni registrare separatamente preparazione documentale, scelta delle competenze, ragionamento professionale, revisione e interventi correttivi. Contare il lavoro di recupero svolto dall’avvocato, comprese le occasioni in cui è costretto a ripetere una correzione.
+
+Valutare prima l’integrità di testo e istruzioni, la reperibilità delle fonti contrarie e la possibilità di ripresa. Escludere la variante che corregge una data nell’atto e ne altera una seconda fuori dall’incarico, anche se dimezza consumi o latenza. A qualità equivalente scegliere la configurazione che richiede meno lavoro professionale ripetitivo e meno manutenzione. Distinguere ore di sviluppo, attività redazionale per le skill e gestione continuativa del nodo.
+
+Per G0, la configurazione più economica è quella che consente l’intero incarico con le condizioni richieste. Se il canale sostenibile consente solo uso interattivo, registrare il limite senza presumere che sia utilizzabile da un processo autonomo. La selezione fra abbonamento, consumo autorizzato e calcolo locale dipende dalle operazioni effettivamente trasferibili, non dal prezzo nominale per token.
 
 ### Qualificazione tecnica
 
