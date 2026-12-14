@@ -1,0 +1,14 @@
+{
+  "id": "synthetic-source-validator",
+  "identity": "Synthetic Source Validator",
+  "description": "Verify a synthetic quotation against its specified register.",
+  "revision": 2,
+  "state": "synthetic-current",
+  "prescription": "Do not present an unverified delivery as established.",
+  "procedure": "Read the named register and report the exact passage separately from any conclusion.",
+  "dependency": {
+    "id": "synthetic-register",
+    "path": "references/synthetic-register.txt",
+    "sha256": "1c1e03bc1f5d619898890bdb8ce67d862090a93c88ecb3ef564f66591964f792"
+  }
+}

@@ -1,0 +1,1 @@
+Synthetic register: until verified, delivery remains unconfirmed.
