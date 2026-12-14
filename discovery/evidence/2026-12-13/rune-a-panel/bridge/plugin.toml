@@ -1,0 +1,6 @@
+id = "r33-pendenze"
+name = "R33 Pendenze"
+version = "0.1.0"
+contract = "1.19"
+entry = "init.js"
+description = "Pannello di sola lettura per una pendenza sintetica."
