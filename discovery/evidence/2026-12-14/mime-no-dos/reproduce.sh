@@ -10,7 +10,7 @@ original=discovery/v2/qualification/mime-intake/differential
 pin=9ad8eeec689bf40674bef0ce29fd193f516fb4e9
 mkdir -p "$work"
 work=$(cd "$work" && pwd)
-for f in Cargo.lock workspace.toml; do
+for f in Cargo.lock workspace.toml strict.rs fixtures.py; do
   git -C "$repo" show "$pin:$original/$f" > "$work/$f"
 done
 if [ ! -d "$work/vendor" ]; then
@@ -27,6 +27,10 @@ for arm in baseline restricted; do
   cp "$work/Cargo.lock" "$work/$arm/Cargo.lock"
   python3 "$here/prepare.py" "$work/$arm" "$arm"
   cp "$here/profile.rs" "$work/$arm/crates/mime/tests/r33_profile.rs"
+  fixtures="$work/$arm/crates/mime/tests/r33-fixtures"
+  python3 "$work/fixtures.py" "$fixtures"
+  python3 "$here/name-fixtures.py" "$fixtures"
+  python3 "$here/prepare-names.py" "$work/strict.rs" "$here/name-guard.rs" "$work/$arm/crates/mime/tests"
   (
     cd "$work/$arm"
     isolated(){
@@ -36,6 +40,8 @@ for arm in baseline restricted; do
     isolated tree -p craft-mime --locked --offline >"$work/$arm.tree"
     isolated test -p craft-mime --test r33_profile --locked --offline >"$work/$arm.log" 2>&1
     grep 'test result' "$work/$arm.log"
+    isolated test -p craft-mime --test r33_names --locked --offline >"$work/$arm-names.log" 2>&1
+    grep 'test result' "$work/$arm-names.log"
   )
 done
 grep -q craft-codepage "$work/baseline.tree"

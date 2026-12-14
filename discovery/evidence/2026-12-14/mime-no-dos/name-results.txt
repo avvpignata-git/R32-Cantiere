@@ -1,0 +1,20 @@
+baseline
+test bounded_microbench ... ignored, microbenchmark; run in release on an idle host
+test dos_name_changes_without_the_gate_but_the_attachment_bytes_do_not ... ok
+test each_budget_rejects_all ... ok
+test name_literals_match_independent_oracle_and_never_serve_as_paths ... ok
+test parser_marks_limit_but_not_missing_delimiter ... ok
+test malformed_inputs_do_not_return_partial_entries ... ok
+test rust_and_python_names_and_decoded_bytes ... ok
+test unsupported_or_ambiguous_second_attachment_does_not_emit_the_first ... ok
+test result: ok. 7 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 0.00s
+restricted
+test bounded_microbench ... ignored, microbenchmark; run in release on an idle host
+test dos_name_changes_without_the_gate_but_the_attachment_bytes_do_not ... ok
+test each_budget_rejects_all ... ok
+test parser_marks_limit_but_not_missing_delimiter ... ok
+test name_literals_match_independent_oracle_and_never_serve_as_paths ... ok
+test malformed_inputs_do_not_return_partial_entries ... ok
+test rust_and_python_names_and_decoded_bytes ... ok
+test unsupported_or_ambiguous_second_attachment_does_not_emit_the_first ... ok
+test result: ok. 7 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 0.00s

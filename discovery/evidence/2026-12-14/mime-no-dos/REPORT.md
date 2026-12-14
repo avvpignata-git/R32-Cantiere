@@ -26,13 +26,38 @@ la qualificazione di licenza del pacchetto.
 
 Il confronto è su una porzione deliberatamente piccola: testo semplice
 a singola parte, header ASCII controllati, transfer 7bit/8bit fino a
-64 KiB. Non è un parser EML generale, non verifica le firme PEC e
-non sostituisce il [manifest degli allegati](../../2026-12-09/mime-intake/REPORT.md).
-Nel banco nessuna lettura da caselle o verifica di dati professionali.
-Non acquisire il profilo ristretto come lettore di posta: prima provare
-se il manifesto già qualificato conserva byte e nomi dei file ammessi
-anche quando si scorpora quel crate, e si astiene quando il nome passa
-da decodifiche non qualificate.
+64 KiB. Non è un parser EML generale e non verifica firme PEC. Nel banco non
+sono stati letti messaggi da caselle o utilizzati dati professionali.
+
+## Nomi degli allegati: profilo distinto
+
+Il [manifest storico](../../2026-12-09/mime-intake/REPORT.md) resta
+distinto dal profilo per il testo. Riutilizza la sua verifica di struttura
+e limiti, con [un controllo precedente all'estrazione del nome](name-guard.rs).
+Nei campioni ammessi il nome dichiarato e i byte risultano uguali tanto
+nel build originale quanto in quello senza `craft-codepage`, e coincidono
+con le letture di Python. Il nome resta un dato dichiarato, non un percorso.
+
+- Ammessi nei test: nomi ASCII anche quotati (compreso il punto e virgola
+  letterale), RFC 2231 UTF-8 a segmento singolo e allegato senza nome.
+  I tre messaggi storici restano conformi, inclusi i duplicati, quello
+  annidato e il nome Unicode.
+- Rifiutati nei test: nome RFC 2231 in CP850, encoded-word nel parametro,
+  continuazione a più segmenti, percentuali o sequenze UTF-8 non valide,
+  più nomi concorrenti nello stesso campo o tra i due campi. Un rifiuto
+  non qualifica il messaggio come invalido e non produce un elenco parziale.
+- Controllo decisivo: nel secondo allegato di uno stesso EML il parser
+  non protetto restituisce `Perizia-cittä.pdf` con le tabelle e
+  `Perizia-citt�.pdf` senza. I tre byte `ABC` non cambiano, ma la
+  provenienza nominale sì. In entrambe le configurazioni, il controllo
+  respinge il manifesto intero anche se il primo allegato è leggibile.
+
+[Esiti](name-results.txt): 7 gruppi per braccio (4 storici, 3 aggiunti);
+microbenchmark storico non eseguito. Copertura dei formati deliberatamente
+ristretta: non si deducono compatibilità con tutta la posta reale,
+tracciabilità della consegna o autenticità. Le codifiche non ammesse
+richiederebbero una regola separata o la conservazione per verifica
+manuale, non un fallback silenzioso. Nessuna adozione.
 
 ## Riproduzione
 
