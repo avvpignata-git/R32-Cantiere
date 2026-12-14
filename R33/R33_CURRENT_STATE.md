@@ -2,6 +2,12 @@
 
 Documenti canonici: Context Master, Architecture, Current State, nel branch r33/documentation. Cartella Drive R33 contiene evidenze (ZIP ruoli, fixture, preflight, DPA, interfacce, export Notebook, C1). Verificare contenuto e risultati, non soltanto presenza. La proposta architetturale di riferimento è descritta in R33_ARCHITECTURE.md.
 
+## SILVER · Direzione operativa
+
+La Direzione Road to Silver ha preso in carico #4. BASIC Google ha precedenza su ogni filone. Nel [banco locale](https://github.com/avvpignata-git/R32-Cantiere/tree/5dd6a2d9b75311d87c2e04f07d068f363e016645/R33/silver) eseguire in cartella vuota python syn01.py e python -m unittest -v. Nove fonti inventate, due atti inclusi. Fixture provvisoria da riconciliare prima dell’importazione. Sette controlli locali superati su rettifica limitata precostituita, assenza, omonimia, negazione mutata, prova contraria assente, copia indipendente e intervento del collega. Nessuna attestazione di comprensione da parte di Gemini.
+
+Il lancio immediato è stato affidato alla conversazione della Direzione. Le ultime tre esecuzioni autonome registrate sono fallite in meno di due secondi, senza causa esposta. Sorveglianza oraria separata. Il primo risultato autonomo successivo resta da riscontrare. Nessuna utenza del dominio tra i quattro collegamenti Drive. Restano da verificare tenant, Gemini, seconda utenza e replica integrale. La Direzione controlla le prove prima di accettare ciascun segmento.
+
 ## Priorità operative
 
 Il programma converge su un solo incarico sintetico riprendibile dalla seconda postazione. I cinque filoni C1–C5 sono responsabilità di prova. Restano distinti dai sei livelli funzionali, dai tre cicli e dalle serie comparative A–F. P0 indica le attività da avviare subito. P1 procede in parallelo appena disponibile l’ingresso necessario. La qualifica G0 dei canali resta trasversale.
