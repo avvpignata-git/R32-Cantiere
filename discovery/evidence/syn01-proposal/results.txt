@@ -1,0 +1,9 @@
+test_dissent_next_to_same_diff_and_no_application_after_replay (__main__.Review.test_dissent_next_to_same_diff_and_no_application_after_replay) ... ok
+test_durable_counter_pending_pauses_review (__main__.Review.test_durable_counter_pending_pauses_review) ... ok
+test_hypothesis_without_counter_is_not_a_fact (__main__.Review.test_hypothesis_without_counter_is_not_a_fact) ... ok
+test_stale_revision_or_changed_conclusion_or_source_is_rejected (__main__.Review.test_stale_revision_or_changed_conclusion_or_source_is_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.525s
+
+OK
