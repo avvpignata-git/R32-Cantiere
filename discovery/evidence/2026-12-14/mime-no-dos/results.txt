@@ -1,0 +1,12 @@
+baseline
+test the_unchanged_dos_message_demonstrates_why_the_gate_is_required ... ok
+test reject_paths_not_qualified_for_decoding ... ok
+test encodings_are_refused_instead_of_guessed ... ok
+test common_equal_to_native_parser_and_explicit_literals ... ok
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+restricted
+test encodings_are_refused_instead_of_guessed ... ok
+test reject_paths_not_qualified_for_decoding ... ok
+test the_unchanged_dos_message_demonstrates_why_the_gate_is_required ... ok
+test common_equal_to_native_parser_and_explicit_literals ... ok
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s

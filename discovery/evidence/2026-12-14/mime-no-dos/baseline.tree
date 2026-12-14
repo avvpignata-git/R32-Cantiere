@@ -1,0 +1,14 @@
+craft-mime v0.1.0
+├── chrono v0.4.45
+│   └── num-traits v0.2.19
+│       [build-dependencies]
+│       └── autocfg v1.5.1
+├── craft-codepage v0.1.0
+└── encoding_rs v0.8.42
+    ├── cfg-if v1.0.5
+    ├── core_detect v1.0.0
+    ├── multiversion_no_op v1.0.0 (proc-macro)
+    ├── scopeguard v1.2.0
+    └── simdutf8 v0.1.5
+    [build-dependencies]
+    └── rustversion v1.0.23 (proc-macro)
