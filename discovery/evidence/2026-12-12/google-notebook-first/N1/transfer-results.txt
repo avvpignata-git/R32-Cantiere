@@ -1,0 +1,10 @@
+B1/body, N1/footnote, C1/review-comment: 3/3 exact
+C1: quoted-text only; native-position absent
+changed-export: refused
+revision-before: refused
+revision-after: refused
+changed-comment-during-read: refused
+changed-comment-after-receipt: refused
+missing-comment: refused
+missing-note: refused
+ambiguous-excerpt: refused

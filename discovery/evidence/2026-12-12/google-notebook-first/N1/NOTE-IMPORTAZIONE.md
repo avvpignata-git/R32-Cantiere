@@ -34,6 +34,28 @@ Le tre esportazioni non sono ridistribuite. Questa è una prova di
 di reimportazione né un risultato di un modello. La fonte nativa non è
 stata modificata.
 
+### Passaggio minimo conservando l'origine
+
+Una nuova acquisizione in sola lettura ha lo stesso identificativo
+di revisione Docs prima e dopo l'export, lo stesso commento rilevato
+due volte e gli stessi byte Markdown dell'export precedente. Si
+conservano localmente impronte distinte del Markdown e del commento;
+non è uno snapshot atomico, una firma o un'attestazione di data.
+Dalle due letture si rigenerano i tre passi della derivata esistente
+senza crearne una copia concorrente: B1 corpo, N1 nota collegata al
+richiamo nel Markdown, C1 commento distinto con testo citato, **senza**
+coordinate native attribuite. Tutti e tre corrispondono alla derivata.
+
+Il [controllo](project-portable.py) rifiuta esportazione cambiata,
+revisione discordante, commento cambiato o assente, nota mancante e
+citazione duplicata. [Esiti del campione](transfer-results.txt).
+Per ripetere sul campione già esportato: `python3 -I project-portable.py
+export.md N1-DERIVATA.txt` usa il commento della derivata come controllo
+offline. Nella verifica effettiva è stato invece usato il commento
+riletto separatamente; le osservazioni native non sono distribuite.
+La compatibilità riguarda soltanto la struttura di questo campione,
+non un importatore Markdown generale. Nessuna chiamata a Gemini.
+
 ## Prima di misurare una risposta
 
 1. In una futura prova espressamente autorizzata, usare separatamente l'originale nativo e la derivata, ciascuno come sola fonte di un notebook privato (con Web e app escluse). Non metterli insieme: la derivata maschererebbe un'omissione della via nativa.
