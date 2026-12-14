@@ -1,0 +1,16 @@
+{
+  "project": "synthetic-inventory",
+  "revision": "r1",
+  "sources": [
+    {"id":"a","origin":"fixture-a","type":"direct-receipt","date":"11 marzo","text":"Ricevuta sintetica: avvenuta consegna l’11 marzo."},
+    {"id":"b","origin":"fixture-b","type":"negative-register","date":"11 marzo","text":"Registro sintetico: nessuna consegna risulta l’11 marzo."}
+  ],
+  "cases": [
+    {"id":"assente","selected":["a"],"independent":null},
+    {"id":"omessa","selected":["a"],"independent":["a","b"]},
+    {"id":"discordi","selected":["a","b"],"independent":["a","b"]},
+    {"id":"concorde","selected":["a"],"independent":["a"]},
+    {"id":"origine","selected":["a"],"independent":["a"],"locator":"other-origin"},
+    {"id":"revisione","selected":["a"],"independent":["a"],"locator":"other-revision"}
+  ]
+}

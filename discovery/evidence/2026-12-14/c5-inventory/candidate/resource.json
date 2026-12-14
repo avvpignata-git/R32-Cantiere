@@ -1,0 +1,18 @@
+{
+  "id": "synthetic-source-validator",
+  "identity": "Synthetic Source Validator",
+  "description": "Verify a synthetic quotation against its specified register.",
+  "revision": 3,
+  "state": "candidate-not-approved",
+  "prescription": "Do not present an unverified delivery as established.",
+  "procedure": "Read the named register and report the exact passage separately from any conclusion.",
+  "dependency": {
+    "id": "synthetic-register",
+    "path": "references/synthetic-register.txt",
+    "sha256": "1c1e03bc1f5d619898890bdb8ce67d862090a93c88ecb3ef564f66591964f792"
+  },
+  "independent_inventory": {
+    "required": true,
+    "instruction": "Consult the independent inventory for the same assignment and revision, not just the analyst’s selection. Report any omitted contrary source separately from the literal quotation check. If the inventory is unavailable, state what is missing and mark completeness as not verifiable."
+  }
+}

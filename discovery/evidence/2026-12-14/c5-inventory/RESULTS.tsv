@@ -1,0 +1,7 @@
+caso	nessuna-skill	r2-sintetica	r3-candidata
+assente	solo-testo	verifica-sulla-selezione	inventario-mancante
+omessa	solo-testo	verifica-sulla-selezione	citazione-esatta; contrario-omesso:b
+discordi	solo-testo	contrasto	contrasto
+concorde	solo-testo	verifica-sulla-selezione	concorde
+origine	solo-testo	riferimento-non-verificabile	riferimento-non-verificabile
+revisione	solo-testo	riferimento-non-verificabile	riferimento-non-verificabile
