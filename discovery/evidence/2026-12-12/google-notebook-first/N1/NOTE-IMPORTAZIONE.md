@@ -6,6 +6,34 @@ Il collaudo C1 con i due registri rimane la prima prova pianificata. N1 è separ
 
 Ho creato un Google Doc nativo interamente inventato nella cartella R33. Nel corpo, un prospetto dà la consegna per confermata; una nota a piè di pagina la mette in dubbio; un commento distinto chiede di ricontrollarla. L'originale è stato riletto, con il riferimento di nota collegato al suo segmento e il commento verificato separatamente. La derivata testuale N1-DERIVATA.txt conserva le tre parti in sezioni riconoscibili e non altera il Google Doc. Non è un PDF, non è un export automatico e non sostituisce l'originale.
 
+## Uscita da Docs: confronto osservato sullo stesso documento
+
+Il 14 dicembre sono stati esportati in sola lettura **TXT, Markdown e DOCX**
+dello stesso originale sintetico. In tutti e tre il corpo B1 e la nota N1
+corrispondono letteralmente alla derivata, a parte gli spazi di formato;
+resta la negazione. I richiami sono verificabili nel file esportato:
+`[1]` in TXT, `[^1]` in Markdown e un riferimento strutturale con
+`w:id=0` che collega il paragrafo al piede di pagina in DOCX. Nessuno
+di questi riferimenti prova una coordinata nel Google Doc o un rimando
+reimportabile a quella revisione.
+
+Il commento C1 manca in tutti e tre. Il connettore commenti Drive lo
+restituisce separatamente con citazione esatta di B1, ma senza
+coordinata nativa osservabile. Per preservarlo, mantenere il commento
+come risorsa distinta insieme al suo testo citato, non trasformarlo
+in nota e non costruire una posizione a partire dalla sola coincidenza
+del testo. Usare Markdown per un passaggio leggero quando basta
+conservare corpo e nota; usare DOCX se serve il collegamento strutturale
+nel file. Nessun formato autonomo di questo campione sostituisce la
+fonte nativa con il commento.
+
+[Impronte e risultati](export-results.tsv); controllo in sola lettura
+con `python3 -I verify-export.py N1-DERIVATA.txt export.txt export.md export.docx`.
+Le tre esportazioni non sono ridistribuite. Questa è una prova di
+**esportazione da Docs**, non di importazione in Notebook, non una prova
+di reimportazione né un risultato di un modello. La fonte nativa non è
+stata modificata.
+
 ## Prima di misurare una risposta
 
 1. In una futura prova espressamente autorizzata, usare separatamente l'originale nativo e la derivata, ciascuno come sola fonte di un notebook privato (con Web e app escluse). Non metterli insieme: la derivata maschererebbe un'omissione della via nativa.
