@@ -1,0 +1,19 @@
+
+running 1 test
+provenienze 4, rank(2) 2+2, rank completo 4
+estratto "sede, ricevuto la no"
+UTF8, negazione, protocollo, tipi e schede OK
+build_us 21675 estimated_bytes 18393516
+quindici giorni p50_ns 20591 p95_ns 24837
+quindici giorni p50_ns 214360 p95_ns 227490
+è stata p50_ns 9386720 p95_ns 10503277
+è stata p50_ns 210825 p95_ns 224545
+stata p50_ns 562049 p95_ns 614528
+stata p50_ns 147710 p95_ns 190084
+è stata ricevuta quindici giorni p50_ns 9356134 p95_ns 10931848
+è stata ricevuta quindici giorni p50_ns 498955 p95_ns 546245
+test differential ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 2 filtered out; finished in 2.36s
+
+max_child_rss_kib 21092
