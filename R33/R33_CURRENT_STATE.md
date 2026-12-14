@@ -12,6 +12,10 @@ Il 14 dicembre 2026 la Direzione ha verificato direttamente il tenant di studio.
 
 Executor, ore italiane. Il 14 dicembre alle 09:46 nessun aggiornamento, alle 10:46 esecuzione fallita in meno di un secondo e sospensione. Ultimo risultato distinto del 13 dicembre alle 08:07 su Durare. Una riattivazione effettuata dopo la sospensione, controllare il primo ciclo successivo prima di attribuire progressi all’Executor.
 
+Il 14 dicembre alle 11:44 italiane il primo ciclo dopo la riattivazione è fallito in 0,68 secondi. Executor nuovamente sospeso. Nessuna seconda riattivazione. Ultimo risultato del 13 dicembre alle 08:07, estraneo a SILVER. La Direzione ha ritrovato SYN-01 sul Drive di studio e ripetuto le 11 prove locali. Una sola utenza del dominio collegata, Gemini e subentro ancora da provare.
+
+La Direzione ha eseguito [adattatori.py](https://github.com/avvpignata-git/R32-Cantiere/commit/be62dd49061dd9581d68a5d93a80e57824dca711) con la skill privata pcr-redazione-stile. Due pacchetti in memoria per Hydrogen e Neon con la stessa richiesta SYN-01 e la fonte integrale identica byte per byte. Respinte 28 omissioni singole, per ciascuna variante le 12 sezioni a turno, il divieto di riassumere e la richiesta. Prova di integrità locale, nessuna misura di osservanza del modello. #4 mantiene prioritaria la replica in Gemini, in alternativa controllo delle perdite nella risposta.
+
 ## Priorità operative
 
 Il programma converge su un solo incarico sintetico riprendibile dalla seconda postazione. I cinque filoni C1–C5 sono responsabilità di prova. Restano distinti dai sei livelli funzionali, dai tre cicli e dalle serie comparative A–F. P0 indica le attività da avviare subito. P1 procede in parallelo appena disponibile l’ingresso necessario. La qualifica G0 dei canali resta trasversale.
